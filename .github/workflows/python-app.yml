@@ -28,11 +28,11 @@ jobs:
         pip install flake8 pytest
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
     - name: Fetch AfricaCDC
-      run: python -m scripts/collect_AfricaCDC_reports.py
+      run: python scripts/collect_AfricaCDC_reports.py
     - name: Fetch AfricanWHO
-      run: python -m scripts/collect_AfricanWHO_reports.py
+      run: python scripts/collect_AfricanWHO_reports.py
     - name: Fetch INSP
-      run: python -m scripts/collect_INSP_reports.py
+      run: python scripts/collect_INSP_reports.py
     - name: Commit new files
       run: |
           set -euo pipefail
