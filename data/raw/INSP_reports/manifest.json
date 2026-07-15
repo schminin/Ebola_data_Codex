@@ -384,6 +384,13 @@
       "report_date": null,
       "report_number": "59",
       "downloaded_at": "2026-07-14T08:47:09.301720+00:00"
+    },
+    "https://insp.cd/sitrep-n060-mvb-13-07-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/Draft_SitRep_MVE_RDC_N°60_13-07-2026_Analytique_VF.pdf",
+      "filename": "2026-07-13_INSP_report.pdf",
+      "report_date": "2026-07-13",
+      "report_number": "60",
+      "downloaded_at": "2026-07-15T04:47:44.949029+00:00"
     }
   }
 }
