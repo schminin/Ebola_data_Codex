@@ -483,6 +483,7 @@ def main():
 
     manifest = load_manifest(manifest_path)
     known_posts = manifest["posts"]
+    outdated_posts = manifest.get("outdated_posts", {})
 
     # Names already in use, so date-based names never clobber each other.
     used_names = {p.name for p in out_dir.glob("*.pdf")}
@@ -521,8 +522,8 @@ def main():
                         print(f"  (reached post dated {post_date_str}, before --start {cutoff}; stopping)")
                         past_cutoff = True
                         break
-            if post_url in known_posts:
-                continue  # already downloaded in a previous run
+            if post_url in known_posts or post_url in outdated_posts:
+                continue  # already downloaded in a previous run (possibly superseded)
             page_had_new = True
             checked_posts += 1
 
