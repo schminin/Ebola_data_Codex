@@ -851,6 +851,74 @@ def maybe_extract_insp_fallback(
     }
 
 
+def extract_gap_fallbacks_from_manifest(
+    manifest_path: Path,
+    existing_dates: set[str],
+    columns: set[str],
+    out_dir: Path,
+) -> list[dict]:
+    """Extract indicators from cached INSP reports for dates absent from the combined table.
+
+    Scans every post in the INSP manifest. For any post whose report_date is not
+    already present in existing_dates (i.e. a gap the GitHub CSVs skipped), text
+    is extracted from the local PDF and matching grid indicators are returned as a
+    fallback dict suitable for apply_fallback_to_wide_rows. Posts whose PDFs are
+    not present locally are logged and skipped — run collect_INSP_reports.py to
+    download missing PDFs first.
+    """
+    manifest = load_insp_manifest(manifest_path)
+    fallbacks: list[dict] = []
+    for post_url, info in manifest.get("posts", {}).items():
+        report_date_str = info.get("report_date")
+        if not report_date_str or report_date_str in existing_dates:
+            continue
+        try:
+            parse_iso_date(report_date_str)
+        except ValueError:
+            continue
+        filename = info.get("filename")
+        if not filename:
+            continue
+        local_path = out_dir / filename
+        if not local_path.exists():
+            print(
+                f"INSP gap {report_date_str}: local PDF not found ({filename});"
+                " run collect_INSP_reports.py to download missing PDFs",
+                file=sys.stderr,
+            )
+            continue
+        try:
+            grid_text = extract_pdf_text(local_path, layout=False)
+            extracted = extract_report_indicators(grid_text, columns)
+            if not extracted:
+                print(
+                    f"INSP gap {report_date_str}: no indicators found in {filename}",
+                    file=sys.stderr,
+                )
+                continue
+            values = {col: str(val) for col, val in extracted.items()}
+            missing = [col for col in sorted(columns) if col not in values]
+            fallbacks.append({
+                "needed": True,
+                "nom": "DRC",
+                "date": report_date_str,
+                "values": values,
+                "missing_columns": missing,
+                "grid_indicators_found": sorted(extracted),
+                "post_url": post_url,
+                "pdf_url": info.get("pdf_url", ""),
+                "filename": filename,
+                "report_number": info.get("report_number"),
+                "downloaded_report": False,
+            })
+        except Exception as exc:  # noqa: BLE001
+            print(
+                f"INSP gap {report_date_str}: could not extract from {filename}: {exc}",
+                file=sys.stderr,
+            )
+    return fallbacks
+
+
 def build_wide_rows(states: list[CsvState]) -> tuple[list[dict[str, str]], list[str]]:
     columns = ID_COLUMNS + [state.column for state in states]
     by_key: dict[tuple[str, str], dict[str, str]] = {}
@@ -908,9 +976,13 @@ def write_combined_csv(
     fallback: dict,
     combined_path: Path,
     dry_run: bool,
+    extra_fallbacks: list[dict] | None = None,
 ) -> tuple[bool, list[str], list[dict[str, str]]]:
     rows, columns = build_wide_rows(states)
     fallback_changed = apply_fallback_to_wide_rows(rows, columns, fallback)
+    for extra in extra_fallbacks or []:
+        if apply_fallback_to_wide_rows(rows, columns, extra):
+            fallback_changed = True
     if not dry_run:
         atomic_write_text(combined_path, render_csv(rows, columns))
     return fallback_changed, columns, rows
@@ -928,6 +1000,7 @@ def update_metadata(
     fallback: dict,
     fallback_changed: bool,
     dry_run: bool,
+    gap_fallbacks: list[dict] | None = None,
 ) -> None:
     metadata["checked_at"] = utc_now()
     metadata["github"] = {
@@ -954,6 +1027,7 @@ def update_metadata(
         "fallback_changed_output": fallback_changed,
     }
     metadata["insp_fallback"] = fallback
+    metadata["insp_gap_fallbacks"] = gap_fallbacks or []
     if not dry_run:
         save_json(metadata_path, metadata)
 
@@ -1024,7 +1098,12 @@ def main() -> int:
         state.column: parse_iso_date(state.latest_row["date"])
         for state in states
     }
+    # Compute dates already covered by the GitHub CSVs to detect gap dates.
+    prelim_rows, _ = build_wide_rows(states)
+    existing_dates = {row["date"] for row in prelim_rows}
+
     fallback: dict = {"needed": False, "values": {}, "missing_columns": []}
+    gap_fallbacks: list[dict] = []
     if not args.skip_insp:
         try:
             fallback = maybe_extract_insp_fallback(
@@ -1049,7 +1128,23 @@ def main() -> int:
             )
             traceback.print_exception(type(exc), exc, exc.__traceback__, file=sys.stderr)
 
-    fallback_changed, columns, rows = write_combined_csv(states, fallback, combined_out, args.dry_run)
+        try:
+            gap_fallbacks = extract_gap_fallbacks_from_manifest(
+                manifest_path=insp_manifest,
+                existing_dates=existing_dates,
+                columns=set(latest_dates_by_column),
+                out_dir=insp_out,
+            )
+        except Exception as exc:  # noqa: BLE001
+            print(
+                f"INSP gap fallbacks skipped due to error: {exc}",
+                file=sys.stderr,
+            )
+            traceback.print_exception(type(exc), exc, exc.__traceback__, file=sys.stderr)
+
+    fallback_changed, columns, rows = write_combined_csv(
+        states, fallback, combined_out, args.dry_run, extra_fallbacks=gap_fallbacks
+    )
     update_metadata(
         metadata_path,
         metadata,
@@ -1062,6 +1157,7 @@ def main() -> int:
         fallback,
         fallback_changed,
         args.dry_run,
+        gap_fallbacks=gap_fallbacks,
     )
 
     downloaded_count = sum(1 for state in states if state.downloaded)
@@ -1087,6 +1183,19 @@ def main() -> int:
             print("  missing in report: " + ", ".join(fallback["missing_columns"]))
     else:
         print(f"INSP fallback: not needed ({fallback.get('reason', 'no newer report values')})")
+
+    if gap_fallbacks:
+        print(f"INSP gap fallbacks: {len(gap_fallbacks)} gap date(s) filled")
+        for gf in gap_fallbacks:
+            gf_values = gf.get("values", {})
+            print(
+                f"  {gf['date']} from {gf.get('filename') or gf['post_url']};"
+                f" {len(gf_values)} value(s) added"
+            )
+            if gf.get("missing_columns"):
+                print("    missing in report: " + ", ".join(gf["missing_columns"]))
+    elif not args.skip_insp:
+        print("INSP gap fallbacks: none found")
 
     print(
         f"Combined national CSV: {combined_out} "
