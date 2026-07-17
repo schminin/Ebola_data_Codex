@@ -33,6 +33,10 @@ jobs:
       run: python scripts/collect_AfricanWHO_reports.py
     - name: Fetch INSP
       run: python scripts/collect_INSP_reports.py
+    - name: Extract numerical data DRC
+      run: python scripts/collect_numerical_data_DRC.py
+    - name: Extract numerical data Uganda
+      run: python scripts/collect_numerical_data_uganda.py
     - name: Commit new files
       run: |
           set -euo pipefail
