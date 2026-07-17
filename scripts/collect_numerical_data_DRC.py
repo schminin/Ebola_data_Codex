@@ -427,11 +427,15 @@ def extract_report_date_from_text(text: str) -> date | None:
         return None
 
 
-def extract_pdf_text(pdf_path: Path) -> str:
+def extract_pdf_text(pdf_path: Path, layout: bool = True) -> str:
     pdftotext = shutil.which("pdftotext")
     if pdftotext:
+        command = [pdftotext]
+        if layout:
+            command.append("-layout")
+        command += [str(pdf_path), "-"]
         result = subprocess.run(
-            [pdftotext, "-layout", str(pdf_path), "-"],
+            command,
             text=True,
             capture_output=True,
             check=False,
@@ -458,135 +462,132 @@ def extract_pdf_text(pdf_path: Path) -> str:
     )
 
 
-def first_integer_in_line(line: str) -> int | None:
-    match = re.search(r"(?<!\d)\d+(?:[,.\s]\d{3})*(?!\d)", line)
-    if not match:
-        return None
-    return parse_int(match.group(0))
+def normalise_label(line: str) -> str:
+    """Accent-stripped, upper-cased, whitespace-collapsed form for label matching."""
+    return re.sub(r"\s+", " ", strip_accents(line)).upper().strip()
 
 
-KEY_INDICATOR_PATTERNS = [
-    ("national_cumulative_confirmed_cases", re.compile(r"CAS\s+CONFIRM")),
-    ("national_cumulative_confirmed_deaths", re.compile(r"DECES\s+CONFIRM")),
-    ("national_cumulative_suspected_cases", re.compile(r"CAS\s+SUSPECTS?")),
-    ("national_suspected_cases_in_isolation", re.compile(r"PATIENTS\s+EN\s+ISOLEMENT")),
-    (
-        "national_cumulative_recovered_cases",
-        re.compile(r"GUERIS?\s*(?:[-—·]\s*)?CUMUL|NOMBRE\s+CUMULE\s+DES\s+GUERIS"),
-    ),
-    ("national_suspected_cases_under_investigation", re.compile(r"SUIVI\s+DES\s+CONTACTS")),
+# Labels of the first-page "INDICATEURS CLES" summary grid, each mapped to the
+# CSV-backed national column it feeds and any token that must NOT appear (so
+# "CAS CONFIRMES" never matches the "DECES CONFIRMES" box). Every value in this
+# grid is a single headline integer printed on its own line shortly after its
+# label. "SUIVI DES CONTACTS" is handled separately: its value is the numerator
+# of a "<seen> / <total> vus" fraction, not a standalone integer.
+GRID_LABELS: list[tuple[str, tuple[str, ...], tuple[str, ...]]] = [
+    ("national_cumulative_confirmed_cases", ("CAS CONFIRMES",), ("DECES",)),
+    ("national_cumulative_confirmed_deaths", ("DECES CONFIRMES",), ()),
+    ("national_cumulative_suspected_cases", ("CAS SUSPECTS",), ()),
+    ("national_suspected_cases_in_isolation", ("EN ISOLEMENT",), ()),
+    ("national_cumulative_recovered_cases", ("GUERIS",), ()),
 ]
+# A line whose first non-space character begins an integer. French numbers use a
+# space (or non-breaking space) as the thousands separator, e.g. "2 124".
+LEADING_INTEGER_RE = re.compile(r"^\d[\d\s.,]*")
+# "<seen> / <total> vus" — the national contact-tracing fraction. Digit groups
+# may be joined only by a single (thousands) space, so wide column gaps never
+# merge two separate numbers into one.
+CONTACTS_SEEN_RE = re.compile(
+    r"(\d[\d., ]*(?: \d[\d., ]*)*)\s*/\s*"
+    r"\d[\d., ]*(?: \d[\d., ]*)*\s+vus",
+    re.IGNORECASE,
+)
+# Guards against a mis-parse concatenating separate numbers into an absurd value.
+MAX_PLAUSIBLE_VALUE = 5_000_000
 
 
-def normal_for_matching(line: str) -> str:
-    return strip_accents(line).upper()
-
-
-def label_positions(line: str) -> list[tuple[int, str]]:
-    normal = normal_for_matching(line)
-    found: list[tuple[int, str]] = []
-    for column, pattern in KEY_INDICATOR_PATTERNS:
-        match = pattern.search(normal)
-        if match:
-            found.append((match.start(), column))
-    return sorted(found)
-
-
-def next_value_line(lines: list[str], start_index: int) -> tuple[int, str] | None:
-    for index in range(start_index + 1, min(start_index + 8, len(lines))):
-        line = lines[index]
-        if line.strip() and re.search(r"\d", line):
-            return index, line
+def grid_label_for(normal: str) -> str | None:
+    for column, required, forbidden in GRID_LABELS:
+        if all(token in normal for token in required) and not any(
+            token in normal for token in forbidden
+        ):
+            return column
     return None
 
 
-def extract_key_indicator_grid(text: str) -> dict[str, int]:
+def grid_block_lines(text: str) -> list[str]:
+    """Return the lines of the first-page 'INDICATEURS CLES' summary grid.
+
+    The block runs from the 'CAS CONFIRMES' header down to the first footnote
+    ('* ...'), reconciliation note, or narrative section header, so later tables
+    and prose can never contribute stray number matches.
+    """
     lines = text.splitlines()
-    values: dict[str, int] = {}
-
+    start = None
     for index, line in enumerate(lines):
-        positions = label_positions(line)
-        if not positions:
-            continue
-        value_line = next_value_line(lines, index)
-        if not value_line:
-            continue
-        _value_index, raw_values = value_line
-        for position_index, (start, column) in enumerate(positions):
-            if column == "national_suspected_cases_under_investigation":
-                # Included in KEY_INDICATOR_PATTERNS only to establish column
-                # boundaries for neighboring indicators; extracted separately via
-                # extract_contact_seen_count.
-                continue
-            end = positions[position_index + 1][0] if position_index + 1 < len(positions) else len(raw_values)
-            segment = raw_values[max(0, start - 2):end]
-            value = first_integer_in_line(segment)
-            if value is not None:
-                values.setdefault(column, value)
+        normal = normalise_label(line)
+        if "CAS CONFIRMES" in normal and "DECES" not in normal:
+            start = index
+            break
+    if start is None:
+        return []
+    end = min(start + 50, len(lines))
+    for index in range(start + 1, end):
+        normal = normalise_label(lines[index])
+        if (
+            lines[index].lstrip().startswith("*")
+            or "NOTE DE RECONCILIATION" in normal
+            or "FAITS SAILLANTS" in normal
+            or "CUMUL NATIONAL AU" in normal
+        ):
+            end = index
+            break
+    return lines[start:end]
 
+
+def extract_grid_indicators(text: str) -> dict[str, int]:
+    """Extract national headline indicators from the first-page summary grid.
+
+    `text` must be reading-order (non -layout) PDF text so each label and its
+    value sit on separate lines. Both labels of a two-up grid row can appear
+    before either of their values, so pending labels are matched to the value
+    lines that follow in first-in-first-out order.
+    """
+    block = grid_block_lines(text)
+    values: dict[str, int] = {}
+    pending: list[str] = []
+    for line in block:
+        stripped = line.strip()
+        is_value = LEADING_INTEGER_RE.match(stripped)
+        label = grid_label_for(normalise_label(line))
+        if label and not is_value:
+            if label not in values and label not in pending:
+                pending.append(label)
+            continue
+        if is_value and pending:
+            if stripped[is_value.end():is_value.end() + 1] == "%":
+                continue  # a percentage line, not a headline count
+            if CONTACTS_SEEN_RE.search(strip_accents(line)):
+                continue  # the "<seen> / <total> vus" fraction, handled below
+            try:
+                value = parse_int(is_value.group(0))
+            except ValueError:
+                continue
+            if 0 <= value <= MAX_PLAUSIBLE_VALUE:
+                values[pending.pop(0)] = value
+
+    for line in block:
+        match = CONTACTS_SEEN_RE.search(strip_accents(line))
+        if not match:
+            continue
+        try:
+            seen = parse_int(match.group(1))
+        except ValueError:
+            continue
+        if 0 <= seen <= MAX_PLAUSIBLE_VALUE:
+            values["national_suspected_cases_under_investigation"] = seen
+        break
     return values
 
 
-def extract_contact_seen_count(text: str) -> int | None:
-    normal = strip_accents(text)
-    match = re.search(
-        r"([0-9][0-9\s.,]*)\s*/\s*[0-9][0-9\s.,]*\s+vus",
-        normal,
-        flags=re.IGNORECASE,
-    )
-    if match:
-        return parse_int(match.group(1))
-    return None
-
-
-def extract_suspected_deaths(text: str) -> int | None:
-    lines = text.splitlines()
-    for index, line in enumerate(lines):
-        positions = label_positions(line)
-        suspected = [
-            (position_index, start)
-            for position_index, (start, column) in enumerate(positions)
-            if column == "national_cumulative_suspected_cases"
-        ]
-        if not suspected:
-            continue
-        position_index, start = suspected[0]
-        end = positions[position_index + 1][0] if position_index + 1 < len(positions) else None
-        for offset in range(1, 7):
-            if index + offset >= len(lines):
-                break
-            segment = lines[index + offset][max(0, start - 2):end]
-            normal_segment = strip_accents(segment)
-            match = re.search(
-                r"(?:dont\s+)?([0-9][0-9\s.,]*)\s*(?:deces|deces\s+communautaires)",
-                normal_segment,
-                flags=re.IGNORECASE,
-            )
-            if match:
-                return parse_int(match.group(1))
-
-    normal = strip_accents(text[:8000])
-    match = re.search(
-        r"cas\s+suspects?.{0,120}?\(\s*([0-9][0-9\s.,]*)\s*deces\s*\)",
-        normal,
-        flags=re.IGNORECASE | re.DOTALL,
-    )
-    if match:
-        return parse_int(match.group(1))
-    return None
-
-
 def extract_report_indicators(text: str, columns: set[str]) -> dict[str, int]:
-    extracted = extract_key_indicator_grid(text)
+    """Return the CSV-backed national indicators found in the report summary grid.
 
-    contact_seen = extract_contact_seen_count(text)
-    if contact_seen is not None:
-        extracted["national_suspected_cases_under_investigation"] = contact_seen
-
-    suspected_deaths = extract_suspected_deaths(text)
-    if suspected_deaths is not None:
-        extracted["national_cumulative_suspected_deaths"] = suspected_deaths
-
+    Only indicators actually printed in the grid are returned. Columns the report
+    does not show (e.g. suspected deaths in the current layout) are simply absent
+    from the result — never guessed — so the fallback can never write a value the
+    report does not contain.
+    """
+    extracted = extract_grid_indicators(text)
     return {column: value for column, value in extracted.items() if column in columns}
 
 
@@ -774,9 +775,12 @@ def maybe_extract_insp_fallback(
         raise RuntimeError("Latest INSP report has no local PDF path")
 
     try:
-        text = extract_pdf_text(report.local_path)
         if not report.report_date:
-            report.report_date = extract_report_date_from_text(text)
+            # Rare fallback: -layout text keeps the "date de rapportage" header
+            # line intact for the date parser (the URL usually supplies the date).
+            report.report_date = extract_report_date_from_text(
+                extract_pdf_text(report.local_path, layout=True)
+            )
         if not report.report_date:
             report.report_date = parse_date_from_sources(report.filename, report.pdf_url)
         if not report.report_date:
@@ -797,7 +801,9 @@ def maybe_extract_insp_fallback(
                 "missing_columns": [],
             }
 
-        extracted = extract_report_indicators(text, columns)
+        # The grid parser needs plain reading-order (non -layout) text.
+        grid_text = extract_pdf_text(report.local_path, layout=False)
+        extracted = extract_report_indicators(grid_text, columns)
         values = {
             column: str(extracted[column])
             for column in needed_columns
@@ -812,12 +818,18 @@ def maybe_extract_insp_fallback(
         if report.temporary_path and report.local_path:
             report.local_path.unlink(missing_ok=True)
 
-    if needed_columns and not values:
-        raise RuntimeError(
-            "Latest INSP report is newer than national GitHub CSVs, but no "
-            f"CSV-backed national indicators could be extracted from {report.filename or report.post_url}"
+    if not extracted:
+        # The grid parser read nothing at all: the report layout has probably
+        # changed. Surface it loudly, but never block the authoritative CSV
+        # output — the caller keeps the fallback best-effort.
+        print(
+            "INSP fallback: no indicators could be read from the summary grid of "
+            f"{report.filename or report.post_url}; the report layout may have changed",
+            file=sys.stderr,
         )
     if missing_columns:
+        # A needed indicator is simply not printed in this report (e.g. suspected
+        # deaths in the current layout); leave its cell blank rather than guess.
         print(
             "INSP fallback did not find report values for: "
             + ", ".join(missing_columns),
@@ -830,12 +842,81 @@ def maybe_extract_insp_fallback(
         "date": report.report_date.isoformat(),
         "values": values,
         "missing_columns": missing_columns,
+        "grid_indicators_found": sorted(extracted),
         "post_url": report.post_url,
         "pdf_url": report.pdf_url,
         "filename": report.filename,
         "report_number": report.report_number,
         "downloaded_report": report.downloaded,
     }
+
+
+def extract_gap_fallbacks_from_manifest(
+    manifest_path: Path,
+    existing_dates: set[str],
+    columns: set[str],
+    out_dir: Path,
+) -> list[dict]:
+    """Extract indicators from cached INSP reports for dates absent from the combined table.
+
+    Scans every post in the INSP manifest. For any post whose report_date is not
+    already present in existing_dates (i.e. a gap the GitHub CSVs skipped), text
+    is extracted from the local PDF and matching grid indicators are returned as a
+    fallback dict suitable for apply_fallback_to_wide_rows. Posts whose PDFs are
+    not present locally are logged and skipped — run collect_INSP_reports.py to
+    download missing PDFs first.
+    """
+    manifest = load_insp_manifest(manifest_path)
+    fallbacks: list[dict] = []
+    for post_url, info in manifest.get("posts", {}).items():
+        report_date_str = info.get("report_date")
+        if not report_date_str or report_date_str in existing_dates:
+            continue
+        try:
+            parse_iso_date(report_date_str)
+        except ValueError:
+            continue
+        filename = info.get("filename")
+        if not filename:
+            continue
+        local_path = out_dir / filename
+        if not local_path.exists():
+            print(
+                f"INSP gap {report_date_str}: local PDF not found ({filename});"
+                " run collect_INSP_reports.py to download missing PDFs",
+                file=sys.stderr,
+            )
+            continue
+        try:
+            grid_text = extract_pdf_text(local_path, layout=False)
+            extracted = extract_report_indicators(grid_text, columns)
+            if not extracted:
+                print(
+                    f"INSP gap {report_date_str}: no indicators found in {filename}",
+                    file=sys.stderr,
+                )
+                continue
+            values = {col: str(val) for col, val in extracted.items()}
+            missing = [col for col in sorted(columns) if col not in values]
+            fallbacks.append({
+                "needed": True,
+                "nom": "DRC",
+                "date": report_date_str,
+                "values": values,
+                "missing_columns": missing,
+                "grid_indicators_found": sorted(extracted),
+                "post_url": post_url,
+                "pdf_url": info.get("pdf_url", ""),
+                "filename": filename,
+                "report_number": info.get("report_number"),
+                "downloaded_report": False,
+            })
+        except Exception as exc:  # noqa: BLE001
+            print(
+                f"INSP gap {report_date_str}: could not extract from {filename}: {exc}",
+                file=sys.stderr,
+            )
+    return fallbacks
 
 
 def build_wide_rows(states: list[CsvState]) -> tuple[list[dict[str, str]], list[str]]:
@@ -895,9 +976,13 @@ def write_combined_csv(
     fallback: dict,
     combined_path: Path,
     dry_run: bool,
+    extra_fallbacks: list[dict] | None = None,
 ) -> tuple[bool, list[str], list[dict[str, str]]]:
     rows, columns = build_wide_rows(states)
     fallback_changed = apply_fallback_to_wide_rows(rows, columns, fallback)
+    for extra in extra_fallbacks or []:
+        if apply_fallback_to_wide_rows(rows, columns, extra):
+            fallback_changed = True
     if not dry_run:
         atomic_write_text(combined_path, render_csv(rows, columns))
     return fallback_changed, columns, rows
@@ -915,6 +1000,7 @@ def update_metadata(
     fallback: dict,
     fallback_changed: bool,
     dry_run: bool,
+    gap_fallbacks: list[dict] | None = None,
 ) -> None:
     metadata["checked_at"] = utc_now()
     metadata["github"] = {
@@ -941,6 +1027,7 @@ def update_metadata(
         "fallback_changed_output": fallback_changed,
     }
     metadata["insp_fallback"] = fallback
+    metadata["insp_gap_fallbacks"] = gap_fallbacks or []
     if not dry_run:
         save_json(metadata_path, metadata)
 
@@ -1011,17 +1098,53 @@ def main() -> int:
         state.column: parse_iso_date(state.latest_row["date"])
         for state in states
     }
-    fallback: dict = {"needed": False, "values": {}, "missing_columns": []}
-    if not args.skip_insp:
-        fallback = maybe_extract_insp_fallback(
-            session=session,
-            latest_dates_by_column=latest_dates_by_column,
-            out_dir=insp_out,
-            manifest_path=insp_manifest,
-            dry_run=args.dry_run,
-        )
+    # Compute dates already covered by the GitHub CSVs to detect gap dates.
+    prelim_rows, _ = build_wide_rows(states)
+    existing_dates = {row["date"] for row in prelim_rows}
 
-    fallback_changed, columns, rows = write_combined_csv(states, fallback, combined_out, args.dry_run)
+    fallback: dict = {"needed": False, "values": {}, "missing_columns": []}
+    gap_fallbacks: list[dict] = []
+    if not args.skip_insp:
+        try:
+            fallback = maybe_extract_insp_fallback(
+                session=session,
+                latest_dates_by_column=latest_dates_by_column,
+                out_dir=insp_out,
+                manifest_path=insp_manifest,
+                dry_run=args.dry_run,
+            )
+        except Exception as exc:  # noqa: BLE001 - fallback is best-effort
+            # The INSP PDF fallback must never block the authoritative CSV merge.
+            # Log the failure and continue so the combined table is still written.
+            fallback = {
+                "needed": False,
+                "values": {},
+                "missing_columns": [],
+                "error": str(exc) or exc.__class__.__name__,
+            }
+            print(
+                f"INSP fallback skipped due to error: {fallback['error']}",
+                file=sys.stderr,
+            )
+            traceback.print_exception(type(exc), exc, exc.__traceback__, file=sys.stderr)
+
+        try:
+            gap_fallbacks = extract_gap_fallbacks_from_manifest(
+                manifest_path=insp_manifest,
+                existing_dates=existing_dates,
+                columns=set(latest_dates_by_column),
+                out_dir=insp_out,
+            )
+        except Exception as exc:  # noqa: BLE001
+            print(
+                f"INSP gap fallbacks skipped due to error: {exc}",
+                file=sys.stderr,
+            )
+            traceback.print_exception(type(exc), exc, exc.__traceback__, file=sys.stderr)
+
+    fallback_changed, columns, rows = write_combined_csv(
+        states, fallback, combined_out, args.dry_run, extra_fallbacks=gap_fallbacks
+    )
     update_metadata(
         metadata_path,
         metadata,
@@ -1034,6 +1157,7 @@ def main() -> int:
         fallback,
         fallback_changed,
         args.dry_run,
+        gap_fallbacks=gap_fallbacks,
     )
 
     downloaded_count = sum(1 for state in states if state.downloaded)
@@ -1046,6 +1170,8 @@ def main() -> int:
 
     if args.skip_insp:
         print("INSP fallback: skipped")
+    elif fallback.get("error"):
+        print(f"INSP fallback: skipped due to error ({fallback['error']})")
     elif fallback.get("needed"):
         values = fallback.get("values", {})
         print(
@@ -1057,6 +1183,19 @@ def main() -> int:
             print("  missing in report: " + ", ".join(fallback["missing_columns"]))
     else:
         print(f"INSP fallback: not needed ({fallback.get('reason', 'no newer report values')})")
+
+    if gap_fallbacks:
+        print(f"INSP gap fallbacks: {len(gap_fallbacks)} gap date(s) filled")
+        for gf in gap_fallbacks:
+            gf_values = gf.get("values", {})
+            print(
+                f"  {gf['date']} from {gf.get('filename') or gf['post_url']};"
+                f" {len(gf_values)} value(s) added"
+            )
+            if gf.get("missing_columns"):
+                print("    missing in report: " + ", ".join(gf["missing_columns"]))
+    elif not args.skip_insp:
+        print("INSP gap fallbacks: none found")
 
     print(
         f"Combined national CSV: {combined_out} "
