@@ -305,7 +305,6 @@ def make_renderable_homepage(html_text: str, fetched_at: str) -> str:
 
 def write_metadata(
     path: Path,
-    checked_at: str,
     snapshot_csv: Path,
     cases_csv: Path,
     raw_dir: Path,
@@ -314,7 +313,6 @@ def write_metadata(
     case_rows: list[dict[str, str]],
 ) -> None:
     payload = {
-        "checked_at": checked_at,
         "dashboard_as_of_date": snapshot_meta.get("as_of_date"),
         "dashboard_as_of_text": snapshot_meta.get("as_of_text"),
         "dashboard_updated_relative": snapshot_meta.get("updated_relative"),
@@ -376,7 +374,6 @@ def main() -> int:
     write_csv(cases_csv, CASE_COLUMNS, case_rows)
     write_metadata(
         metadata_path,
-        checked_at,
         snapshot_csv,
         cases_csv,
         raw_dir,

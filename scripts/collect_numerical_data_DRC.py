@@ -1002,7 +1002,6 @@ def update_metadata(
     dry_run: bool,
     gap_fallbacks: list[dict] | None = None,
 ) -> None:
-    metadata["checked_at"] = utc_now()
     metadata["github"] = {
         "api_url": github_api_url,
         "raw_base_url": raw_base_url,
