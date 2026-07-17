@@ -179,13 +179,14 @@ def safe_filename(pdf_url):
     return name
 
 
-def build_filename(post_url, pdf_url, used_names):
+def build_filename(date, post_url, pdf_url, used_names):
     """Compose '<date>_INSP_report.pdf', disambiguating collisions.
 
+    `date` is the authoritative YYYY-MM-DD string (from PDF text or URL parsing),
+    or None to fall back to the raw PDF filename.
     `used_names` is a set of names already taken (from the manifest and disk);
     the chosen name is added to it before returning.
     """
-    date = parse_report_date(post_url, pdf_url)
     if not date:
         # No date available: fall back to the original PDF file name.
         candidate = safe_filename(pdf_url)
@@ -215,27 +216,23 @@ MONTHS_FR = {
 
 
 def _date_from_pdf_text(pdf_path):
-    """Extract 'date de rapportage' from a PDF via pdftotext. Returns YYYY-MM-DD or None."""
-    import shutil
-    import subprocess
+    """Extract 'date de rapportage' from a PDF using pypdf. Returns YYYY-MM-DD or None."""
     import unicodedata
-
-    pdftotext = shutil.which("pdftotext")
-    if not pdftotext:
+    try:
+        from pypdf import PdfReader
+        reader = PdfReader(str(pdf_path))
+        text = "\n".join(page.extract_text() or "" for page in reader.pages[:3])
+    except Exception:
         return None
-    result = subprocess.run(
-        [pdftotext, "-layout", str(pdf_path), "-"],
-        text=True, capture_output=True, check=False,
-    )
-    if not result.stdout.strip():
+    if not text.strip():
         return None
     normal = "".join(
-        c for c in unicodedata.normalize("NFKD", result.stdout)
+        c for c in unicodedata.normalize("NFKD", text)
         if not unicodedata.combining(c)
     ).lower()
     for pattern in [
-        r"date\s+de\s+rapportage\s+(\d{1,2})\s+([a-z]+)\s+(20\s*\d{2})",
-        r"cumul\s+au\s+(\d{1,2})\s+([a-z]+)\s+(20\s*\d{2})",
+        r"date\s+de\s+rapportage\s*:?\s*(\d{1,2})\s+([a-z]+)\s+(20\s*\d{2})",
+        r"cumul\s+au\s*:?\s*(\d{1,2})\s+([a-z]+)\s+(20\s*\d{2})",
     ]:
         m = re.search(pattern, normal)
         if not m:
@@ -256,7 +253,7 @@ def fix_names(out_dir, manifest_path, dry_run, processed_dir=None):
 
     For entries that have report_date in the manifest, that date is used directly.
     For entries missing report_date, the date is extracted from the PDF text via
-    pdftotext (if installed) and written back to the manifest so future runs are fast.
+    pypdf and written back to the manifest so future runs are fast.
     Entries for which no date can be determined at all are skipped.
     """
     manifest = load_manifest(manifest_path)
@@ -288,8 +285,24 @@ def fix_names(out_dir, manifest_path, dry_run, processed_dir=None):
                 manifest_updated = True
 
         # Already follows the convention: starts with YYYY-MM-DD.
+        # Still cross-check the prefix date against the PDF's own 'date de rapportage'
+        # — filenames derived from post URLs can encode the publication date instead.
         if re.match(r'\d{4}-\d{2}-\d{2}', old_filename):
-            continue
+            old_path = out_dir / old_filename
+            if old_path.exists():
+                pdf_date = _date_from_pdf_text(old_path)
+                if pdf_date and pdf_date != report_date:
+                    print(f"  date mismatch: {old_filename}  "
+                          f"(manifest={report_date}, pdf={pdf_date})  → correcting")
+                    report_date = pdf_date
+                    if not dry_run:
+                        info["report_date"] = report_date
+                        manifest_updated = True
+                    # Fall through to rename with the correct date.
+                else:
+                    continue  # Date is correct; nothing to do.
+            else:
+                continue  # File not on disk; leave it alone.
 
         # Build a new canonical name from the date.
         used_names.discard(old_filename)
@@ -569,26 +582,40 @@ def main():
                 print(f"    ? no PDF found on {post_url}")
                 continue
 
-            report_date = parse_report_date(post_url, pdf_url)
             report_number = parse_report_number(post_url)
-            filename = build_filename(post_url, pdf_url, used_names)
-            dest = out_dir / filename
 
             if args.dry_run:
-                print(f"    + NEW  {filename}  <-  {pdf_url}")
+                # Can't read the PDF without downloading; best-effort from URL/filename.
+                dry_date = parse_report_date(post_url, pdf_url)
+                dry_filename = build_filename(dry_date, post_url, pdf_url, used_names)
+                print(f"    + NEW  {dry_filename}  <-  {pdf_url}")
                 new_count += 1
                 continue
+
+            # Download to the raw PDF name first; we'll rename once we know the date.
+            raw_name = safe_filename(pdf_url)
+            tmp_dest = out_dir / raw_name
+            # Avoid clobbering a file that belongs to a different manifest entry.
+            if raw_name in used_names:
+                tmp_dest = out_dir / f"_tmp_{raw_name}"
 
             try:
                 pdf_resp = get(session, pdf_url)
             except requests.RequestException as e:
                 print(f"    ! failed to download {pdf_url}: {e}")
-                # This name won't be used after all; free it for reuse.
-                used_names.discard(filename)
                 continue
             time.sleep(POLITE_DELAY)
 
-            dest.write_bytes(pdf_resp.content)
+            tmp_dest.write_bytes(pdf_resp.content)
+
+            # Authoritative date: PDF text first, URL/filename as fallback.
+            report_date = _date_from_pdf_text(tmp_dest) or parse_report_date(post_url, pdf_url)
+
+            filename = build_filename(report_date, post_url, pdf_url, used_names)
+            dest = out_dir / filename
+            if tmp_dest != dest:
+                tmp_dest.rename(dest)
+
             print(f"    + downloaded {filename} ({len(pdf_resp.content):,} bytes)")
 
             if not report_date:
