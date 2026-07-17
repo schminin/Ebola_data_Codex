@@ -39,6 +39,7 @@ Only dependency: requests  ->  pip install requests
 
 import argparse
 import base64
+import csv
 import json
 import re
 import sys
@@ -250,7 +251,7 @@ def _date_from_pdf_text(pdf_path):
     return None
 
 
-def fix_names(out_dir, manifest_path, dry_run):
+def fix_names(out_dir, manifest_path, dry_run, processed_dir=None):
     """Rename PDFs stored under non-standard filenames to YYYY-MM-DD_INSP_report.pdf.
 
     For entries that have report_date in the manifest, that date is used directly.
@@ -329,7 +330,7 @@ def fix_names(out_dir, manifest_path, dry_run):
         )
     print()
     print("\nChecking for duplicate report dates...")
-    dedup_reports(out_dir, manifest_path, dry_run)
+    dedup_reports(out_dir, manifest_path, dry_run, processed_dir=processed_dir)
 
 
 def _report_sort_key(post_url, info):
@@ -351,13 +352,39 @@ def _report_sort_key(post_url, info):
     return (0, 0, info.get("downloaded_at", ""))
 
 
-def dedup_reports(out_dir, manifest_path, dry_run):
+_OUTDATED_LOG_FIELDS = [
+    "moved_at", "filename", "report_date", "report_number",
+    "post_url", "superseded_by_filename",
+]
+
+
+def _append_outdated_log(processed_dir, filename, post_url, info, keep_info):
+    """Append one row to data/processed/outdated_INSP_reports.csv."""
+    log_path = processed_dir / "outdated_INSP_reports.csv"
+    write_header = not log_path.exists() or log_path.stat().st_size == 0
+    with log_path.open("a", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=_OUTDATED_LOG_FIELDS)
+        if write_header:
+            writer.writeheader()
+        writer.writerow({
+            "moved_at": datetime.now(timezone.utc).isoformat(),
+            "filename": filename,
+            "report_date": info.get("report_date", ""),
+            "report_number": info.get("report_number", ""),
+            "post_url": post_url,
+            "superseded_by_filename": keep_info.get("filename", ""),
+        })
+
+
+def dedup_reports(out_dir, manifest_path, dry_run, processed_dir=None):
     """Move superseded reports for the same date to outdated_reports/.
 
     When the manifest holds multiple entries with the same report_date, the one
     with the highest report number is kept in 'posts'; the rest are moved to
     <out_dir>/outdated_reports/ and recorded under 'outdated_posts' in the
     manifest so history is preserved but the gap-filling pipeline ignores them.
+    If processed_dir is given, appends each moved report to
+    processed_dir/outdated_INSP_reports.csv.
     """
     from collections import defaultdict
 
@@ -400,6 +427,8 @@ def dedup_reports(out_dir, manifest_path, dry_run):
                 manifest.setdefault("outdated_posts", {})[url] = info
                 to_remove.append(url)
                 manifest_changed = True
+                if processed_dir is not None:
+                    _append_outdated_log(processed_dir, dest_name, url, info, keep_info)
 
     for url in to_remove:
         del known_posts[url]
@@ -476,9 +505,10 @@ def main():
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest_path = Path(args.manifest) if args.manifest else out_dir / "manifest.json"
+    processed_dir = out_dir.parent.parent / "processed"
 
     if args.fix_names:
-        fix_names(out_dir, manifest_path, args.dry_run)
+        fix_names(out_dir, manifest_path, args.dry_run, processed_dir=processed_dir)
         return 0
 
     manifest = load_manifest(manifest_path)
@@ -592,7 +622,7 @@ def main():
               f"Archive now holds {len(known_posts)} report(s) in {out_dir}/")
 
     print("\nChecking for duplicate report dates...")
-    dedup_reports(out_dir, manifest_path, args.dry_run)
+    dedup_reports(out_dir, manifest_path, args.dry_run, processed_dir=processed_dir)
 
     if undated_new:
         print("\nERROR: the following newly-downloaded report(s) have no parseable date.",
