@@ -95,23 +95,22 @@
   "insp_fallback": {
     "needed": true,
     "nom": "DRC",
-    "date": "2026-07-15",
+    "date": "2026-07-17",
     "values": {},
     "missing_columns": [
-      "national_cumulative_suspected_deaths"
-    ],
-    "grid_indicators_found": [
       "national_cumulative_confirmed_cases",
       "national_cumulative_confirmed_deaths",
       "national_cumulative_recovered_cases",
       "national_cumulative_suspected_cases",
+      "national_cumulative_suspected_deaths",
       "national_suspected_cases_in_isolation",
       "national_suspected_cases_under_investigation"
     ],
-    "post_url": "https://insp.cd/sitrep-n062-mvb_15-07-2026/",
-    "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/Draft_SitRep_MVE_RDC_N_62_15-07-2026_VF.pdf",
-    "filename": "2026-07-15_INSP_report.pdf",
-    "report_number": "62",
+    "grid_indicators_found": [],
+    "post_url": "https://insp.cd/sitrep-n064-mvb_17-07-2026/",
+    "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N°_64_17-07-2026_OKK-2.pdf",
+    "filename": "2026-07-17_INSP_report.pdf",
+    "report_number": "64",
     "downloaded_report": false
   },
   "insp_gap_fallbacks": [
