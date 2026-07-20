@@ -15,9 +15,9 @@ upstream paths. A manifest records GitHub blob SHAs so unchanged files are not
 downloaded again unless --force is supplied.
 
 Usage:
-    python3 scripts/mobility_data.py download
-    python3 scripts/mobility_data.py check
-    python3 scripts/mobility_data.py check --dry-run
+    python3 scripts/collect_mobility_data.py download
+    python3 scripts/collect_mobility_data.py check
+    python3 scripts/collect_mobility_data.py check --dry-run
 """
 
 from __future__ import annotations
@@ -370,7 +370,7 @@ def check_mobility_updates(args: argparse.Namespace) -> int:
     if args.dry_run:
         print("Dry run; would call internal download routine.")
         print("Equivalent command:")
-        print("  python3 scripts/mobility_data.py download")
+        print("  python3 scripts/collect_mobility_data.py download")
         return 0
 
     return download_mobility_data(
