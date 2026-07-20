@@ -661,7 +661,9 @@ def resolve_latest_insp_report(
         for value in known_posts.values()
         if value.get("filename")
     )
-    filename = insp.build_filename(post_url, pdf_url, used_names)
+    filename = insp.build_filename(
+        report_date.isoformat() if report_date else None, post_url, pdf_url, used_names
+    )
     local_path = out_dir / filename
 
     pdf_bytes = request_bytes(session, pdf_url)
