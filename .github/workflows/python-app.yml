@@ -36,6 +36,8 @@ jobs:
       run: python scripts/collect_numerical_data_DRC.py
     - name: Extract numerical data Uganda
       run: python scripts/collect_numerical_data_uganda.py
+    - name: Fetch mobility data
+      run: python scripts/collect_mobility_data.py check
     - name: Commit new files
       run: |
           set -euo pipefail
