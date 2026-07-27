@@ -508,5 +508,40 @@
     "source": "AfroWHO",
     "date_of_screening": "2026-07-27",
     "file_name": "2026-07-05_afro_who_reports.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-07-27",
+    "file_name": "insp_sitrep__national_cumulative_confirmed_cases__daily.csv"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-07-27",
+    "file_name": "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-07-27",
+    "file_name": "insp_sitrep__national_cumulative_recovered_cases__daily.csv"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-07-27",
+    "file_name": "insp_sitrep__national_cumulative_suspected_cases__daily.csv"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-07-27",
+    "file_name": "insp_sitrep__national_cumulative_suspected_deaths__daily.csv"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-07-27",
+    "file_name": "insp_sitrep__national_suspected_cases_in_isolation__daily.csv"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-07-27",
+    "file_name": "insp_sitrep__national_suspected_cases_under_investigation__daily.csv"
   }
 ]
