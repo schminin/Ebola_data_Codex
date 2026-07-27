@@ -245,13 +245,18 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "population_mobility",
     "location": "Ituri Province",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "context_description": "Ituri's chronic humanitarian crisis includes recurrent, large-scale population displacement and more than one million internally displaced people; the reports state that displacement and vulnerability complicate surveillance and response."
+    "context_description": "Ituri's chronic humanitarian crisis includes recurrent, large-scale population displacement and more than one million internally displaced people; Nizi Health Zone hosts several IDP camps. Displacement, vulnerability and dense camp settings complicate surveillance and response and can facilitate transmission."
   },
   {
     "source": [
@@ -358,13 +363,23 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Epidemiological data remain provisional and subject to revision through laboratory investigation, reclassification and data harmonization; the most recent epidemiological week in the 5 July report was incomplete because of reporting delays."
+    "context_description": "Epidemiological data remain provisional and subject to revision through laboratory investigation, reclassification, retrospective geographic allocation and data harmonization; the most recent epidemiological week in the 19 July report was incomplete because of reporting delays."
   },
   {
     "source": [
@@ -455,7 +470,8 @@
   {
     "source": [
       "INSP",
-      "AfricaCDC"
+      "AfricaCDC",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -472,13 +488,23 @@
         "source": "INSP",
         "date_report": "2026-07-25",
         "file_name": "2026-07-25_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-06-20",
     "end_date": null,
-    "context_description": "Local diagnostic capacity remained insufficient: deployment of nearby laboratories in Butembo and Mambasa and broader diagnostic decentralization were still pending, creating long confirmation delays and risk of undetected transmission."
+    "context_description": "Local diagnostic capacity remained insufficient: deployment of nearby laboratories in Butembo and Mambasa and broader diagnostic decentralization were still pending. WHO also reported delayed result reporting, weak data integration and information management, limited laboratory logistics and shortages of complementary diagnostic tests, creating confirmation delays and risk of an unreliable epidemiological picture."
   },
   {
     "source": [
@@ -506,13 +532,23 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-07-05",
     "end_date": null,
-    "context_description": "Among investigated confirmed deaths, 92.3% occurred in the community or before treatment-facility admission, indicating persistent delays in detection, referral, isolation and access to care."
+    "context_description": "Deaths continued to occur predominantly before access to designated treatment centres: 59.4% during 24 June–19 July and 65.4% during 13–19 July occurred outside such centres, indicating persistent delays in detection, referral, isolation and access to care."
   },
   {
     "source": [
@@ -568,13 +604,18 @@
         "source": "INSP",
         "date_report": "2026-07-25",
         "file_name": "2026-07-25_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "health_system",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "context_description": "Health-facility screening, triage and isolation readiness was very weak; by 25 July only 175 of 1,170 assessed facilities (15%) had functional triage units, maintaining high nosocomial-transmission risk."
+    "context_description": "Health-facility screening, triage, isolation and IPC readiness remained very weak. Only 12 facilities assessed in Ituri by 19 July scored above 80% for IPC/WASH, and by 25 July only 175 of 1,170 assessed facilities nationally (15%) had functional triage units, maintaining high nosocomial-transmission risk."
   },
   {
     "source": [
@@ -750,13 +791,23 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "funding_resources",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-07-05",
     "end_date": null,
-    "context_description": "Supply-chain and logistics constraints—including shortages of base kits, PPE and hygiene supplies and limited warehouse access on weekends and holidays—continued to delay IPC and field operations."
+    "context_description": "Supply-chain and logistics constraints continued to delay IPC and field operations. As of 19 July, only 28% of WHO's approximately US$9.37 million emergency supply pipeline had been delivered, while 38% was in transit and 35% remained under procurement; substantial quantities of gloves, coveralls and other critical items therefore still required close stock monitoring."
   },
   {
     "source": [
@@ -800,13 +851,23 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "risk_assessment",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "WHO assessed the national public-health risk as Very High, driven by sustained and widespread transmission that was outpacing response capacity, delayed detection and access to care, strained treatment capacity, and still-insufficient contact follow-up and alert investigation."
+    "context_description": "WHO continued to assess the national public-health risk as Very High on 19 July, driven by sustained transmission, rising mortality, geographic expansion, delayed detection and access to care, and below-target contact follow-up, particularly in Ituri and newly affected areas."
   },
   {
     "source": [
@@ -822,13 +883,23 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "category": "risk_assessment",
     "location": "Uganda",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "WHO assessed Uganda as facing a High risk of importation, driven by frequent movement from eastern DRC, commercial trucking routes and possible informal crossings associated with border closures."
+    "context_description": "WHO continued to assess Uganda as facing a High risk of reintroduction on 19 July because transmission persisted in neighbouring DRC and population movement continued across the shared border, despite no evidence of an active transmission chain in Uganda."
   },
   {
     "source": [
@@ -890,5 +961,61 @@
     "starting_date": "2026-06-19",
     "end_date": null,
     "context_description": "Continuity of essential non-Ebola health services was compromised, which INSP stated could increase indirect mortality."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Makiso-Kisangani health zone",
+    "starting_date": "2026-07-12",
+    "end_date": null,
+    "context_description": "Kisangani has a large urban population and is a major transport hub connecting northeastern DRC with other parts of the country, conditions WHO stated raise concern for onward transmission."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ariwara health zone",
+    "starting_date": "2026-07-12",
+    "end_date": null,
+    "context_description": "Ariwara is a strategic border location near South Sudan and Uganda where frequent population movement and trade increase the potential for cross-border spread."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": "Priority 1 and 2 African-region countries",
+    "starting_date": "2026-07-12",
+    "end_date": null,
+    "context_description": "Recent WHO assessments gave Priority 1 and 2 countries an average operational readiness score of 58%. By 19 July, 90% of assessments had been submitted, 30 of 47 Member States had updated assessments, and repeat assessments in Angola, South Sudan and Tanzania showed significant improvement."
   }
 ]

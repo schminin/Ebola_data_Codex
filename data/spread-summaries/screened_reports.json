@@ -543,5 +543,15 @@
     "source": "INSP",
     "date_of_screening": "2026-07-27",
     "file_name": "insp_sitrep__national_suspected_cases_under_investigation__daily.csv"
+  },
+  {
+    "source": "AfroWHO",
+    "date_of_screening": "2026-07-27",
+    "file_name": "2026-07-12_afro_who_reports.pdf"
+  },
+  {
+    "source": "AfroWHO",
+    "date_of_screening": "2026-07-27",
+    "file_name": "2026-07-19_afro_who_reports.pdf"
   }
 ]

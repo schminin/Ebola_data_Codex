@@ -111,12 +111,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-14",
         "file_name": "2026-07-14_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-17",
     "end_date": null,
-    "npi_description": "Suspected and confirmed BVD cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi."
+    "npi_description": "Suspected and confirmed BVD cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi. By 19 July, 22 Ebola treatment and care facilities were operational nationally, providing about 841 isolation and treatment beds."
   },
   {
     "source": [
@@ -139,12 +144,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-14",
         "file_name": "2026-07-14_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "DRC decentralized diagnostic testing through mobile and point-of-care laboratory capacity, including deployments to Bunia, Mongbwalu, Mahagi and later additional health zones, alongside expanded PCR and GeneXpert testing."
+    "npi_description": "DRC decentralized diagnostic testing through mobile and point-of-care laboratory capacity, including deployments to Bunia, Mongbwalu, Mahagi, and additional health zones, alongside expanded PCR and GeneXpert testing. By 19 July, 16 diagnostic laboratories and testing units were operating across Ituri and North Kivu, in addition to INRB laboratories in Kinshasa and Goma."
   },
   {
     "source": [
@@ -172,12 +182,22 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "IPC measures were implemented and reinforced in DRC health facilities through screening and triage improvements, facility assessments, staff training and supervision, biomedical-waste management, hand hygiene, bio-cleaning, PPE use, and distribution of IPC supplies."
+    "npi_description": "IPC measures were implemented and reinforced in DRC health facilities through screening and triage improvements, facility assessments, staff training and supervision, biomedical-waste management, hand hygiene, bio-cleaning, PPE use, and distribution of IPC supplies. By 12 July, 34 providers from 17 priority North Kivu facilities had been trained. By 19 July, screening points had also been established in 175 Ituri health facilities and IPC kits distributed to 45 facilities."
   },
   {
     "source": [
@@ -314,12 +334,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "DRC risk communication and community engagement used door-to-door visits, mass sensitization, educational talks, local radio and recorded messages, social listening, religious and community leaders, schools, markets and transport sites to explain BVD prevention, support alert reporting and contact follow-up, counter rumours, and promote isolation and safe burial."
+    "npi_description": "DRC risk communication and community engagement used door-to-door visits, mass sensitization, educational talks, local radio and recorded messages, social listening, religious and community leaders, schools, markets and transport sites to explain BVD prevention, support alert reporting and contact follow-up, counter rumours, and promote isolation and safe burial. By 19 July, additional RCCE personnel and anthropological expertise had been deployed to newly affected provinces."
   },
   {
     "source": [
@@ -824,12 +849,17 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-06-23",
     "end_date": null,
-    "npi_description": "France traced five passengers who had shared a flight with the imported case, placed them in quarantine, and monitored them for symptoms."
+    "npi_description": "France traced five passengers who had shared a flight with the imported case, placed them in precautionary quarantine, and monitored them for symptoms; by 19 July, all five had completed the 21-day monitoring period."
   },
   {
     "source": [
@@ -916,5 +946,53 @@
     "starting_date": "2026-05-31",
     "end_date": null,
     "npi_description": "Field deployment of outbreak-response teams to Nizi and Bambu health zones was suspended because of insecurity."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-07-12",
+    "end_date": null,
+    "npi_description": "Germany isolated a humanitarian worker medically evacuated from DRC with BVD in a specialized high-level isolation unit at Frankfurt University Hospital."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-12",
+        "file_name": "2026-07-12_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Bunia health zone",
+    "starting_date": "2026-07-12",
+    "end_date": null,
+    "npi_description": "An integrated outreach centre was established in Bunia to centrally dispatch ambulances carrying cases to transit or treatment centres and to dispatch safe and dignified burial teams."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Bunia and Rwampara health zones",
+    "starting_date": "2026-07-19",
+    "end_date": null,
+    "npi_description": "One hundred traditional healers in Bunia and Rwampara were sensitized on public-health and infection-prevention measures."
   }
 ]

@@ -1,0 +1,14 @@
+{
+  "phase": "report-summaries",
+  "run_id": "manual-research-20260727T210233Z",
+  "started_at_utc": "2026-07-27T21:03:21Z",
+  "source_commit": "d7b6dd5441a37b46a0ded72ad2cbfdd46de57584",
+  "tasks_completed": 4,
+  "tasks_skipped_no_pending_reports": [],
+  "pending_reports_per_task": {
+    "npi": 2,
+    "pharma": 2,
+    "spread": 2,
+    "context": 2
+  }
+}

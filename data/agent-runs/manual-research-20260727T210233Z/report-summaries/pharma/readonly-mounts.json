@@ -1,0 +1,15 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/tmp/ebola-report-summaries.mkoqhw56/bundles/pharma-selected-inputs/data/raw",
+      "target": "data/raw"
+    }
+  ],
+  "selection": {
+    "pending_reports": [
+      "data/raw/who_reports/2026-07-12_afro_who_reports.pdf",
+      "data/raw/who_reports/2026-07-19_afro_who_reports.pdf"
+    ]
+  }
+}
