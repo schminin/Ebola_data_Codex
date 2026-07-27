@@ -1,0 +1,222 @@
+[
+  {
+    "source": ["CDC MMWR"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CDC MMWR",
+        "source_type": "literature",
+        "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7522e1.htm",
+        "date_published": "2026-06-11",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda", "Ituri"],
+    "starting_date": null,
+    "end_date": "2026-08-22",
+    "topic": "scenario projections",
+    "domain": "literature",
+    "flexible_description": "CDC's branching-process scenarios, calibrated to alternative assumed cumulative-death totals as of 24 May, inferred a spillover date between 29 January and 19 February 2026 (depending on the calibration). In the 50-death calibration, scenarios with 20% successful isolation projected at least 20,000 cumulative cases by 22 August in 65% of simulations, while 70% isolation projected fewer than 10,000 cases in 94% of simulations. CDC explicitly stated that the analysis did not show an unusually large R0 for this outbreak and that results were limited by uncertain death totals and wide Ebola R0 estimates.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["ECDC"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ECDC",
+        "source_type": "institutional",
+        "url": "https://www.ecdc.europa.eu/en/publications-data/overview-available-modelling-evidence-inform-scale-and-potential-spread",
+        "date_published": "2026-06-17",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "model evidence synthesis",
+    "domain": "institutional",
+    "flexible_description": "ECDC's critical appraisal of then-available outbreak models stated that one model estimated cumulative infections on 13 June at 3.0–10.2 times reported cases (90% credible interval). It cautioned that multiple epidemic trajectories remained compatible with surveillance data, so modelled outbreak size and future trends were highly uncertain.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["Nature Health"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Nature Health",
+        "source_type": "literature",
+        "url": "https://www.nature.com/articles/s44360-026-00178-y",
+        "date_published": "2026-07-17",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda", "Ituri", "North Kivu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "cross-border magnitude estimation",
+    "domain": "literature",
+    "flexible_description": "A peer-reviewed geographic-spread analysis found that accounting for the observed short duration of DRC–Uganda trips substantially increased central estimates and widened 95% confidence intervals for early DRC burden relative to approaches that ignored trip duration. The authors also found that the three early imported cases had travelled specifically for healthcare, so excluding them produced only an informative upper bound; they caution that border-community travel behaviour and the source population can bias exportation-based magnitude estimates.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["Nature Medicine"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Nature Medicine",
+        "source_type": "literature",
+        "url": "https://www.nature.com/articles/s41591-026-04510-7",
+        "date_published": "2026-06-11",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda", "Democratic Republic of the Congo"],
+    "starting_date": "2026-05-14",
+    "end_date": null,
+    "topic": "phylogenetics",
+    "domain": "literature",
+    "flexible_description": "Nature Medicine reports 99% genome coverage at at least 100× depth for the Uganda index-case isolate. Phylogenetic analysis placed the 2026 virus in a distinct BDBV lineage approximately equidistant from the 2007–2008 Butalya and 2012 Isiro variants, with 216–227 nucleotide differences (about 1.2% sequence divergence); the article states that it is highly similar to genomes recovered in the concurrent DRC outbreak.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["Virological"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Virological",
+        "source_type": "other",
+        "url": "https://virological.org/t/initial-genomes-from-may-2026-bundibugyo-virus-disease-outbreak-in-the-democratic-republic-of-the-congo-and-uganda/1032",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda", "Bunia", "Rwampara", "Nyankunde"],
+    "starting_date": "2026-02-27",
+    "end_date": "2026-04-23",
+    "topic": "genomic tMRCA",
+    "domain": "literature",
+    "flexible_description": "A preliminary temporal phylogenetic analysis of 14 early genomes estimated the most recent common ancestor of the sampled outbreak genomes between late February and late April 2026: mean 26 March (95% HPD 27 February–16 April) using a 1.2×10^-3 substitutions/site/year clock, or mean 10 April (24 March–23 April) using 1.9×10^-3. The authors emphasize that fixed evolutionary rates were necessary because sampling covered a limited time range, the data were mostly from Bunia, and the growth-rate interval was not informative.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["WHO Disease Outbreak News"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Disease Outbreak News",
+        "source_type": "institutional",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON613",
+        "date_published": "2026-07-17",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "historical BDBV severity benchmark",
+    "domain": "historical",
+    "flexible_description": "WHO reports that the prior recorded Bundibugyo virus disease outbreaks had reported case-fatality ratios of 30% in Uganda (2007) and 50% in the Democratic Republic of the Congo (2012). These are historical BDBV benchmarks, not estimates for the 2026 outbreak.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["Flowminder Foundation"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Flowminder Foundation",
+        "source_type": "dataset",
+        "url": "https://www.flowminder.org/resources/publications-reports/drc-reports-publications/population-movements-to-and-from-affected-health-zones-based-on-privacy-secure-analysis-of-mobile-operator-data-from-vodacom-congo-drc-29-june-2026",
+        "date_published": "2026-06-29",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "North Kivu", "Democratic Republic of the Congo"],
+    "starting_date": "2026-05-04",
+    "end_date": "2026-06-08",
+    "topic": "mobile-phone mobility dataset",
+    "domain": "data-source",
+    "flexible_description": "Flowminder published a report and linked underlying HDX data that use de-identified Vodacom Congo mobile-operator data to track cohorts present in selected affected health zones from 4–17 May and their average subscriber-days in destination health zones from 18 May–8 June. The product is designed to prioritize surveillance for importation risk; no individual-level data leave Vodacom's secure premises.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["INRB-UMIE GitHub"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "INRB-UMIE GitHub",
+        "source_type": "dataset",
+        "url": "https://github.com/INRB-UMIE/BDBV2026-Data",
+        "date_published": null,
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "INRB dashboard and analysis repository",
+    "domain": "data-source",
+    "flexible_description": "The public INRB-UMIE BDBV2026-Data repository (https://github.com/INRB-UMIE/BDBV2026-Data) provides data and scripts for epidemiological analysis of the 2026 BDBV outbreak and identifies INRB/INOHA and INSP as leads. The associated INRB-UMIE epidemic dashboard is at https://inrb-umie.github.io/BDBV2026-Epidemic_Dashboard/; it is a reusable primary data source for downstream agents.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["World Bank Group"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "World Bank Group",
+        "source_type": "institutional",
+        "url": "https://www.worldbank.org/en/news/factsheet/2026/05/27/ebola-outbreak-response-democratic-republic-of-congo-uganda",
+        "date_published": "2026-05-27",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "response financing",
+    "domain": "economic",
+    "flexible_description": "The World Bank Group stated that it was making US$243 million available for affected countries through existing and new financing, including US$10 million from the Global Financing Facility. It identified rapid reallocation via its Rapid Response Option, contingent financing and catastrophe-insurance mechanisms, and stated that the Pandemic Fund was mobilizing grant financing for the outbreak response and cross-border coordination.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["WHO IHR Emergency Committee"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO IHR Emergency Committee",
+        "source_type": "institutional",
+        "url": "https://www.who.int/news/item/22-05-2026-first-meeting-of-the-ihr-emergency-committee-regarding-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-and-uganda-2026-temporary-recommendations",
+        "date_published": "2026-05-22",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "starting_date": "2026-05-17",
+    "end_date": null,
+    "topic": "PHEIC status",
+    "domain": "institutional",
+    "flexible_description": "WHO's Director-General determined on 17 May 2026 that the DRC–Uganda Bundibugyo virus disease epidemic constituted a Public Health Emergency of International Concern under the International Health Regulations, while not meeting the IHR definition of a pandemic emergency. The first IHR Emergency Committee meeting was convened on 19 May and temporary recommendations were issued on 22 May.",
+    "direction": null,
+    "confidence": "high"
+  }
+]

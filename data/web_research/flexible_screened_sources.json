@@ -1,0 +1,114 @@
+[
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/overview-available-modelling-evidence-inform-scale-and-potential-spread",
+    "date_published": "2026-06-17",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "CDC MMWR",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7522e1.htm",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "CDC MMWR",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7522e3.htm",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "CDC HAN",
+    "url": "https://www.cdc.gov/han/php/notices/han00530.html",
+    "date_published": "2026-05-19",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON613",
+    "date_published": "2026-07-17",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Nature Medicine",
+    "url": "https://www.nature.com/articles/s41591-026-04510-7",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "Virological",
+    "url": "https://virological.org/t/initial-genomes-from-may-2026-bundibugyo-virus-disease-outbreak-in-the-democratic-republic-of-the-congo-and-uganda/1032",
+    "date_published": "2026-05-28",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "INRB",
+    "url": "https://inrb.net/index.php/departement/immunologie/84-actualites/157-renforcer-l-intelligence-epidemique-grace-a-la-science-a-l-innovation-et-a-la-collaboration-internationale",
+    "date_published": "2026-05-30",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Flowminder Foundation",
+    "url": "https://www.flowminder.org/resources/publications-reports/drc-reports-publications/population-movements-to-and-from-affected-health-zones-based-on-privacy-secure-analysis-of-mobile-operator-data-from-vodacom-congo-drc-29-june-2026",
+    "date_published": "2026-06-29",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "World Bank Group",
+    "url": "https://www.worldbank.org/en/news/factsheet/2026/05/27/ebola-outbreak-response-democratic-republic-of-congo-uganda",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "INRB-UMIE GitHub",
+    "url": "https://github.com/INRB-UMIE/BDBV2026-Data",
+    "date_published": null,
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "CEPI",
+    "url": "https://cepi.net/us-department-state-commits-50-million-cepi-fast-track-bundibugyo-virus-medical-countermeasures",
+    "date_published": "2026-06-12",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Nature Health",
+    "url": "https://www.nature.com/articles/s44360-026-00178-y",
+    "date_published": "2026-07-17",
+    "date_accessed": "2026-07-27"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO IHR Emergency Committee",
+    "url": "https://www.who.int/news/item/22-05-2026-first-meeting-of-the-ihr-emergency-committee-regarding-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-and-uganda-2026-temporary-recommendations",
+    "date_published": "2026-05-22",
+    "date_accessed": "2026-07-27"
+  }
+]

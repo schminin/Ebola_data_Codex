@@ -1,0 +1,40 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/opt/Ebola_data_Codex/data/web_research/acceptance_summary.json",
+      "target": "data/web_research/acceptance_summary.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/web_research/effectiveness_summary.json",
+      "target": "data/web_research/effectiveness_summary.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/web_research/other_findings_summary.json",
+      "target": "data/web_research/other_findings_summary.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/web_research/screened_sources.json",
+      "target": "data/web_research/screened_sources.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed",
+      "target": "data/processed"
+    }
+  ],
+  "selection": {
+    "shared_web_research_files": [
+      "acceptance_summary.json",
+      "effectiveness_summary.json",
+      "other_findings_summary.json",
+      "screened_sources.json"
+    ],
+    "context_paths": [
+      "data/processed",
+      "data/npi-summaries",
+      "data/pharma-summaries",
+      "data/spread-summaries",
+      "data/context-summaries"
+    ]
+  }
+}
