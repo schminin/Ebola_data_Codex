@@ -1,0 +1,2 @@
+2026-07-27T21:44:08.284930Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-07-27_numbers-forecast.md:
+The selected median weekly reported cases are 800, 850, 900, and 1,000: below the last six-day weekly equivalent but above the earlier 287--460 observed weekly additions. The increasing uncertainty bands accommodate both the apparent acceleration/backlog risk and possible deceleration.

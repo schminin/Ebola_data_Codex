@@ -1,0 +1,58 @@
+{
+  "bundle": {
+    "available_at": "2026-07-27T21:22:44Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/processed/uganda"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1785187364240811930,
+      "mtime_utc": "2026-07-27T21:22:44.240812Z",
+      "path": "bundle-metadata.json",
+      "sha256": "a85a2d8aba1013ac65faab34c622e207396e2261203ba684bd2b2e76a70d3a20",
+      "size": 129
+    },
+    {
+      "mtime_ns": 1785187746682375393,
+      "mtime_utc": "2026-07-27T21:29:06.682375Z",
+      "path": "data/processed/DRC_numerical_data_daily.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785187746682375393,
+      "mtime_utc": "2026-07-27T21:29:06.682375Z",
+      "path": "data/processed/DRC_numerical_data_daily_metadata.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785187746683641418,
+      "mtime_utc": "2026-07-27T21:29:06.683641Z",
+      "path": "data/processed/outdated_INSP_reports.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785187364240894875,
+      "mtime_utc": "2026-07-27T21:22:44.240895Z",
+      "path": "run-context.json",
+      "sha256": "c3a0e80b4d5a4d36717b54da6f6771145a0d031fcb16f46a4c38c52105457bb2",
+      "size": 297
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "forecasts",
+    "reasoning"
+  ]
+}

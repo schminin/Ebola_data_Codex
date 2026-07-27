@@ -1,0 +1,5 @@
+Completed and self-checked: [CSV](/work/forecasts/turning_points/2026-07-27.csv) and [reasoning](/work/reasoning/2026-07-27_turning-point-forecast.md).
+
+Assessed countries: DRC and Uganda. Anchors: DRC—3,200 reported cases and 1,405 deaths on 2026-07-25; Uganda—20 cases and 2 deaths on 2026-07-21.
+
+DRC’s most likely endpoint regime remains continued reported growth/acceleration; P(any substantial change) rises across +1 to +4 from 0.18 to 0.37 for cases and 0.15 to 0.33 for deaths. Uganda’s most likely regime is continued quiescence; its case change probability is 0.07 to 0.18, almost entirely re-acceleration risk from renewed transmission/importation. The very large 22 July DRC reporting jump is flagged as a likely reporting/batch artifact, so an apparent subsequent plateau should not be treated as evidence of reduced transmission without onset and surveillance corroboration.

@@ -1,0 +1,1 @@
+2026-07-27T21:26:49.784765Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 40, 'the DRC file is a single report-date cumulative series and the Uganda file is a' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'

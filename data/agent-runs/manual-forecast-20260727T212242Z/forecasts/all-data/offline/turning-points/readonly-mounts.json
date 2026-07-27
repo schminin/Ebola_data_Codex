@@ -1,0 +1,56 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily.csv",
+      "target": "data/processed/DRC_numerical_data_daily.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily_metadata.json",
+      "target": "data/processed/DRC_numerical_data_daily_metadata.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/outdated_INSP_reports.csv",
+      "target": "data/processed/outdated_INSP_reports.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/uganda",
+      "target": "data/processed/uganda"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/npi-summaries",
+      "target": "data/npi-summaries"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/pharma-summaries",
+      "target": "data/pharma-summaries"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/spread-summaries",
+      "target": "data/spread-summaries"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/context-summaries",
+      "target": "data/context-summaries"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/web_research",
+      "target": "data/web_research"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/README_bdbv2026_mobility_data.md",
+      "target": "data/processed/README_bdbv2026_mobility_data.md"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/raw/bdbv2026_mobility_data",
+      "target": "data/raw/bdbv2026_mobility_data"
+    }
+  ],
+  "selection": {
+    "data_setting": "all-data",
+    "mode": "offline",
+    "task": "turning-points",
+    "prior_reasoning_filename": null,
+    "prior_reasoning_source": null
+  }
+}

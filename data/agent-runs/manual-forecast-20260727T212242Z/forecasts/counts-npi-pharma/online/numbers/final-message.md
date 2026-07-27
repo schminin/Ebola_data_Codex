@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-07-27_full.csv) and [reasoning record](/work/reasoning/2026-07-27_numbers-forecast-full.md).
+
+It covers DRC (anchor 25 Jul: 3,200 cases, 1,405 deaths) and Uganda (anchor 21 Jul: 20 cases, 2 deaths). DRC’s median 23 Aug endpoint is 6,420 cases and 2,850 deaths; Uganda remains at 20 and 2 at the median, while retaining non-zero cross-border upper tails. This forecasts reported confirmed counts only, not under-ascertainment, curve-shape change, or additional-country spillover.

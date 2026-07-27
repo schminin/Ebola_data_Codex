@@ -1,0 +1,5 @@
+Wrote and validated [forecast CSV](/work/forecasts/spread/2026-07-27_full.csv) and [reasoning note](/work/reasoning/2026-07-27_spread-forecast-full.md).
+
+Sources: DRC; Uganda. Targets: Republic of the Congo, Central African Republic, South Sudan, Rwanda, Burundi, Tanzania, Zambia, Angola, Kenya. Anchor: DRC data through 25 July 2026.
+
+Highest +4-week imported-case risks: South Sudan 0.14, Rwanda 0.10, Burundi 0.07. DRC’s rapidly rising frozen reporting series drives the source pressure; Uganda’s last confirmed case was 21 June with no active admissions/contacts by 21 July, lowering its current contribution. Rankings reflect eastern-DRC proximity and cross-border connectivity, moderated by documented screening and response controls; destination-specific mobility data were unavailable and are labelled structural priors.

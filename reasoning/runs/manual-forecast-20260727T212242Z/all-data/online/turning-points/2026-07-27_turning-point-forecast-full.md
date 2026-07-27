@@ -1,0 +1,56 @@
+# Turning-point forecast — 2026-07-27 (Full, online)
+
+## Scope and forecast frame
+
+- **Forecast date / frozen issue time:** 2026-07-27; 2026-07-27T21:22:44Z. This is a forecast of the probability that the **reported curve's shape** changes by each endpoint, not a forecast of case/death counts, true incidence, under-ascertainment, or spillover.
+- **Countries assessed:** DRC and Uganda. The newest `data/spread-summaries/spread_summary.json` marks DRC active through 25 July (five provinces/48 health zones). Uganda is **silent, not ended**: last confirmed case 21 June, last patient discharged 16 July, and the 42-day countdown had begun. It is retained because a contained-but-not-formally-closed chain counts. Individual previously imported/recovered episodes in ended/silent subnational DRC zones are not separate country forecasts.
+- **Week ending convention:** Sunday. The newest WHO/AfroWHO weekly situation-report date retained in the context summaries is Sunday 2026-07-19; the following INSP 25 July report was screened 26 July (Sunday). This supports Sunday week endings, so the four next Sundays on/after issue date are 02, 09, 16 and 23 August. Horizons are endpoint snapshots relative to the current trajectory, rather than cumulative probabilities of having changed by then.
+- **Anchors:** DRC uses the latest INSP-derived national reported cumulative series, 25 July: **3,200 confirmed cases; 1,405 confirmed deaths**. The frozen metadata records the underlying INSP source as [SitRep no. 72, 25 July 2026](https://insp.cd/sitrep-n072-mvb_25-07-2026/) (and its [PDF](https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N%C2%B0_72_25-07-2026.pdf)); the series itself is [`DRC_numerical_data_daily.csv`](../data/processed/DRC_numerical_data_daily.csv), with the raw INRB/INSP series URL in its metadata (accessed 2026-07-17). Uganda uses the frozen dashboard-derived 21 July snapshot: **20 confirmed cases; 2 deaths**, with no active contacts or admissions, 18 recoveries, 15 imported and 5 local cases, from [`uganda/numerical_data_uganda_cases.csv`](../data/processed/uganda/numerical_data_uganda_cases.csv) and [`numerical_data_uganda_numerical_values.csv`](../data/processed/uganda/numerical_data_uganda_numerical_values.csv). No prior `reasoning/2026-07-27_turning-point-forecast-full.md` was mounted.
+
+## Method
+
+The diagnostic read combines recent calendar-week increments, log growth from reported cumulative totals, and an intentionally rough 14-day-generation-time reproduction proxy, `exp(14r)`. This is a **growth-rate proxy**, not a fitted or nowcast Rt: the instantaneous-R framework estimates Rt from incidence and an infectivity/generation-time distribution, and cannot remove reporting-delay bias from this cumulative report series ([Cori et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24043437/); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816335/)). Mapping growth to reproduction depends on the generation-interval distribution ([Wallinga & Lipsitch, 2007](https://pubmed.ncbi.nlm.nih.gov/17476782/)); the 14-day proxy is the task's specified approximation. Deaths are interpreted as lagging cases by roughly 1–3 weeks, as required.
+
+For every country/metric/horizon, the mutually exclusive endpoint regimes are `continued_trend`, `reacceleration`, `plateau`, and `peak_decline`; `any_substantial_change` is their latter-three sum. Probabilities are judgementally calibrated from the data plus the forces below, remain interior, and are not forced to be monotone across endpoints. Script: [`tmp/build_turning_point_forecast.py`](../tmp/build_turning_point_forecast.py).
+
+## Recent reported dynamics and anchors
+
+### DRC — cases
+
+Anchor: **3,200 cumulative confirmed cases, 25 July**. Published Sunday-to-Sunday case increments were 240 (14–21 Jun), about 256 (21–28 Jun), about 321 (28 Jun–5 Jul), 339 (5–12 Jul), and 460 (12–19 Jul); the latest 19–25 Jul interval added 777 in six days, equivalent to about 907/week. The associated week-on-week ratios are 1.06, 1.25, 1.06, 1.36, 1.97. The 28 June estimates are midpoint interpolations from reports on 27 and 29 June; the final interval is calendarized, so neither is treated as an exact onset curve.
+
+Seven-day cumulative growth was 2344→3200: `r=ln(3200/2344)/7=0.0445/day`, doubling time 15.6 days, proxy `R=1.86`. Fourteen-day growth was 1926→3200: `r=0.0363/day`, doubling 19.1 days, proxy `R=1.66`. Read: **accelerating reported growth**, although the precise newest acceleration is uncertain.
+
+### DRC — deaths
+
+Anchor: **1,405 cumulative confirmed deaths, 25 July**. Corresponding increments were 75, about 113, about 142, 198, 248, then 438 in six days (about 511/week), with ratios 1.50, 1.26, 1.40, 1.25, 2.06. Seven-day cumulative growth was 930→1405: `r=0.0589/day`, doubling 11.8 days, proxy `R=2.28`; 14-day growth was 702→1405: `r=0.0496/day`, doubling 14.0 days, proxy `R=2.00`. Read: **accelerating reported deaths**, but not a valid independent measure of contemporaneous transmission because of the case-to-death lag and death ascertainment/backfill.
+
+### Uganda — cases and deaths
+
+Anchor: **20 cumulative confirmed cases and 2 deaths, 21 July**. The processed case series shows its sole post-5-June case on 21 June and zero daily new cases from 22 June through 21 July; the latest values snapshot records zero active contacts and admissions, with 18 recoveries. Thus the reported case curve is **quiescent/contained**, not merely slowly declining; a current r, doubling time, and Rt proxy would be uninformative at zero incidence. The processed deaths snapshot has 2 cumulative deaths but no daily death series, so it supports a quiescent death read but not a separate recent death-growth calculation. The appropriate substantial endpoint change for either metric is consequently reacceleration; it is lower for deaths at a matched horizon owing to lag.
+
+## Evidence and confounders used to balance probabilities
+
+### DRC
+
+**Upward/continued-growth forces.** The newest source summaries (INSP, report dated 25 July) record active cases across five provinces/48 health zones, contact follow-up below target (75.6% Ituri, 83.7% North Kivu, 64.8% Haut-Uélé, 90.9% Tshopo), inadequate local diagnostic capacity and data integration, recurrent insecurity, resistance to post-mortem swabbing/safe burial, poor triage/IPC readiness (175/1,170 facilities functional), and treatment capacity pressure (121.3% occupancy North Kivu; 75.1% Ituri). Payment disruption/strikes also paralysed some activities. These raise the probabilities of `continued_trend` and genuine `reacceleration`. They are summarized in [`context_summary.json`](../data/context-summaries/context_summary.json), [`spread_summary.json`](../data/spread-summaries/spread_summary.json), and [`effectiveness_summary.json`](../data/web_research/effectiveness_summary.json); underlying linked sources include INSP 25 July 2026; WHO Afro 19 July 2026; and Associated Press 23/25 July 2026 (URLs are retained in those repository summaries).
+
+**Downward/plateau forces.** Active case finding, isolation, diagnostic decentralization, IPC/RCCE, traveller screening, and 22 treatment/care facilities with about 841 beds were all operating by 19–25 July; Rwampara had 100 operational beds and prophylaxis/vaccine trials were ongoing. These make a four-week plateau or peak/decline plausible, especially if response continuity improves. Evidence is in [`npi_summary.json`](../data/npi-summaries/npi_summary.json) and [`pharma_summary.json`](../data/pharma-summaries/pharma_summary.json), sourced chiefly to INSP/WHO/Africa CDC reports dated 19–26 July 2026.
+
+**Reporting artifact guardrail.** The 22 July increase alone was 369 cases and 236 deaths. It could represent true deterioration, but it coincides with a documented reporting environment in which current data are provisional and subject to laboratory investigation, reclassification, retrospective geographic allocation, delayed results, weak data integration, and harmonization; the latest epidemiological week was previously incomplete. It is therefore *not* treated as conclusive biological reacceleration. This is why `reacceleration` is materially below `continued_trend` despite the recent step, and why an apparent late-July turn should be regarded as likely at least partly a reporting artifact until onset-date and backfill data corroborate it.
+
+### Uganda
+
+**Containment forces.** The latest processed dashboard values show no active contacts/admissions and no reported case for 30 days after 21 June; the in-repo effectiveness summary reports discharge of the last confirmed patient and launch of the 42-day countdown on 16 July, attributing rapid control to pre-established facilities, trained teams, and supplies (The Guardian, 16 July 2026 URL recorded in [`effectiveness_summary.json`](../data/web_research/effectiveness_summary.json)). These dominate `continued_trend` (continued quiescence).
+
+**Reintroduction forces.** The spread/context summaries preserve WHO's 19 July assessment of **high** Ugandan reintroduction risk while DRC transmission persists, with frequent truck traffic and possible informal crossings. This supports a non-trivial, rising-with-lead reacceleration probability but does not evidence an active Uganda chain. The Uganda probabilities deliberately remain below one because endpoint snapshots can revert and because importation need not establish sustained transmission.
+
+## Endpoint probability interpretation and leading indicators
+
+DRC's modal endpoint remains continued rapid reported growth at each horizon, with `any_substantial_change` rising from 0.29 to 0.50 for cases and 0.27 to 0.47 for deaths; by +4, a plateau/peak response has more support than a further marked acceleration, but neither exceeds continued growth alone. Uganda's modal endpoint is continued quiescence: any substantial reported-curve change is 0.14, 0.18, 0.22, and 0.26 for cases, dominated by reacceleration; deaths are 0.09, 0.12, 0.14, and 0.17, always no higher than cases.
+
+The most decision-relevant updates would be: (1) onset-date incidence and the share of the 22 July jump that is backlog/reclassification; (2) weekly contact follow-up, safe-burial and treatment-facility access/occupancy by zone; (3) whether strikes, insecurity, and laboratory delays improve or worsen; (4) DRC geographic spread into new connected zones; and (5) Uganda border alerts, contacts and confirmed local transmission. Key uncertainties are under-ascertainment, right truncation/backfill, incomplete death timing, and the lack of a daily Uganda death series. These probabilities classify a **net curve-shape regime at each horizon**—they are not count forecasts and do not quantify spillover or hidden infections.
+
+## Validation
+
+The build script checks: exact header; 80 total rows and 40 per country; five rows for every country × metric × horizon; all values in [0,1] at two decimals; `continued_trend + any_substantial_change = 1`; `any_substantial_change = plateau + peak_decline + reacceleration` (tolerance 0.01); and death any-change probability no greater than the corresponding case probability. Output: `forecasts/turning_points/2026-07-27_full.csv`.

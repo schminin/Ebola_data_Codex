@@ -1,0 +1,210 @@
+{
+  "phase": "forecasts",
+  "run_id": "manual-forecast-20260727T212242Z",
+  "forecast_issue_time_utc": "2026-07-27T21:22:44Z",
+  "forecast_date": "2026-07-27",
+  "source_commit": "e75d169b634b586a52f02bfe843394b0b6bdab06",
+  "forecast_tasks": 36,
+  "tasks_completed": 36,
+  "tasks_missing": 0,
+  "partial": false,
+  "completed_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "all"
+    }
+  ],
+  "missing_subtasks": [],
+  "full_forecast_concurrency": 6,
+  "full_forecast_auth_slots": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "settings": [
+    "counts-only",
+    "counts-npi-pharma",
+    "all-data"
+  ],
+  "input_delivery": "selective-read-only-bind-mounts",
+  "prior_discovery": "task-and-mode-specific filename in reasoning/"
+}
