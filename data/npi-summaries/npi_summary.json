@@ -1,0 +1,920 @@
+[
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "2026-05-14_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-14",
+    "end_date": null,
+    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "2026-05-20_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-18",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-25_INSP_report.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-20",
+    "end_date": null,
+    "npi_description": "DRC operated and progressively expanded points of entry and points of control in affected provinces, screening travellers for BVD symptoms, directing handwashing, providing Ebola messages, detecting alerts, and referring validated alerts. By 25 July, reporting covered Ituri, North Kivu, and Tshopo."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-17_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-26",
+        "file_name": "2026-05-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-14",
+        "file_name": "2026-07-14_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-17",
+    "end_date": null,
+    "npi_description": "Suspected and confirmed BVD cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "2026-05-20_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-14",
+        "file_name": "2026-07-14_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "npi_description": "DRC decentralized diagnostic testing through mobile and point-of-care laboratory capacity, including deployments to Bunia, Mongbwalu, Mahagi and later additional health zones, alongside expanded PCR and GeneXpert testing."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "2026-05-14_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-26",
+        "file_name": "2026-05-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-14",
+    "end_date": null,
+    "npi_description": "IPC measures were implemented and reinforced in DRC health facilities through screening and triage improvements, facility assessments, staff training and supervision, biomedical-waste management, hand hygiene, bio-cleaning, PPE use, and distribution of IPC supplies."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "2026-05-19_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-26",
+        "file_name": "2026-05-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-19",
+    "end_date": null,
+    "npi_description": "Environmental decontamination was carried out around suspected and confirmed cases in DRC, covering households, health facilities, isolation rooms, ambulances and other transport vehicles in affected provinces."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "2026-05-19_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-14",
+        "file_name": "2026-07-14_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-19",
+    "end_date": null,
+    "npi_description": "Safe and dignified burial teams conducted burials and post-mortem infection-control interventions in affected DRC provinces; response staff and local Red Cross teams were trained or briefed on SDB procedures."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "2026-05-19_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-23",
+        "file_name": "2026-06-22_INSP_report.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-19",
+    "end_date": null,
+    "npi_description": "WASH measures in DRC included installing or supplying handwashing stations in health facilities, schools, examination centres, markets, points of entry and other public sites, providing chlorine and hygiene materials, and training staff in chlorine preparation and cleaning."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "2026-05-14_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-26",
+        "file_name": "2026-05-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-14",
+    "end_date": null,
+    "npi_description": "DRC risk communication and community engagement used door-to-door visits, mass sensitization, educational talks, local radio and recorded messages, social listening, religious and community leaders, schools, markets and transport sites to explain BVD prevention, support alert reporting and contact follow-up, counter rumours, and promote isolation and safe burial."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "2026-05-19_INSP_report.pdf"
+      }
+    ],
+    "location": "Bunia health zone",
+    "starting_date": "2026-05-19",
+    "end_date": null,
+    "npi_description": "Triage was established at the Ituri Provincial Health Division entrance in Bunia, and surface technicians at Bunia General Referral Hospital were assigned and briefed to conduct entrance triage."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-24_INSP_report.pdf"
+      }
+    ],
+    "location": "Ituri",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "npi_description": "The military governor's preventive measures prohibited funeral wakes and transport of human remains in Ituri; the measures were being publicized through community communication."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      }
+    ],
+    "location": "Rwampara health zone",
+    "starting_date": "2026-06-01",
+    "end_date": null,
+    "npi_description": "Four health posts—Espoir, Tumaini, Uponyadji and La Solution—were temporarily closed and decontaminated; the Rwampara maternity facility was also decontaminated."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "2026-05-31_INSP_report.pdf"
+      }
+    ],
+    "location": "Rwampara health zone",
+    "starting_date": "2026-05-31",
+    "end_date": null,
+    "npi_description": "Ring IPC was organized around CME Nyankunde, identifying three health facilities, nine schools, nine churches and 1,496 households for targeted infection-prevention action."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-10",
+        "file_name": "2026-06-09_INSP_report.pdf"
+      }
+    ],
+    "location": "Butembo health zone",
+    "starting_date": "2026-06-09",
+    "end_date": null,
+    "npi_description": "Eight healthcare workers were assessed after exposure in Butembo; six were classified as high risk and all eight were placed in quarantine."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "npi_description": "Uganda listed and monitored contacts of confirmed cases, used digital tools for contact tracing, and investigated cross-border exposure clusters; all contacts later completed 21 days of follow-up."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-27",
+    "end_date": null,
+    "npi_description": "Uganda transferred high-risk contacts to designated quarantine or holding facilities and subjected high-risk contacts to mandatory 21-day follow-up."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "npi_description": "Uganda activated isolation facilities in high-risk districts and isolated suspected and confirmed cases at the Mulago Ebola Treatment Unit and other designated facilities."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "npi_description": "Uganda strengthened IPC in quarantine and treatment settings through facility assessments, ETU decontamination, chlorine preparation, hand hygiene, screening, laundry, PPE management, staff training, supervision and healthcare-waste management."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Uganda enhanced surveillance and swabbing/reporting of non-trauma deaths nationwide, particularly in high-risk border districts and the Kampala metropolitan area."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "npi_description": "Uganda conducted nationwide BVD risk communication and public-awareness activities through district health networks, community and religious leaders, schools, hotels, border communities and digital influencers, including messages on IPC and mass-gathering procedures."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Uganda operated entry and exit screening at Entebbe International Airport and high-risk official and unofficial border crossings; screening was intensified along high-risk movement corridors after official crossings were temporarily closed."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "A traveller self-screening form was introduced at Entebbe International Airport for entry and exit screening; mandatory digital Passenger Locator Forms subsequently remained in use for all inbound travellers."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Uganda temporarily suspended cultural celebrations and large gatherings in high-risk border areas."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Uganda suspended cross-border public transport with DRC for four weeks, except essential-goods and food transport; temporary Uganda–DRC travel restrictions and selected cross-border transport suspensions remained in place into July."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "The Government of Uganda temporarily suspended flights arriving from DRC."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Uganda increased border-security patrols to reduce movement through porous border routes."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Uganda suspended weekly markets in high-risk border sub-counties for four weeks."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Uganda enforced IPC standard operating procedures in markets, schools, prisons, hotels and places of worship in border districts."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "Ugandan schools were to reopen with strict adherence to Ministry of Health standard operating procedures and support from nearby health facilities."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": null,
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "npi_description": "The USA, Bahrain, Jordan, Rwanda and Uganda applied travel restrictions to travellers who had been in DRC, Uganda or South Sudan during the previous 21–30 days; Canada was later included among countries maintaining such restrictions."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-26",
+    "end_date": null,
+    "npi_description": "Canada announced a 90-day suspension of entry for travellers from DRC, Uganda and South Sudan, including holders of previously approved visas."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-26",
+    "end_date": null,
+    "npi_description": "Asymptomatic Canadian citizens and permanent residents who had travelled in DRC, Uganda or South Sudan during the previous 21 days were required to undergo 21 days of quarantine."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-24",
+        "file_name": "2026-06-24_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-15",
+        "file_name": "2026-07-15_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": null,
+    "starting_date": "2026-06-24",
+    "end_date": null,
+    "npi_description": "Eighteen countries—ten outside Africa and eight within Africa—had introduced travel advisories, entry restrictions or screening, quarantine requirements, aviation interruptions, or other transport disruptions related to the outbreak."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-06-23",
+    "end_date": null,
+    "npi_description": "In France, a symptomatic arriving traveller voluntarily reported illness at Charles de Gaulle Airport and was immediately isolated and transferred to a designated high-containment treatment facility."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-06-23",
+    "end_date": null,
+    "npi_description": "France traced five passengers who had shared a flight with the imported case, placed them in quarantine, and monitored them for symptoms."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-26",
+        "file_name": "2026-05-26_INSP_report.pdf"
+      }
+    ],
+    "location": "Bunia health zone",
+    "starting_date": "2026-05-26",
+    "end_date": null,
+    "npi_description": "Six handwashing stations were installed at Bunia central market as part of public-health action supported by market leaders and the city mayor."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-11",
+        "file_name": "2026-06-10_INSP_report.pdf"
+      }
+    ],
+    "location": "South Kivu",
+    "starting_date": "2026-06-10",
+    "end_date": null,
+    "npi_description": "Handwashing stations were installed at five identified high-risk sites in Miti-Murhesa and Katana health zones."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-11",
+        "file_name": "2026-06-10_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-06-10",
+    "end_date": null,
+    "npi_description": "DRC response teams sensitized public-transport passengers and workers at markets, parking areas, ports and control points, and screened public-transport passengers travelling from high-risk districts and cities."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-13",
+        "file_name": "2026-07-12_INSP_report.pdf"
+      }
+    ],
+    "location": "South Kivu",
+    "starting_date": "2026-07-12",
+    "end_date": null,
+    "npi_description": "Ruzizi I and Ruzizi II points of entry were partially reopened while traveller screening and other point-of-entry controls remained active."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Nizi and Bambu health zones",
+    "starting_date": "2026-05-31",
+    "end_date": null,
+    "npi_description": "Field deployment of outbreak-response teams to Nizi and Bambu health zones was suspended because of insecurity."
+  }
+]

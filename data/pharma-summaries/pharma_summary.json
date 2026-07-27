@@ -1,0 +1,596 @@
+[
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Kampala",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "pharma_description": "The Mulago Ebola Treatment Unit in Kampala was active for clinical management. By 14 June, its treatment capacity was reported as 84 beds, including 10 critical-care beds."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-15",
+        "file_name": "2026-06-15_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-25",
+        "file_name": "2026-06-25_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Bunia",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "pharma_description": "Construction of an Ebola Treatment Centre at Bunia General Referral Hospital began with IMC support. Twelve tents were functional by 15 June while the permanent building remained under construction; the centre was reported operational by 25 June, and further treatment capacity continued to be added in July."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-23",
+        "file_name": "2026-06-23_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
+      }
+    ],
+    "location": "Rwampara",
+    "starting_date": "2026-05-31",
+    "end_date": null,
+    "pharma_description": "The Rwampara Ebola Treatment Centre was open by 31 May. Its extension continued in June, a new building was operational by 5 July, and 100 beds were reported operational by 25 July."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-24",
+        "file_name": "2026-06-24_INSP_report.pdf"
+      }
+    ],
+    "location": "Bunia",
+    "starting_date": "2026-05-31",
+    "end_date": null,
+    "pharma_description": "Rehabilitation of the Centre Médical Évangélique Ebola Treatment Centre in Bunia was completed with capacity for 100 beds. The centre was fully operational by 7 June, and 12 additional tents were put into service on 24 June."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-06-07",
+    "end_date": null,
+    "pharma_description": "Clinical treatment capacity expanded across the Democratic Republic of the Congo: 14 Bundibugyo virus disease treatment and transit facilities were operational in nine health zones on 7 June; 654 beds had been established across 35 affected health zones by 28 June; and approximately 700 treatment and isolation beds were available nationally across more than 22 Ebola treatment centres and care facilities by 5 July."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-25",
+        "file_name": "2026-06-25_INSP_report.pdf"
+      }
+    ],
+    "location": "Nyankunde",
+    "starting_date": "2026-06-25",
+    "end_date": null,
+    "pharma_description": "Ebola treatment facilities at Nyankunde General Referral Hospital and ISTM Nyankunde were operational."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-25",
+        "file_name": "2026-06-25_INSP_report.pdf"
+      }
+    ],
+    "location": "Aru",
+    "starting_date": "2026-06-25",
+    "end_date": null,
+    "pharma_description": "The Ebola Treatment Centre at Aru General Referral Hospital was operational."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-04",
+        "file_name": "2026-07-04_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_INSP_report.pdf"
+      }
+    ],
+    "location": "Mongbwalu",
+    "starting_date": "2026-07-04",
+    "end_date": null,
+    "pharma_description": "The Mongbwalu Ebola Treatment Centre was being expanded by at least 50 beds on 4 July and was reported operational on 5 July."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-02",
+        "file_name": "2026-07-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_INSP_report.pdf"
+      }
+    ],
+    "location": "Bunia",
+    "starting_date": "2026-07-02",
+    "end_date": null,
+    "pharma_description": "Development of the Elikya Ebola Treatment Centre continued with 14 tents available, a laboratory under construction, and electrical installation work; the centre was reported operational by 5 July."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-04",
+        "file_name": "2026-07-04_INSP_report.pdf"
+      }
+    ],
+    "location": "Beni",
+    "starting_date": "2026-07-04",
+    "end_date": null,
+    "pharma_description": "A 20-bed Ebola Treatment Centre in Beni officially opened."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "location": "Rwankole",
+    "starting_date": "2026-07-05",
+    "end_date": null,
+    "pharma_description": "Construction of a 100-bed Ebola Treatment Centre at Rwankole was underway, with finishing work reported on 17 July."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-13",
+        "file_name": "2026-07-13_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Isiro",
+    "starting_date": "2026-07-13",
+    "end_date": null,
+    "pharma_description": "Plans were finalized for a permanent 100-bed Ebola Treatment Centre and an Ebola survivor clinic in Isiro, and the proposed treatment-centre site was assessed."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-14",
+        "file_name": "2026-07-14_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-14",
+        "file_name": "2026-07-14_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Kasenyi",
+    "starting_date": "2026-07-14",
+    "end_date": null,
+    "pharma_description": "Construction began on an 80-bed Ebola Treatment Centre in Kasenyi with Ugandan support."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-14",
+        "file_name": "2026-07-14_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-14",
+        "file_name": "2026-07-14_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Bambu",
+    "starting_date": "2026-07-14",
+    "end_date": null,
+    "pharma_description": "Preparation began for a 50-bed Ebola Treatment Centre at Bambu."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "location": "Nia-Nia",
+    "starting_date": "2026-07-17",
+    "end_date": null,
+    "pharma_description": "Two tents were installed at the Nia-Nia Ebola Treatment Centre."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-19",
+        "file_name": "2026-07-19_INSP_report.pdf"
+      }
+    ],
+    "location": "Lita",
+    "starting_date": "2026-07-19",
+    "end_date": null,
+    "pharma_description": "Earthworks were finalized and construction began on an extension of the Ebola Treatment Centre in Lita Health Zone."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-05-27",
+    "end_date": null,
+    "pharma_description": "Essential-medicine shortages affected Ebola care: reports described a complete lack of essential medicines at the Ebola Treatment Centre and isolation blocks in Rwampara and Nyankunde, lack of generic essential medicines in four targeted general referral hospitals, and continuing shortages of essential medicines and medical inputs in affected facilities."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-30",
+        "file_name": "2026-05-30_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-09",
+        "file_name": "2026-06-09_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-16",
+        "file_name": "2026-06-16_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-20",
+        "file_name": "2026-06-20_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-22",
+        "file_name": "2026-06-22_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-27",
+        "file_name": "2026-06-27_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-30",
+        "file_name": "2026-06-30_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-04",
+        "file_name": "2026-07-04_INSP_report.pdf"
+      }
+    ],
+    "location": "Ituri",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "pharma_description": "Medicine supply was expanded across Ituri. An initial WHO shipment to Bunia included medicines; five tonnes of UG-PDSS-supported medicines were delivered to Bunia on 30 May. Subsequent deliveries supplied health zones and treatment facilities including Rwampara, Bunia, Lolwa, Gety, Lita, Rethy, Mongbwalu, Mandima, Jiba, Drodro, Komanda, Nyankunde, Fataki, Tchomia, Damas, Kilo, Mangala, Nia-Nia, Logo, Aru and Mambasa. Medicines were also supplied directly to the Bunia HGR and CME treatment centres."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-24",
+        "file_name": "2026-06-24_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-01",
+        "file_name": "2026-07-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-02",
+        "file_name": "2026-07-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-10",
+        "file_name": "2026-07-10_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu",
+    "starting_date": "2026-06-24",
+    "end_date": null,
+    "pharma_description": "UG-PDSS, WHO and UNICEF-supported medicine distributions supplied North Kivu health zones and facilities. Deliveries included Butembo, Kalunguta and Katwa on 24 June; 38 medicine boxes to Beni, 370 boxes to Mutwanga, and later medicines or medical-care kits for M'PA, Mambangu, Beni, Butembo, Musienene and Oicha."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-29",
+        "file_name": "2026-06-29_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-07",
+        "file_name": "2026-07-07_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-11",
+        "file_name": "2026-07-11_INSP_report.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": "2026-06-29",
+    "end_date": null,
+    "pharma_description": "Essential medicines were provided for primary and complementary care packages in other health zones as part of continuity-of-care and free-healthcare activities."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-01",
+        "file_name": "2026-07-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-02",
+        "file_name": "2026-07-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-11",
+        "file_name": "2026-07-11_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Rwampara",
+    "starting_date": "2026-07-01",
+    "end_date": null,
+    "pharma_description": "The WHO-sponsored PARTNERS clinical trial was launched at participating Ebola treatment centres in the Democratic Republic of the Congo. WHO reported that it evaluates the monoclonal antibody MBP134 and remdesivir, individually and in combination; Africa CDC reported that one patient had enrolled at the CME Ebola Treatment Centre by 11 July."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-13",
+        "file_name": "2026-07-13_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-13",
+        "file_name": "2026-07-13_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-24",
+        "file_name": "2026-07-24_INSP_report.pdf"
+      }
+    ],
+    "location": "Ituri",
+    "starting_date": "2026-07-13",
+    "end_date": null,
+    "pharma_description": "The ALIMA-supported EBO-PEP clinical study was officially launched in Ituri and remained ongoing through 24 July."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-13",
+        "file_name": "2026-07-13_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-13",
+        "file_name": "2026-07-13_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-24",
+        "file_name": "2026-07-24_INSP_report.pdf"
+      }
+    ],
+    "location": "Ituri",
+    "starting_date": "2026-07-13",
+    "end_date": null,
+    "pharma_description": "An Ebola vaccine clinical trial, described in INSP reports as the Partners trial, was ongoing in Ituri through 24 July. It is kept separate from the therapeutic PARTNERS trial because the reports characterize the intervention differently."
+  }
+]
