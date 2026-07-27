@@ -1,0 +1,4 @@
+2026-07-27T11:42:04.561870Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/acceptance_summary.json:
+    "source": [
+      "Associated Press",
+      "The Guardian"

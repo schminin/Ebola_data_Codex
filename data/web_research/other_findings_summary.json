@@ -1,0 +1,92 @@
+[
+  {
+    "source": ["Africanews", "Associated Press"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Africanews",
+        "source_type": "news_outlet",
+        "url": "https://www.africanews.com/2026/07/15/health-workers-in-ebola-hit-dr-congo-threaten-full-scale-strike-over-unpaid-wages/",
+        "date_published": "2026-07-15",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-bundibugyo-ituri-154413267e8816b82c7561c352b90321",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported outbreak-scale discrepancy",
+    "finding_description": "Africanews (2026-07-15) and Associated Press (2026-07-22) reported the WHO assessment that the outbreak's true scale could be two to four times the official figures. This is a reported discrepancy between the official tally and a WHO assessment, not an independently verified replacement count.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["Associated Press", "Africanews", "Moneyweb"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/ebola-congo-strike-4e61d1c9ae80c892efa38db95a23dd9e",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Africanews",
+        "source_type": "news_outlet",
+        "url": "https://www.africanews.com/2026/07/15/health-workers-in-ebola-hit-dr-congo-threaten-full-scale-strike-over-unpaid-wages/",
+        "date_published": "2026-07-15",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Moneyweb",
+        "source_type": "news_outlet",
+        "url": "https://www.moneyweb.co.za/news/africa/congo-ebola-responders-stay-on-strike-as-africa-cdc-pushes-to-resolve-pay-dispute/",
+        "date_published": "2026-07-10",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Bunia", "Rwampara", "Ituri", "Democratic Republic of the Congo"],
+    "starting_date": "2026-07-10",
+    "end_date": null,
+    "topic": "response-worker remuneration",
+    "finding_description": "News reporting from 2026-07-10 to 2026-07-25 described an unresolved remuneration dispute among Ebola response workers in Ituri: delayed or unpaid salaries and bonuses prompted protests and strikes, while authorities and Africa CDC sought to accelerate overdue payments.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["The Guardian"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Guardian",
+        "source_type": "news_outlet",
+        "url": "https://www.theguardian.com/global-development/2026/jul/16/uganda-travel-restrictions-last-ebola-patient-discharged",
+        "date_published": "2026-07-16",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda"],
+    "starting_date": "2026-07-16",
+    "end_date": null,
+    "topic": "travel-restriction economic impact",
+    "finding_description": "The Guardian reported on 2026-07-16 that Uganda said Ebola-related travel restrictions maintained by 15 countries were crippling tourism, trade and business, and that it was lobbying for their removal while still on outbreak alert.",
+    "direction": null,
+    "confidence": "low"
+  }
+]

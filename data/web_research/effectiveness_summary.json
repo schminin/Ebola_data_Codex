@@ -1,0 +1,92 @@
+[
+  {
+    "source": ["Associated Press", "The Guardian"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/ebola-outbreak-congo-uganda-who-cdc-bb24e07d21fdbdc9e75056ad0352e8ae",
+        "date_published": "2026-07-23",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Guardian",
+        "source_type": "news_outlet",
+        "url": "https://www.theguardian.com/global-development/2026/jul/12/record-breaking-ebola-treatment-trial-drc",
+        "date_published": "2026-07-12",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "contact-tracing coverage",
+    "effectiveness_description": "Associated Press reported on 2026-07-23 that only about 77% of known contacts were being monitored nationwide, below the 95% level officials said was needed to interrupt transmission. The Guardian reported about 75% traced on 2026-07-12, with low trust and population mobility hampering the effort.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": ["Moneyweb", "The Guardian", "Associated Press"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Moneyweb",
+        "source_type": "news_outlet",
+        "url": "https://www.moneyweb.co.za/news/africa/congo-ebola-responders-stay-on-strike-as-africa-cdc-pushes-to-resolve-pay-dispute/",
+        "date_published": "2026-07-10",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Guardian",
+        "source_type": "news_outlet",
+        "url": "https://www.theguardian.com/global-development/2026/jul/12/record-breaking-ebola-treatment-trial-drc",
+        "date_published": "2026-07-12",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/ebola-congo-strike-4e61d1c9ae80c892efa38db95a23dd9e",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Bunia", "Rwampara", "Ituri", "Democratic Republic of the Congo"],
+    "starting_date": "2026-07-10",
+    "end_date": null,
+    "topic": "response-workforce disruption",
+    "effectiveness_description": "Moneyweb reported on 2026-07-10 that payment-related strikes in Bunia and Rwampara had compromised continuity of essential services; The Guardian reported on 2026-07-12 that it was unclear whether activities had fully resumed. Associated Press reported on 2026-07-25 that a further strike largely paralysed Elikya Ebola Treatment Center and disrupted patient care.",
+    "direction": "not_working",
+    "confidence": "high"
+  },
+  {
+    "source": ["The Guardian"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Guardian",
+        "source_type": "news_outlet",
+        "url": "https://www.theguardian.com/global-development/2026/jul/16/uganda-travel-restrictions-last-ebola-patient-discharged",
+        "date_published": "2026-07-16",
+        "date_accessed": "2026-07-27",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda", "Kampala"],
+    "starting_date": "2026-07-16",
+    "end_date": null,
+    "topic": "Uganda containment response",
+    "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. It reported that pre-established treatment facilities, trained emergency teams and pre-positioned supplies enabled rapid response, while noting Uganda was not yet Ebola-free.",
+    "direction": "working",
+    "confidence": "low"
+  }
+]
