@@ -1,0 +1,1 @@
+2026-07-27T12:24:49.005463Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /work/data/spread-summaries/screened_reports.json: fs sandbox helper failed with status exit status: 1: bwrap: execvp /home/appuser/.codex/tmp/arg0/codex-arg0kI717S/codex-linux-sandbox: Permission denied
