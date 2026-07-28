@@ -1,0 +1,73 @@
+{
+  "bundle": {
+    "available_at": "2026-07-28T00:20:58Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/context-summaries",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/spread-summaries",
+    "data/web_research"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1785198058849938711,
+      "mtime_utc": "2026-07-28T00:20:58.849939Z",
+      "path": "bundle-metadata.json",
+      "sha256": "46af8cfeee35a5a6888501bde1f6afba26d254496c11720a32b64b7f0509c10f",
+      "size": 140
+    },
+    {
+      "mtime_ns": 1785198062581009830,
+      "mtime_utc": "2026-07-28T00:21:02.581010Z",
+      "path": "data/web_research/acceptance_summary.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785198062581009830,
+      "mtime_utc": "2026-07-28T00:21:02.581010Z",
+      "path": "data/web_research/effectiveness_summary.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785153011314264229,
+      "mtime_utc": "2026-07-27T11:50:11.314264Z",
+      "path": "data/web_research/flexible_screened_sources.json",
+      "sha256": "8c6e4f2762233540faaa8eadee23e470d098a329d3f709ee16f3327461295329",
+      "size": 4038
+    },
+    {
+      "mtime_ns": 1785153023611775123,
+      "mtime_utc": "2026-07-27T11:50:23.611775Z",
+      "path": "data/web_research/flexible_summary.json",
+      "sha256": "82681ec31a007ace746b5cba60d6aaca8a82ae3da2f9324c2d274cefe58a206f",
+      "size": 11376
+    },
+    {
+      "mtime_ns": 1785198062581478282,
+      "mtime_utc": "2026-07-28T00:21:02.581478Z",
+      "path": "data/web_research/other_findings_summary.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785198062581504326,
+      "mtime_utc": "2026-07-28T00:21:02.581504Z",
+      "path": "data/web_research/screened_sources.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "data/web_research"
+  ]
+}

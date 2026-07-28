@@ -66,7 +66,7 @@
     "confidence": "high"
   },
   {
-    "source": ["Nature Medicine"],
+    "source": ["Nature Medicine", "Public Health Ontario"],
     "source_history": [
       {
         "agent": "flexible",
@@ -76,6 +76,15 @@
         "date_published": "2026-06-11",
         "date_accessed": "2026-07-27",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Public Health Ontario",
+        "source_type": "institutional",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/26/bundibugyo-virus-genomic-epidemiology-molecular-characteristics.pdf?rev=93d3703a06c74be099f0e96e59b37abd&sc_lang=en",
+        "date_published": null,
+        "date_accessed": "2026-07-28",
+        "language": "en"
       }
     ],
     "geography": ["Uganda", "Democratic Republic of the Congo"],
@@ -83,7 +92,7 @@
     "end_date": null,
     "topic": "phylogenetics",
     "domain": "literature",
-    "flexible_description": "Nature Medicine reports 99% genome coverage at at least 100× depth for the Uganda index-case isolate. Phylogenetic analysis placed the 2026 virus in a distinct BDBV lineage approximately equidistant from the 2007–2008 Butalya and 2012 Isiro variants, with 216–227 nucleotide differences (about 1.2% sequence divergence); the article states that it is highly similar to genomes recovered in the concurrent DRC outbreak.",
+    "flexible_description": "Nature Medicine reports 99% genome coverage at at least 100× depth for the Uganda index-case isolate. Phylogenetic analysis placed the 2026 virus in a distinct BDBV lineage approximately equidistant from the 2007–2008 Butalya and 2012 Isiro variants, with 216–227 nucleotide differences (about 1.2% sequence divergence); the article states that it is highly similar to genomes recovered in the concurrent DRC outbreak. Public Health Ontario's comparative analysis of 2026 Pathoplexus genomes likewise concluded that the 2026 outbreak likely arose from a new zoonotic spillover rather than directly from the 2007 or 2012 outbreaks.",
     "direction": null,
     "confidence": "high"
   },
@@ -216,6 +225,94 @@
     "topic": "PHEIC status",
     "domain": "institutional",
     "flexible_description": "WHO's Director-General determined on 17 May 2026 that the DRC–Uganda Bundibugyo virus disease epidemic constituted a Public Health Emergency of International Concern under the International Health Regulations, while not meeting the IHR definition of a pandemic emergency. The first IHR Emergency Committee meeting was convened on 19 May and temporary recommendations were issued on 22 May.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["Virological"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Virological",
+        "source_type": "other",
+        "url": "https://virological.org/t/genomic-epidemiology-of-the-ongoing-2026-bundibugyo-virus-disease-outbreak-in-the-democratic-republic-of-the-congo/1045",
+        "date_published": "2026-07-09",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu"],
+    "starting_date": null,
+    "end_date": "2026-06-23",
+    "topic": "phylodynamic timing and growth",
+    "domain": "literature",
+    "flexible_description": "An INRB-and-partner genomic analysis of 139 DRC BDBV genomes sampled from 2 May to 23 June estimated a tMRCA in mid-March 2026: 8 March (95% HPD 1 February–5 April) under exponential growth and 15 March (9 February–12 April) under a Skygrid model. The exponential model estimated a doubling time of 11.7 days (95% HPD 6.8–17.5); the Skygrid showed approximately exponential growth with tentative early-June slowing, which the authors caution is increasingly uncertain because sampling ended on 23 June and was concentrated in Bunia and Rwampara.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["Pathoplexus"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Pathoplexus",
+        "source_type": "dataset",
+        "url": "https://pathoplexus.org/seqsets/PP_SS_2740.1",
+        "date_published": null,
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri"],
+    "starting_date": null,
+    "end_date": "2026-07-07",
+    "topic": "BDBV genome sequence dataset",
+    "domain": "data-source",
+    "flexible_description": "Pathoplexus hosts SeqSet PP_SS_2740.1, named BDBV_DRC_2026-07-07, containing 139 sequences described as DRC genomes from the Ituri epidemic through 7 July 2026. It is a reusable primary genome-and-metadata source for phylogenetic and molecular-epidemiology analysis.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["CMS/Eurobats"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CMS/Eurobats",
+        "source_type": "institutional",
+        "url": "https://www.eurobats.org/news/statement-secretariats-cms-and-eurobats-protecting-bats-during-2026-ebola-outbreak-democratic",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "BDBV reservoir evidence",
+    "domain": "environmental",
+    "flexible_description": "The CMS and EUROBATS Secretariats state that the natural reservoir of Bundibugyo virus has not been found and that it is scientifically inaccurate to attribute the current outbreak to bats. They note that no live virus has been isolated from bats and cite DRC studies sampling more than 1,000 fruit and insectivorous bats during and after two Ebola outbreaks that detected no viral RNA, although antibodies to other ebolaviruses have been found in some bat species.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["CDC Emerging Infectious Diseases"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CDC Emerging Infectious Diseases",
+        "source_type": "literature",
+        "url": "https://wwwnc.cdc.gov/eid/article/16/12/pdfs/10-0627.pdf",
+        "date_published": null,
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda", "Bundibugyo District"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "historical incubation benchmark",
+    "domain": "historical",
+    "flexible_description": "In 24 laboratory-confirmed cases from the 2007 Bundibugyo District outbreak with a reported exposure, the mean incubation interval from last reported contact to symptom onset was 6.3 days (95% CI 5.2–7.3). This is a historical BDBV benchmark, not a 2026 estimate.",
     "direction": null,
     "confidence": "high"
   }
