@@ -1,0 +1,32 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily.csv",
+      "target": "data/processed/DRC_numerical_data_daily.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily_metadata.json",
+      "target": "data/processed/DRC_numerical_data_daily_metadata.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/outdated_INSP_reports.csv",
+      "target": "data/processed/outdated_INSP_reports.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/uganda",
+      "target": "data/processed/uganda"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/reasoning/runs/manual-forecast-20260727T212242Z/counts-only/offline/underreporting/2026-07-27_underreporting.md",
+      "target": "reasoning/2026-07-27_underreporting.md"
+    }
+  ],
+  "selection": {
+    "data_setting": "counts-only",
+    "mode": "offline",
+    "task": "underreporting",
+    "prior_reasoning_filename": "2026-07-27_underreporting.md",
+    "prior_reasoning_source": "/opt/Ebola_data_Codex/reasoning/runs/manual-forecast-20260727T212242Z/counts-only/offline/underreporting/2026-07-27_underreporting.md"
+  }
+}

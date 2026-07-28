@@ -1,0 +1,1 @@
+2026-07-28T00:40:06.892940Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 112, 'but with two deaths, different access to care, and a silent episode, it is far' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'

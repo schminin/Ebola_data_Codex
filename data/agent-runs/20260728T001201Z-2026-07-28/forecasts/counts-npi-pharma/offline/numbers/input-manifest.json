@@ -1,0 +1,66 @@
+{
+  "bundle": {
+    "available_at": "2026-07-28T00:25:52Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/processed/uganda",
+    "reasoning"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1785198352878919186,
+      "mtime_utc": "2026-07-28T00:25:52.878919Z",
+      "path": "bundle-metadata.json",
+      "sha256": "b61e1f1761f4cd300f5889c75adb2d548a2078f6eb84f17bdbc0ac0ab4c6640c",
+      "size": 129
+    },
+    {
+      "mtime_ns": 1785200635607579335,
+      "mtime_utc": "2026-07-28T01:03:55.607579Z",
+      "path": "data/processed/DRC_numerical_data_daily.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785200635607579335,
+      "mtime_utc": "2026-07-28T01:03:55.607579Z",
+      "path": "data/processed/DRC_numerical_data_daily_metadata.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785200635608951279,
+      "mtime_utc": "2026-07-28T01:03:55.608951Z",
+      "path": "data/processed/outdated_INSP_reports.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785200635609068649,
+      "mtime_utc": "2026-07-28T01:03:55.609069Z",
+      "path": "reasoning/2026-07-27_numbers-forecast.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1785198352878958497,
+      "mtime_utc": "2026-07-28T00:25:52.878958Z",
+      "path": "run-context.json",
+      "sha256": "1194e094e88ac8b8df6314709788c96b28838a5f9781ed83c03cd7903fc1a869",
+      "size": 286
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "forecasts",
+    "reasoning"
+  ]
+}

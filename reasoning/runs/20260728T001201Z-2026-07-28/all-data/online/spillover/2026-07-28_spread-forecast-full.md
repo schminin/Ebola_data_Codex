@@ -1,0 +1,50 @@
+# Four-week BDBV cross-border spillover forecast
+
+## Scope, anchor and horizons
+
+- **Forecast issued:** 2026-07-28 (pipeline issue time: 2026-07-28T00:25:52Z; frozen source commit `0fe099e30011f6ac1285ae08b2fdf51756523198`).
+- **Affected source countries:** DRC and Uganda. They are sources only and do not occur as targets.
+- **Anchor:** 2026-07-25, the newest reliable affected-country numerical datum. `data/processed/DRC_numerical_data_daily.csv` records 3,200 cumulative confirmed cases and 1,405 confirmed deaths. The accompanying metadata identifies INSP SitRep 72 (25 July 2026), [INSP post](https://insp.cd/sitrep-n072-mvb_25-07-2026/) and [INSP processed source](https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_cases__daily.csv), both source date 2026-07-25.
+- **Uganda status check:** `data/processed/uganda/numerical_data_uganda_cases.csv` and `numerical_data_uganda_metadata.json` are latest at 2026-07-21 (20 cumulative confirmations). The in-repo `data/spread-summaries/spread_summary.json`, sourced to WHO AFRO reports through 2026-07-19, records the last case on 2026-06-21 and the start of the 42-day countdown after the last discharge on 2026-07-16. The metadata does not retain a public dashboard URL, so no URL is invented.
+- **Horizon week endings:** +1 2026-08-02 (8 days after anchor), +2 2026-08-09 (15), +3 2026-08-16 (22), +4 2026-08-23 (29). Sunday is used because the latest WHO AFRO weekly report represented in `data/context-summaries/screened_reports.json` is dated Sunday 2026-07-19.
+
+## Target set
+
+The land-neighbour union for DRC and Uganda, less the two source countries, is **Republic of the Congo, Central African Republic, South Sudan, Rwanda, Burundi, Tanzania, Zambia, Angola and Kenya**. This is the task-supplied static-geography neighbour set. DRC and Uganda are excluded as sources; France and Germany are excluded because their reported importations/medical evacuation are not land-border neighbours.
+
+## Evidence used
+
+1. **Current source pressure (repository evidence).** DRC confirmations rose from 2,344 on 2026-07-18 to 3,200 on 2026-07-25 (+856 reported confirmations; this can include reporting/backlog/reclassification effects). `data/spread-summaries/spread_summary.json` documents active transmission on 25 July in five provinces/48 health zones, including active Ariwara (last confirmed case 20 July), Beni/Butembo/Katwa (25 July) and new active Haut-Uele zones. The matching context summary records contact-follow-up of 75.6% in Ituri, 83.7% in North Kivu, 64.8% in Haut-Uele and 90.9% in Tshopo on 25 July, plus insecurity and response disruption. The source reports represented in the frozen repository are INSP (25 July 2026) and WHO AFRO (19 July 2026); the traceable public INSP URL is above.
+2. **Corridor evidence and realised precedent (repository evidence).** `data/context-summaries/context_summary.json` (WHO AFRO, 12 July 2026) identifies Ariwara as a strategic South Sudan/Uganda border location with frequent movement and trade. It also identifies border-adjacent mobility in North Kivu (WHO AFRO, 14 June; Africa CDC, 17 July). `data/spread-summaries/spread_summary.json` records Uganda's realised DRC importation on 15 May and a final confirmed truck-driver case on the DRC-Uganda international route (21 June). The repository PoE file records 30,500 mean weekly passengers entering Uganda through seven selected DRC-facing PoEs: `data/raw/bdbv2026_mobility_data/data/cross-border-movements/processed/cross_border__poe_passengers__static.csv`; its provenance is [Imperial College MRC GIDA, 18 May 2026](https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/research-themes/preparedness-and-response-to-emerging-threats/report-ebola-18-05-2026/). It is incomplete and Uganda-bound, therefore used only as directional support for that corridor—not as an all-country travel denominator.
+3. **Regional risk and counterweights (repository evidence).** The context summary records WHO's high risk assessment for countries sharing land borders with the affected countries (report dates 7 and 14 June), citing movement, porous borders, insecurity and expanding distribution. It also records improved repeat readiness assessments for Angola, South Sudan and Tanzania on 19 July. Uganda controls in `data/npi-summaries/npi_summary.json` include entry/exit screening, surveillance, contact tracing, restrictions and patrols (WHO AFRO/Africa CDC, latest cited 5 July); Rwanda restrictions appear in the same file. These measures reduce, but do not eliminate, observed importation/local-transmission risk.
+4. **Method sources (web; no web outbreak inputs used).** [ECDC, *Estimation of the importation risk of Bundibugyo virus into the EU/EEA in June 2026* (15 June 2026)](https://www.ecdc.europa.eu/en/publications-data/estimation-importation-risk-bundibugyo-virus-eueea-june-2026) frames importation as the chance of at least one infected traveller and combines disease-state and travel-volume inputs. I retain that event framing, but do **not** transfer its EU traveller ratio because the repository lacks target-specific current traveller volumes. [WHO, *Considerations for border health and points of entry for filovirus disease outbreaks* (10 October 2024)](https://www.who.int/publications/m/item/considerations-for-border-health-and-points-of-entry-for-filovirus-disease-outbreaks) supports treating PoE/readiness measures as risk-dependent counterweights.
+
+## Model and probability interpretation
+
+This is a transparent semi-quantitative Poisson-hazard forecast, not a fitted gravity or mobility model. For each target and event I set an evidence-calibrated 29-day cumulative endpoint `p29`, then use `h = -ln(1-p29)/29` and `P(d) = 1-exp(-h*d)` for each horizon. `imported_case` means at least one laboratory-confirmed BDBV case detected; `local_transmission` means at least one onward generation established. Probabilities are rounded to two decimal places only for the CSV.
+
+**Structural priors (explicit):** In the absence of country-pair volumes or target-specific surveillance denominators (except the incomplete Uganda-facing PoE snapshot), `p29` values are judgements informed by active-focus proximity, documented corridors/predecessor importation, land adjacency and documented controls. They are not incidence, observed passenger volumes, fitted rates or a claim of target-country response capacity. The executable audit script is `tmp/build_spillover_forecast.py`.
+
+## Per-neighbour driver assessment
+
+| Neighbour | +4 imported | +4 local | Evidence-based assessment / structural-prior calibration |
+|---|---:|---:|---|
+| South Sudan | 0.19 | 0.08 | Highest endpoint: active Ariwara (Ituri) is a strategic South Sudan/Uganda border location with frequent trade and movement; active Haut-Uele expansion adds northern exposure. Repeat readiness assessment improved (counterweight). |
+| Rwanda | 0.16 | 0.07 | High endpoint: active Beni, Butembo, Katwa and Kyondo in highly connected, border-adjacent North Kivu. Rwanda travel restrictions are a counterweight, but not evidence that informal movement stops. |
+| Burundi | 0.11 | 0.05 | Moderate endpoint: direct DRC pathway is structural, but the recorded South Kivu episode has passed the 42-day threshold; no active adjacent target-specific corridor or flow denominator is in the repository. |
+| Tanzania | 0.10 | 0.04 | Moderate endpoint: direct DRC/Uganda adjacency is the structural pathway, but the repository does not document active transmission adjacent to its border; repeat readiness improved (counterweight). |
+| Central African Republic | 0.08 | 0.03 | Moderate-low endpoint: northern exposure is raised by active Haut-Uele, but no CAR-directed corridor, PoE series or target preparedness measure is present in the frozen data. |
+| Zambia | 0.07 | 0.02 | Low endpoint: it directly borders DRC but is remote from documented active Ituri/North Kivu foci; no destination-specific movement evidence is available. |
+| Republic of the Congo | 0.04 | 0.02 | Low endpoint: it directly borders DRC but is distant from the documented eastern/northern active foci; no directed corridor is documented. |
+| Angola | 0.04 | 0.02 | Low endpoint: direct but remote southern/western DRC border; repeat readiness assessment improved (counterweight). |
+| Kenya | 0.03 | 0.02 | Lowest endpoint: exposure is through Uganda only. Uganda's last confirmed case was 21 June and its transmission chain was in the 42-day countdown, while residual regional-mobility exposure remains a structural prior. |
+
+## Aggregate and validation
+
+`ANY_NEIGHBOUR` is separately calculated for each event and horizon as `1 − product(1 − p_i)` from the **unrounded** neighbour probabilities and then rounded to two decimals. This uses an approximate-independence assumption solely to obtain an aggregate. Common source pressure, regional mobility and insecurity correlate risks, so the assumption is a limitation; the output still satisfies `max(p_i) ≤ ANY_NEIGHBOUR ≤ sum(p_i)` after publication rounding.
+
+The build script asserts the exact header, 80 rows (8 per each of nine neighbours, plus 8 aggregate rows), `[0,1]` bounds, monotonic cumulative horizons, local transmission no greater than imported case, and aggregate inequalities. Output CSV: `forecasts/spread/2026-07-28_full.csv`.
+
+## Leading indicators and key uncertainties
+
+Watch: (1) confirmed onset nearer the Rwanda/Burundi/Tanzania borders; (2) new cases in Haut-Uele/Ariwara and change in cross-border alerts/PoE or informal-crossing reporting; (3) contact-follow-up completeness, diagnostic and response interruptions; and (4) target-country PoE and readiness updates. Uncertainty is substantial: recent DRC reports may include delayed confirmation/reclassification; flows are neither contemporaneous nor country-pair-complete; and the probability of an **observed** event is sensitive to target surveillance as well as infection/importation. A regional surge would also invalidate approximate independence.

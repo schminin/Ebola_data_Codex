@@ -1,0 +1,23 @@
+2026-07-28T00:41:33.801645Z ERROR codex_core::tools::router: error=exec_command failed for `/bin/bash -lc "python tmp/build_turning_point_forecast.py >/tmp/ignored_path && rm -f /tmp/ignored_path; python - <<'PY'
+import csv
+from collections import Counter, defaultdict
+p='forecasts/turning_points/2026-07-28_full.csv'
+with open(p, newline='') as f:
+    r=list(csv.DictReader(f))
+want=['forecast_date','anchor_date','days_from_anchor','country','metric','event','horizon','horizon_date','probability']
+assert r and list(r[0])==want
+assert len(r)==80 and Counter(x['country'] for x in r)=={'DRC':40,'Uganda':40}
+g=defaultdict(dict)
+for x in r:
+    assert 0<=float(x['probability'])<=1
+    g[x['country'],x['metric'],x['horizon']][x['event']]=float(x['probability'])
+for k,v in g.items():
+    assert abs(v['continued_trend']+v['any_substantial_change']-1)<=.01, k
+    assert abs(v['any_substantial_change']-v['plateau']-v['peak_decline']-v['reacceleration'])<=.01, k
+for country in ['DRC','Uganda']:
+    for h in ['+1','+2','+3','+4']:
+        assert g[country,'deaths',h]['any_substantial_change']<=g[country,'cases',h]['any_substantial_change']
+print('validated',len(r),'rows; 40 each country; all coherence and death-lag checks passed')
+PY
+wc -l forecasts/turning_points/2026-07-28_full.csv reasoning/2026-07-28_turning-point-forecast-full.md
+sed -n '1,60p' reasoning/2026-07-28_turning-point-forecast-full.md"`: CreateProcess { message: "Rejected(\"`/bin/bash -lc \\\"python tmp/build_turning_point_forecast.py >/tmp/ignored_path && rm -f /tmp/ignored_path; python - <<'PY'\\nimport csv\\nfrom collections import Counter, defaultdict\\np='forecasts/turning_points/2026-07-28_full.csv'\\nwith open(p, newline='') as f:\\n    r=list(csv.DictReader(f))\\nwant=['forecast_date','anchor_date','days_from_anchor','country','metric','event','horizon','horizon_date','probability']\\nassert r and list(r[0])==want\\nassert len(r)==80 and Counter(x['country'] for x in r)=={'DRC':40,'Uganda':40}\\ng=defaultdict(dict)\\nfor x in r:\\n    assert 0<=float(x['probability'])<=1\\n    g[x['country'],x['metric'],x['horizon']][x['event']]=float(x['probability'])\\nfor k,v in g.items():\\n    assert abs(v['continued_trend']+v['any_substantial_change']-1)<=.01, k\\n    assert abs(v['any_substantial_change']-v['plateau']-v['peak_decline']-v['reacceleration'])<=.01, k\\nfor country in ['DRC','Uganda']:\\n    for h in ['+1','+2','+3','+4']:\\n        assert g[country,'deaths',h]['any_substantial_change']<=g[country,'cases',h]['any_substantial_change']\\nprint('validated',len(r),'rows; 40 each country; all coherence and death-lag checks passed')\\nPY\\nwc -l forecasts/turning_points/2026-07-28_full.csv reasoning/2026-07-28_turning-point-forecast-full.md\\nsed -n '1,60p' reasoning/2026-07-28_turning-point-forecast-full.md\\\"` rejected: rm -f style commands are not permitted. Use a safer approach\")" }

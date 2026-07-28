@@ -1,0 +1,1 @@
+2026-07-28T00:35:47.121660Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 80, 'delay=read('future_underreporting'); assert len(delay)==72' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'

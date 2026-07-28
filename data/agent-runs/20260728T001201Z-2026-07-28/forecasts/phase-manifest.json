@@ -1,0 +1,213 @@
+{
+  "phase": "forecasts",
+  "run_id": "20260728T001201Z-2026-07-28",
+  "forecast_issue_time_utc": "2026-07-28T00:25:52Z",
+  "forecast_date": "2026-07-28",
+  "source_commit": "0fe099e30011f6ac1285ae08b2fdf51756523198",
+  "forecast_tasks": 36,
+  "tasks_completed": 34,
+  "tasks_missing": 2,
+  "partial": true,
+  "completed_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "all"
+    }
+  ],
+  "missing_subtasks": [
+    {
+      "setting": "counts-npi-pharma",
+      "mode": "offline",
+      "task": "spillover",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.8d_dnrv4/prompts/counts-npi-pharma/offline/spillover.md /tmp/ebola-forecasts.8d_dnrv4/bundles/counts-npi-pharma/offline/spillover /tmp/ebola-forecasts.8d_dnrv4/results/counts-npi-pharma/offline/spillover forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "all",
+      "reason": "all-data/offline/all did not produce both forecasts/ and reasoning/"
+    }
+  ],
+  "full_forecast_concurrency": 6,
+  "full_forecast_auth_slots": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "settings": [
+    "counts-only",
+    "counts-npi-pharma",
+    "all-data"
+  ],
+  "input_delivery": "selective-read-only-bind-mounts",
+  "prior_discovery": "task-and-mode-specific filename in reasoning/"
+}

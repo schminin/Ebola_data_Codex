@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-07-28_full.csv) and [reasoning/audit trail](/work/reasoning/2026-07-28_numbers-forecast-full.md).
+
+Countries: DRC (anchor 25 Jul: 3,200 confirmed cases; 1,405 deaths) and Uganda (21 Jul: 20 cases; 2 deaths). The DRC forecast retains a rising, highly uncertain reported-count path after accounting for a likely 22 July backlog artifact; Uganda has zero medians but non-zero upper tails. Validation passed for all 32 rows, interval ordering/widening, and cumulative identities.
