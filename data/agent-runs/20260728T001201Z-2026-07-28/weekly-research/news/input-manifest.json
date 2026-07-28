@@ -1,0 +1,54 @@
+{
+  "bundle": {
+    "available_at": "2026-07-28T00:12:03Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/web_research"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1785197526553886369,
+      "mtime_utc": "2026-07-28T00:12:06.553886Z",
+      "path": "bundle-metadata.json",
+      "sha256": "699d4ba54ff5161fcd26f1c2de46e44fe8c83335893f7e498b4a93c4ae75d640",
+      "size": 131
+    },
+    {
+      "mtime_ns": 1785152597416602823,
+      "mtime_utc": "2026-07-27T11:43:17.416603Z",
+      "path": "data/web_research/acceptance_summary.json",
+      "sha256": "a0acb0fba0adebe862e3879f8ce3a2a6a09800e12048db4b6b3b40e57475c969",
+      "size": 10627
+    },
+    {
+      "mtime_ns": 1785152263847211695,
+      "mtime_utc": "2026-07-27T11:37:43.847212Z",
+      "path": "data/web_research/effectiveness_summary.json",
+      "sha256": "e2207276b8175653e3582482e7c50912f78211ba3ed848b7ad49fdee48b52f34",
+      "size": 4028
+    },
+    {
+      "mtime_ns": 1785152263847211695,
+      "mtime_utc": "2026-07-27T11:37:43.847212Z",
+      "path": "data/web_research/other_findings_summary.json",
+      "sha256": "8d46912fdf8c14f0355e350799852029b402cce54f28c040e3619c61029ac0b8",
+      "size": 3838
+    },
+    {
+      "mtime_ns": 1785152620406574200,
+      "mtime_utc": "2026-07-27T11:43:40.406574Z",
+      "path": "data/web_research/screened_sources.json",
+      "sha256": "7893f35fc0e7dccac7cdbdfa74cc5d2fb2cfba6e41e8534fa621fa81b459684a",
+      "size": 5966
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "data/web_research"
+  ]
+}

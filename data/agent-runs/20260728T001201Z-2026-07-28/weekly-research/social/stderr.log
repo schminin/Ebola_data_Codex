@@ -1,0 +1,6 @@
+2026-07-28T00:18:32.461449Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/acceptance_summary.json:
+        "language": "fr"
+      }
+2026-07-28T00:20:02.104776Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/screened_sources.json:
+  }
+]

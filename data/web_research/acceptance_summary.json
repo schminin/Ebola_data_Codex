@@ -85,13 +85,31 @@
         "date_published": null,
         "date_accessed": "2026-07-27",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://insecurityinsight.org/wp-content/uploads/2026/06/6EBOLA2.pdf",
+        "date_published": "2026-06-08",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-07-28",
+        "language": "en"
       }
     ],
     "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "safe-burial acceptance",
-    "acceptance_description": "Associated Press reported on 2026-07-22 that some Ituri communities refused safe-burial teams in favour of traditional burials, and teams at times needed security escorts. KPBS Public Media reported on 2026-05-29 that people who attacked a clinic demanded a relative's body for a traditional burial; The Guardian reported on 2026-07-10 that attacks during safe burials were linked to mistrust and rumours. Public X/Facebook monitoring for 18-24 May reported comment-level endorsement of unsafe burial practices and at least one threat to burn a further health facility after arson attacks at Rwampara and Mongbwalu.",
+    "acceptance_description": "Associated Press reported on 2026-07-22 that some Ituri communities refused safe-burial teams in favour of traditional burials, and teams at times needed security escorts. KPBS Public Media reported on 2026-05-29 that people who attacked a clinic demanded a relative's body for a traditional burial; The Guardian reported on 2026-07-10 that attacks during safe burials were linked to mistrust and rumours. Public X/Facebook monitoring for 18-24 May reported comment-level endorsement of unsafe burial practices and at least one threat to burn a further health facility after arson attacks at Rwampara and Mongbwalu. Monitoring for 25 May-15 June found a public Ituri video of a coffin being forced open drew mostly criticism of the community plus calls for better awareness; denial was a minority of comments. It also found recurring online questions about safe, dignified burials and a communication gap around their rationale. The reports' social content was mainly French and commenters' location was usually not determinable.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -136,13 +154,40 @@
         "date_published": "2026-06-29",
         "date_accessed": "2026-07-27",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://insecurityinsight.org/wp-content/uploads/2026/06/6EBOLA2.pdf",
+        "date_published": "2026-06-08",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/7EBOLA2.pdf",
+        "date_published": "2026-06-15",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-07-28",
+        "language": "en"
       }
     ],
     "geography": ["Democratic Republic of the Congo", "Ituri"],
     "starting_date": "2026-05-14",
     "end_date": "2026-06-22",
     "topic": "outbreak-denial and Ebola-business narratives",
-    "acceptance_description": "Monitoring of public DRC X/Facebook activity found misinformation alleging that the outbreak was fabricated for funding, that response money was being diverted, and, less frequently, anti-WHO/aid or biological-weapon claims. In 14-18 May monitoring, about 12% of reviewed comments actively denied Ebola or alleged official fabrication; in 15-22 June monitoring, denial was described as residual and diffuse while the Ebola-business/corruption frame persisted. These are misinformation claims, not verified facts; neither review identified a coordinated campaign.",
+    "acceptance_description": "Monitoring of public DRC X/Facebook activity found misinformation alleging that the outbreak was fabricated for funding, that response money was being diverted, and, less frequently, anti-WHO/aid or biological-weapon claims. In 14-18 May monitoring, about 12% of reviewed comments actively denied Ebola or alleged official fabrication; in 15-22 June monitoring, denial was described as residual and diffuse while the Ebola-business/corruption frame persisted. The 25 May-15 June reviews identified further low-volume, uncoordinated variants: assertions that reported recoveries or deaths were staged, empty-coffin/organ-theft claims, and false allegations that foreign actors created or deliberately introduced Ebola. By 9-15 June, denial was one of the leading harmful comment categories, including a new false claim that the outbreak was invented or exaggerated for World Cup/travel restrictions. These are misinformation claims, not verified facts. The monitored posts were predominantly French and largely originated from Kinshasa, not the Ituri epicentre.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -157,13 +202,22 @@
         "date_published": "2026-05-19",
         "date_accessed": "2026-07-27",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-07-28",
+        "language": "en"
       }
     ],
     "geography": ["Ituri", "Democratic Republic of the Congo"],
     "starting_date": "2026-05-14",
     "end_date": "2026-05-18",
     "topic": "prevention-message acceptance",
-    "acceptance_description": "In public posts and comments from 14-18 May, engagement with MSF's planned scale-up in Ituri included supportive responses, offers to volunteer, and isolated statements of intent to follow health guidance. The same monitoring found limited and uneven engagement with specific prevention measures, with some recognition of contact listing and quarantine but substantial uncertainty about basic response information. This is early, online signal rather than a measure of population-wide compliance.",
+    "acceptance_description": "In public posts and comments from 14-18 May, engagement with MSF's planned scale-up in Ituri included supportive responses, offers to volunteer, and isolated statements of intent to follow health guidance. The same monitoring found limited and uneven engagement with specific prevention measures, with some recognition of contact listing and quarantine but substantial uncertainty about basic response information. In 9-15 June, posts by MSF and self-identified health workers/journalists asking people to follow protective measures again drew gratitude, solidarity, offers to volunteer and sharing of awareness resources. This is non-representative online signal rather than a measure of population-wide compliance; the later monitored material was mostly French and mostly posted from outside Ituri.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -203,6 +257,57 @@
     "end_date": "2026-06-11",
     "topic": "risk perception and routine activity",
     "acceptance_description": "Public r/Uganda discussions included self-described Ugandan or on-the-ground participants who said daily business, schools and tourism were largely continuing and expressed confidence in Ministry of Health screening, contact tracing and surveillance. Some participants also described international coverage as overblown or said locals were not worried; one traveller reported temperature and hand-hygiene checks on arrival. This small, non-representative online sample suggests both confidence and risk minimisation, not a measured compliance rate.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": ["X/Twitter", "Facebook"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://insecurityinsight.org/wp-content/uploads/2026/06/6EBOLA2.pdf",
+        "date_published": "2026-06-08",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
+    "starting_date": "2026-05-31",
+    "end_date": "2026-06-15",
+    "topic": "recovery-message credibility gap",
+    "acceptance_description": "Public comments after reported Ebola recoveries repeatedly asked how recovery was possible after earlier messaging that the Bundibugyo strain had no approved treatment. Some commenters therefore treated recoveries as a publicity or funding exercise, while others asked for clearer explanation. The monitoring identified an information gap rather than evidence of a coordinated rumour campaign; it reported mainly French, geographically non-specific online discussion, with one self-identified Bunia commenter cited.",
+    "direction": "mixed",
+    "confidence": "med"
+  },
+  {
+    "source": ["X/Twitter", "Facebook"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
+    "starting_date": "2026-06-09",
+    "end_date": "2026-06-15",
+    "topic": "frontline-worker support and protection",
+    "acceptance_description": "In public DRC social-media discussion, repeated concrete demands were to pay health workers fairly and protect health and burial teams. Comments expressing sympathy after reported deaths of two Bunia health workers also supported medics and called for government payment of frontline staff. This is a social signal of solidarity with workers alongside frustration with response management, not evidence that pay or protection was delivered.",
     "direction": "mixed",
     "confidence": "low"
   }

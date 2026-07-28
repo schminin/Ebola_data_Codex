@@ -88,5 +88,77 @@
     "finding_description": "The Guardian reported on 2026-07-16 that Uganda said Ebola-related travel restrictions maintained by 15 countries were crippling tourism, trade and business, and that it was lobbying for their removal while still on outbreak alert.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": ["Reuters"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://www.marketscreener.com/news/congo-ebola-outbreak-disrupts-us-backed-minerals-talks-sources-say-ce7f5ed2dd89f123",
+        "date_published": "2026-07-15",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "United States"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "critical-minerals partnership disruption",
+    "finding_description": "Reuters reported on 2026-07-15 that Ebola-related quarantine requirements and health concerns were disrupting travel and delaying meetings connected to the U.S.-backed DRC critical-minerals partnership. Its anonymous diplomatic and consulting sources said a planned Washington review meeting and a July project review had been postponed or cancelled, while some discussions moved to Europe.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["JNS"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "JNS",
+        "source_type": "news_outlet",
+        "url": "https://www.jns.org/news/israel-news/israel-sends-three-tons-of-medical-aid-to-congo-amid-ebola-epidemic",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Israel"],
+    "starting_date": "2026-07-27",
+    "end_date": null,
+    "topic": "reported international medical aid",
+    "finding_description": "JNS reported on 2026-07-27 that Israel's foreign minister said Israel had delivered three tonnes of medical aid to the DRC for the Ebola response, during a Jerusalem meeting with the DRC foreign minister. This is a reported aid delivery, not an assessment of its operational impact.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["AFP", "Gulf News"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AFP",
+        "source_type": "news_outlet",
+        "url": "https://www.jacarandafm.com/news/news/dr-congos-ebola-outbreak-tops-3000-cases/",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Gulf News",
+        "source_type": "news_outlet",
+        "url": "https://gulfnews.com/world/africa/17ccvu7-congo-says-number-confirmed-ebola-cases-rises-1.500621172",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": "2026-07-27",
+    "end_date": "2026-07-27",
+    "topic": "same-day official-tally discrepancy",
+    "finding_description": "On 2026-07-27, AFP and Gulf News each attributed a different outbreak total to official or government data: Gulf News reported a materially higher case and death tally than AFP. Neither article specified a sufficiently precise data cut-off to determine whether this reflects different reporting times or a genuine conflict, so the discrepancy is flagged rather than resolved.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

@@ -19,13 +19,22 @@
         "date_published": "2026-07-12",
         "date_accessed": "2026-07-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-virus-bundibugyo-toll-outbreak-3fd6e1785afac22bb848dbc39f52a77b",
+        "date_published": "2026-07-23",
+        "date_accessed": "2026-07-28",
+        "language": "en"
       }
     ],
     "geography": ["Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "contact-tracing coverage",
-    "effectiveness_description": "Associated Press reported on 2026-07-23 that only about 77% of known contacts were being monitored nationwide, below the 95% level officials said was needed to interrupt transmission. The Guardian reported about 75% traced on 2026-07-12, with low trust and population mobility hampering the effort.",
+    "effectiveness_description": "Associated Press reported on 2026-07-23 that only about 77% of known contacts were being monitored nationwide, below the 95% level officials said was needed to interrupt transmission; its data explainer the same day also said most new cases were arising outside monitored contact lists. The Guardian reported about 75% traced on 2026-07-12, with low trust and population mobility hampering the effort.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -87,6 +96,27 @@
     "topic": "Uganda containment response",
     "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. It reported that pre-established treatment facilities, trained emergency teams and pre-positioned supplies enabled rapid response, while noting Uganda was not yet Ebola-free.",
     "direction": "working",
+    "confidence": "low"
+  },
+  {
+    "source": ["AFP"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AFP",
+        "source_type": "news_outlet",
+        "url": "https://www.jacarandafm.com/news/news/dr-congos-ebola-outbreak-tops-3000-cases/",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "case detection and testing",
+    "effectiveness_description": "AFP reported on 2026-07-27 that authorities attributed the newly identified infections to improved detection and testing. The report supports that surveillance was identifying additional infections, but did not report that this had reduced transmission.",
+    "direction": "partially_working",
     "confidence": "low"
   }
 ]
