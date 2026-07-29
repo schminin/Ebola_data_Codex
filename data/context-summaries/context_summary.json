@@ -19,7 +19,8 @@
   {
     "source": [
       "INSP",
-      "AfricaCDC"
+      "AfricaCDC",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -41,13 +42,18 @@
         "source": "INSP",
         "date_report": "2026-06-03",
         "file_name": "2026-06-03_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "category": "community_behavior",
     "location": "Ituri Province",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "context_description": "Persistent misinformation and mistrust included claims that Ebola was mystical or nonexistent, that response workers inflated figures for money or buried empty coffins, and belief in herbal cures; reports linked these rumours to distrust of the response and delayed care-seeking."
+    "context_description": "Persistent misinformation and mistrust included claims that Ebola was mystical or nonexistent, that response workers inflated figures for money or buried empty coffins, and belief in herbal cures; reports linked these rumours to distrust and delayed care-seeking. On 26 July, WHO reported that limited trust and acceptance persisted particularly in mining and conflict-affected communities."
   },
   {
     "source": [
@@ -103,13 +109,18 @@
         "source": "INSP",
         "date_report": "2026-06-03",
         "file_name": "2026-06-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_INSP_report.pdf"
       }
     ],
     "category": "community_behavior",
     "location": "Ituri, North Kivu and South Kivu provinces",
     "starting_date": "2026-05-25",
     "end_date": null,
-    "context_description": "Confirmed and suspected patients refused or fled isolation in several facilities; reports linked some departures to community pressure, inadequate treatment-centre standards or nutritional support, undermining isolation and increasing community-transmission and mistrust risks."
+    "context_description": "Confirmed and suspected patients refused or fled isolation or referral in several facilities; reports linked some departures to community pressure, inadequate treatment-centre standards or nutritional support, undermining isolation and increasing community-transmission and mistrust risks. On 27 July, a validated alert at the Nizi point of control refused transfer to a treatment centre."
   },
   {
     "source": [
@@ -301,7 +312,8 @@
   {
     "source": [
       "AfroWHO",
-      "AfricaCDC"
+      "AfricaCDC",
+      "INSP"
     ],
     "report_history": [
       {
@@ -373,13 +385,23 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-27",
+        "file_name": "2026-07-26_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Epidemiological data remain provisional and subject to revision through laboratory investigation, reclassification, retrospective geographic allocation and data harmonization; the most recent epidemiological week in the 19 July report was incomplete because of reporting delays."
+    "context_description": "Epidemiological data remain provisional and subject to revision through laboratory investigation, reclassification, retrospective geographic allocation, data harmonization and batch reporting. WHO stated that a substantial share of additions in the 26 July update came from retrospective reconciliation and did not necessarily represent events in that reporting period; the latest epidemiological week also remained incomplete because of reporting delays."
   },
   {
     "source": [
@@ -430,13 +452,23 @@
         "source": "INSP",
         "date_report": "2026-07-25",
         "file_name": "2026-07-25_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "Contact follow-up remained below the 95% target and was reported on 25 July at 75.6% in Ituri, 83.7% in North Kivu, 64.8% in Haut-Uélé and 90.9% in Tshopo, leaving transmission chains insufficiently monitored."
+    "context_description": "Contact follow-up remained below the 95% target. On 27 July it was 77.6% in Ituri, 82.6% in North Kivu and 60.0% in Haut-Uélé, while Tshopo reached 100.0%; national performance was 78.9%, leaving contacts unmonitored and transmission chains at risk of remaining undetected."
   },
   {
     "source": [
@@ -498,6 +530,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "category": "surveillance_data_quality",
@@ -548,7 +585,7 @@
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-07-05",
     "end_date": null,
-    "context_description": "Deaths continued to occur predominantly before access to designated treatment centres: 59.4% during 24 June–19 July and 65.4% during 13–19 July occurred outside such centres, indicating persistent delays in detection, referral, isolation and access to care."
+    "context_description": "Deaths continued to occur predominantly before access to designated treatment centres: 62.8% during 20–26 July occurred outside such centres, including some in non-designated health facilities, indicating persistent delays in detection, referral, isolation and access to specialized care."
   },
   {
     "source": [
@@ -576,13 +613,23 @@
         "source": "INSP",
         "date_report": "2026-07-25",
         "file_name": "2026-07-25_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_INSP_report.pdf"
       }
     ],
     "category": "health_system",
     "location": "Ituri and North Kivu provinces",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "context_description": "Standardized treatment and transit capacity remained insufficient. On 25 July bed occupancy was 121.3% in North Kivu and 75.1% in Ituri; reports linked inadequate capacity to admission delays and increased healthcare-associated transmission risk."
+    "context_description": "Standardized treatment and transit capacity remained insufficient. On 27 July bed occupancy was 134.0% in North Kivu and 67.3% in Ituri; reports linked inadequate capacity to admission delays and increased healthcare-associated transmission risk."
   },
   {
     "source": [
@@ -609,13 +656,18 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "category": "health_system",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "context_description": "Health-facility screening, triage, isolation and IPC readiness remained very weak. Only 12 facilities assessed in Ituri by 19 July scored above 80% for IPC/WASH, and by 25 July only 175 of 1,170 assessed facilities nationally (15%) had functional triage units, maintaining high nosocomial-transmission risk."
+    "context_description": "Health-facility screening, triage, isolation and IPC readiness remained critically weak. Among 947 facilities assessed across four affected provinces by 26 July, average IPC readiness was 38.0%, 74% were rated insufficient and only 2% met the satisfactory threshold; PPE, training and isolation-area setup were the weakest components. INSP also reported that only 15% of facilities assessed nationally had functional triage units, maintaining high nosocomial-transmission risk."
   },
   {
     "source": [
@@ -643,6 +695,11 @@
         "source": "INSP",
         "date_report": "2026-07-25",
         "file_name": "2026-07-25_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-27",
+        "file_name": "2026-07-26_INSP_report.pdf"
       }
     ],
     "category": "health_system",
@@ -700,7 +757,7 @@
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-25",
     "end_date": null,
-    "context_description": "Insufficient ambulances and inadequate pre-positioning at points of entry/control continued to delay transfer and isolation of suspected patients."
+    "context_description": "Insufficient ambulances and inadequate pre-positioning at points of entry/control continued to delay transfer and isolation of suspected patients; on 26 July, only 2 of 30 ambulances in North Kivu were functional."
   },
   {
     "source": [
@@ -723,13 +780,18 @@
         "source": "INSP",
         "date_report": "2026-07-25",
         "file_name": "2026-07-25_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "category": "health_system",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Infections and deaths among healthcare and frontline personnel, combined with continued IPC/PPE gaps, indicate ongoing nosocomial exposure and erosion of an already fragile workforce."
+    "context_description": "Infections among healthcare and frontline personnel continued to increase; together with persistent IPC implementation and PPE gaps, this indicates ongoing occupational and nosocomial exposure and erosion of an already fragile workforce."
   },
   {
     "source": [
@@ -801,13 +863,18 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "category": "funding_resources",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-07-05",
     "end_date": null,
-    "context_description": "Supply-chain and logistics constraints continued to delay IPC and field operations. As of 19 July, only 28% of WHO's approximately US$9.37 million emergency supply pipeline had been delivered, while 38% was in transit and 35% remained under procurement; substantial quantities of gloves, coveralls and other critical items therefore still required close stock monitoring."
+    "context_description": "The emergency supply pipeline expanded to approximately US$10.62 million by 26 July, but only 34% had been delivered, 27% was in transit and 39% remained awaiting procurement or shipment. WHO stated that the pending share required continued monitoring to ensure timely availability as the response expanded."
   },
   {
     "source": [
@@ -861,13 +928,18 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "category": "risk_assessment",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "WHO continued to assess the national public-health risk as Very High on 19 July, driven by sustained transmission, rising mortality, geographic expansion, delayed detection and access to care, and below-target contact follow-up, particularly in Ituri and newly affected areas."
+    "context_description": "WHO continued to assess the national public-health risk as Very High on 26 July, driven by sustained transmission, increasing mortality, expansion across five provinces and persistent transmission along the Bunia–Rwampara–Mongbwalu–Nizi corridor and into Haut-Uélé."
   },
   {
     "source": [
@@ -893,13 +965,18 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "category": "risk_assessment",
     "location": "Uganda",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "WHO continued to assess Uganda as facing a High risk of reintroduction on 19 July because transmission persisted in neighbouring DRC and population movement continued across the shared border, despite no evidence of an active transmission chain in Uganda."
+    "context_description": "WHO continued to assess Uganda as facing a High risk of reintroduction on 26 July because transmission persisted in neighbouring DRC along major cross-border mobility corridors, despite no new cases and completion of follow-up for all contacts from the previous imported case."
   },
   {
     "source": [
@@ -1017,5 +1094,107 @@
     "starting_date": "2026-07-12",
     "end_date": null,
     "context_description": "Recent WHO assessments gave Priority 1 and 2 countries an average operational readiness score of 58%. By 19 July, 90% of assessments had been submitted, 30 of 47 Member States had updated assessments, and repeat assessments in Angola, South Sudan and Tanzania showed significant improvement."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-27",
+        "file_name": "2026-07-26_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_INSP_report.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Haut-Uélé Province",
+    "starting_date": "2026-07-26",
+    "end_date": "2026-07-27",
+    "context_description": "No reported alerts in Haut-Uélé were investigated within 24 hours on 26 July, which WHO characterized as a critical surveillance gap. The reported investigation rate reached 100% on 27 July, indicating that the one-day gap had resolved."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_INSP_report.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Major internal and cross-border corridors in eastern Democratic Republic of the Congo",
+    "starting_date": "2026-07-26",
+    "end_date": null,
+    "context_description": "Frequent movement by traders, miners, displaced people, humanitarian workers and other travellers along interconnected routes linking Ituri with North Kivu, Haut-Uélé, Tshopo, Uganda and South Sudan increases national and international spread risk. INSP also identified uncontrolled movement of ill people and bodies, numerous uncontrolled border points and corruption at intra- and interprovincial checkpoints as drivers of spread."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": "South Sudan",
+    "starting_date": "2026-07-26",
+    "end_date": null,
+    "context_description": "WHO assessed South Sudan as remaining at High risk of importation because sustained transmission continues along major mobility corridors linking affected areas of the Democratic Republic of the Congo to Eastern Equatoria."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Tshopo Province",
+    "starting_date": "2026-07-27",
+    "end_date": null,
+    "context_description": "Health facilities faced poor waste management, insufficient waste receptacles and bins, non-functional triage services, and personnel not trained in infection prevention and control, increasing vulnerability to healthcare-associated transmission."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      }
+    ],
+    "category": "environment_other",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-07-26",
+    "end_date": null,
+    "context_description": "Severity was greatest at the age extremes: reported case-fatality ratios reached 65.9% among infants, 57.8% among children aged 1–4 years and 41.8% among adults aged 60 years or older. WHO stated that greater biological vulnerability, weaker immune responses, underlying conditions and malnutrition among young children in affected areas may contribute."
   }
 ]

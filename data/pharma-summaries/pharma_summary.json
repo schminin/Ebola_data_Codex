@@ -151,12 +151,17 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-06-07",
     "end_date": null,
-    "pharma_description": "Clinical treatment capacity expanded across the Democratic Republic of the Congo: 14 Bundibugyo virus disease treatment and transit facilities were operational in nine health zones on 7 June, and 654 beds had been established across 35 affected health zones by 28 June. Capacity rose to approximately 700 beds across more than 22 facilities by 5 July and approximately 750 beds across more than 25 facilities by 12 July, when additional capacity was being established in Nizi, Kisangani Sota, Nia-Nia and other hotspots, including 100 beds planned in Bunia. By 19 July, 22 operational Ebola treatment and care facilities provided approximately 841 isolation and treatment beds nationally."
+    "pharma_description": "Clinical treatment capacity expanded across the Democratic Republic of the Congo: 14 Bundibugyo virus disease treatment and transit facilities were operational in nine health zones on 7 June, and 654 beds had been established across 35 affected health zones by 28 June. Capacity rose to approximately 700 beds across more than 22 facilities by 5 July and approximately 750 beds across more than 25 facilities by 12 July, when additional capacity was being established in Nizi, Kisangani Sota, Nia-Nia and other hotspots, including 100 beds planned in Bunia. By 19 July, 22 operational Ebola treatment and care facilities provided approximately 841 isolation and treatment beds nationally; operational treatment and care facilities provided 941 beds by 26 July."
   },
   {
     "source": [
@@ -262,12 +267,17 @@
         "source": "INSP",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-27",
+        "file_name": "2026-07-26_INSP_report.pdf"
       }
     ],
     "location": "Rwankole",
     "starting_date": "2026-07-05",
     "end_date": null,
-    "pharma_description": "Construction of a 100-bed Ebola Treatment Centre at Rwankole was underway, with finishing work reported on 17 July."
+    "pharma_description": "Construction of a 100-bed Ebola Treatment Centre at Rwankole was underway; finishing work was reported on 17 July, and bed installation was in progress by 26 July."
   },
   {
     "source": [
@@ -310,7 +320,8 @@
   {
     "source": [
       "INSP",
-      "AfricaCDC"
+      "AfricaCDC",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -492,7 +503,8 @@
   {
     "source": [
       "INSP",
-      "AfricaCDC"
+      "AfricaCDC",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -509,12 +521,17 @@
         "source": "INSP",
         "date_report": "2026-07-11",
         "file_name": "2026-07-11_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-06-29",
     "end_date": null,
-    "pharma_description": "Essential medicines were provided for primary and complementary care packages in other health zones as part of continuity-of-care and free-healthcare activities."
+    "pharma_description": "Essential medicines were provided for primary and complementary care packages in other health zones as part of continuity-of-care and free-healthcare activities. By 26 July, medicines continued to reach affected areas among essential response commodities."
   },
   {
     "source": [
@@ -613,5 +630,58 @@
     "starting_date": "2026-07-13",
     "end_date": null,
     "pharma_description": "An Ebola vaccine clinical trial, described in INSP reports as the Partners trial, was ongoing in Ituri through 24 July. It is kept separate from the therapeutic PARTNERS trial because the reports characterize the intervention differently."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-27",
+        "file_name": "2026-07-26_INSP_report.pdf"
+      }
+    ],
+    "location": "Buta",
+    "starting_date": "2026-07-26",
+    "end_date": null,
+    "pharma_description": "A joint WHO, INSP and COUSP mission delivered and officially handed over medicines in Buta, Bas-Uélé, to support preparedness for Bundibugyo virus disease."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-27",
+        "file_name": "2026-07-26_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_INSP_report.pdf"
+      }
+    ],
+    "location": "Mangobo",
+    "starting_date": "2026-07-26",
+    "end_date": null,
+    "pharma_description": "Two contacts were receiving an unnamed experimental treatment at CS FEDI in Mangobo; treatment was reported as ongoing on day 8 on 26 July and day 10 on 27 July."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-26_afro_who_reports.pdf"
+      }
+    ],
+    "location": "United Kingdom",
+    "starting_date": "2026-07-26",
+    "end_date": null,
+    "pharma_description": "Phase I evaluation of candidate Bundibugyo virus vaccines was underway in the United Kingdom by 26 July 2026."
   }
 ]
