@@ -78,6 +78,15 @@
       "report_date": "2026-07-05",
       "report_number": "08",
       "duplicate_of_date": "2026-07-05"
+    },
+    "e5023872-6b1c-446e-992d-7c92810d730a": {
+      "url": "https://iris.who.int/server/api/core/bitstreams/e5023872-6b1c-446e-992d-7c92810d730a/content",
+      "source": "afro-listing",
+      "report_date": "2026-07-26",
+      "report_number": "11",
+      "filename": "2026-07-26_afro_who_reports.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-07-29T09:37:33.279906+00:00"
     }
   }
 }
