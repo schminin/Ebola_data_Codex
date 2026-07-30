@@ -1165,13 +1165,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "health_system",
@@ -1196,5 +1202,44 @@
     "starting_date": "2026-07-26",
     "end_date": null,
     "context_description": "Severity was greatest at the age extremes: reported case-fatality ratios reached 65.9% among infants, 57.8% among children aged 1–4 years and 41.8% among adults aged 60 years or older. WHO stated that greater biological vulnerability, weaker immune responses, underlying conditions and malnutrition among young children in affected areas may contribute."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-07-25",
+    "end_date": null,
+    "context_description": "The proportion of alerts investigated within 24 hours fell from 85.1% on 25 July to 80.1% on 27 July, indicating worsening delays in prompt alert investigation."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "North Kivu Province",
+    "starting_date": "2026-07-27",
+    "end_date": null,
+    "context_description": "Severe facility-level IPC gaps persisted in North Kivu: one assessed facility scored 22.5% on an IPC scorecard, and five facilities received incomplete IPC kits."
   }
 ]

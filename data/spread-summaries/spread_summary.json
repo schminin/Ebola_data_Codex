@@ -1659,6 +1659,16 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Miti-Murhesa",
@@ -1669,7 +1679,7 @@
     "last_confirmed_case_date": "2026-05-20",
     "status": "ended",
     "spread_pathway": null,
-    "spread_description": "Miti-Murhesa health zone in South Kivu, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed in 2026-05-21 reporting; no reliable first-case date was stated. The most recent explicitly supported confirmed-case date is 2026-05-20. It had passed the 42-day threshold (or was explicitly beyond it) in the latest applicable reporting."
+    "spread_description": "Miti-Murhesa health zone in South Kivu, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed in 2026-05-21 reporting; no reliable first-case date was stated. The most recent explicitly supported confirmed-case date is 2026-05-20. As of 2026-07-27, it had reached 62 days without a new confirmed case, well past the 42-day threshold, and its outbreak episode was ended."
   },
   {
     "source": [
@@ -2068,6 +2078,16 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "South Kivu",
@@ -2078,7 +2098,7 @@
     "last_confirmed_case_date": "2026-05-20",
     "status": "ended",
     "spread_pathway": null,
-    "spread_description": "South Kivu province in DRC had confirmed cases and was explicitly listed among the five affected provinces. Miti-Murhesa had exceeded the 42-day threshold, so the provincial episode was ended."
+    "spread_description": "South Kivu province in DRC had confirmed Bundibugyo virus disease in Miti-Murhesa health zone. As of 2026-07-27, Miti-Murhesa had reached 62 days without a new confirmed case, so the provincial outbreak episode was ended."
   },
   {
     "source": [
@@ -2149,6 +2169,16 @@
         "source": "AfroWHO",
         "date_report": "2026-07-12",
         "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-26",
+        "file_name": "2026-07-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Tshopo",
@@ -2159,7 +2189,7 @@
     "last_confirmed_case_date": "2026-07-11",
     "status": "active",
     "spread_pathway": "All reported Tshopo cases were linked to and described as imported from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Tshopo province in DRC was newly affected by confirmed Bundibugyo virus disease in the reporting period ending 2026-07-12. Confirmed cases were reported in Lubunga, Makiso-Kisangani, and Mangobo health zones; the latest case was dated 2026-07-11. Epidemiological investigations linked the provincial spread to transmission originating in Nia Nia Health Zone, Ituri."
+    "spread_description": "Tshopo province in DRC was newly affected by confirmed Bundibugyo virus disease in the reporting period ending 2026-07-12. Confirmed cases were reported in Lubunga, Makiso-Kisangani, and Mangobo health zones; the latest explicitly dated case was on 2026-07-11. Epidemiological investigations linked the provincial spread to transmission originating in Nia Nia Health Zone, Ituri. As of 2026-07-27, Africa CDC reported 13 days without a new confirmed case, so the province remained active under the 21-day criterion."
   },
   {
     "source": [
@@ -2244,6 +2274,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-26",
         "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Uganda",
@@ -2252,9 +2287,9 @@
     "province": null,
     "first_case_date": "2026-05-15",
     "last_confirmed_case_date": "2026-06-21",
-    "status": "silent",
+    "status": "ended",
     "spread_pathway": "Imported cases arrived from DRC for care, followed by linked infections among a driver and health workers.",
-    "spread_description": "Uganda confirmed its first imported case from DRC on 2026-05-15. The latest confirmed case, a truck driver travelling on the DRC–Uganda international route, was dated 2026-06-21. The last patient was discharged on 2026-07-16, and Uganda was on Day 10 of the 42-day end-of-outbreak countdown as of 2026-07-26; the episode remained silent, not ended."
+    "spread_description": "Uganda confirmed its first imported case from DRC on 2026-05-15. The latest confirmed case, a truck driver travelling on the DRC–Uganda international route, was dated 2026-06-21. Africa CDC reported that Uganda's Ministry of Health declared the outbreak over on 2026-07-28."
   },
   {
     "source": [

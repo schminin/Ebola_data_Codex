@@ -30,12 +30,17 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas."
+    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas. By 27 July, contact follow-up had closed in South Kivu while continuing in other affected provinces."
   },
   {
     "source": [
@@ -78,12 +83,17 @@
         "source": "AfroWHO",
         "date_report": "2026-07-28",
         "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-20",
     "end_date": null,
-    "npi_description": "DRC operated and progressively expanded points of entry and points of control in affected provinces, screening travellers for BVD symptoms, directing handwashing, providing Ebola messages, detecting alerts, and referring validated alerts. By 26 July, all 76 planned sites were operational and 96.8% of 152,039 travellers passing through screening sites during the reporting period were screened."
+    "npi_description": "DRC operated and progressively expanded points of entry and points of control in affected provinces, screening travellers for BVD symptoms, directing handwashing, providing Ebola messages, detecting alerts, and referring validated alerts. By 26 July, all 76 planned sites were operational; on 27 July, teams recorded 196,371 travellers and screened 95.4% of them."
   },
   {
     "source": [
@@ -126,12 +136,17 @@
         "source": "AfroWHO",
         "date_report": "2026-07-28",
         "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-28",
+        "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-17",
     "end_date": null,
-    "npi_description": "Suspected and confirmed BVD cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi. By 26 July, national capacity had increased to 941 isolation and treatment beds, with 723 patients in isolation."
+    "npi_description": "Suspected and confirmed BVD cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi. By 26 July, national capacity had increased to 941 isolation and treatment beds; on 27 July, 733 patients were in isolation."
   },
   {
     "source": [
