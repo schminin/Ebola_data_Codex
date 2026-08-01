@@ -35,12 +35,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas. By 27 July, contact follow-up had closed in South Kivu while continuing in other affected provinces."
+    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas. Contact follow-up had closed in South Kivu while continuing elsewhere; on 30 July, teams saw 13,455 of 17,863 contacts under follow-up nationally (75.3%)."
   },
   {
     "source": [
@@ -88,12 +93,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-20",
     "end_date": null,
-    "npi_description": "DRC operated and progressively expanded points of entry and points of control in affected provinces, screening travellers for BVD symptoms, directing handwashing, providing Ebola messages, detecting alerts, and referring validated alerts. By 26 July, all 76 planned sites were operational; on 27 July, teams recorded 196,371 travellers and screened 95.4% of them."
+    "npi_description": "DRC operated points of entry and points of control in affected provinces, screening travellers for Ebola symptoms, directing handwashing, providing prevention messages, detecting alerts, and referring validated alerts. On 30 July, 195,098 travellers passed through reporting sites; an estimated 97.2% were screened, 97.1% washed their hands, and 98.7% received information. Three alerted travellers at Mud'zibala control point in Ituri were isolated and referred to Bunia General Referral Hospital's Ebola treatment centre."
   },
   {
     "source": [
@@ -141,12 +151,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-17",
     "end_date": null,
-    "npi_description": "Suspected and confirmed BVD cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi. By 26 July, national capacity had increased to 941 isolation and treatment beds; on 27 July, 733 patients were in isolation."
+    "npi_description": "Suspected and confirmed Ebola cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi. On 30 July, 748 patients were in isolation across 1,049 reported beds in Ituri, North Kivu, Haut-Uele, and Tshopo; patients continued to be transferred from health facilities, transit centres, and communities to Ebola treatment centres."
   },
   {
     "source": [
@@ -237,12 +252,17 @@
         "source": "INSP",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "IPC measures were implemented and reinforced in DRC health facilities through screening and triage improvements, facility assessments, staff training and supervision, biomedical-waste management, hand hygiene, bio-cleaning, PPE use, and distribution of IPC supplies. By 26 July, more than 1,000 frontline workers and SDB team members had received IPC training, more than 115 screening and triage points had been established, and more than 130 IPC kits had been distributed to health facilities. On 26 July, 40 health workers at Bas-Uélé General Referral Hospital were briefed on IPC and IPC supplies were handed over; on 27 July, 141 North Kivu health facilities received IPC follow-up and support and 490 facility providers were briefed."
+    "npi_description": "IPC measures were implemented and reinforced in DRC health facilities through screening and triage improvements, facility assessments, staff training and supervision, biomedical-waste management, hand hygiene, bio-cleaning, PPE use, and distribution of IPC supplies. On 30 July, training began for 50 providers and hygienists in Nizi and continued for 40 IPC/WASH focal points and supervisors in Kalunguta; teams supported 39 facilities in Ituri and 67 in North Kivu, briefed or trained providers, and delivered IPC supplies to affected health zones and facilities."
   },
   {
     "source": [
@@ -285,12 +305,17 @@
         "source": "INSP",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Environmental decontamination was carried out around suspected and confirmed cases in DRC, covering households, health facilities, isolation rooms, ambulances, and other transport vehicles in affected provinces. By 26 July, more than 450 activated IPC rings had contributed to decontamination of over 1,000 households and health facilities; on 27 July, three case households and 10 health facilities used by cases were decontaminated in North Kivu."
+    "npi_description": "Environmental decontamination was carried out around suspected and confirmed cases in DRC, covering households, health facilities, isolation rooms, ambulances, and other transport vehicles in affected provinces. On 30 July, Ituri teams opened 25 IPC rings and decontaminated all 28 identified sites plus 27 of 69 case households within 48 hours; teams also decontaminated one case household and three health facilities in North Kivu, and the Konga Konga displacement site and FONAREV dispensary in Tshopo."
   },
   {
     "source": [
@@ -323,12 +348,17 @@
         "source": "INSP",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Safe and dignified burial teams conducted burials and post-mortem infection-control interventions in affected DRC provinces; response staff and local Red Cross teams were trained or briefed on SDB procedures. By 27 July, additional SDB teams had been trained in Nia-Nia, Fataki, Kasenyi, and Rwampara health zones."
+    "npi_description": "Safe and dignified burial teams conducted burials and post-mortem infection-control interventions in affected DRC provinces; response staff and local Red Cross teams were trained or briefed on SDB procedures. On 30 July, teams performed 54 safe and dignified burials in Ituri and 31 in North Kivu; training began for two teams in Tchomia and concluded for two teams in Mangala."
   },
   {
     "source": [
@@ -361,12 +391,17 @@
         "source": "INSP",
         "date_report": "2026-07-27",
         "file_name": "2026-07-26_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "WASH measures in DRC included installing or supplying handwashing stations in health facilities, schools, examination centres, markets, points of entry, and other public sites, providing chlorine and hygiene materials, and training staff in chlorine preparation and cleaning. On 26 July, 30 hygienists at Buta General Referral Hospital in Bas-Uélé received training and simulation exercises on hand hygiene, PPE use, bio-cleaning, and preparation of chlorine solutions."
+    "npi_description": "WASH measures in DRC included installing or supplying handwashing stations in health facilities, schools, examination centres, markets, points of entry, and other public sites, providing water, chlorine, and hygiene materials, and training staff in chlorine preparation and cleaning. On 30 July, 10 handwashing devices were supplied to Gouvernorat 2 market in Ituri, water was supplied to PK 23 control point in Tshopo, and Madula health-centre staff were briefed on water chlorination."
   },
   {
     "source": [
@@ -404,12 +439,17 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "DRC risk communication and community engagement used door-to-door visits, mass sensitization, educational talks, local radio and recorded messages, social listening, religious and community leaders, schools, markets and transport sites to explain BVD prevention, support alert reporting and contact follow-up, counter rumours, and promote isolation and safe burial. By 19 July, additional RCCE personnel and anthropological expertise had been deployed to newly affected provinces."
+    "npi_description": "DRC risk communication and community engagement used door-to-door visits, mass sensitization, educational talks, local radio and recorded messages, social listening, religious and community leaders, schools, markets and transport sites to explain Ebola prevention, support alert reporting and contact follow-up, counter rumours, and promote isolation and safe burial. On 30 July, these activities continued across Ituri, North Kivu, Tshopo, and Haut-Uele, including practical demonstrations about body bags and chlorinated water at Hoho market, household and public-place outreach, community dialogues, radio broadcasts, and sensitization at the Konga Konga displacement camp."
   },
   {
     "source": [

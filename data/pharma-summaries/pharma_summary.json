@@ -125,7 +125,8 @@
   {
     "source": [
       "AfroWHO",
-      "AfricaCDC"
+      "AfricaCDC",
+      "INSP"
     ],
     "report_history": [
       {
@@ -167,12 +168,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-06-07",
     "end_date": null,
-    "pharma_description": "Clinical treatment capacity expanded across the Democratic Republic of the Congo: 14 Bundibugyo virus disease treatment and transit facilities were operational in nine health zones on 7 June, and 654 beds had been established across 35 affected health zones by 28 June. Capacity rose to approximately 700 beds across more than 22 facilities by 5 July and approximately 750 beds across more than 25 facilities by 12 July, when additional capacity was being established in Nizi, Kisangani Sota, Nia-Nia and other hotspots, including 100 beds planned in Bunia. By 19 July, 22 operational Ebola treatment and care facilities provided approximately 841 isolation and treatment beds nationally; operational treatment and care facilities provided 941 beds by 26 July. Africa CDC reported that care teams managed 773 patients in treatment and isolation facilities on 25 July (307 confirmed and 466 suspected cases), with 82.1% overall treatment-bed occupancy and 121.3% occupancy in North Kivu. On 27 July, care teams managed 733 patients (313 confirmed and 420 suspected cases), with 77.3% overall occupancy, 67.3% in Ituri and 134.0% in North Kivu."
+    "pharma_description": "Clinical treatment capacity expanded across the Democratic Republic of the Congo: 14 Bundibugyo virus disease treatment and transit facilities were operational in nine health zones on 7 June, and 654 beds had been established across 35 affected health zones by 28 June. Capacity rose to approximately 700 beds across more than 22 facilities by 5 July and approximately 750 beds across more than 25 facilities by 12 July, when additional capacity was being established in Nizi, Kisangani Sota, Nia-Nia and other hotspots, including 100 beds planned in Bunia. By 19 July, 22 operational Ebola treatment and care facilities provided approximately 841 isolation and treatment beds nationally; operational treatment and care facilities provided 941 beds by 26 July. Africa CDC reported that care teams managed 773 patients in treatment and isolation facilities on 25 July (307 confirmed and 466 suspected cases), with 82.1% overall treatment-bed occupancy and 121.3% occupancy in North Kivu. On 27 July, care teams managed 733 patients (313 confirmed and 420 suspected cases), with 77.3% overall occupancy, 67.3% in Ituri and 134.0% in North Kivu. On 30 July, INSP reported 1,049 treatment, transit and isolation beds across Ituri (820), North Kivu (141), Haut-Uélé (68) and Tshopo (20), with 748 patients occupying them; South Kivu capacity was not reported."
   },
   {
     "source": [
@@ -283,12 +289,17 @@
         "source": "INSP",
         "date_report": "2026-07-27",
         "file_name": "2026-07-26_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "Rwankole",
     "starting_date": "2026-07-05",
     "end_date": null,
-    "pharma_description": "Construction of a 100-bed Ebola Treatment Centre at Rwankole was underway; finishing work was reported on 17 July, and bed installation was in progress by 26 July."
+    "pharma_description": "Construction of a 100-bed Ebola Treatment Centre at Rwankole was underway; finishing work was reported on 17 July, bed installation was in progress by 26 July, and tiling, paving and electrical installation work continued on 30 July."
   },
   {
     "source": [
@@ -360,12 +371,17 @@
         "source": "INSP",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
       }
     ],
     "location": "Nia-Nia",
     "starting_date": "2026-07-17",
     "end_date": null,
-    "pharma_description": "Two tents were installed at the Nia-Nia Ebola Treatment Centre."
+    "pharma_description": "Two tents were installed at the Nia-Nia Ebola Treatment Centre by 17 July, and assembly of additional expansion tents was ongoing on 30 July."
   },
   {
     "source": [
@@ -704,5 +720,21 @@
     "starting_date": "2026-07-26",
     "end_date": null,
     "pharma_description": "Phase I evaluation of candidate Bundibugyo virus vaccines was underway in the United Kingdom by 26 July 2026."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_INSP_report.pdf"
+      }
+    ],
+    "location": "Wanie-Rukula",
+    "starting_date": "2026-07-30",
+    "end_date": null,
+    "pharma_description": "Three high-risk contacts among frontline workers were receiving an unnamed experimental treatment in the Madula health area of Wanie-Rukula Health Zone; treatment was ongoing on 30 July."
   }
 ]
