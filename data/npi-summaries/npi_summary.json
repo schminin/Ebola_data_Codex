@@ -40,12 +40,17 @@
         "source": "INSP",
         "date_report": "2026-07-31",
         "file_name": "2026-07-30_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-01",
+        "file_name": "2026-07-31_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas. Contact follow-up had closed in South Kivu while continuing elsewhere; on 30 July, teams saw 13,455 of 17,863 contacts under follow-up nationally (75.3%)."
+    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas. Contact follow-up resumed in South Kivu after several interruptions; on 31 July, teams saw 14,436 of 18,508 contacts under follow-up nationally (78.0%), including all 55 contacts under follow-up in South Kivu, 41 of whom were staying in designated accommodation."
   },
   {
     "source": [
@@ -98,12 +103,17 @@
         "source": "INSP",
         "date_report": "2026-07-31",
         "file_name": "2026-07-30_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-01",
+        "file_name": "2026-07-31_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-20",
     "end_date": null,
-    "npi_description": "DRC operated points of entry and points of control in affected provinces, screening travellers for Ebola symptoms, directing handwashing, providing prevention messages, detecting alerts, and referring validated alerts. On 30 July, 195,098 travellers passed through reporting sites; an estimated 97.2% were screened, 97.1% washed their hands, and 98.7% received information. Three alerted travellers at Mud'zibala control point in Ituri were isolated and referred to Bunia General Referral Hospital's Ebola treatment centre."
+    "npi_description": "DRC operated points of entry and points of control in affected provinces, screening travellers for Ebola symptoms, directing handwashing, providing prevention messages, detecting alerts, and referring validated alerts. On 31 July, 246,243 travellers passed through reporting sites; an estimated 98.1% were screened, 97.9% washed their hands, and 99.1% received information. Three living alerts were validated at points of passage, including one in North Kivu that was referred to a transit or Ebola treatment centre."
   },
   {
     "source": [
@@ -156,12 +166,17 @@
         "source": "INSP",
         "date_report": "2026-07-31",
         "file_name": "2026-07-30_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-01",
+        "file_name": "2026-07-31_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-17",
     "end_date": null,
-    "npi_description": "Suspected and confirmed Ebola cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi. On 30 July, 748 patients were in isolation across 1,049 reported beds in Ituri, North Kivu, Haut-Uele, and Tshopo; patients continued to be transferred from health facilities, transit centres, and communities to Ebola treatment centres."
+    "npi_description": "Suspected and confirmed Ebola cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, and Kasenyi. On 31 July, 760 patients were in isolation across 1,050 reported beds in Ituri, North Kivu, Haut-Uele, and Tshopo; patients continued to be transferred from health facilities, transit centres, and communities to Ebola treatment centres."
   },
   {
     "source": [
