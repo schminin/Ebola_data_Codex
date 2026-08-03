@@ -489,6 +489,13 @@
       "report_date": "2026-07-31",
       "report_number": "78",
       "downloaded_at": "2026-08-02T05:33:52.784468+00:00"
+    },
+    "https://insp.cd/sitrep-n079-mve-b_01-08-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVE_RDC_N_079_01-08-2026.pdf",
+      "filename": "2026-08-01_INSP_report.pdf",
+      "report_date": "2026-08-01",
+      "report_number": "79",
+      "downloaded_at": "2026-08-03T07:44:23.235970+00:00"
     }
   },
   "outdated_posts": {
