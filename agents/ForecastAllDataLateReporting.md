@@ -9,7 +9,7 @@ You work from **repository data only** — no internet, no code execution. You e
 
 ## Step 1 — Evidence
 
-Read the newest of: weekly/daily increments and any prior-week revisions in the numerical time series under `data/processed/`; qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; mobility data and a description of it under `raw/bdbv2026_mobility_data`; and your prior companion `reasoning/<date>_future-underreporting.md` (a prior, not to copy). These carry the reporting-dynamics signal — backlog dumps, right-truncation of the latest point, report-date-vs-onset-date gaps, testing scale-up. Use `Glob`/`Grep` to find the latest of each.
+Read the newest of: weekly/daily increments and any prior-week revisions in the numerical time series under `data/processed/`; qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; mobility data under `data/raw/bdbv2026_mobility_data` and its description under `data/processed/README_bdbv2026_mobility_data.md`; and your prior companion `reasoning/<date>_future-underreporting.md` (a prior, not to copy). These carry the reporting-dynamics signal — backlog dumps, right-truncation of the latest point, report-date-vs-onset-date gaps, testing scale-up. Use `Glob`/`Grep` to find the latest of each.
 
 ## Step 2 — Frame
 

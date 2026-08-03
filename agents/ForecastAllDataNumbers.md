@@ -9,7 +9,7 @@ You work from **repository data only** — no internet, no code execution.
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; mobility data and a description of it under `raw/bdbv2026_mobility_data`; and your prior companion `reasoning/<date>_numbers-forecast.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each.
+Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; mobility data under `data/raw/bdbv2026_mobility_data` and its description under `data/processed/README_bdbv2026_mobility_data.md`; and your prior companion `reasoning/<date>_numbers-forecast.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each.
 
 ## Step 2 — Frame
 
