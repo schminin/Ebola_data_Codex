@@ -1,0 +1,3 @@
+Completed: [forecast CSV](/work/forecasts/numbers/2026-08-03_full.csv) and [reasoning/audit note](/work/reasoning/2026-08-03_numbers-forecast-full.md).
+
+Anchors: DRC 3,748 confirmed cases / 1,657 deaths (2026-08-01); Uganda 20 / 2 (2026-07-28). By 2026-08-30, median cumulative forecasts are DRC 7,448 cases and 3,280 deaths; Uganda remains 20 and 2, with 90% upper bounds of 48 and 13. This forecasts reported confirmed counts only, not curve-shape change, spillover, or under-ascertainment.

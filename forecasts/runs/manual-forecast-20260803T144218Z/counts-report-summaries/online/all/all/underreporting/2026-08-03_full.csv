@@ -1,0 +1,13 @@
+forecast_date,anchor_date,country,metric,quantity,median,lo50,hi50,lo90,hi90
+2026-08-03,2026-08-01,DRC,cases,reporting_rate,0.660,0.550,0.760,0.400,0.880
+2026-08-03,2026-08-01,DRC,cases,underreporting_rate,0.340,0.240,0.450,0.120,0.600
+2026-08-03,2026-08-01,DRC,cases,underreporting_factor,1.52,1.32,1.82,1.14,2.50
+2026-08-03,2026-08-01,DRC,deaths,reporting_rate,0.720,0.620,0.800,0.480,0.900
+2026-08-03,2026-08-01,DRC,deaths,underreporting_rate,0.280,0.200,0.380,0.100,0.520
+2026-08-03,2026-08-01,DRC,deaths,underreporting_factor,1.39,1.25,1.61,1.11,2.08
+2026-08-03,2026-08-01,Uganda,cases,reporting_rate,0.900,0.820,0.960,0.700,0.990
+2026-08-03,2026-08-01,Uganda,cases,underreporting_rate,0.100,0.040,0.180,0.010,0.300
+2026-08-03,2026-08-01,Uganda,cases,underreporting_factor,1.11,1.04,1.22,1.01,1.43
+2026-08-03,2026-08-01,Uganda,deaths,reporting_rate,0.930,0.870,0.970,0.780,0.995
+2026-08-03,2026-08-01,Uganda,deaths,underreporting_rate,0.070,0.030,0.130,0.005,0.220
+2026-08-03,2026-08-01,Uganda,deaths,underreporting_factor,1.08,1.03,1.15,1.01,1.28

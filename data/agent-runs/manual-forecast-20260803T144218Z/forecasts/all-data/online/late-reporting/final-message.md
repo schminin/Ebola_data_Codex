@@ -1,0 +1,6 @@
+Completed: [CSV](/work/forecasts/future_underreporting/2026-08-03_full.csv) and [reasoning note](/work/reasoning/2026-08-03_future-underreporting-full.md). Current week ending: 2026-08-02; anchors: DRC 2026-08-01, Uganda 2026-07-28.
+
+- DRC — cases: 0.600 unreported (90%: 0.280–0.820); deaths: 0.700 (0.400–0.900). Median backfill is concentrated in +1/+2 weeks (cases 0.310/0.150; deaths 0.270/0.200), with heavier death tail.
+- Uganda — cases: 0.500 (0.220–0.800); deaths: 0.560 (0.280–0.840). Conditional on a true event, most recovery is +1/+2; intervals are wide because the dashboard is five days stale.
+
+DRC’s partial week has visibly batched reporting plus laboratory, follow-up, and attribution constraints; Uganda’s estimate is conditional and not evidence of renewed transmission. The model follows reporting-triangle/right-truncation nowcasting principles from [Höhle & an der Heiden](https://doi.org/10.1111/biom.12194) and [McGough et al.](https://doi.org/10.1371/journal.pcbi.1007735); it estimates recoverable backfill, not a four-week count forecast or permanent undercount.

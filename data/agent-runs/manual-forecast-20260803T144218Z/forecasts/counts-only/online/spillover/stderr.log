@@ -1,0 +1,5 @@
+2026-08-03T14:45:42.446428Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-08-03_spread-forecast-full.md:
+structure is that epidemic intensity plus connectivity/geography are the
+relevant inputs for arrival risk: [Gomes et al., 2016, *Spatial spread of the
+West Africa Ebola epidemic*](https://pubmed.ncbi.nlm.nih.gov/27853607/),
+accessed 2026-08-03, found transmission probability related to distance,

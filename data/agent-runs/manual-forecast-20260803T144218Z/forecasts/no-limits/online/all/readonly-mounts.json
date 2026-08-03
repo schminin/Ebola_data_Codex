@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "readonly": [],
+  "selection": {
+    "data_setting": "no-limits",
+    "mode": "online",
+    "task": "all",
+    "prior_reasoning_filename": null,
+    "prior_reasoning_source": null,
+    "prior_forecast_source": null
+  }
+}

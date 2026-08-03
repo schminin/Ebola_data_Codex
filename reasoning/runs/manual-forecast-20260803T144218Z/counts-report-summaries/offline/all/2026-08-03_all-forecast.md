@@ -1,0 +1,38 @@
+# Consolidated offline forecast — 3 August 2026
+
+## Scope, sources, and shared frame
+
+This is an offline, repository-only forecast issued 2026-08-03 (frozen issue time 14:42:20Z; source commit `81c55f87c85c782fa63c2a8875e43b2a1ddbf311`). I read `data/processed/DRC_numerical_data_daily.csv`, both Uganda numerical CSVs, and the current `context_summary.json`, `spread_summary.json`, `npi_summary.json`, and `pharma_summary.json`. There was no matching prior `reasoning/*_all-forecast.md` or `prior_forecasts/` file mounted in this workspace.
+
+The affected-country set is **DRC;Uganda**, as specified for this task. Uganda is retained because the instruction classifies its contained-but-not-closed chain as affected, despite the spread summary recording the Ministry of Health declaration on 28 July; recovered medevac-only events are not used as affected countries. Anchors are reported confirmed counts: DRC 3,748 cases and 1,657 deaths on 2026-08-01; Uganda 20 cases and 2 deaths on 2026-07-28. The per-country anchor date is retained in every country-specific output; the single-source spillover table uses the freshest DRC anchor date (2026-08-01) and explicitly names both source countries. The current reporting week ends Sunday 2026-08-02, and forecast Sundays are 2026-08-09, 2026-08-16, 2026-08-23, and 2026-08-30. Thus DRC days from anchor are 8, 15, 22, 29 and Uganda days from anchor are 12, 19, 26, 33.
+
+The neighbour set is Republic of the Congo, Central African Republic, South Sudan, Rwanda, Burundi, Tanzania, Zambia, Angola, and Kenya. No pharmaceutical effect is assumed: the pharma summary describes trials/preparation, including the PARTNERS therapeutic trial and vaccine-trial preparation, but no in-window BDBV efficacy result or deployed protective effect.
+
+## Numerical trajectory and deaths
+
+The DRC confirmed-case increments were 339 from 5 to 12 July (1,963 - 1,624), 460 from 12 to 19 July (2,423 - 1,963), and 839 from 19 to 26 July (3,262 - 2,423). The last partial interval was 486 over six days from 26 July to 1 August (3,748 - 3,262), or 81/day and about 567 at that daily pace. The 369-case jump on 22 July and irregular reporting dates make that series a mixture of incidence and backlog; the central weekly path therefore grows modestly, 600, 650, 700, 740, rather than extrapolating the 839-week jump mechanically.
+
+Deaths increased 198 (719 - 521), 248 (967 - 719), 470 (1,437 - 967), and then 220 in the last six days (1,657 - 1,437). The anchor reported CFR is 44.2% (= 1,657 / 3,748); the most recent six-day ratio is 45.3% (= 220 / 486). Forecast weekly deaths of 250, 285, 315, 345 imply reported weekly CFRs of 41.7%, 43.8%, 45.0%, and 46.6%, respectively, while using deliberately broad intervals to allow the observed death/reporting lag and differential ascertainment. Cumulative values in `numbers` are exactly anchor plus the running sum of the corresponding weekly-new quantile (for example DRC cases: 3,748 + 600 + 650 = 4,998 at +2).
+
+Uganda’s cases were 20 with no reported new cases from 21 June through the final numerical update on 28 July; its death anchor is 2. The median is consequently zero additional reports, but 50% and especially 90% upper bounds are left positive, widened for the six-day stale feed and a possible cross-border reintroduction.
+
+## Turning points
+
+The DRC point forecast is still growing, so continued trend is the most likely case regime at every endpoint (0.70, 0.65, 0.61, 0.57); reacceleration is only 0.12 by +4 and peak/decline rises to 0.16. This accords with active transmission in five DRC provinces and 74 new confirmed cases through 31 July in the spread summary, while allowing control capacity to matter over longer horizons. Death substantial-change probabilities (0.22, 0.27, 0.32, 0.37) are below their matched case values (0.30, 0.35, 0.39, 0.43), reflecting lag and the less interpretable mortality reporting stream.
+
+For Uganda, the no-new-reports regime is most likely; case reacceleration remains an interior 0.05 to 0.09, rather than zero, because the DRC–Uganda precedent was a confirmed importation followed by linked infections. Death change probabilities are below case change probabilities at every horizon. For every row, `any_substantial_change` is exactly the sum of plateau, peak_decline, and reacceleration, and its complement is continued_trend.
+
+## Underreporting and late reporting
+
+DRC case reporting rate is centred at 0.650 (0.400–0.850, 90%), based on continued refusal of post-mortem swabbing/safe burial, reported isolation/referral refusals, insecurity, and only 13,988 of 17,472 contacts seen (80.1%) on 1 August, tempered by 19 decentralised diagnostic units. The corresponding transforms are shown directly: underreporting = 1 - 0.650 = 0.350 and factor = 1 / 0.650 = 1.54. DRC deaths have higher assumed reporting (0.750) because mortality surveillance and safe-burial activity are documented, while the anchor observed CFR is high; this implies a central ascertainment-adjusted CFR of about 38.3% (= 44.2% / (0.750 / 0.650)), compatible with the broad reported-CFR intervals.
+
+Uganda case and death reporting rates are 0.550 and 0.650, no higher than DRC’s corresponding rate. The low counts, contained-chain status, and stale numerical feed make their distributions broad rather than evidence of a current surge. Late reporting is a different quantity: DRC case current-week non-reporting is 0.720; its central recoverable slices are 0.150 + 0.090 + 0.060 + 0.040 = 0.340, leaving 0.380 at +4 (0.720 - 0.340). The equivalent central identities are DRC deaths 0.550 - (0.120 + 0.070 + 0.050 + 0.030) = 0.280, Uganda cases 0.750 - (0.120 + 0.060 + 0.040 + 0.030) = 0.500, and Uganda deaths 0.650 - (0.100 + 0.060 + 0.040 + 0.030) = 0.420. Those +4 residuals are same-order or higher than permanent underreporting rates (0.350, 0.250, 0.450, 0.350), so recent backfill is not mistakenly counted as resolved permanent ascertainment.
+
+## Spillover and reconciliation
+
+Spillover priorities are South Sudan and Kenya (each 0.06 imported-case risk at +1; 0.18 and 0.20 at +4), followed by Rwanda, Tanzania, and Burundi. This is an evidence-informed structural prior: it uses the documented DRC-to-Uganda international-route importation and linked infections, active DRC transmission across Ituri/North Kivu/Haut-Uele, mobility/screening evidence, and the documented DRC control effort; the repository contains no contemporaneous bilateral traveller matrix, so country differentiation beyond these facts is flagged as structural. Local-transmission probabilities remain below importation probabilities throughout.
+
+`ANY_NEIGHBOUR` values are computed as `1 - product(1-p_i)`, rounded to two decimals. For imported cases these are 0.27, 0.44, 0.58, 0.70; for local transmission, 0.09, 0.17, 0.25, 0.33. For example the +1 import complement is `0.99×0.98×0.94×0.95×0.96×0.96×0.98×0.99×0.94 = 0.7282`, yielding 0.2718 and hence 0.27. They obey the maximum and sum bounds.
+
+The five outputs use the same country frame, country anchors, weekly endings, and widening pattern. The growing DRC median is paired with high continued-trend probability, moderate but rising change/decline probability, and elevated neighbouring importation risk; it is not paired with a pharmaceutical decline. Large recent non-reporting widens DRC near-term numerical intervals, while the contained/stale Uganda stream keeps a zero median but material upper tail. All intervals are ordered, all counts are non-negative integers, and the reported death path stays within the data-informed reported CFR band.
+

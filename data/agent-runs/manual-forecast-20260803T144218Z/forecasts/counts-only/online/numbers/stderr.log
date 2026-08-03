@@ -1,0 +1,2 @@
+2026-08-03T14:46:41.853439Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-08-03_numbers-forecast-full.md:
+The resulting median four-week cumulative CFR is `(1,657+1,623)/(3,748+3,700) = 44.0%`, close to the observed anchor. At week four the corresponding 5th, 25th, 50th, 75th, and 95th cumulative-path CFRs are 45.1%, 45.0%, 44.0%, 43.4%, and 41.3%, respectively: they retain a data-supported reported-count CFR band while allowing the high-case path to have modestly lower observed CFR.

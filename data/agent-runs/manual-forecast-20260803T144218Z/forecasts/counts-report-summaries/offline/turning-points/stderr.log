@@ -1,0 +1,2 @@
+2026-08-03T15:29:54.489989Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-08-03_turning-point-forecast.md:
+* Fourteen-day cumulative growth from 18 July to 1 August: **3,748 / 2,344 = 1.598**. \(r = ln(1.598) / 14 = 0.469 / 14 = 0.0335\) per day; the cumulative doubling-time equivalent is \(ln(2) / 0.0335 = 20.7\) days. A 14-day generation-time proxy is \(exp(0.0335 × 14) = exp(0.469) = 1.60\). This is a reported-growth proxy, not a transmission-model estimate of Rt.

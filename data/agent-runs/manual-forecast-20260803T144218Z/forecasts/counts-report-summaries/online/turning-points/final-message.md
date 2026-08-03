@@ -1,0 +1,5 @@
+Written [forecast CSV](/work/forecasts/turning_points/2026-08-03_full.csv) and [reasoning note](/work/reasoning/2026-08-03_turning-point-forecast-full.md).
+
+Assessed: DRC only — anchor 1 Aug: 3,748 confirmed cases and 1,657 deaths. Uganda was excluded because the repository records its official 28 July outbreak-over declaration and no new case since 21 June; its cross-border reintroduction risk is documented in the reasoning note.
+
+DRC remains in decelerating but positive reported growth. P(any substantial change) rises from 0.28 to 0.53 for cases and 0.20 to 0.46 for deaths from +1 to +4 weeks; continued growth remains the largest single regime at each endpoint. The late-July jump is flagged as a probable reporting/reconciliation artifact, so this is a curve-shape regime forecast—not a count, spillover, or under-ascertainment forecast.

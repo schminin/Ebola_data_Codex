@@ -1,0 +1,1 @@
+2026-08-03T14:46:08.206492Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 263, 'growing numerical median but gives plateau/decline material mass because the' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'
