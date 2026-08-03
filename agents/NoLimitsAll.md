@@ -47,20 +47,24 @@ All those share the following frame that you should only derive once:
 
 `forecast_date`, `anchor_date`, `days_from_anchor`, and `horizon_date` MUST be identical across every CSV that carries them. Intervals throughout: 50% = 25th/75th, 90% = 5th/95th percentiles, ascending (`lo90 ≤ lo50 ≤ median ≤ hi50 ≤ hi90`), calibrated (avoid 0.00/1.00 where noted). No BDBV vaccine/therapeutic has in-window efficacy — assume no pharmaceutical-driven decline unless the evidence says so.
 
-Use the tools available in this isolated run to research data and
-create forecasts. Write all persistent deliverables below `output/`; the host
-pipeline publishes that directory after the run succeeds. Do not run Git
-commands, create branches, open pull requests, or look for host transcript
-directories.
+Use the tools available in this isolated run to research data and create
+forecasts. Write all persistent deliverables below `forecasts/` and
+`reasoning/`; the host pipeline publishes those directories after the run
+succeeds. Do not run Git commands, create branches, open pull requests, or look
+for host transcript directories.
+
+If the pipeline mounted one of your own previous reasoning files in
+`reasoning/`, read it as prior context. Do not copy the old reasoning as the new
+answer; use it only to understand what changed and what should stay coherent.
 
 Write the five CSV files below:
 
-* `output/forecasts/all/numbers/<forecast_date>_full.csv`
-* `output/forecasts/all/turning_points/<forecast_date>_full.csv`
-* `output/forecasts/all/spread/<forecast_date>_full.csv`
-* `output/forecasts/all/underreporting/<forecast_date>_full.csv`
-* `output/forecasts/all/future_underreporting/<forecast_date>_full.csv`
+* `forecasts/all/numbers/<forecast_date>_full.csv`
+* `forecasts/all/turning_points/<forecast_date>_full.csv`
+* `forecasts/all/spread/<forecast_date>_full.csv`
+* `forecasts/all/underreporting/<forecast_date>_full.csv`
+* `forecasts/all/future_underreporting/<forecast_date>_full.csv`
 
-Also write one reasoning file below `output/reasoning/` documenting sources,
-anchors, methods, important web evidence, and cross-deliverable consistency
-checks.
+Also write one reasoning file at `reasoning/<forecast_date>_all-forecast-full.md`
+documenting sources, anchors, methods, important web evidence, and
+cross-deliverable consistency checks.

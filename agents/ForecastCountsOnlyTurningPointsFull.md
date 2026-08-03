@@ -9,14 +9,14 @@ You have **unrestricted tools** — work from the repository, but you may also r
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your own prior `reasoning/<date>_turning-point-forecast-full.md` (a prior, not to copy). Use `Glob`/`Grep` for the latest of each.
+Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); and your own prior `reasoning/<date>_turning-point-forecast-full.md` (a prior, not to copy). Use `Glob`/`Grep` for the latest of each.
 
 ## Step 2 — Frame
 
 - `forecast_date` = today, from the run context.
 - Affected countries = those with active/ongoing transmission (not formally closed; exclude single imported/recovered cases and note the exclusion; currently DRC and Uganda). A contained-but-not-closed chain still counts.
 - `anchor` = the latest reliable reported series per country, with `anchor_date`.
-- Horizons `+1..+4` = the next four weekly reporting week-endings (Sunday this outbreak — verify against the newest situation-report dates in `data/context-summaries/`) on/after `forecast_date`; record `horizon_date` and `days_from_anchor` (lead time in days from `anchor_date`). Each horizon is a **point-in-time snapshot** — the regime at `horizon_date` compared against the current (anchor) trajectory, NOT a cumulative "emerged by +k" — so probabilities need not move monotonically across `+1`→`+4` (a transient change may revert).
+- Horizons `+1..+4` = the next four weekly reporting week-endings (Sunday this outbreak — verify against the newest dates in `data/processed/`) on/after `forecast_date`; record `horizon_date` and `days_from_anchor` (lead time in days from `anchor_date`). Each horizon is a **point-in-time snapshot** — the regime at `horizon_date` compared against the current (anchor) trajectory, NOT a cumulative "emerged by +k" — so probabilities need not move monotonically across `+1`→`+4` (a transient change may revert).
 
 ## Step 3 — Assess
 
@@ -43,4 +43,4 @@ forecast_date,anchor_date,days_from_anchor,country,metric,event,horizon,horizon_
 
 ## Self-check
 
-At every (country, metric, horizon): `continued_trend + any_substantial_change = 1` and `any_substantial_change = plateau + peak_decline + reacceleration` (±0.01); all probabilities ∈ [0,1]; each regime read as the net change at the endpoint versus now with no monotonicity forced across horizons; the death regime-change probability is no higher than the case one at the same horizon; 40 rows/country; header matches; every figure traces to a real source. Then report the CSV path, countries assessed, each anchor (value + date), and a 2–4 sentence summary of the most likely regime per country and the probability of a substantial change over the four weeks (don't print the whole CSV) — this estimates the *probability the curve's shape changes*, a regime classification, not the count level, spillover, or under-ascertainment; flag when an apparent turn is likely a reporting artifact.
+At every (country, metric, horizon): `continued_trend + any_substantial_change = 1` and `any_substantial_change = plateau + peak_decline + reacceleration` (±0.01); all probabilities ∈ [0,1]; each regime read as the net change at the endpoint versus now with no monotonicity forced across horizons; the death regime-change probability is no xhigher than the case one at the same horizon; 40 rows/country; header matches; every figure traces to a real source. Then report the CSV path, countries assessed, each anchor (value + date), and a 2–4 sentence summary of the most likely regime per country and the probability of a substantial change over the four weeks (don't print the whole CSV) — this estimates the *probability the curve's shape changes*, a regime classification, not the count level, spillover, or under-ascertainment; flag when an apparent turn is likely a reporting artifact.

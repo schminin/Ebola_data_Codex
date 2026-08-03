@@ -9,7 +9,7 @@ You work from **repository data only** — no internet, no code execution.
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (reported confirmed counts and deaths; national CFR); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your own prior `reasoning/<date>_underreporting.md` (a prior, not to copy). Use `Glob`/`Grep` for the latest of each.
+Read the newest of: the numerical case & death time series under `data/processed/` (reported confirmed counts and deaths; national CFR); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; and your prior companion `reasoning/<date>_underreporting.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each.
 
 ## Step 2 — Frame
 
