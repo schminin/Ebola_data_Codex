@@ -10,11 +10,12 @@ The mobility data are downloaded from:
 
 `https://github.com/INRB-UMIE/BDBV2026-Data/tree/main`
 
-The local mirror is expected at:
+The existing processed summary, when present, is:
 
-`data/processed/README_bdbv2026_mobility_data.md `
+`data/processed/README_bdbv2026_mobility_data.md`
 
-The downloader preserves upstream paths, so inspect these folders when present:
+Update that same file. The raw downloader preserves upstream paths, so inspect
+these folders when present:
 
 * `data/raw/bdbv2026_mobility_data/data/osrm/`
 * `data/raw/bdbv2026_mobility_data/data/cross-border-movements/`
@@ -63,7 +64,8 @@ is not present, report it as unknown rather than guessing.
 
 ## Output format
 
-Write one Markdown file with these sections:
+Write one Markdown file at `data/processed/README_bdbv2026_mobility_data.md`
+with these sections:
 
 
 ### Dataset inventory

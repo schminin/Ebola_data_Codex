@@ -1,4 +1,4 @@
-Create forecasts for the progression of the currently ongoing Bunidbugyo virus epidemic in R Congo and neighbouring countries.
+Create forecasts for the progression of the currently ongoing Bundibugyo virus epidemic in DR Congo and neighbouring countries.
 There are five deliverables that you should estimate and produce csv files for each of them, following the described pattern: 
 
 **Numbers**
@@ -47,7 +47,20 @@ All those share the following frame that you should only derive once:
 
 `forecast_date`, `anchor_date`, `days_from_anchor`, and `horizon_date` MUST be identical across every CSV that carries them. Intervals throughout: 50% = 25th/75th, 90% = 5th/95th percentiles, ascending (`lo90 ≤ lo50 ≤ median ≤ hi50 ≤ hi90`), calibrated (avoid 0.00/1.00 where noted). No BDBV vaccine/therapeutic has in-window efficacy — assume no pharmaceutical-driven decline unless the evidence says so.
 
-Spin up subagents to research data and create forecasts. You have full acces to the web and bash. 
-Name all csv files with the current date and their estimate category. Then commit them to a new branch. 
+Use the tools available in this isolated run to research data and
+create forecasts. Write all persistent deliverables below `output/`; the host
+pipeline publishes that directory after the run succeeds. Do not run Git
+commands, create branches, open pull requests, or look for host transcript
+directories.
 
-Once all of this is finished, look in ~/.claude/projects/ and find the JSONL transcript files for this session, including any subagent/sidechain transcripts. Copy all of them into `transcripts` at the root of the repo, then commit them to the current branch with the message "add session transcripts". Finally open a pull request for the new branch.
+Write the five CSV files below:
+
+* `output/forecasts/all/numbers/<forecast_date>_full.csv`
+* `output/forecasts/all/turning_points/<forecast_date>_full.csv`
+* `output/forecasts/all/spread/<forecast_date>_full.csv`
+* `output/forecasts/all/underreporting/<forecast_date>_full.csv`
+* `output/forecasts/all/future_underreporting/<forecast_date>_full.csv`
+
+Also write one reasoning file below `output/reasoning/` documenting sources,
+anchors, methods, important web evidence, and cross-deliverable consistency
+checks.
