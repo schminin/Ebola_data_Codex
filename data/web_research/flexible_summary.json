@@ -315,5 +315,168 @@
     "flexible_description": "In 24 laboratory-confirmed cases from the 2007 Bundibugyo District outbreak with a reported exposure, the mean incubation interval from last reported contact to symptom onset was 6.3 days (95% CI 5.2–7.3). This is a historical BDBV benchmark, not a 2026 estimate.",
     "direction": null,
     "confidence": "high"
+  },
+  {
+    "source": [
+      "New Microbes and New Infections"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "New Microbes and New Infections",
+        "source_type": "literature",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13380055/",
+        "date_published": "2026-07-07",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": "2026-06-12",
+    "topic": "R0 estimate",
+    "domain": "literature",
+    "flexible_description": "Fujiwara and Nishiura fitted exponential growth to DRC data through 30 May 2026. Using combined suspected and confirmed cases and a gamma generation-time distribution with mean 15.3 days, they estimated R0=3.26 (95% CI 3.01–3.52). Using confirmed cases only gave R0=8.90 (95% CI 7.17–10.87); the authors state that this divergence reflects case-ascertainment and reclassification problems, and that there was no independent indication of unusually high BDBV transmissibility.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ECDC"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ECDC",
+        "source_type": "institutional",
+        "url": "https://www.ecdc.europa.eu/sites/default/files/documents/estimation-importation-risk-bundibugyo.pdf",
+        "date_published": "2026-06-15",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "North Kivu",
+      "European Union/European Economic Area"
+    ],
+    "starting_date": "2026-06-11",
+    "end_date": "2026-06-25",
+    "topic": "international importation model",
+    "domain": "institutional",
+    "flexible_description": "ECDC's short-term SEIR-type model estimated one BDBV importation to the EU/EEA per 24,000 travellers from Ituri and North Kivu (90% uncertainty interval 13,000–54,000). For a hypothetical 100 such travellers during 11–25 June 2026, it estimated a 0.45% probability of at least one importation (90% UI 0.20–0.85%); ECDC calls 100 a conservative upper estimate and says the real probability is likely lower. The model excluded deployed healthcare workers and depends on uncertain travel volumes and symptom-related travel reductions.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ACLED"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ACLED",
+        "source_type": "dataset",
+        "url": "https://acleddata.com/update/africa-overview-june-2026",
+        "date_published": null,
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "conflict fatalities",
+    "domain": "humanitarian",
+    "flexible_description": "ACLED reported at least 149 civilian fatalities in Ituri Province in the month preceding its June 2026 Africa Overview, equal to the number of ADF-related civilian fatalities it recorded in Ituri from January through April 2026 combined. This is a quantified conflict signal from ACLED, separate from outbreak case/death reporting.",
+    "direction": "increased conflict burden",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "The Lancet Infectious Diseases"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "The Lancet Infectious Diseases",
+        "source_type": "literature",
+        "url": "https://www.em-consulte.com/article/1824835/size-of-the-2026-ebola-outbreak-and-risk-of-cross-",
+        "date_published": "2026-06-26",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-06-08",
+    "end_date": "2026-06-24",
+    "topic": "scenario projections",
+    "domain": "literature",
+    "flexible_description": "Chamla and colleagues' stochastic SEIRD ensemble, calibrated to laboratory-confirmed DRC cases through 8 June 2026, used a central R0 of 1.71. Its central scenario projected a median 990 cumulative confirmed cases by 24 June (90% prediction interval 709–1,293) and 174 deaths; the low scenario projected 870 cases (90% PI 641–1,133) and 160 deaths. The authors characterize these as exploratory, preparedness-oriented scenario estimates rather than formally fitted predictions with comprehensive parameter-identifiability analysis.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "CDC Emerging Infectious Diseases"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CDC Emerging Infectious Diseases",
+        "source_type": "literature",
+        "url": "https://wwwnc.cdc.gov/eid/article/16/7/09-1525_article",
+        "date_published": null,
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Bundibugyo District",
+      "Uganda"
+    ],
+    "starting_date": "2007-08-01",
+    "end_date": "2008-02-20",
+    "topic": "historical transmission cycles",
+    "domain": "historical",
+    "flexible_description": "The CDC investigation of the 2007–2008 Uganda BDBV outbreak described three successive transmission cycles, each lasting six weeks and separated by 3–11 days; it reports that delayed laboratory confirmation preceded these successive waves. This is a historical outbreak-pattern benchmark, not an estimate for the 2026 outbreak.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Epiforecasts"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Epiforecasts",
+        "source_type": "dataset",
+        "url": "https://epiforecasts.io/BVDOutbreakSize/stable/index",
+        "date_published": null,
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": "2026-07-08",
+    "topic": "real-time Bayesian model data source",
+    "domain": "data-source",
+    "flexible_description": "Epiforecasts' BVDOutbreakSize is a live, versioned joint Bayesian renewal-model report last updated 11 July 2026 using data through 8 July. It publishes current-size estimates, one-week-ahead forecasts, time-varying reproduction-number and ascertainment estimates, model code, input observations, and release bundles containing result tables, plots, posterior draws, and an offline report snapshot. Its DRC inputs are INSP reports and its Uganda import inputs are WHO reports; its authors note that the code and analysis were drafted by a language model and reviewed and revised under named human oversight.",
+    "direction": null,
+    "confidence": "med"
   }
 ]
