@@ -183,12 +183,17 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-06-07",
     "end_date": null,
-    "pharma_description": "Clinical treatment capacity expanded across the Democratic Republic of the Congo: 14 Bundibugyo virus disease treatment and transit facilities were operational in nine health zones on 7 June, and 654 beds had been established across 35 affected health zones by 28 June. Capacity rose to approximately 700 beds across more than 22 facilities by 5 July and approximately 750 beds across more than 25 facilities by 12 July, when additional capacity was being established in Nizi, Kisangani Sota, Nia-Nia and other hotspots, including 100 beds planned in Bunia. By 19 July, 22 operational Ebola treatment and care facilities provided approximately 841 isolation and treatment beds nationally; operational treatment and care facilities provided 941 beds by 26 July. Africa CDC reported that care teams managed 773 patients in treatment and isolation facilities on 25 July (307 confirmed and 466 suspected cases), with 82.1% overall treatment-bed occupancy and 121.3% occupancy in North Kivu. On 27 July, care teams managed 733 patients (313 confirmed and 420 suspected cases), with 77.3% overall occupancy, 67.3% in Ituri and 134.0% in North Kivu. On 1 August, INSP reported 1,050 treatment, transit and isolation beds across Ituri (821), North Kivu (141), Haut-Uélé (68) and Tshopo (20), with 690 patients occupying them (333 confirmed and 357 suspected cases); overall occupancy was 65.7%, while North Kivu occupancy was 128.4%. South Kivu capacity was not reported."
+    "pharma_description": "Clinical treatment capacity expanded across the Democratic Republic of the Congo: 14 Bundibugyo virus disease treatment and transit facilities were operational in nine health zones on 7 June, and 654 beds had been established across 35 affected health zones by 28 June. Capacity rose to approximately 700 beds across more than 22 facilities by 5 July and approximately 750 beds across more than 25 facilities by 12 July, when additional capacity was being established in Nizi, Kisangani Sota, Nia-Nia and other hotspots, including 100 beds planned in Bunia. By 19 July, 22 operational Ebola treatment and care facilities provided approximately 841 isolation and treatment beds nationally; operational treatment and care facilities provided 941 beds by 26 July. Africa CDC reported that care teams managed 773 patients in treatment and isolation facilities on 25 July (307 confirmed and 466 suspected cases), with 82.1% overall treatment-bed occupancy and 121.3% occupancy in North Kivu. On 27 July, care teams managed 733 patients (313 confirmed and 420 suspected cases), with 77.3% overall occupancy, 67.3% in Ituri and 134.0% in North Kivu. On 1 August, INSP reported 1,050 treatment, transit and isolation beds across Ituri (821), North Kivu (141), Haut-Uélé (68) and Tshopo (20), with 690 patients occupying them (333 confirmed and 357 suspected cases); overall occupancy was 65.7%, while North Kivu occupancy was 128.4%. South Kivu capacity was not reported. On 2 August, INSP reported 707 patients in treatment, transit and isolation facilities (335 confirmed and 372 suspected), including 468 in Ituri, 186 in North Kivu, 31 in Haut-Uélé, 2 in Tshopo and 20 in South Kivu; North Kivu remained over capacity at 131.9% occupancy."
   },
   {
     "source": [
@@ -313,19 +318,25 @@
   },
   {
     "source": [
-      "AfricaCDC"
+      "AfricaCDC",
+      "INSP"
     ],
     "report_history": [
       {
         "source": "AfricaCDC",
         "date_report": "2026-07-13",
         "file_name": "2026-07-13_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "location": "Isiro",
     "starting_date": "2026-07-13",
     "end_date": null,
-    "pharma_description": "Plans were finalized for a permanent 100-bed Ebola Treatment Centre and an Ebola survivor clinic in Isiro, and the proposed treatment-centre site was assessed."
+    "pharma_description": "Plans were finalized on 13 July for a permanent 100-bed Ebola Treatment Centre and an Ebola survivor clinic in Isiro, and the proposed treatment-centre site was assessed. By 2 August, clinical service had started at the Isiro Ebola Treatment Centre while fit-out work continued."
   },
   {
     "source": [
@@ -606,12 +617,17 @@
         "source": "AfroWHO",
         "date_report": "2026-07-12",
         "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-01_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-07-02",
     "end_date": null,
-    "pharma_description": "The WHO-sponsored PARTNERS clinical trial was officially launched in the Democratic Republic of the Congo on 2 July 2026 as the first clinical trial specifically evaluating therapeutics for Bundibugyo virus disease. At participating Ebola treatment centres, it evaluates the monoclonal antibody MBP134 and remdesivir, individually and in combination; one patient had enrolled at the CME Ebola Treatment Centre by 11 July."
+    "pharma_description": "The WHO-sponsored PARTNERS clinical trial was officially launched in the Democratic Republic of the Congo on 2 July 2026 as the first clinical trial specifically evaluating therapeutics for Bundibugyo virus disease. At participating Ebola treatment centres, it evaluates the monoclonal antibody MBP134 and remdesivir, individually and in combination; one patient had enrolled at the CME Ebola Treatment Centre by 11 July. On 1 August, a research update covering PARTNERS and EBO-PEP reported follow-up of 22 participants, including 19 under product or placebo and 3 under RMD."
   },
   {
     "source": [
@@ -649,12 +665,17 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-01_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-07-13",
     "end_date": null,
-    "pharma_description": "The ALIMA-supported EBO-PEP clinical study was officially launched in Ituri on 13 July 2026 and remained ongoing through 24 July. WHO reported that the trial assesses obeldesivir as post-exposure prophylaxis for high-risk contacts. Africa CDC reported that EBO-PEP trial preparation continued on 25 July. On 1 August, the Ituri research pillar reported receiving results from the EBO-PEP and PARTNERS clinical trials and preparing teams, with WHO support, to open research activities in Nizi Health Zone."
+    "pharma_description": "The ALIMA-supported EBO-PEP clinical study was officially launched in Ituri on 13 July 2026 and remained ongoing through 24 July. WHO reported that the trial assesses obeldesivir as post-exposure prophylaxis for high-risk contacts. Africa CDC reported that EBO-PEP trial preparation continued on 25 July. On 1 August, the Ituri research pillar reported receiving results from the EBO-PEP and PARTNERS clinical trials and preparing teams, with WHO support, to open research activities in Nizi Health Zone. The 1 August research update covering EBO-PEP and PARTNERS reported follow-up of 22 participants, including 19 under product or placebo and 3 under RMD."
   },
   {
     "source": [

@@ -86,13 +86,23 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "community_behavior",
     "location": "Ituri Province",
     "starting_date": "2026-05-25",
     "end_date": null,
-    "context_description": "Reluctance toward post-mortem swabbing and safe and dignified burial activities delays confirmation, contributes to under-ascertainment and disrupts key response activities. On 1 August, refusals linked to disbelief in Ebola were recorded in Mandima, and resistance persisted in Mambasa, Nyankunde, Mandima, Aru and Bambu."
+    "context_description": "Reluctance toward post-mortem swabbing and safe and dignified burial activities delays confirmation, contributes to under-ascertainment and disrupts key response activities. Africa CDC reported that only 56% of daily burial alerts were completed on 30 July, with 12 failures due to community opposition. On 2 August, INSP reported 82% completion, but nine refusals persisted in Nia-Nia, Mandima, Bunia and Nyankunde."
   },
   {
     "source": [
@@ -373,7 +383,8 @@
   {
     "source": [
       "AfroWHO",
-      "AfricaCDC"
+      "AfricaCDC",
+      "INSP"
     ],
     "report_history": [
       {
@@ -415,13 +426,23 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-01",
+        "file_name": "2026-07-31_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Epidemiological and operational data remain provisional and subject to revision through laboratory investigation, reclassification, retrospective geographic allocation, data harmonization and batch reporting. On 1 August, unresolved inconsistencies included divergent surveillance and laboratory records in Tshopo, differing frontline-worker infection totals in Ituri, and patient-movement figures in Haut-Uélé that did not reconcile."
+    "context_description": "Epidemiological and operational data remain provisional and subject to revision through laboratory investigation, reclassification, retrospective geographic allocation, data harmonization and batch reporting. On 2 August, INSP documented retrospective reclassification of North Kivu totals, internally inconsistent frontline-worker totals and outcomes in Ituri, and stale Haut-Uélé care tables whose patient movements did not reconcile."
   },
   {
     "source": [
@@ -497,13 +518,18 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "Contact follow-up remained below the 95% operational target but improved by 2.1 percentage points from the previous day to 80.1% nationally on 1 August. Performance was 83.4% in Ituri, 75.1% in North Kivu, 66.7% in Haut-Uélé, 66.2% in Tshopo and 100% in South Kivu; Damas, Logo and Kambala health zones in Ituri had no usable data, leaving transmission chains at risk of remaining undetected."
+    "context_description": "Contact follow-up remained below the 95% operational target and declined from 80.1% to 79.2% nationally on 2 August. Performance was 82.1% in Ituri, 74.7% in North Kivu, 66.7% in Haut-Uélé and 100% in South Kivu, while Tshopo did not report; Mangala, Fataki and Bunia accounted for 76.5% of Ituri contacts not seen, and Kambala, Logo and Damas had no contacts listed despite reported infections, leaving transmission chains at risk of remaining undetected."
   },
   {
     "source": [
@@ -602,7 +628,8 @@
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "INSP"
     ],
     "report_history": [
       {
@@ -619,13 +646,18 @@
         "source": "AfroWHO",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-07-05",
     "end_date": null,
-    "context_description": "Deaths continued to occur predominantly before access to designated treatment centres: 62.8% during 20–26 July occurred outside such centres, including some in non-designated health facilities, indicating persistent delays in detection, referral, isolation and access to specialized care."
+    "context_description": "Deaths continued to occur predominantly before access to designated treatment centres, indicating persistent delays in detection, referral, isolation and specialized care. On 2 August, INSP attributed North Kivu's markedly higher reported fatality to very late detection: 48% of the day's suspected patients were community deaths and mortality within treatment centres was 35%."
   },
   {
     "source": [
@@ -678,18 +710,24 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "health_system",
     "location": "Ituri and North Kivu provinces",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "context_description": "Standardized treatment and transit capacity remained insufficient. On 1 August, bed occupancy was 128.4% in North Kivu, where the stated 141-bed capacity had not been reported for six cycles and only two of 11 planned treatment centres met standards, with none of 36 planned transit centres available. Five Ituri facilities were at or near capacity for confirmed patients, including Nizi at 278% and ISTM at 110%; the report linked inadequate capacity to admission delays and increased healthcare-associated transmission risk."
+    "context_description": "Standardized treatment and transit capacity remained insufficient. On 2 August, bed occupancy was 131.9% in North Kivu, where the stated 141-bed capacity had not been reported for seven cycles. Six Ituri treatment facilities were at or above capacity for confirmed patients, including Nizi at 278%, ISTM at 123% and CME at 104%; the report linked inadequate capacity to admission delays and increased healthcare-associated transmission risk."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -716,6 +754,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-26",
         "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "health_system",
@@ -831,13 +874,18 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "health_system",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-25",
     "end_date": null,
-    "context_description": "Insufficient ambulances and transport resources continued to delay transfer and isolation of suspected patients. On 1 August, North Kivu had five ambulances against 30 required, no hearses against 20 required, 50 functional motorcycles against 100 expected and six of seven required vehicles."
+    "context_description": "Insufficient ambulances and transport resources continued to delay transfer and isolation of suspected patients. On 1 August, North Kivu had five ambulances against 30 required, no hearses against 20 required, 50 functional motorcycles against 100 expected and six of seven required vehicles. On 2 August, Ituri reported that three of its 34 ambulances were out of service and ambulance reporting completeness was only 50%."
   },
   {
     "source": [
@@ -1216,7 +1264,8 @@
   {
     "source": [
       "AfroWHO",
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1228,6 +1277,11 @@
         "source": "INSP",
         "date_report": "2026-07-28",
         "file_name": "2026-07-27_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "population_mobility",
@@ -1328,13 +1382,18 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-07-25",
     "end_date": null,
-    "context_description": "The proportion of alerts investigated within 24 hours remained incomplete but rose from 78.7% on 31 July to 87.2% on 1 August. Performance was 86.1% in Ituri, 89.8% in North Kivu, 25.0% in Tshopo and 100% in South Kivu; Haut-Uélé supplied no alert-management indicators and was excluded from the national total."
+    "context_description": "The proportion of alerts investigated within 24 hours rose to 92.0% nationally on 2 August, but the total covered only three provinces because Haut-Uélé again supplied no alert-management indicators and Tshopo transmitted no reporting deck. Performance was 81.5% in Ituri, 99.6% in North Kivu and 100% in South Kivu; North Kivu's reporting completeness covered only 25 of 34 health zones (73.5%)."
   },
   {
     "source": [
@@ -1458,23 +1517,34 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Tshopo Province",
     "starting_date": "2026-07-31",
     "end_date": null,
-    "context_description": "Tshopo's current surveillance picture remained incomplete on 1 August: alert and points-of-entry/control indicators still relied on data through 30 July, contact follow-up was not reported for 31 July, two points of control were unreachable and points-of-entry/control reporting completeness was only 50%."
+    "context_description": "Tshopo's current surveillance picture remained incomplete on 2 August: the province transmitted no reporting deck, so alert, contact-follow-up and points-of-entry/control indicators were unavailable and excluded from national totals; it also reported no specimens for 1 August."
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-08-01",
         "file_name": "2026-07-31_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-31",
+        "file_name": "2026-07-30_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "funding_resources",
@@ -1509,13 +1579,18 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Haut-Uélé Province",
     "starting_date": "2026-08-01",
     "end_date": null,
-    "context_description": "Haut-Uélé provided no alert-management slide or indicators on 1 August, so its alert data were unavailable and excluded from the national totals, creating a renewed gap in the epidemiological picture."
+    "context_description": "Haut-Uélé still provided no alert-management slide or indicators on 2 August, so its alert data remained unavailable and excluded from the national totals, sustaining the renewed gap in the epidemiological picture."
   },
   {
     "source": [
@@ -1526,13 +1601,18 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Ituri Province",
     "starting_date": "2026-08-01",
     "end_date": null,
-    "context_description": "Only 13 of 32 health zones (40.6%) reported burial-pillar data on 1 August, limiting the completeness of community-death ascertainment."
+    "context_description": "Burial-pillar reporting completeness in Ituri improved from 13 of 32 health zones (40.6%) on 1 August to 16 of 32 (50%) on 2 August, but still limited the completeness of community-death ascertainment."
   },
   {
     "source": [
@@ -1550,5 +1630,22 @@
     "starting_date": "2026-08-01",
     "end_date": null,
     "context_description": "Adults aged 18–50 predominated among reported infections, which INSP attributed to more frequent community and occupational exposures; the share of paediatric infections indicated persistent within-household transmission."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-03",
+        "file_name": "2026-08-02_INSP_report.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "South Kivu Province",
+    "starting_date": "2026-08-02",
+    "end_date": "2026-08-02",
+    "context_description": "South Kivu reported that all rumours collected by the response had been resolved within 72 hours."
   }
 ]
