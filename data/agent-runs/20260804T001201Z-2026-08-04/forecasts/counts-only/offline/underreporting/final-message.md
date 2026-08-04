@@ -1,0 +1,6 @@
+Wrote the present-state nowcast CSV: [2026-08-04.csv](/work/forecasts/underreporting/2026-08-04.csv) and audit trail: [2026-08-04_underreporting.md](/work/reasoning/2026-08-04_underreporting.md).
+
+- DRC — anchor 2026-08-02: 3,802 confirmed cases, 1,707 deaths. Median underreporting factors: cases **1.96** (90%: **1.23–4.76**); deaths **1.49** (**1.10–2.70**).
+- Uganda — anchor 2026-07-28: 20 confirmed cases, 2 deaths. Median factors: cases **1.10** (**1.02–1.35**); deaths **1.06** (**1.01–1.43**).
+
+DRC’s dominant signal is the very large unresolved investigation burden (14,466 records, 3.805 per reported confirmed case), supporting materially incomplete case capture; unmeasured community mortality keeps death uncertainty broad. Uganda’s high recorded contact completion (98.8%), alert verification (98.3%), and testing intensity support high—but not perfect—ascertainment; its small death count warrants residual uncertainty. All required structural, ordering, transform-coherence, header, and six-rows-per-country checks pass.
