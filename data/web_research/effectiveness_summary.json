@@ -78,7 +78,7 @@
     "confidence": "high"
   },
   {
-    "source": ["The Guardian"],
+    "source": ["The Guardian", "Associated Press", "El País"],
     "source_history": [
       {
         "agent": "news",
@@ -88,15 +88,33 @@
         "date_published": "2026-07-16",
         "date_accessed": "2026-07-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/uganda-ebola-outbreak-064e8686c420e194638cd095e0bf89f2",
+        "date_published": "2026-07-28",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-07-30/asi-ha-logrado-uganda-poner-fin-al-ultimo-brote-de-ebola-pero-la-amenaza-persiste-en-la-frontera-con-la-republica-democratica-del-congo.html",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-08-04",
+        "language": "es"
       }
     ],
     "geography": ["Uganda", "Kampala"],
     "starting_date": "2026-07-16",
     "end_date": null,
     "topic": "Uganda containment response",
-    "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. It reported that pre-established treatment facilities, trained emergency teams and pre-positioned supplies enabled rapid response, while noting Uganda was not yet Ebola-free.",
+    "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. Associated Press reported on 2026-07-28 that all identified contacts completed institutional quarantine and the mandatory 21-day follow-up without further transmission, after which Uganda declared the outbreak over. El País reported on 2026-07-30 that early case detection, contact tracing and strengthened surveillance had improved Uganda's response capacity, while porous unofficial border crossings from the DRC remained a threat. The Guardian had attributed the rapid response to pre-established treatment facilities, trained emergency teams and pre-positioned supplies.",
     "direction": "working",
-    "confidence": "low"
+    "confidence": "high"
   },
   {
     "source": ["AFP"],
@@ -117,6 +135,48 @@
     "topic": "case detection and testing",
     "effectiveness_description": "AFP reported on 2026-07-27 that authorities attributed the newly identified infections to improved detection and testing. The report supports that surveillance was identifying additional infections, but did not report that this had reduced transmission.",
     "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": ["Associated Press"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-death-toll-bundibugyo-virus-response-treatment-269eac4d8a93be912459486428ef2f94",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "treatment-centre access",
+    "effectiveness_description": "Associated Press reported on 2026-07-30 that Africa CDC said 63% of confirmed Ebola deaths in the preceding two weeks occurred outside treatment centres, which it attributed largely to residents' unsafe handling of infected bodies. The report indicates that treatment-centre use and linked safe-burial control were not adequately interrupting fatal community transmission during that period.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": ["Associated Press"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-death-toll-bundibugyo-virus-response-treatment-269eac4d8a93be912459486428ef2f94",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": ["Nyakunde", "Ituri", "Democratic Republic of the Congo"],
+    "starting_date": "2026-07-15",
+    "end_date": null,
+    "topic": "attack-related response disruption",
+    "effectiveness_description": "Associated Press reported on 2026-07-30 that international response partners temporarily relocated after a 2026-07-15 attack on a Nyakunde hospital and treatment centre following a patient's death. Officials said the relocation disrupted surveillance, contact tracing and supplies; Africa CDC said teams could redeploy as soon as the following week after local security stabilised.",
+    "direction": "not_working",
     "confidence": "low"
   }
 ]

@@ -160,5 +160,47 @@
     "finding_description": "On 2026-07-27, AFP and Gulf News each attributed a different outbreak total to official or government data: Gulf News reported a materially higher case and death tally than AFP. Neither article specified a sufficiently precise data cut-off to determine whether this reflects different reporting times or a genuine conflict, so the discrepancy is flagged rather than resolved.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": ["Associated Press"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-food-united-nations-agency-288100564a7155ef6afffee6f2025b37",
+        "date_published": "2026-07-29",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "outbreak-related food and market disruption",
+    "finding_description": "Associated Press reported on 2026-07-29 that the Ebola outbreak was worsening food insecurity in eastern Congo: a WFP official said markets and supply routes were affected and malnutrition was rising. The report said outbreak-control border closures and restrictions on movement and large gatherings had disrupted businesses and increased food and fuel prices.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["Associated Press"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-maternal-mortality-childbirth-outbreak-932b867b7933c36c9ebf069b90e5cd60",
+        "date_published": "2026-08-03",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
+    "starting_date": "2026-05-25",
+    "end_date": "2026-07-19",
+    "topic": "maternal-health collateral impact",
+    "finding_description": "Associated Press reported on 2026-08-03 that maternal deaths in Ituri rose after the outbreak spread, alongside a growing share of childbirth deaths outside health centres, according to UNFPA data for 2026-05-25 to 2026-07-19. The article attributed the shadow crisis to women avoiding facilities and to outbreak response demands redirecting staff and supplies from maternal care; it did not establish Ebola infection as the cause of those maternal deaths.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

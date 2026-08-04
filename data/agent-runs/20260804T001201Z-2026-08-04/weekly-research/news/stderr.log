@@ -1,0 +1,11 @@
+2026-08-04T07:27:40.687000Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/acceptance_summary.json:
+      {
+        "agent": "social",
+        "source": "X/Twitter and Facebook (Insecurity Insight public monitoring)",
+        "source_type": "social_media",
+        "url": "https://insecurityinsight.org/wp-content/uploads/2026/06/9EBOLA2.pdf",
+2026-08-04T07:28:09.767646Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/acceptance_summary.json:
+        "url": "https://insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+2026-08-04T07:29:52.311816Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/screened_sources.json:
+  }
+]
