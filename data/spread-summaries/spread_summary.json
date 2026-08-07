@@ -326,6 +326,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Bunia",
@@ -333,10 +338,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Bunia health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-03, the report recorded 11 new confirmed cases, confirming continued active transmission."
+    "spread_description": "Bunia health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-04, INSP reported 25 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -417,6 +422,11 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Drodro",
@@ -424,10 +434,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-06-18",
-    "last_confirmed_case_date": "2026-07-31",
+    "last_confirmed_case_date": "2026-08-01",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Drodro health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-06-18. In reporting cumulative through 2026-07-31, the report recorded 1 new confirmed case, confirming continued active transmission."
+    "spread_description": "Drodro health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-06-18. WHO's 2026-08-02 geographic table explicitly dated the latest confirmed case to 2026-08-01, confirming that the zone remained active."
   },
   {
     "source": [
@@ -465,6 +475,11 @@
         "source": "INSP",
         "date_report": "2026-08-01",
         "file_name": "2026-07-31_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Fataki",
@@ -472,10 +487,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-06-16",
-    "last_confirmed_case_date": "2026-07-31",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Fataki health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-06-16. On 2026-07-31, the report recorded 8 new confirmed cases, establishing that the zone remained active."
+    "spread_description": "Fataki health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-04, INSP reported 5 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -710,6 +725,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Lita",
@@ -717,10 +737,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-29",
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Lita health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-03, the report recorded 1 new confirmed case, confirming continued active transmission."
+    "spread_description": "Lita health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-04, INSP reported 9 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -801,6 +821,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-26",
         "file_name": "2026-07-26_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Lolwa",
@@ -808,10 +833,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-06-30",
-    "last_confirmed_case_date": "2026-07-24",
+    "last_confirmed_case_date": "2026-07-29",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Lolwa health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-06-30. The most recent explicitly supported confirmed-case date is 2026-07-24. It remained active under the report's 21-day criterion."
+    "spread_description": "Lolwa health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-06-30. WHO's 2026-08-02 geographic table explicitly dated the latest confirmed case to 2026-07-29, confirming that the zone remained active."
   },
   {
     "source": [
@@ -892,6 +917,11 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Mambasa",
@@ -899,10 +929,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-31",
+    "last_confirmed_case_date": "2026-08-01",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Mambasa health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed in 2026-06-01 reporting; no reliable first-case date was stated. In reporting cumulative through 2026-07-31, the report recorded 1 new confirmed case, confirming continued active transmission."
+    "spread_description": "Mambasa health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. WHO's 2026-08-02 geographic table explicitly dated the latest confirmed case to 2026-08-01, confirming that the zone remained active."
   },
   {
     "source": [
@@ -998,6 +1028,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Mangala",
@@ -1005,10 +1040,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-29",
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Mangala health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-03, the report recorded 1 new confirmed case, confirming continued active transmission."
+    "spread_description": "Mangala health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-04, INSP reported 2 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -1071,6 +1106,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Mongbwalu",
@@ -1078,10 +1118,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Mongbwalu health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-03, the report recorded 1 new confirmed case, confirming continued active transmission."
+    "spread_description": "Mongbwalu health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-04, INSP reported 5 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -1217,6 +1257,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Nizi",
@@ -1224,10 +1269,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Nizi health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-03, the report recorded 8 new confirmed cases, confirming continued active transmission."
+    "spread_description": "Nizi health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-04, INSP reported 21 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -1386,6 +1431,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Rwampara",
@@ -1393,10 +1443,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Rwampara health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-03, the report recorded 19 new confirmed cases, confirming continued active transmission."
+    "spread_description": "Rwampara health zone in Ituri, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-04, INSP reported 18 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -1575,6 +1625,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Butembo",
@@ -1582,10 +1637,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Butembo health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-03, the report recorded 2 new confirmed cases, confirming continued active transmission."
+    "spread_description": "Butembo health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-04, INSP reported 3 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -1713,6 +1768,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Katwa",
@@ -1720,10 +1780,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Katwa health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-03, the report recorded 9 new confirmed cases, confirming active transmission."
+    "spread_description": "Katwa health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. It was already affected when first explicitly listed; no reliable first-case date was stated. On 2026-08-04, INSP reported 5 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -1905,6 +1965,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Musienene",
@@ -1912,10 +1977,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": "2026-06-16",
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Musienene health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-03, the report recorded 1 new confirmed case, confirming active transmission."
+    "spread_description": "Musienene health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-04, INSP reported 1 new confirmed case, confirming continued active transmission."
   },
   {
     "source": [
@@ -2140,6 +2205,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Isiro",
@@ -2147,10 +2217,10 @@
     "country": "DRC",
     "province": "Haut-Uélé",
     "first_case_date": "2026-07-13",
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Isiro health zone in Haut-Uélé, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-03, two new confirmed cases were reported; both had died and were confirmed by swab, confirming continued active transmission."
+    "spread_description": "Isiro health zone in Haut-Uélé, DRC, reported confirmed Bundibugyo virus disease. On 2026-08-04, INSP reported 4 new confirmed cases, confirming continued active transmission."
   },
   {
     "source": [
@@ -2193,6 +2263,11 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Pawa",
@@ -2200,10 +2275,10 @@
     "country": "DRC",
     "province": "Haut-Uélé",
     "first_case_date": "2026-07-13",
-    "last_confirmed_case_date": "2026-07-31",
+    "last_confirmed_case_date": "2026-08-01",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Pawa health zone in Haut-Uélé, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-13. In reporting cumulative through 2026-07-31, the report recorded 2 new confirmed cases, confirming continued active transmission."
+    "spread_description": "Pawa health zone in Haut-Uélé, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-13. WHO's 2026-08-02 geographic table explicitly dated the latest confirmed case to 2026-08-01, confirming that the zone remained active."
   },
   {
     "source": [
@@ -2263,6 +2338,11 @@
         "source": "INSP",
         "date_report": "2026-08-02",
         "file_name": "2026-08-01_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Wamba",
@@ -2270,10 +2350,10 @@
     "country": "DRC",
     "province": "Haut-Uélé",
     "first_case_date": "2026-07-10",
-    "last_confirmed_case_date": "2026-07-31",
+    "last_confirmed_case_date": "2026-08-01",
     "status": "active",
     "spread_pathway": "The initial cases were imported/reclassified from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Wamba health zone in Haut-Uélé, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-10. In reporting cumulative through 2026-07-31, the report recorded 1 new confirmed case, confirming continued active transmission. The initial cases were imported/reclassified from Nia Nia Health Zone in Ituri."
+    "spread_description": "Wamba health zone in Haut-Uélé, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-10. WHO's 2026-08-02 geographic table explicitly dated the latest confirmed case to 2026-08-01, confirming that the zone remained active. The initial cases were imported/reclassified from Nia Nia Health Zone in Ituri."
   },
   {
     "source": [
@@ -2290,6 +2370,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-12",
         "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Lubunga",
@@ -2298,9 +2383,9 @@
     "province": "Tshopo",
     "first_case_date": "2026-07-07",
     "last_confirmed_case_date": "2026-07-11",
-    "status": "active",
+    "status": "silent",
     "spread_pathway": "A confirmed patient escaped from Nia Nia Hospital in Ituri and was found in Lubunga on 2026-07-07.",
-    "spread_description": "Lubunga health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-07. WHO's 2026-07-12 geographic table explicitly dated the latest confirmed case to 2026-07-11. The zone remained active. A confirmed patient had escaped from Nia Nia Hospital in Ituri and was found in Lubunga."
+    "spread_description": "Lubunga health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-07. WHO's 2026-07-12 geographic table explicitly dated the latest confirmed case to 2026-07-11. By 2026-08-02, 22 days had passed since the latest confirmed case, placing the zone in the silent 21–42-day interval. A confirmed patient had escaped from Nia Nia Hospital in Ituri and was found in Lubunga."
   },
   {
     "source": [
@@ -2322,6 +2407,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-12",
         "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Makiso-Kisangani",
@@ -2330,9 +2420,9 @@
     "province": "Tshopo",
     "first_case_date": null,
     "last_confirmed_case_date": "2026-07-11",
-    "status": "active",
+    "status": "silent",
     "spread_pathway": "The Tshopo cases were linked to and described as imported from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Makiso-Kisangani health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and the zone remained active. Epidemiological investigations linked the Tshopo cases to transmission originating in Nia Nia Health Zone, Ituri."
+    "spread_description": "Makiso-Kisangani health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and by 2026-08-02, 22 days had passed without a new confirmed case, placing the zone in the silent 21–42-day interval. Epidemiological investigations linked the Tshopo cases to transmission originating in Nia Nia Health Zone, Ituri."
   },
   {
     "source": [
@@ -2354,6 +2444,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-12",
         "file_name": "2026-07-12_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Mangobo",
@@ -2362,9 +2457,9 @@
     "province": "Tshopo",
     "first_case_date": null,
     "last_confirmed_case_date": "2026-07-11",
-    "status": "active",
+    "status": "silent",
     "spread_pathway": "The Tshopo cases were linked to and described as imported from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Mangobo health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and the zone remained active. Epidemiological investigations linked the Tshopo cases to transmission originating in Nia Nia Health Zone, Ituri."
+    "spread_description": "Mangobo health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and by 2026-08-02, 22 days had passed without a new confirmed case, placing the zone in the silent 21–42-day interval. Epidemiological investigations linked the Tshopo cases to transmission originating in Nia Nia Health Zone, Ituri."
   },
   {
     "source": [
@@ -2432,6 +2527,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Ituri",
@@ -2439,10 +2539,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Ituri province in DRC remained the outbreak epicentre. On 2026-08-03, 58 new confirmed cases were reported across 11 already affected health zones, confirming continued active transmission."
+    "spread_description": "Ituri province in DRC remained affected. On 2026-08-04, INSP reported 85 new confirmed cases across seven already affected health zones, confirming continued active transmission."
   },
   {
     "source": [
@@ -2510,6 +2610,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "North Kivu",
@@ -2517,10 +2622,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "North Kivu province in DRC remained affected. On 2026-08-03, 12 new confirmed cases were reported in Katwa, Butembo and Musienene, confirming continued active transmission across the province's 12 affected health zones."
+    "spread_description": "North Kivu province in DRC remained affected. On 2026-08-04, INSP reported 10 new confirmed cases in Katwa, Butembo, Kalunguta and Musienene, confirming continued active transmission."
   },
   {
     "source": [
@@ -2573,6 +2678,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "South Kivu",
@@ -2583,7 +2693,7 @@
     "last_confirmed_case_date": "2026-06-10",
     "status": "ended",
     "spread_pathway": "The confirmed fatal case was imported from Tshopo province.",
-    "spread_description": "South Kivu province in DRC remained affected only in Miti-Murhesa health zone, with three cumulative confirmed cases, including a confirmed fatal case imported from Tshopo province. The latest confirmed case was dated 2026-06-10. By 2026-08-03 the report stated 54 days without a new confirmed case, beyond the 42-day threshold; the provincial episode remained ended."
+    "spread_description": "South Kivu province in DRC remained affected only in Miti-Murhesa health zone, with three cumulative confirmed cases, including a confirmed fatal case imported from Tshopo province. The latest confirmed case was dated 2026-06-10. By 2026-08-04 the report stated 56 days without a new confirmed case, beyond the 42-day threshold; the provincial episode remained ended."
   },
   {
     "source": [
@@ -2646,6 +2756,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Haut-Uélé",
@@ -2653,10 +2768,10 @@
     "country": "DRC",
     "province": "Haut-Uélé",
     "first_case_date": "2026-07-10",
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": "Initial affected cases were imported/reclassified from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Haut-Uélé province in DRC remained affected; its initial cases were imported or reclassified from Nia Nia Health Zone in Ituri. On 2026-08-03, two new confirmed cases were reported in Isiro, confirming continued active transmission in the province."
+    "spread_description": "Haut-Uélé province in DRC remained affected. On 2026-08-04, INSP reported 4 new confirmed cases all in Isiro, confirming continued active transmission. Initial affected cases were imported/reclassified from Nia Nia Health Zone in Ituri."
   },
   {
     "source": [
@@ -2782,6 +2897,11 @@
         "source": "INSP",
         "date_report": "2026-08-04",
         "file_name": "2026-08-03_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "DRC",
@@ -2789,10 +2909,10 @@
     "country": "DRC",
     "province": null,
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-08-03",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Laboratory testing confirmed Bundibugyo virus disease in DRC on 2026-05-14, and the country officially declared the outbreak on 2026-05-15. On 2026-08-03, 72 new confirmed cases showed continued active transmission in Ituri, North Kivu and Haut-Uélé; no new health zone was affected, leaving 51 affected health zones across five provinces."
+    "spread_description": "Laboratory testing confirmed Bundibugyo virus disease in DRC on 2026-05-14, and the country officially declared the outbreak on 2026-05-15. On 2026-08-04, 99 new confirmed cases were reported in Ituri, North Kivu and Haut-Uélé; no new health zone was affected, leaving 51 affected health zones across five provinces."
   },
   {
     "source": [
@@ -2980,6 +3100,11 @@
         "source": "INSP",
         "date_report": "2026-08-03",
         "file_name": "2026-08-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_INSP_report.pdf"
       }
     ],
     "location": "Kalunguta",
@@ -2987,20 +3112,26 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": "2026-07-26",
-    "last_confirmed_case_date": "2026-08-02",
+    "last_confirmed_case_date": "2026-08-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Kalunguta health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. This was the continuing re-introduction episode that began after the earlier episode had ended. On 2026-08-02, the report recorded 1 new confirmed case, confirming active transmission."
+    "spread_description": "Kalunguta health zone in North Kivu, DRC, reported confirmed Bundibugyo virus disease. This is the continuing re-introduction episode after the earlier episode ended. On 2026-08-04, INSP reported 1 new confirmed case, confirming continued active transmission."
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfroWHO"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-07-31",
         "file_name": "2026-07-30_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Kabondo",
@@ -3008,14 +3139,15 @@
     "country": "DRC",
     "province": "Tshopo",
     "first_case_date": null,
-    "last_confirmed_case_date": null,
-    "status": null,
+    "last_confirmed_case_date": "2026-07-27",
+    "status": "active",
     "spread_pathway": null,
-    "spread_description": "Kabondo health zone in Tshopo, DRC, was explicitly listed as affected and had one cumulative confirmed Bundibugyo virus disease case as of 2026-07-30. The report did not reliably state the first or latest case date, the introduction pathway, or enough timing detail to determine current status."
+    "spread_description": "Kabondo health zone in Tshopo, DRC, was one of the latest affected health zones in WHO's 2026-08-02 report. It had one cumulative confirmed Bundibugyo virus disease case, dated 2026-07-27 as the latest case; no reliable first-case date or introduction pathway was stated."
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -3027,6 +3159,11 @@
         "source": "INSP",
         "date_report": "2026-08-03",
         "file_name": "2026-08-02_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Wanie-Rukula",
@@ -3042,7 +3179,8 @@
   {
     "source": [
       "INSP",
-      "AfricaCDC"
+      "AfricaCDC",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -3054,6 +3192,11 @@
         "source": "AfricaCDC",
         "date_report": "2026-08-03",
         "file_name": "2026-08-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Lubero",
@@ -3068,13 +3211,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfroWHO"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-08-03",
         "file_name": "2026-08-02_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-08-02",
+        "file_name": "2026-08-02_afro_who_reports.pdf"
       }
     ],
     "location": "Vuhovi",
