@@ -2859,10 +2859,28 @@ OFFLINE_MOBILITY_CONFIG = Path(
 )
 DEPLOY_KEY = Path(os.environ.get("DEPLOY_KEY", "/opt/pipeline/deploy_key"))
 FAILED_ROOT = Path(os.environ.get("FAILED_ROOT", "/opt/pipeline/failed-runs"))
+LOG_ROOT = Path(os.environ.get("LOG_ROOT", "/var/log/ebola-codex"))
+WORKFLOW_LOG = Path(
+    os.environ.get(
+        "AGENT_WORKFLOW_LOG",
+        "/home/iru-mls/Desktop/agent_workflow_log.txt",
+    )
+)
+WORKFLOW_LOG_OWNER = os.environ.get("AGENT_WORKFLOW_LOG_OWNER", "iru-mls")
 ONLINE_AUTH_SLOTS = ("01", "02", "03", "04", "05", "06")
 NO_LIMITS_AUTH_SLOT = "07"
 # Reject "." and ".." explicitly: run ids become path components.
 RUN_ID_RE = re.compile(r"^(?!\.{1,2}$)[A-Za-z0-9._-]+$")
+FAILURE_HINT_RE = re.compile(
+    r"(error|failed|timeout|service unavailable|websocket|model|capacity|flagged|risk)",
+    re.IGNORECASE,
+)
+AUDIT_RE = re.compile(
+    r"(?:failed-run|validation-failure) audit retained at (?P<path>\S+)"
+)
+FORECAST_FAILURE_RE = re.compile(
+    r"orchestrate\.py: forecast subtask failed: (?P<label>[^:]+): (?P<reason>.*)$"
+)
 
 # Seeded into the report-summaries workspace. data/web_research is deliberately
 # absent: it belongs to the weekly-research phases, and no report agent reads or
@@ -3480,6 +3498,333 @@ def archive_validation_failure(
         mode = item.stat().st_mode & 0o7777
         os.chmod(item, mode & ~0o077)
     print(f"validation-failure audit retained at {destination}", file=sys.stderr)
+
+
+def read_json_file(path: Path) -> dict[str, object] | None:
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    return payload if isinstance(payload, dict) else None
+
+
+def int_field(payload: dict[str, object], key: str, default: int = 0) -> int:
+    try:
+        return int(payload.get(key, default))
+    except (TypeError, ValueError):
+        return default
+
+
+def brief_message(value: object, limit: int = 700) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, (dict, list)):
+        text = json.dumps(value, sort_keys=True)
+    else:
+        text = str(value)
+    text = " ".join(text.split())
+    if len(text) > limit:
+        return text[: limit - 3] + "..."
+    return text
+
+
+def append_unique(messages: list[str], value: object) -> None:
+    message = brief_message(value)
+    if message and message not in messages:
+        messages.append(message)
+
+
+def collect_event_failure_messages(
+    payload: dict[str, object],
+    messages: list[str],
+) -> None:
+    event_type = str(payload.get("type") or "")
+    if event_type == "turn.failed":
+        error = payload.get("error")
+        if isinstance(error, dict):
+            append_unique(messages, error.get("message") or error)
+        else:
+            append_unique(messages, payload.get("message") or error)
+    elif event_type == "item.completed":
+        item = payload.get("item")
+        if isinstance(item, dict) and item.get("type") == "error":
+            append_unique(messages, item.get("message") or item)
+    elif event_type == "error":
+        append_unique(messages, payload.get("message") or payload.get("error") or payload)
+
+    nested = payload.get("payload")
+    if isinstance(nested, dict):
+        collect_event_failure_messages(nested, messages)
+
+
+def failure_messages_from_audit(audit_dir: Path, limit: int = 3) -> list[str]:
+    messages: list[str] = []
+    events = audit_dir / "events.jsonl"
+    if events.is_file():
+        try:
+            with events.open(encoding="utf-8") as handle:
+                for line in handle:
+                    try:
+                        payload = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    if isinstance(payload, dict):
+                        collect_event_failure_messages(payload, messages)
+                    if len(messages) >= limit:
+                        break
+        except OSError:
+            pass
+
+    stderr = audit_dir / "stderr.log"
+    if not messages and stderr.is_file():
+        try:
+            with stderr.open(encoding="utf-8", errors="replace") as handle:
+                for line in handle:
+                    if FAILURE_HINT_RE.search(line):
+                        append_unique(messages, line)
+                    if len(messages) >= limit:
+                        break
+        except OSError:
+            pass
+
+    reason = audit_dir / "failure-reason.txt"
+    if reason.is_file():
+        try:
+            text = reason.read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            text = ""
+        if not messages:
+            append_unique(messages, text)
+        elif "codex/container exit status 1" not in text:
+            append_unique(messages, text)
+
+    return messages[:limit]
+
+
+def phase_from_log_name(run_id: str, log_path: Path) -> str:
+    prefix = f"{run_id}-"
+    name = log_path.name
+    if name.startswith(prefix) and name.endswith(".log"):
+        phase = name[len(prefix) : -4]
+    else:
+        phase = log_path.stem
+    return {
+        "research": "weekly-research",
+        "research-flexible": "weekly-research-flexible",
+    }.get(phase, phase)
+
+
+def collect_failure_audits(run_id: str) -> tuple[dict[str, list[Path]], dict[str, list[Path]]]:
+    by_forecast_label: dict[str, list[Path]] = {}
+    by_phase: dict[str, list[Path]] = {}
+    for log_path in sorted(LOG_ROOT.glob(f"{run_id}-*.log")):
+        phase = phase_from_log_name(run_id, log_path)
+        try:
+            lines = log_path.read_text(encoding="utf-8", errors="replace").splitlines()
+        except OSError:
+            continue
+        for index, line in enumerate(lines):
+            audit_match = AUDIT_RE.search(line)
+            if not audit_match:
+                continue
+            audit_path = Path(audit_match.group("path"))
+            forecast_label = None
+            if phase == "forecasts":
+                for nearby in lines[index + 1 : index + 9]:
+                    forecast_match = FORECAST_FAILURE_RE.search(nearby)
+                    if forecast_match:
+                        forecast_label = forecast_match.group("label")
+                        break
+            if forecast_label:
+                by_forecast_label.setdefault(forecast_label, []).append(audit_path)
+            else:
+                by_phase.setdefault(phase, []).append(audit_path)
+    return by_forecast_label, by_phase
+
+
+def forecast_label(item: object) -> str:
+    if not isinstance(item, dict):
+        return "unknown"
+    return "/".join(
+        str(item.get(part) or "unknown")
+        for part in ("setting", "mode", "task")
+    )
+
+
+def append_workflow_log(summary: str, log_path: Path | None) -> None:
+    if log_path is None:
+        return
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    with log_path.open("a", encoding="utf-8") as handle:
+        handle.write(summary.rstrip() + "\n\n")
+    os.chmod(log_path, 0o644)
+    if os.geteuid() == 0 and WORKFLOW_LOG_OWNER:
+        try:
+            shutil.chown(log_path, user=WORKFLOW_LOG_OWNER)
+        except (LookupError, PermissionError, OSError):
+            pass
+
+
+def summarize_workflow(
+    run_id: str,
+    *,
+    exit_code: int,
+    log_path: Path | None,
+) -> str:
+    audit_by_label, audit_by_phase = collect_failure_audits(run_id)
+    agent_root = REPO / "data/agent-runs" / run_id
+    rows: list[dict[str, str]] = []
+
+    def add_task(
+        phase: str,
+        task: str,
+        status: str,
+        message: object = "",
+    ) -> None:
+        rows.append(
+            {
+                "phase": phase,
+                "task": task,
+                "status": status,
+                "message": brief_message(message),
+            }
+        )
+
+    report = read_json_file(agent_root / "report-summaries" / "phase-manifest.json")
+    if report is not None:
+        pending = report.get("pending_reports_per_task")
+        skipped = {
+            str(task)
+            for task in report.get("tasks_skipped_no_pending_reports", [])
+            if isinstance(task, str)
+        }
+        completed_budget = int_field(report, "tasks_completed")
+        if isinstance(pending, dict):
+            for task, _, _ in REPORT_TASKS:
+                try:
+                    pending_count = int(pending.get(task, 0))
+                except (TypeError, ValueError):
+                    pending_count = 0
+                if task in skipped or pending_count == 0:
+                    add_task("report-summaries", task, "skipped")
+                elif completed_budget > 0:
+                    add_task("report-summaries", task, "completed")
+                    completed_budget -= 1
+                else:
+                    add_task(
+                        "report-summaries",
+                        task,
+                        "failed",
+                        "phase manifest did not record this task as completed",
+                    )
+
+    weekly = read_json_file(agent_root / "weekly-research" / "phase-manifest.json")
+    if weekly is not None:
+        order = weekly.get("repository_agent_order")
+        tasks = order if isinstance(order, list) and order else ["news", "social"]
+        for task in tasks:
+            add_task("weekly-research", str(task), "completed")
+
+    flexible = read_json_file(
+        agent_root / "weekly-research-flexible" / "phase-manifest.json"
+    )
+    if flexible is not None:
+        add_task("weekly-research-flexible", "flexible", "completed")
+
+    mobility = read_json_file(agent_root / "mobility-summary" / "phase-manifest.json")
+    if mobility is not None:
+        add_task("mobility-summary", "mobility-summary", "completed")
+
+    forecasts = read_json_file(agent_root / "forecasts" / "phase-manifest.json")
+    if forecasts is not None:
+        completed = forecasts.get("completed_subtasks")
+        if isinstance(completed, list):
+            for item in completed:
+                add_task("forecasts", forecast_label(item), "completed")
+        missing = forecasts.get("missing_subtasks")
+        if isinstance(missing, list):
+            for item in missing:
+                label = forecast_label(item)
+                messages: list[str] = []
+                for audit_path in audit_by_label.get(label, []):
+                    for message in failure_messages_from_audit(audit_path):
+                        append_unique(messages, message)
+                if not messages and isinstance(item, dict):
+                    append_unique(messages, item.get("reason"))
+                add_task("forecasts", label, "failed", "; ".join(messages))
+    elif audit_by_label:
+        for label, audit_paths in audit_by_label.items():
+            messages: list[str] = []
+            for audit_path in audit_paths:
+                for message in failure_messages_from_audit(audit_path):
+                    append_unique(messages, message)
+            add_task("forecasts", label, "failed", "; ".join(messages))
+
+    known_failed = {
+        (row["phase"], row["task"])
+        for row in rows
+        if row["status"] == "failed"
+    }
+    for phase, audit_paths in sorted(audit_by_phase.items()):
+        for audit_path in audit_paths:
+            task = audit_path.name
+            if (phase, task) in known_failed:
+                continue
+            messages = failure_messages_from_audit(audit_path)
+            add_task(phase, task, "failed", "; ".join(messages))
+
+    phase_order: list[str] = []
+    phase_counts: dict[str, dict[str, int]] = {}
+    for row in rows:
+        phase = row["phase"]
+        if phase not in phase_counts:
+            phase_order.append(phase)
+            phase_counts[phase] = {"completed": 0, "failed": 0, "skipped": 0}
+        phase_counts[phase][row["status"]] = phase_counts[phase].get(row["status"], 0) + 1
+
+    completed_total = sum(1 for row in rows if row["status"] == "completed")
+    failed_total = sum(1 for row in rows if row["status"] == "failed")
+    skipped_total = sum(1 for row in rows if row["status"] == "skipped")
+    total = len(rows)
+
+    lines = [
+        "=" * 72,
+        f"Agent workflow summary: {run_id}",
+        f"Finished at UTC: {utc_now()}",
+        f"Nightly exit code: {exit_code}",
+        (
+            "Agent tasks: "
+            f"{completed_total} succeeded, {failed_total} failed, "
+            f"{skipped_total} skipped, {total} total"
+        ),
+    ]
+    if phase_order:
+        lines.append("Phases:")
+        for phase in phase_order:
+            counts = phase_counts[phase]
+            phase_total = sum(counts.values())
+            lines.append(
+                "  - "
+                f"{phase}: {counts.get('completed', 0)} succeeded, "
+                f"{counts.get('failed', 0)} failed, "
+                f"{counts.get('skipped', 0)} skipped, {phase_total} total"
+            )
+    if failed_total:
+        lines.append("Failed tasks:")
+        for row in rows:
+            if row["status"] != "failed":
+                continue
+            message = row["message"] or "(no explicit failure message found)"
+            lines.append(f"  - {row['phase']}/{row['task']}: {message}")
+    else:
+        lines.append("Failed tasks: none")
+    if log_path is not None:
+        lines.append(f"Summary log: {log_path}")
+    lines.append("=" * 72)
+
+    summary = "\n".join(lines)
+    append_workflow_log(summary, log_path)
+    return summary
 
 
 def new_workspace(prefix: str) -> tuple[Path, tempfile.TemporaryDirectory[str]]:
@@ -4772,9 +5117,22 @@ def main() -> int:
             "weekly-research-flexible",
             "forecasts",
             "forecast-index",
+            "summarize-run",
         ),
     )
     parser.add_argument("run_id")
+    parser.add_argument(
+        "--exit-code",
+        type=int,
+        default=0,
+        help="nightly controller exit code to include in summarize-run output",
+    )
+    parser.add_argument(
+        "--workflow-log",
+        type=Path,
+        default=WORKFLOW_LOG,
+        help="local file that receives a copy of summarize-run output",
+    )
     parser.add_argument(
         "--pause-after-report-task",
         action="store_true",
@@ -4785,6 +5143,15 @@ def main() -> int:
     args = parser.parse_args()
     if not RUN_ID_RE.fullmatch(args.run_id):
         fail("run_id may contain only letters, digits, dot, underscore, and hyphen")
+    if args.phase == "summarize-run":
+        print(
+            summarize_workflow(
+                args.run_id,
+                exit_code=args.exit_code,
+                log_path=args.workflow_log,
+            )
+        )
+        return 0
     if args.phase != "report-summaries" and args.pause_after_report_task:
         fail("--pause-after-report-task may be used only with report-summaries")
 
@@ -4828,7 +5195,7 @@ awk '
   seen && /^```python$/ {inside=1; next}
   inside && /^```$/ {exit}
   inside {print}
-' 'SETUP(11).md' | sudo tee /opt/pipeline/orchestrate.py >/dev/null
+' SETUP_AgentOrchestration.md | sudo tee /opt/pipeline/orchestrate.py >/dev/null
 ```
 
 ```bash
@@ -4885,6 +5252,11 @@ A failed run can be restarted manually from its per-phase markers (`collect.ok`,
 `research-flexible.ok`, `forecasts.ok`), so a Flexible failure never reruns
 News, Social, or the report agents.
 
+At exit, the controller prints a local agent workflow summary and appends the
+same text to `/home/iru-mls/Desktop/agent_workflow_log.txt`. This file lives
+outside the repository and is never pushed. Override the destination with
+`AGENT_WORKFLOW_LOG` if the desktop path changes.
+
 Save as `/usr/local/sbin/ebola-codex-nightly`:
 
 ```bash
@@ -4922,6 +5294,18 @@ else
   printf '%s\n' "$RUN_ID" > "$RUN_STATE/run-id"
   chmod 0600 "$RUN_STATE/run-id"
 fi
+
+WORKFLOW_LOG="${AGENT_WORKFLOW_LOG:-/home/iru-mls/Desktop/agent_workflow_log.txt}"
+
+summarize_agent_workflow() {
+  local rc=$?
+  trap - EXIT
+  /opt/pipeline/orchestrate.py summarize-run "$RUN_ID" \
+    --exit-code "$rc" \
+    --workflow-log "$WORKFLOW_LOG" || true
+  exit "$rc"
+}
+trap summarize_agent_workflow EXIT
 
 COLLECT_STATUS="$RUN_STATE/collect-status.json"
 COLLECT_PID=""
