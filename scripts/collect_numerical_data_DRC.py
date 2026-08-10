@@ -283,6 +283,7 @@ def fetch_national_csv(
     force: bool,
     dry_run: bool,
     used_directory_cache: bool,
+    allow_local_cache_on_error: bool,
 ) -> CsvState:
     previous = metadata.get("github", {}).get("files", {}).get(source.filename, {})
     needs_download = force or (
@@ -298,7 +299,28 @@ def fetch_national_csv(
     elif needs_download:
         if not source.raw_url:
             raise RuntimeError(f"No raw URL available for {source.filename}")
-        raw_bytes = request_bytes(session, source.raw_url)
+        try:
+            raw_bytes = request_bytes(session, source.raw_url)
+        except requests.RequestException as exc:
+            if not allow_local_cache_on_error or not source.out_path.exists():
+                raise RuntimeError(
+                    f"GitHub raw CSV request failed for {source.filename}: {exc}"
+                ) from exc
+            print(
+                "GitHub raw CSV request failed for "
+                f"{source.filename}; using local cache: {exc}",
+                file=sys.stderr,
+            )
+            raw_bytes = source.out_path.read_bytes()
+            rows, column = parse_indicator_csv(raw_bytes, source.filename)
+            return CsvState(
+                source=source,
+                rows=rows,
+                column=column,
+                latest_row=latest_csv_row(rows),
+                downloaded=False,
+                used_local_cache=True,
+            )
         rows, column = parse_indicator_csv(raw_bytes, source.filename)
         if not dry_run:
             atomic_write_bytes(source.out_path, raw_bytes)
@@ -351,6 +373,7 @@ def fetch_national_csvs(
             force=force,
             dry_run=dry_run,
             used_directory_cache=used_directory_cache,
+            allow_local_cache_on_error=allow_local_cache_on_error,
         )
         for source in sources
     ]

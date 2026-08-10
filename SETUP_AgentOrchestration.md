@@ -2696,6 +2696,12 @@ fi
 
 Save as `/opt/pipeline/collect-data.sh`:
 
+The deterministic collector treats source-specific jobs as independent. If one
+data source is temporarily unavailable, that collector is recorded in
+`collect-status.json` and the wrapper continues with the next source. Repository
+setup, dependency installation, commit, rebase, and push failures are still
+fatal because they affect the whole collection workspace.
+
 ```bash
 #!/usr/bin/env bash
 set -euo pipefail
@@ -2712,6 +2718,7 @@ BRANCH=main
 DEPLOY_KEY=/opt/pipeline/deploy_key
 VENV=/opt/pipeline/collector-venv
 STATE=/var/lib/ebola-codex
+COLLECTOR_TOTAL=6
 
 [ -d "$REPO/.git" ] || { echo "not a Git checkout: $REPO" >&2; exit 2; }
 [ -x "$VENV/bin/python" ] || { echo "missing collector venv: $VENV" >&2; exit 2; }
@@ -2726,6 +2733,28 @@ export GIT_SSH_COMMAND="ssh -i $DEPLOY_KEY -o IdentitiesOnly=yes -o StrictHostKe
 REMOTE="$(git -C "$REPO" remote get-url origin)"
 git clone -q --branch "$BRANCH" --single-branch "$REMOTE" "$WORK/repo"
 cd "$WORK/repo"
+COLLECTION_FAILURES_JSONL="$WORK/collection-failures.jsonl"
+COLLECTION_FAILURES_JSON="$WORK/collection-failures.json"
+: > "$COLLECTION_FAILURES_JSONL"
+
+run_collector() {
+  local name="$1"
+  shift
+  echo "collector starting: $name"
+  if "$VENV/bin/python" "$@"; then
+    echo "collector succeeded: $name"
+    return 0
+  fi
+
+  local rc=$?
+  echo "collector failed: $name (exit=$rc); continuing" >&2
+  jq -n \
+    --arg name "$name" \
+    --argjson exit_code "$rc" \
+    '{name:$name,exit_code:$exit_code}' \
+    >> "$COLLECTION_FAILURES_JSONL"
+  return 0
+}
 
 # Keep the collector environment synchronized with the repository's declared
 # dependencies, but only reinstall when requirements.txt changes.
@@ -2742,12 +2771,14 @@ if [ -f requirements.txt ]; then
   fi
 fi
 
-"$VENV/bin/python" scripts/collect_AfricaCDC_reports.py
-"$VENV/bin/python" scripts/collect_AfricanWHO_reports.py
-"$VENV/bin/python" scripts/collect_INSP_reports.py
-"$VENV/bin/python" scripts/collect_numerical_data_DRC.py
-"$VENV/bin/python" scripts/collect_numerical_data_uganda.py
-"$VENV/bin/python" scripts/collect_mobility_data.py check
+run_collector "AfricaCDC reports" scripts/collect_AfricaCDC_reports.py
+run_collector "African WHO reports" scripts/collect_AfricanWHO_reports.py
+run_collector "INSP reports" scripts/collect_INSP_reports.py
+run_collector "DRC numerical data" \
+  scripts/collect_numerical_data_DRC.py --allow-local-cache-on-github-error
+run_collector "Uganda numerical data" scripts/collect_numerical_data_uganda.py
+run_collector "Mobility data check" scripts/collect_mobility_data.py check
+jq -s '.' "$COLLECTION_FAILURES_JSONL" > "$COLLECTION_FAILURES_JSON"
 
 # Only deterministic data paths are eligible for this commit.
 git add -A -- data
@@ -2755,7 +2786,18 @@ if git diff --cached --quiet; then
   jq -n \
     --arg run_id "$RUN_ID" \
     --arg completed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-    '{run_id:$run_id,data_changed:false,commit:null,completed_at_utc:$completed_at}' \
+    --argjson collector_total "$COLLECTOR_TOTAL" \
+    --slurpfile collection_failures "$COLLECTION_FAILURES_JSON" \
+    '{
+      run_id:$run_id,
+      data_changed:false,
+      commit:null,
+      completed_at_utc:$completed_at,
+      collector_total:$collector_total,
+      collector_failed:($collection_failures[0] | length),
+      collection_partial:(($collection_failures[0] | length) > 0),
+      collection_failures:$collection_failures[0]
+    }' \
     > "${STATUS_JSON}.tmp"
   chmod 0600 "${STATUS_JSON}.tmp"
   mv -f -- "${STATUS_JSON}.tmp" "$STATUS_JSON"
@@ -2781,8 +2823,20 @@ for attempt in 1 2 3; do
       --arg run_id "$RUN_ID" \
       --arg commit "$COMMIT" \
       --arg completed_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+      --argjson collector_total "$COLLECTOR_TOTAL" \
       --rawfile changed_paths "$CHANGED_PATHS" \
-      '{run_id:$run_id,data_changed:true,commit:$commit,completed_at_utc:$completed_at,changed_paths:($changed_paths|split("\n")|map(select(length>0)))}' \
+      --slurpfile collection_failures "$COLLECTION_FAILURES_JSON" \
+      '{
+        run_id:$run_id,
+        data_changed:true,
+        commit:$commit,
+        completed_at_utc:$completed_at,
+        changed_paths:($changed_paths|split("\n")|map(select(length>0))),
+        collector_total:$collector_total,
+        collector_failed:($collection_failures[0] | length),
+        collection_partial:(($collection_failures[0] | length) > 0),
+        collection_failures:$collection_failures[0]
+      }' \
       > "${STATUS_JSON}.tmp"
     chmod 0600 "${STATUS_JSON}.tmp"
     mv -f -- "${STATUS_JSON}.tmp" "$STATUS_JSON"
@@ -2860,6 +2914,7 @@ OFFLINE_MOBILITY_CONFIG = Path(
 DEPLOY_KEY = Path(os.environ.get("DEPLOY_KEY", "/opt/pipeline/deploy_key"))
 FAILED_ROOT = Path(os.environ.get("FAILED_ROOT", "/opt/pipeline/failed-runs"))
 LOG_ROOT = Path(os.environ.get("LOG_ROOT", "/var/log/ebola-codex"))
+RUN_STATE_ROOT = Path(os.environ.get("RUN_STATE_ROOT", "/var/lib/ebola-codex/runs"))
 WORKFLOW_LOG = Path(
     os.environ.get(
         "AGENT_WORKFLOW_LOG",
@@ -3508,6 +3563,32 @@ def read_json_file(path: Path) -> dict[str, object] | None:
     return payload if isinstance(payload, dict) else None
 
 
+def collect_status_for_run(run_id: str) -> dict[str, object] | None:
+    candidates: list[Path] = []
+    match = re.search(r"(\d{4}-\d{2}-\d{2})$", run_id)
+    if match:
+        candidates.append(RUN_STATE_ROOT / match.group(1) / "collect-status.json")
+    try:
+        for marker in RUN_STATE_ROOT.glob("*/run-id"):
+            try:
+                if marker.read_text(encoding="utf-8").strip() == run_id:
+                    candidates.append(marker.parent / "collect-status.json")
+            except OSError:
+                continue
+    except OSError:
+        pass
+
+    seen: set[Path] = set()
+    for candidate in candidates:
+        if candidate in seen:
+            continue
+        seen.add(candidate)
+        payload = read_json_file(candidate)
+        if payload is not None:
+            return payload
+    return None
+
+
 def int_field(payload: dict[str, object], key: str, default: int = 0) -> int:
     try:
         return int(payload.get(key, default))
@@ -3672,6 +3753,7 @@ def summarize_workflow(
     log_path: Path | None,
 ) -> str:
     audit_by_label, audit_by_phase = collect_failure_audits(run_id)
+    collect_status = collect_status_for_run(run_id)
     agent_root = REPO / "data/agent-runs" / run_id
     rows: list[dict[str, str]] = []
 
@@ -3798,6 +3880,26 @@ def summarize_workflow(
             f"{skipped_total} skipped, {total} total"
         ),
     ]
+    if collect_status is not None:
+        collector_total = int_field(collect_status, "collector_total")
+        collector_failed = int_field(collect_status, "collector_failed")
+        data_changed = str(collect_status.get("data_changed", "unknown")).lower()
+        lines.append(
+            "Data collection: "
+            f"{collector_total - collector_failed} succeeded, "
+            f"{collector_failed} failed, {collector_total} total, "
+            f"data_changed={data_changed}"
+        )
+        failures = collect_status.get("collection_failures")
+        if isinstance(failures, list) and failures:
+            lines.append("Data collection failures:")
+            for failure in failures:
+                if isinstance(failure, dict):
+                    name = failure.get("name", "unknown")
+                    exit_code = failure.get("exit_code", "unknown")
+                    lines.append(f"  - {name}: exit={exit_code}")
+                else:
+                    lines.append(f"  - {brief_message(failure)}")
     if phase_order:
         lines.append("Phases:")
         for phase in phase_order:
