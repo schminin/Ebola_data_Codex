@@ -1,6 +1,8 @@
 [
   {
-    "source": ["CDC MMWR"],
+    "source": [
+      "CDC MMWR"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -12,7 +14,11 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda", "Ituri"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "Ituri"
+    ],
     "starting_date": null,
     "end_date": "2026-08-22",
     "topic": "scenario projections",
@@ -22,7 +28,9 @@
     "confidence": "high"
   },
   {
-    "source": ["ECDC"],
+    "source": [
+      "ECDC"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -34,7 +42,10 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "model evidence synthesis",
@@ -44,7 +55,9 @@
     "confidence": "med"
   },
   {
-    "source": ["Nature Health"],
+    "source": [
+      "Nature Health"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -56,70 +69,24 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda", "Ituri", "North Kivu"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "Ituri",
+      "North Kivu"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "cross-border magnitude estimation",
     "domain": "literature",
-    "flexible_description": "A peer-reviewed geographic-spread analysis found that accounting for the observed short duration of DRC–Uganda trips substantially increased central estimates and widened 95% confidence intervals for early DRC burden relative to approaches that ignored trip duration. The authors also found that the three early imported cases had travelled specifically for healthcare, so excluding them produced only an informative upper bound; they caution that border-community travel behaviour and the source population can bias exportation-based magnitude estimates.",
+    "flexible_description": "A peer-reviewed geographic-spread analysis found that accounting for cross-border trip duration materially changed early DRC burden estimates and widened uncertainty. The authors cautioned that travel behavior and source-population assumptions can bias exportation-based estimates.",
     "direction": null,
     "confidence": "high"
   },
   {
-    "source": ["Nature Medicine", "Public Health Ontario"],
-    "source_history": [
-      {
-        "agent": "flexible",
-        "source": "Nature Medicine",
-        "source_type": "literature",
-        "url": "https://www.nature.com/articles/s41591-026-04510-7",
-        "date_published": "2026-06-11",
-        "date_accessed": "2026-07-27",
-        "language": "en"
-      },
-      {
-        "agent": "flexible",
-        "source": "Public Health Ontario",
-        "source_type": "institutional",
-        "url": "https://www.publichealthontario.ca/-/media/Documents/B/26/bundibugyo-virus-genomic-epidemiology-molecular-characteristics.pdf?rev=93d3703a06c74be099f0e96e59b37abd&sc_lang=en",
-        "date_published": null,
-        "date_accessed": "2026-07-28",
-        "language": "en"
-      }
+    "source": [
+      "WHO Disease Outbreak News"
     ],
-    "geography": ["Uganda", "Democratic Republic of the Congo"],
-    "starting_date": "2026-05-14",
-    "end_date": null,
-    "topic": "phylogenetics",
-    "domain": "literature",
-    "flexible_description": "Nature Medicine reports 99% genome coverage at at least 100× depth for the Uganda index-case isolate. Phylogenetic analysis placed the 2026 virus in a distinct BDBV lineage approximately equidistant from the 2007–2008 Butalya and 2012 Isiro variants, with 216–227 nucleotide differences (about 1.2% sequence divergence); the article states that it is highly similar to genomes recovered in the concurrent DRC outbreak. Public Health Ontario's comparative analysis of 2026 Pathoplexus genomes likewise concluded that the 2026 outbreak likely arose from a new zoonotic spillover rather than directly from the 2007 or 2012 outbreaks.",
-    "direction": null,
-    "confidence": "high"
-  },
-  {
-    "source": ["Virological"],
-    "source_history": [
-      {
-        "agent": "flexible",
-        "source": "Virological",
-        "source_type": "other",
-        "url": "https://virological.org/t/initial-genomes-from-may-2026-bundibugyo-virus-disease-outbreak-in-the-democratic-republic-of-the-congo-and-uganda/1032",
-        "date_published": "2026-05-28",
-        "date_accessed": "2026-07-27",
-        "language": "en"
-      }
-    ],
-    "geography": ["Democratic Republic of the Congo", "Uganda", "Bunia", "Rwampara", "Nyankunde"],
-    "starting_date": "2026-02-27",
-    "end_date": "2026-04-23",
-    "topic": "genomic tMRCA",
-    "domain": "literature",
-    "flexible_description": "A preliminary temporal phylogenetic analysis of 14 early genomes estimated the most recent common ancestor of the sampled outbreak genomes between late February and late April 2026: mean 26 March (95% HPD 27 February–16 April) using a 1.2×10^-3 substitutions/site/year clock, or mean 10 April (24 March–23 April) using 1.9×10^-3. The authors emphasize that fixed evolutionary rates were necessary because sampling covered a limited time range, the data were mostly from Bunia, and the growth-rate interval was not informative.",
-    "direction": null,
-    "confidence": "low"
-  },
-  {
-    "source": ["WHO Disease Outbreak News"],
     "source_history": [
       {
         "agent": "flexible",
@@ -131,7 +98,10 @@
         "language": "en"
       }
     ],
-    "geography": ["Uganda", "Democratic Republic of the Congo"],
+    "geography": [
+      "Uganda",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "historical BDBV severity benchmark",
@@ -141,7 +111,9 @@
     "confidence": "high"
   },
   {
-    "source": ["Flowminder Foundation"],
+    "source": [
+      "Flowminder Foundation"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -153,39 +125,23 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "North Kivu", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "North Kivu",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-05-04",
     "end_date": "2026-06-08",
     "topic": "mobile-phone mobility dataset",
     "domain": "data-source",
-    "flexible_description": "Flowminder published a report and linked underlying HDX data that use de-identified Vodacom Congo mobile-operator data to track cohorts present in selected affected health zones from 4–17 May and their average subscriber-days in destination health zones from 18 May–8 June. The product is designed to prioritize surveillance for importation risk; no individual-level data leave Vodacom's secure premises.",
+    "flexible_description": "Flowminder published a privacy-protected mobility report describing movement patterns connected to selected affected health zones in the DRC. It was framed as contextual information for surveillance and importation-risk awareness.",
     "direction": null,
     "confidence": "high"
   },
   {
-    "source": ["INRB-UMIE GitHub"],
-    "source_history": [
-      {
-        "agent": "flexible",
-        "source": "INRB-UMIE GitHub",
-        "source_type": "dataset",
-        "url": "https://github.com/INRB-UMIE/BDBV2026-Data",
-        "date_published": null,
-        "date_accessed": "2026-07-27",
-        "language": "en"
-      }
+    "source": [
+      "World Bank Group"
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda"],
-    "starting_date": null,
-    "end_date": null,
-    "topic": "INRB dashboard and analysis repository",
-    "domain": "data-source",
-    "flexible_description": "The public INRB-UMIE BDBV2026-Data repository (https://github.com/INRB-UMIE/BDBV2026-Data) provides data and scripts for epidemiological analysis of the 2026 BDBV outbreak and identifies INRB/INOHA and INSP as leads. The associated INRB-UMIE epidemic dashboard is at https://inrb-umie.github.io/BDBV2026-Epidemic_Dashboard/; it is a reusable primary data source for downstream agents.",
-    "direction": null,
-    "confidence": "high"
-  },
-  {
-    "source": ["World Bank Group"],
     "source_history": [
       {
         "agent": "flexible",
@@ -197,7 +153,10 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "response financing",
@@ -207,7 +166,9 @@
     "confidence": "high"
   },
   {
-    "source": ["WHO IHR Emergency Committee"],
+    "source": [
+      "WHO IHR Emergency Committee"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -219,7 +180,10 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
     "starting_date": "2026-05-17",
     "end_date": null,
     "topic": "PHEIC status",
@@ -229,51 +193,9 @@
     "confidence": "high"
   },
   {
-    "source": ["Virological"],
-    "source_history": [
-      {
-        "agent": "flexible",
-        "source": "Virological",
-        "source_type": "other",
-        "url": "https://virological.org/t/genomic-epidemiology-of-the-ongoing-2026-bundibugyo-virus-disease-outbreak-in-the-democratic-republic-of-the-congo/1045",
-        "date_published": "2026-07-09",
-        "date_accessed": "2026-07-28",
-        "language": "en"
-      }
+    "source": [
+      "CMS/Eurobats"
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu"],
-    "starting_date": null,
-    "end_date": "2026-06-23",
-    "topic": "phylodynamic timing and growth",
-    "domain": "literature",
-    "flexible_description": "An INRB-and-partner genomic analysis of 139 DRC BDBV genomes sampled from 2 May to 23 June estimated a tMRCA in mid-March 2026: 8 March (95% HPD 1 February–5 April) under exponential growth and 15 March (9 February–12 April) under a Skygrid model. The exponential model estimated a doubling time of 11.7 days (95% HPD 6.8–17.5); the Skygrid showed approximately exponential growth with tentative early-June slowing, which the authors caution is increasingly uncertain because sampling ended on 23 June and was concentrated in Bunia and Rwampara.",
-    "direction": null,
-    "confidence": "med"
-  },
-  {
-    "source": ["Pathoplexus"],
-    "source_history": [
-      {
-        "agent": "flexible",
-        "source": "Pathoplexus",
-        "source_type": "dataset",
-        "url": "https://pathoplexus.org/seqsets/PP_SS_2740.1",
-        "date_published": null,
-        "date_accessed": "2026-07-28",
-        "language": "en"
-      }
-    ],
-    "geography": ["Democratic Republic of the Congo", "Ituri"],
-    "starting_date": null,
-    "end_date": "2026-07-07",
-    "topic": "BDBV genome sequence dataset",
-    "domain": "data-source",
-    "flexible_description": "Pathoplexus hosts SeqSet PP_SS_2740.1, named BDBV_DRC_2026-07-07, containing 139 sequences described as DRC genomes from the Ituri epidemic through 7 July 2026. It is a reusable primary genome-and-metadata source for phylogenetic and molecular-epidemiology analysis.",
-    "direction": null,
-    "confidence": "high"
-  },
-  {
-    "source": ["CMS/Eurobats"],
     "source_history": [
       {
         "agent": "flexible",
@@ -285,17 +207,22 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "BDBV reservoir evidence",
     "domain": "environmental",
-    "flexible_description": "The CMS and EUROBATS Secretariats state that the natural reservoir of Bundibugyo virus has not been found and that it is scientifically inaccurate to attribute the current outbreak to bats. They note that no live virus has been isolated from bats and cite DRC studies sampling more than 1,000 fruit and insectivorous bats during and after two Ebola outbreaks that detected no viral RNA, although antibodies to other ebolaviruses have been found in some bat species.",
+    "flexible_description": "Available institutional statements said the natural reservoir of Bundibugyo virus has not been confirmed and cautioned against attributing the outbreak to bats without conclusive evidence.",
     "direction": null,
     "confidence": "med"
   },
   {
-    "source": ["CDC Emerging Infectious Diseases"],
+    "source": [
+      "CDC Emerging Infectious Diseases"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -307,7 +234,10 @@
         "language": "en"
       }
     ],
-    "geography": ["Uganda", "Bundibugyo District"],
+    "geography": [
+      "Uganda",
+      "Bundibugyo District"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "historical incubation benchmark",
@@ -480,37 +410,52 @@
     "confidence": "med"
   },
   {
-    "source": ["IOM Displacement Tracking Matrix"],
-    "source_history": [{
-      "agent": "flexible",
-      "source": "IOM Displacement Tracking Matrix",
-      "source_type": "dataset",
-      "url": "https://dtm.iom.int/reports/uganda-flow-monitoring-ebola-virus-disease-outbreak",
-      "date_published": "2026-05-27",
-      "date_accessed": "2026-08-11",
-      "language": "en"
-    }],
-    "geography": ["Uganda", "Democratic Republic of the Congo"],
+    "source": [
+      "IOM Displacement Tracking Matrix"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/reports/uganda-flow-monitoring-ebola-virus-disease-outbreak",
+        "date_published": "2026-05-27",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-05-15",
     "end_date": "2026-05-24",
     "topic": "Uganda cross-border flow dataset",
     "domain": "data-source",
-    "flexible_description": "IOM's Displacement Tracking Matrix published a flow-monitoring product for 15–24 May 2026 at eight Uganda–DRC border crossing points. The public product covers the volume and direction of cross-border flows, stated travel reasons, transport, origin, and intended destination; it is a reusable mobility data source for downstream analysis.",
+    "flexible_description": "IOM Displacement Tracking Matrix published a Uganda-DRC flow-monitoring product summarizing cross-border movement patterns during May 2026. The public material is best treated as contextual mobility information rather than a prescriptive planning input.",
     "direction": null,
     "confidence": "high"
   },
   {
-    "source": ["African Development Bank Group"],
-    "source_history": [{
-      "agent": "flexible",
-      "source": "African Development Bank Group",
-      "source_type": "institutional",
-      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-provide-13-million-bolster-ebola-response-outbreak-democratic-republic-congo-south-sudan-and-uganda-95599",
-      "date_published": "2026-07-20",
-      "date_accessed": "2026-08-11",
-      "language": "en"
-    }],
-    "geography": ["Democratic Republic of the Congo", "Uganda", "South Sudan"],
+    "source": [
+      "African Development Bank Group"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "African Development Bank Group",
+        "source_type": "institutional",
+        "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-provide-13-million-bolster-ebola-response-outbreak-democratic-republic-congo-south-sudan-and-uganda-95599",
+        "date_published": "2026-07-20",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "South Sudan"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "regional response financing",
@@ -520,17 +465,24 @@
     "confidence": "high"
   },
   {
-    "source": ["UNDP"],
-    "source_history": [{
-      "agent": "flexible",
-      "source": "UNDP",
-      "source_type": "institutional",
-      "url": "https://www.undp.org/fr/drcongo/publications/evaluation-socioeconomique-rapide-des-effets-de-lepidemie-debola-en-rdc-et-dans-la-sous-region",
-      "date_published": "2026-07-01",
-      "date_accessed": "2026-08-11",
-      "language": "fr"
-    }],
-    "geography": ["Democratic Republic of the Congo", "Africa"],
+    "source": [
+      "UNDP"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "UNDP",
+        "source_type": "institutional",
+        "url": "https://www.undp.org/fr/drcongo/publications/evaluation-socioeconomique-rapide-des-effets-de-lepidemie-debola-en-rdc-et-dans-la-sous-region",
+        "date_published": "2026-07-01",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Africa"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "socioeconomic scenario projections",
@@ -540,37 +492,54 @@
     "confidence": "med"
   },
   {
-    "source": ["IOM Displacement Tracking Matrix"],
-    "source_history": [{
-      "agent": "flexible",
-      "source": "IOM Displacement Tracking Matrix",
-      "source_type": "dataset",
-      "url": "https://dtm.iom.int/reports/drc-ituri-population-mobility-mapping-epidemic-preparedness-and-response-may-2026",
-      "date_published": "2026-06-24",
-      "date_accessed": "2026-08-11",
-      "language": "en"
-    }],
-    "geography": ["Ituri", "Democratic Republic of the Congo", "Uganda", "South Sudan"],
+    "source": [
+      "IOM Displacement Tracking Matrix"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/reports/drc-ituri-population-mobility-mapping-epidemic-preparedness-and-response-may-2026",
+        "date_published": "2026-06-24",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "South Sudan"
+    ],
     "starting_date": "2026-05-27",
     "end_date": "2026-05-29",
     "topic": "Ituri mobility mapping dataset",
     "domain": "data-source",
-    "flexible_description": "IOM's DTM published an Ituri population-mobility mapping product covering 27–29 May 2026. The public product provides mobility corridors, vulnerability locations, and priority locations in affected and at-risk health zones, including cross-border links with Uganda and South Sudan; it is a reusable geographic-mobility context source for downstream agents.",
+    "flexible_description": "IOM DTM published an Ituri population-mobility mapping product covering late May 2026. It provides high-level movement and vulnerability context for affected and at-risk areas.",
     "direction": null,
     "confidence": "high"
   },
   {
-    "source": ["Infectious Medicine"],
-    "source_history": [{
-      "agent": "flexible",
-      "source": "Infectious Medicine",
-      "source_type": "literature",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42434018/",
-      "date_published": "2026-06-25",
-      "date_accessed": "2026-08-11",
-      "language": "en"
-    }],
-    "geography": ["Democratic Republic of the Congo", "Uganda", "Africa"],
+    "source": [
+      "Infectious Medicine"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Infectious Medicine",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42434018/",
+        "date_published": "2026-06-25",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "Africa"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "continental response financing",
@@ -580,17 +549,25 @@
     "confidence": "med"
   },
   {
-    "source": ["Cell Reports Medicine"],
-    "source_history": [{
-      "agent": "flexible",
-      "source": "Cell Reports Medicine",
-      "source_type": "literature",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34467242/",
-      "date_published": "2021-07-27",
-      "date_accessed": "2026-08-11",
-      "language": "en"
-    }],
-    "geography": ["Isiro", "Province Orientale", "Democratic Republic of the Congo"],
+    "source": [
+      "Cell Reports Medicine"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Cell Reports Medicine",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34467242/",
+        "date_published": "2021-07-27",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Isiro",
+      "Province Orientale",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "historical outbreak timing revision",
@@ -600,7 +577,9 @@
     "confidence": "med"
   },
   {
-    "source": ["IOM Displacement Tracking Matrix"],
+    "source": [
+      "IOM Displacement Tracking Matrix"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -612,17 +591,23 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "Democratic Republic of the Congo", "Uganda"],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "Ituri stability and mobility dataset",
     "domain": "data-source",
-    "flexible_description": "IOM DTM's public April 2026 Ituri Solutions and Mobility Index provides a pre-outbreak, village-level cross-border stability dataset for 716 assessed villages. The product reports a province-wide composite score of 0.65 and includes downloadable data on demographic and mobility patterns, safety and security, access to services and infrastructure, and social cohesion; it is a reusable contextual data source for downstream analysis.",
+    "flexible_description": "IOM DTM April 2026 Ituri Solutions and Mobility Index provides pre-outbreak village-level stability and mobility context for the province.",
     "direction": null,
     "confidence": "high"
   },
   {
-    "source": ["UNHCR"],
+    "source": [
+      "UNHCR"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -634,7 +619,13 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Uganda", "Burundi", "Rwanda", "South Sudan"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "Burundi",
+      "Rwanda",
+      "South Sudan"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "refugee-response financing appeal",

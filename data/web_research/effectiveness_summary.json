@@ -1,6 +1,11 @@
 [
   {
-    "source": ["Associated Press", "The Guardian", "El País", "Al Jazeera"],
+    "source": [
+      "Associated Press",
+      "The Guardian",
+      "El País",
+      "Al Jazeera"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -48,7 +53,9 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo"],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "contact-tracing coverage",
@@ -57,7 +64,11 @@
     "confidence": "med"
   },
   {
-    "source": ["Moneyweb", "The Guardian", "Associated Press"],
+    "source": [
+      "Moneyweb",
+      "The Guardian",
+      "Associated Press"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -96,7 +107,12 @@
         "language": "en"
       }
     ],
-    "geography": ["Bunia", "Rwampara", "Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Bunia",
+      "Rwampara",
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-07-10",
     "end_date": null,
     "topic": "response-workforce disruption",
@@ -105,7 +121,12 @@
     "confidence": "high"
   },
   {
-    "source": ["The Guardian", "Associated Press", "El País", "Al Jazeera"],
+    "source": [
+      "The Guardian",
+      "Associated Press",
+      "El País",
+      "Al Jazeera"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -144,16 +165,24 @@
         "language": "en"
       }
     ],
-    "geography": ["Uganda", "Kampala"],
+    "geography": [
+      "Uganda",
+      "Kampala"
+    ],
     "starting_date": "2026-07-16",
     "end_date": null,
     "topic": "Uganda containment response",
-  "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. Associated Press and Al Jazeera reported on 2026-07-28 that Uganda declared the outbreak over after a 42-day no-new-case period following the last locally transmitted patient's 2026-06-16 discharge; Al Jazeera said intensive nationwide surveillance continued throughout. Associated Press reported that all identified contacts completed institutional quarantine and mandatory 21-day follow-up without further transmission. El País reported on 2026-07-30 that early case detection, contact tracing and strengthened surveillance had improved Uganda's response capacity, while porous unofficial border crossings from the DRC remained a threat. The Guardian had attributed the rapid response to pre-established treatment facilities, trained emergency teams and pre-positioned supplies.",
+    "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. Associated Press and Al Jazeera reported on 2026-07-28 that Uganda declared the outbreak over after a 42-day no-new-case period following the last locally transmitted patient's 2026-06-16 discharge; Al Jazeera said intensive nationwide surveillance continued throughout. Associated Press reported that all identified contacts completed institutional quarantine and mandatory 21-day follow-up without further transmission. El País reported on 2026-07-30 that early case detection, contact tracing and strengthened surveillance had improved Uganda's response capacity, while porous unofficial border crossings from the DRC remained a threat. The Guardian had attributed the rapid response to pre-established treatment facilities, trained emergency teams and pre-positioned supplies.",
     "direction": "working",
     "confidence": "high"
   },
   {
-    "source": ["AFP", "Associated Press", "El País", "Le Monde"],
+    "source": [
+      "AFP",
+      "Associated Press",
+      "El País",
+      "Le Monde"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -192,16 +221,21 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo"],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "case detection and testing",
-  "effectiveness_description": "AFP reported on 2026-07-27 that authorities attributed newly identified infections to improved detection and testing, but did not report that this had reduced transmission. Associated Press reported on 2026-08-10 that sequencing placed the outbreak's start in February and that early cases had been misattributed to malaria and typhoid. El País reported on 2026-08-10 that early symptoms resembled endemic diseases and laboratories initially lacked reagents to identify the Bundibugyo strain. Le Monde reported on 2026-08-06 that 2025 funding cuts had halted community disease-surveillance projects, and a humanitarian official said this contributed to a slower Ebola response. Together, the reports indicate substantially delayed early detection despite later testing expansion.",
+    "effectiveness_description": "AFP reported on 2026-07-27 that authorities attributed newly identified infections to improved detection and testing, but did not report that this had reduced transmission. Associated Press and El Pais reported on 2026-08-10 that the outbreak likely began earlier than first recognized, that early cases were confused with other endemic illnesses, and that early diagnostic capacity was limited. Le Monde reported on 2026-08-06 that 2025 funding cuts had halted community disease-surveillance projects, and a humanitarian official said this contributed to a slower Ebola response. Together, the reports indicate substantially delayed early detection despite later testing expansion.",
     "direction": "mixed",
     "confidence": "med"
   },
   {
-    "source": ["Associated Press", "Al Jazeera"],
+    "source": [
+      "Associated Press",
+      "Al Jazeera"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -222,16 +256,21 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre access",
-    "effectiveness_description": "Associated Press reported on 2026-07-30 that Africa CDC said 63% of confirmed Ebola deaths in the preceding two weeks occurred outside treatment centres, which it attributed largely to residents' unsafe handling of infected bodies. The report indicates that treatment-centre use and linked safe-burial control were not adequately interrupting fatal community transmission during that period. Al Jazeera reported from Bunia on 2026-06-30 that local health workers said more people were going to treatment centres and the healthcare situation had improved since the outbreak began, but also reported that Ebola continued to overwhelm health systems.",
+    "effectiveness_description": "Associated Press reported on 2026-07-30 that Africa CDC said 63% of confirmed Ebola deaths in the preceding two weeks occurred outside treatment centres, indicating delayed access to care and persistent challenges around safe management of community deaths. The report indicates that treatment-centre use and linked control measures were not adequately interrupting fatal community transmission during that period. Al Jazeera reported from Bunia on 2026-06-30 that local health workers said more people were going to treatment centres and the healthcare situation had improved since the outbreak began, but also reported that Ebola continued to overwhelm health systems.",
     "direction": "mixed",
     "confidence": "low"
   },
   {
-    "source": ["Associated Press"],
+    "source": [
+      "Associated Press"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -243,7 +282,11 @@
         "language": "en"
       }
     ],
-    "geography": ["Nyakunde", "Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Nyakunde",
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-07-15",
     "end_date": null,
     "topic": "attack-related response disruption",

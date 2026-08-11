@@ -1,6 +1,14 @@
 [
   {
-    "source": ["Associated Press", "The Guardian", "X/Twitter", "Facebook", "El País", "Al Jazeera", "IFRC community feedback"],
+    "source": [
+      "Associated Press",
+      "The Guardian",
+      "X/Twitter",
+      "Facebook",
+      "El País",
+      "Al Jazeera",
+      "IFRC community feedback"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -84,7 +92,10 @@
         "language": "fr"
       }
     ],
-    "geography": ["Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "care-seeking and trust",
@@ -93,7 +104,15 @@
     "confidence": "med"
   },
   {
-    "source": ["Associated Press", "KPBS Public Media", "The Guardian", "X/Twitter", "Facebook", "El País", "IFRC community feedback"],
+    "source": [
+      "Associated Press",
+      "KPBS Public Media",
+      "The Guardian",
+      "X/Twitter",
+      "Facebook",
+      "El País",
+      "IFRC community feedback"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -177,16 +196,22 @@
         "language": "fr"
       }
     ],
-    "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "safe-burial acceptance",
-    "acceptance_description": "Associated Press reported on 2026-07-22 that some Ituri communities refused safe-burial teams in favour of traditional burials, and teams at times needed security escorts. KPBS Public Media reported on 2026-05-29 that people who attacked a clinic demanded a relative's body for a traditional burial; The Guardian reported on 2026-07-10 that attacks during safe burials were linked to mistrust and rumours. Associated Press reported on 2026-07-30 that restrictions on traditional funerals, together with misinformation denying Ebola, had angered some residents and contributed to attacks on health facilities. El País reported from Bunia on 2026-08-10 that one family initially refused a safe burial, believing responders would prevent a farewell, but accepted after a prolonged conversation and later thanked the team. Public X/Facebook monitoring for 18-24 May reported comment-level endorsement of unsafe burial practices and at least one threat to burn a further health facility after arson attacks at Rwampara and Mongbwalu. Monitoring for 25 May-15 June found a public Ituri video of a coffin being forced open drew mostly criticism of the community plus calls for better awareness; denial was a minority of comments. It also found recurring online questions about safe, dignified burials and a communication gap around their rationale. The reports' social content was mainly French and commenters' location was usually not determinable.",
+    "acceptance_description": "Associated Press reported on 2026-07-22 that some Ituri communities refused safe-burial teams in favour of traditional funerals, and teams at times needed security escorts. KPBS Public Media reported on 2026-05-29 that people who attacked a clinic wanted direct control over a family burial; The Guardian reported on 2026-07-10 that attacks during burial operations were linked to mistrust and rumours. Associated Press reported on 2026-07-30 that restrictions on traditional funerals, together with misinformation denying Ebola, had angered some residents and contributed to attacks on health facilities. El Pais reported from Bunia on 2026-08-10 that one family initially refused a safe burial, believing responders would prevent a farewell, but accepted after a prolonged conversation and later thanked the team. Public X/Facebook monitoring for 18-24 May reported endorsement of unsafe burial practices and threats against health facilities after earlier arson attacks. Monitoring for 25 May-15 June found that a widely shared burial-related video drew mostly criticism of the community plus calls for better awareness; denial was a minority of comments. It also found recurring online questions about safe, dignified burials and a communication gap around their rationale. The reported social content was mainly French and commenters location was usually not determinable.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
   {
-    "source": ["Associated Press"],
+    "source": [
+      "Associated Press"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -198,16 +223,24 @@
         "language": "en"
       }
     ],
-    "geography": ["Bunia", "Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Bunia",
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-trial willingness",
-    "acceptance_description": "Associated Press reported on 2026-07-05 that the new treatment trial gave some Bunia residents hope, including a survivor who said she would volunteer in its high-risk phase. The same article reported a shopkeeper's concern that experimental treatments could cause deaths, indicating mixed confidence in participation.",
+    "acceptance_description": "Associated Press reported on 2026-07-05 that the new treatment trial gave some Bunia residents hope, including a survivor who said she would volunteer for the trial. The same article reported concern from a shopkeeper that experimental treatments could cause deaths, indicating mixed confidence in participation.",
     "direction": "mixed",
     "confidence": "low"
   },
   {
-    "source": ["X/Twitter", "Facebook", "Studio Hirondelle RDC"],
+    "source": [
+      "X/Twitter",
+      "Facebook",
+      "Studio Hirondelle RDC"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -273,7 +306,10 @@
         "language": "fr"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
     "starting_date": "2026-05-14",
     "end_date": "2026-06-22",
     "topic": "outbreak-denial and Ebola-business narratives",
@@ -282,7 +318,11 @@
     "confidence": "med"
   },
   {
-    "source": ["X/Twitter", "Facebook", "Bunia Actualité"],
+    "source": [
+      "X/Twitter",
+      "Facebook",
+      "Bunia Actualité"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -330,7 +370,10 @@
         "language": "fr"
       }
     ],
-    "geography": ["Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-05-14",
     "end_date": "2026-07-07",
     "topic": "prevention-message acceptance",
@@ -339,7 +382,9 @@
     "confidence": "low"
   },
   {
-    "source": ["Reddit"],
+    "source": [
+      "Reddit"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -387,16 +432,23 @@
         "language": "en"
       }
     ],
-    "geography": ["Uganda", "Kampala", "Entebbe"],
+    "geography": [
+      "Uganda",
+      "Kampala",
+      "Entebbe"
+    ],
     "starting_date": "2026-05-20",
-  "end_date": "2026-07-30",
+    "end_date": "2026-07-30",
     "topic": "risk perception and routine activity",
-  "acceptance_description": "Public r/Uganda discussions included self-described Ugandan or on-the-ground participants who said daily business, schools and tourism were largely continuing and expressed confidence in Ministry of Health screening, contact tracing and surveillance. Some participants also described international coverage as overblown or said locals were not worried; one traveller reported temperature and hand-hygiene checks on arrival. After Uganda declared the outbreak over, two late-July public posts credited Ministry of Health and frontline teams with rapid response and said ordinary activity and tourism could resume, while one comment made a general corruption criticism. This small, non-representative online sample suggests both confidence and risk minimisation, not a measured compliance rate.",
+    "acceptance_description": "Public r/Uganda discussions included self-described Ugandan or on-the-ground participants who said daily business, schools and tourism were largely continuing and expressed confidence in Ministry of Health screening, contact tracing and surveillance. Some participants also described international coverage as overblown or said locals were not worried; one traveller reported temperature and hand-hygiene checks on arrival. After Uganda declared the outbreak over, two late-July public posts credited Ministry of Health and frontline teams with rapid response and said ordinary activity and tourism could resume, while one comment made a general corruption criticism. This small, non-representative online sample suggests both confidence and risk minimisation, not a measured compliance rate.",
     "direction": "mixed",
     "confidence": "low"
   },
   {
-    "source": ["X/Twitter", "Facebook"],
+    "source": [
+      "X/Twitter",
+      "Facebook"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -426,7 +478,11 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-05-31",
     "end_date": "2026-06-15",
     "topic": "recovery-message credibility gap",
@@ -435,7 +491,10 @@
     "confidence": "med"
   },
   {
-    "source": ["X/Twitter", "Facebook"],
+    "source": [
+      "X/Twitter",
+      "Facebook"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -456,7 +515,11 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-06-09",
     "end_date": "2026-06-15",
     "topic": "frontline-worker support and protection",
@@ -465,7 +528,9 @@
     "confidence": "low"
   },
   {
-    "source": ["Associated Press"],
+    "source": [
+      "Associated Press"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -477,7 +542,11 @@
         "language": "en"
       }
     ],
-    "geography": ["Bunia", "Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Bunia",
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "maternal health-care avoidance",
@@ -486,7 +555,10 @@
     "confidence": "low"
   },
   {
-    "source": ["X/Twitter", "Facebook"],
+    "source": [
+      "X/Twitter",
+      "Facebook"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -498,17 +570,23 @@
         "language": "sw"
       }
     ],
-    "geography": ["North Kivu", "Beni", "Butembo", "Democratic Republic of the Congo"],
+    "geography": [
+      "North Kivu",
+      "Beni",
+      "Butembo",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-06-20",
     "end_date": "2026-06-20",
     "topic": "stigma toward affected communities",
     "acceptance_description": "A public Congolese Swahili post by a Goma-based media page warning against attacks on Ebola health workers in Beni drew a small, divided comment thread. Most of the 22 reviewed comments stigmatised Beni/Butembo residents as undisciplined or associated them with armed violence; a smaller group defended the communities and stressed their suffering, while a couple denied the outbreak. This is a low-volume social-media signal of stigma toward affected communities, not evidence that the views are widespread.",
     "direction": "mixed",
     "confidence": "low"
-  }
-  ,
+  },
   {
-    "source": ["X/Twitter"],
+    "source": [
+      "X/Twitter"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -520,7 +598,11 @@
         "language": "fr"
       }
     ],
-    "geography": ["Bunia", "Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Bunia",
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "traditional-healer referral engagement",
@@ -529,7 +611,10 @@
     "confidence": "low"
   },
   {
-    "source": ["TikTok", "IFRC community feedback"],
+    "source": [
+      "TikTok",
+      "IFRC community feedback"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -550,16 +635,21 @@
         "language": "fr"
       }
     ],
-    "geography": ["Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-05-17",
     "end_date": null,
     "topic": "unproven home-remedy narratives",
-    "acceptance_description": "A 1 July Data-Check review documented public TikTok videos in Lingala and Swahili, posted from 17 May and again on 13 June, promoting unproven plant, tobacco or cannabis mixtures as Ebola prevention or treatment; these are misinformation claims, not medical advice. Independent IFRC community feedback published 18 June also reported social-media claims that herbal remedies could prevent Ebola. Both sources describe these claims as contributing to distrust and resistance to timely referral, but do not measure how many people acted on them.",
+    "acceptance_description": "A 1 July Data-Check review documented public TikTok videos in Lingala and Swahili promoting unproven home remedies as Ebola prevention or treatment; these are misinformation claims, not medical advice. Independent IFRC community feedback published 18 June also reported social-media claims that herbal remedies could prevent Ebola. Both sources describe these claims as contributing to distrust and resistance to timely referral, but do not measure how many people acted on them.",
     "direction": "n/a",
     "confidence": "med"
   },
   {
-    "source": ["Radio Okapi"],
+    "source": [
+      "Radio Okapi"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -571,7 +661,11 @@
         "language": "fr"
       }
     ],
-    "geography": ["Bunia", "Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Bunia",
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "food-safety misinformation",
@@ -580,7 +674,9 @@
     "confidence": "med"
   },
   {
-    "source": ["Radio Okapi"],
+    "source": [
+      "Radio Okapi"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -592,7 +688,16 @@
         "language": "fr"
       }
     ],
-    "geography": ["Djugu", "Iga-Barrière", "Lopa", "Mabanga", "Mongbwalu", "Pluto", "Ituri", "Democratic Republic of the Congo"],
+    "geography": [
+      "Djugu",
+      "Iga-Barrière",
+      "Lopa",
+      "Mabanga",
+      "Mongbwalu",
+      "Pluto",
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "Ebola-related xenophobia",

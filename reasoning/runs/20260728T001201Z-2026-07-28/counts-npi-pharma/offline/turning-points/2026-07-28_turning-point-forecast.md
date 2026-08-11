@@ -4,7 +4,7 @@
 
 This offline forecast uses only files read in this repository and the supplied run date, **2026-07-28**. It estimates the probability that the *reported* curve at each future Sunday snapshot has a different endpoint regime from its anchor trajectory; it does not forecast count levels, true incidence, spillover, or under-ascertainment. The 27 July reasoning note was read as a prior only; the calculations and probability elicitation below were made from the current frozen data.
 
-Countries assessed are **DRC** and **Uganda**, as specified for currently affected countries. DRC has continuing reported growth. Uganda is retained: its dashboard has a contained but not formally closed chain. France is excluded: `data/npi-summaries/npi_summary.json` describes one imported traveller and reports that all five flight contacts completed 21-day monitoring by 19 July, rather than an ongoing national chain. No other ongoing country numerical series is available in the repository.
+Countries assessed are **DRC** and **Uganda**, as specified for currently affected countries. DRC has continuing reported growth. Uganda is retained: its dashboard has a contained but not formally closed chain. France is excluded: `data/npi-summaries/npi_summary.json` describes one imported traveller and reports that monitored contacts completed follow-up by 19 July, rather than an ongoing national chain. No other ongoing country numerical series is available in the repository.
 
 Sources actually read:
 

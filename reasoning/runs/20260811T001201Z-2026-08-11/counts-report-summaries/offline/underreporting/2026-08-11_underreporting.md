@@ -134,7 +134,7 @@ target or benchmark.
 * Frequent DRC–Uganda trucking and possible informal crossings mean follow-up
   completion applies to **listed** contacts rather than every exposure
   (`data/context-summaries/context_summary.json`).  The last confirmed case
-  was a truck driver on the international route
+  was linked to cross-border movement
   (`data/spread-summaries/spread_summary.json`).  This supports residual
   unlinked mild-case uncertainty and the 0.70 lower tail.
 * Border screening, quarantine/isolation, and nationwide risk communication

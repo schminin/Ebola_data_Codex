@@ -4,7 +4,7 @@
 
 This is an offline forecast made on **2026-07-27** from repository files only. It estimates the probability that the *reported* curve's endpoint regime has substantially changed at each weekly snapshot, not future case or death totals, transmission probability, or under-ascertainment.
 
-Countries assessed are **DRC** and **Uganda**. DRC has ongoing reported transmission. Uganda is retained because the prompt specifies that a contained chain that is not formally closed remains affected: its latest dashboard still reports 20 confirmed cases, even though it reports zero active contacts and zero current admissions. No other country has a current national numerical series indicating ongoing transmission. The France entry in `data/npi-summaries/npi_summary.json` is an imported-case response (five flight contacts, all completing 21-day monitoring), not an ongoing country chain, and is excluded.
+Countries assessed are **DRC** and **Uganda**. DRC has ongoing reported transmission. Uganda is retained because the prompt specifies that a contained chain that is not formally closed remains affected: its latest dashboard still reports 20 confirmed cases, even though it reports zero active contacts and zero current admissions. No other country has a current national numerical series indicating ongoing transmission. The France entry in `data/npi-summaries/npi_summary.json` is an imported-case response with monitored contacts completing follow-up, not an ongoing country chain, and is excluded.
 
 Read sources, with the newest available content used:
 

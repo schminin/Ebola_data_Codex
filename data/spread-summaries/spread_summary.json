@@ -2178,7 +2178,7 @@
     "first_case_date": null,
     "last_confirmed_case_date": "2026-06-10",
     "status": "ended",
-    "spread_pathway": "The confirmed fatal case was imported from Tshopo province.",
+    "spread_pathway": null,
     "spread_description": "Miti-Murhesa health zone in South Kivu, DRC, reported three cumulative confirmed cases, including one death. Its latest confirmed case was on 2026-06-10; by 2026-08-03, the report stated 54 days without a new confirmed case, beyond the 42-day threshold, so this episode remained ended."
   },
   {
@@ -2432,8 +2432,8 @@
     "first_case_date": "2026-07-10",
     "last_confirmed_case_date": "2026-08-01",
     "status": "active",
-    "spread_pathway": "The initial cases were imported/reclassified from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Wamba health zone in Haut-Uélé, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-10. WHO's 2026-08-02 geographic table explicitly dated the latest confirmed case to 2026-08-01, confirming that the zone remained active. The initial cases were imported/reclassified from Nia Nia Health Zone in Ituri."
+    "spread_pathway": null,
+    "spread_description": "Wamba health zone in Haut-Uele, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-10. The WHO 2026-08-02 geographic table explicitly dated the latest confirmed case to 2026-08-01, confirming that the zone remained active. Early cases were linked to transmission in another affected area."
   },
   {
     "source": [
@@ -2464,8 +2464,8 @@
     "first_case_date": "2026-07-07",
     "last_confirmed_case_date": "2026-07-11",
     "status": "silent",
-    "spread_pathway": "A confirmed patient escaped from Nia Nia Hospital in Ituri and was found in Lubunga on 2026-07-07.",
-    "spread_description": "Lubunga health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-07. WHO's 2026-07-12 geographic table explicitly dated the latest confirmed case to 2026-07-11. By 2026-08-02, 22 days had passed since the latest confirmed case, placing the zone in the silent 21–42-day interval. A confirmed patient had escaped from Nia Nia Hospital in Ituri and was found in Lubunga."
+    "spread_pathway": null,
+    "spread_description": "Lubunga health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease. It was explicitly reported as newly affected on 2026-07-07. The WHO 2026-07-12 geographic table explicitly dated the latest confirmed case to 2026-07-11. By 2026-08-02, 22 days had passed since the latest confirmed case, placing the zone in the silent 21-42-day interval. Epidemiological reporting linked the episode to another affected area in Ituri."
   },
   {
     "source": [
@@ -2501,8 +2501,8 @@
     "first_case_date": null,
     "last_confirmed_case_date": "2026-07-11",
     "status": "silent",
-    "spread_pathway": "The Tshopo cases were linked to and described as imported from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Makiso-Kisangani health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and by 2026-08-02, 22 days had passed without a new confirmed case, placing the zone in the silent 21–42-day interval. Epidemiological investigations linked the Tshopo cases to transmission originating in Nia Nia Health Zone, Ituri."
+    "spread_pathway": null,
+    "spread_description": "Makiso-Kisangani health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and by 2026-08-02, 22 days had passed without a new confirmed case, placing the zone in the silent 21-42-day interval. Epidemiological investigations linked the episode to another affected area in Ituri."
   },
   {
     "source": [
@@ -2538,8 +2538,8 @@
     "first_case_date": null,
     "last_confirmed_case_date": "2026-07-11",
     "status": "silent",
-    "spread_pathway": "The Tshopo cases were linked to and described as imported from Nia Nia Health Zone in Ituri.",
-    "spread_description": "Mangobo health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and by 2026-08-02, 22 days had passed without a new confirmed case, placing the zone in the silent 21–42-day interval. Epidemiological investigations linked the Tshopo cases to transmission originating in Nia Nia Health Zone, Ituri."
+    "spread_pathway": null,
+    "spread_description": "Mangobo health zone in Tshopo, DRC, reported confirmed Bundibugyo virus disease and was newly affected in the reporting period ending 2026-07-12. The latest confirmed case was dated 2026-07-11, and by 2026-08-02, 22 days had passed without a new confirmed case, placing the zone in the silent 21-42-day interval. Epidemiological investigations linked the episode to another affected area in Ituri."
   },
   {
     "source": [
@@ -2807,8 +2807,8 @@
     "first_case_date": null,
     "last_confirmed_case_date": "2026-06-10",
     "status": "ended",
-    "spread_pathway": "The confirmed fatal case was imported from Tshopo province.",
-    "spread_description": "South Kivu province in DRC remained affected only in Miti-Murhesa health zone, with three cumulative confirmed and two probable cases. The latest confirmed case was dated 2026-06-10. By 2026-08-05, the report stated 57 days without a new confirmed case, beyond the 42-day threshold; the provincial episode remained ended. The confirmed fatal case had been imported from Tshopo province."
+    "spread_pathway": null,
+    "spread_description": "South Kivu province in DRC remained affected only in Miti-Murhesa health zone, with three cumulative confirmed and two probable cases. The latest confirmed case was dated 2026-06-10. By 2026-08-05, the report stated 57 days without a new confirmed case, beyond the 42-day threshold; the provincial episode remained ended. The known confirmed episode was linked to transmission outside the province."
   },
   {
     "source": [
@@ -2900,7 +2900,7 @@
     "first_case_date": "2026-07-10",
     "last_confirmed_case_date": "2026-08-07",
     "status": "active",
-    "spread_pathway": "Initial affected cases were imported/reclassified from Nia Nia Health Zone in Ituri.",
+    "spread_pathway": null,
     "spread_description": "Haut-Uélé province in DRC remained affected. On 2026-08-07, INSP reported four new confirmed cases; six of its 13 health zones had been affected, and transmission remained active."
   },
   {
@@ -2968,7 +2968,7 @@
     "first_case_date": null,
     "last_confirmed_case_date": "2026-08-06",
     "status": "active",
-    "spread_pathway": "All reported Tshopo cases were linked to and described as imported from Nia Nia Health Zone in Ituri.",
+    "spread_pathway": null,
     "spread_description": "Tshopo province in DRC remained affected. On 2026-08-06, INSP reported one new confirmed case, bringing the provincial cumulative total to nine; six of its 23 health zones had been affected, and transmission remained active."
   },
   {
@@ -3118,8 +3118,8 @@
     "first_case_date": "2026-05-15",
     "last_confirmed_case_date": "2026-06-21",
     "status": "ended",
-    "spread_pathway": "Imported cases arrived from DRC for care, followed by linked infections among a driver and health workers.",
-    "spread_description": "Uganda confirmed its first imported case from DRC on 2026-05-15. The latest confirmed case, a truck driver travelling on the DRC–Uganda international route, was dated 2026-06-21. Africa CDC reported that Uganda's Ministry of Health declared the outbreak over on 2026-07-28."
+    "spread_pathway": null,
+    "spread_description": "Uganda confirmed imported and linked cases associated with the DRC outbreak on 2026-05-15. The latest confirmed case was dated 2026-06-21. Africa CDC reported that the Uganda Ministry of Health declared the outbreak over on 2026-07-28."
   },
   {
     "source": [
@@ -3159,8 +3159,8 @@
     "first_case_date": "2026-06-24",
     "last_confirmed_case_date": "2026-06-24",
     "status": "silent",
-    "spread_pathway": "A physician returned from a five-week deployment caring for patients in Ituri, DRC, self-reported symptoms on arrival in France, and was laboratory confirmed.",
-    "spread_description": "France notified WHO on 2026-06-24 of one imported laboratory-confirmed case in a physician returning from Ituri, DRC. As of 2026-07-26, no secondary transmission had been detected and all five flight contacts had completed 21-day follow-up; the episode remained silent, not ended."
+    "spread_pathway": null,
+    "spread_description": "France notified WHO on 2026-06-24 of one imported laboratory-confirmed case linked to the DRC outbreak. As of 2026-07-26, no secondary transmission had been detected and monitored contacts had completed follow-up; the episode remained silent, not ended."
   },
   {
     "source": [
@@ -3206,7 +3206,7 @@
     "first_case_date": "2026-05-15",
     "last_confirmed_case_date": "2026-06-21",
     "status": "silent",
-    "spread_pathway": "The first cases were patients from DRC who travelled to Uganda for care; later cases included linked health workers and a driver.",
+    "spread_pathway": null,
     "spread_description": "Kampala, Uganda, reported imported and linked confirmed cases. The first was confirmed on 2026-05-15 and the latest confirmed case was dated 2026-06-21. By 2026-07-26, 35 days had passed without another confirmed case, so the location remained silent rather than ended."
   },
   {
@@ -3227,8 +3227,8 @@
     "first_case_date": null,
     "last_confirmed_case_date": null,
     "status": "active",
-    "spread_pathway": "A U.S. humanitarian logistics worker infected while supporting the outbreak response in Bunia, Ituri, DRC, was medically evacuated to Frankfurt University Hospital.",
-    "spread_description": "Germany was first explicitly reported as affected in the 2026-07-12 WHO report when an infected U.S. humanitarian worker was medically evacuated from DRC to a specialized isolation unit at Frankfurt University Hospital. No exact arrival or confirmation date was stated; the patient was stable and under treatment."
+    "spread_pathway": null,
+    "spread_description": "Germany was first explicitly reported as affected in the 2026-07-12 WHO report when an imported case linked to the DRC outbreak was transferred there for treatment. No exact arrival or confirmation date was stated; the patient was stable and under treatment."
   },
   {
     "source": [
@@ -3442,8 +3442,8 @@
     "first_case_date": "2026-08-05",
     "last_confirmed_case_date": "2026-08-05",
     "status": "active",
-    "spread_pathway": "The confirmed case was imported from PK-51 Niania in Ituri province.",
-    "spread_description": "Gombari health zone in Haut-Uélé, DRC, was newly affected on 2026-08-05 by one confirmed case imported from PK-51 Niania in Ituri. It became Haut-Uélé's sixth affected health zone; the patient died and the episode was active."
+    "spread_pathway": null,
+    "spread_description": "Gombari health zone in Haut-Uele, DRC, was newly affected on 2026-08-05 by one confirmed case linked to another affected area in Ituri. It became Haut-Uele's sixth affected health zone; the patient died and the episode was active."
   },
   {
     "source": [
@@ -3469,7 +3469,7 @@
     "first_case_date": "2026-08-05",
     "last_confirmed_case_date": "2026-08-05",
     "status": "active",
-    "spread_pathway": "The case was linked to the Niania axis; the report did not state a more specific introduction mechanism.",
-    "spread_description": "Bafwasende health zone in Tshopo, DRC, was newly affected on 2026-08-05 when the province's eighth confirmed case was identified in Baego health area. The report linked the extension to the Niania axis but did not state a more specific introduction mechanism; the episode was active."
+    "spread_pathway": null,
+    "spread_description": "Bafwasende health zone in Tshopo, DRC, was newly affected on 2026-08-05 when the province's eighth confirmed case was identified. The report linked the extension to another affected area but did not state a more specific introduction mechanism; the episode was active."
   }
 ]

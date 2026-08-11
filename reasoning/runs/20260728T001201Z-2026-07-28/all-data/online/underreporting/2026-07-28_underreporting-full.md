@@ -9,7 +9,7 @@ This is a nowcast of **permanent under-ascertainment**: infections and deaths th
 | DRC | 2026-07-25 | 3,200 | 1,405 | `data/processed/DRC_numerical_data_daily.csv`; INSP provenance and matching latest dates in `data/processed/DRC_numerical_data_daily_metadata.json` |
 | Uganda | 2026-07-21 | 20 | 2 | `data/processed/uganda/numerical_data_uganda_numerical_values.csv` and `data/processed/uganda/numerical_data_uganda_metadata.json` |
 
-DRC is active: `data/spread-summaries/spread_summary.json` records transmission in five provinces and 48 health zones through 25 July. Uganda is also in scope as required: it has 15 imported and five local linked cases, so it is not a single recovered medevac-only episode. It is silent, not ended: its latest case was 21 June and its last patient discharge 16 July. France is excluded: its single self-reporting imported physician case had no secondary transmission and all five flight contacts completed monitoring, so it is the excluded imported-only situation (`spread_summary.json`).
+DRC is active: `data/spread-summaries/spread_summary.json` records transmission in five provinces and 48 health zones through 25 July. Uganda is also in scope as required: it has 15 imported and five local linked cases, so it is not a single recovered medevac-only episode. It is silent, not ended: its latest case was 21 June and its last patient discharge 16 July. France is excluded: its single imported case linked to the DRC outbreak had no secondary transmission and monitored contacts completed follow-up, so it is the excluded imported-only situation (`spread_summary.json`).
 
 ## Estimand and method
 

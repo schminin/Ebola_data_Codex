@@ -349,7 +349,7 @@
     "location": "national",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "DRC decentralized diagnostic testing through mobile and point-of-care laboratory capacity, including deployments to Bunia, Mongbwalu, Mahagi, and additional health zones, alongside expanded PCR and GeneXpert testing. On 7 August, laboratories analysed 326 samples reported from Ituri, North Kivu, and Haut-Uele; Tshopo did not report laboratory data."
+    "npi_description": "DRC decentralized diagnostic testing through mobile and point-of-care laboratory capacity across affected provinces. On 7 August, laboratories analysed 326 samples reported from Ituri, North Kivu, and Haut-Uele; Tshopo did not report laboratory data."
   },
   {
     "source": [
@@ -1253,7 +1253,7 @@
     "location": "national",
     "starting_date": "2026-06-23",
     "end_date": null,
-    "npi_description": "In France, a symptomatic arriving traveller voluntarily reported illness at Charles de Gaulle Airport and was immediately isolated and transferred to a designated high-containment treatment facility."
+    "npi_description": "In France, a symptomatic arriving traveller voluntarily reported illness at Charles de Gaulle Airport and was immediately isolated and transferred to a designated treatment facility."
   },
   {
     "source": [
@@ -1381,7 +1381,7 @@
     "location": "national",
     "starting_date": "2026-07-12",
     "end_date": null,
-    "npi_description": "Germany isolated a humanitarian worker medically evacuated from DRC with BVD in a specialized high-level isolation unit at Frankfurt University Hospital."
+    "npi_description": "Germany isolated a humanitarian worker medically evacuated from DRC with BVD in a specialized treatment unit at Frankfurt University Hospital."
   },
   {
     "source": [

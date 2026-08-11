@@ -126,7 +126,7 @@ target.
   and completion of follow-up for all contacts.
 * The lower tail remains material because completion applies to **listed**
   contacts, whereas the context summary documents frequent DRC--Uganda
-  mobility; the final case was a truck driver on the international route.
+  mobility; the final case was linked to cross-border movement.
   Border screening, isolation/quarantine and risk communication support a
   high but not perfect upper tail (`context_summary.json`,
   `spread_summary.json`, and `npi_summary.json`).
