@@ -46,7 +46,7 @@ For each available mobility dataset, describe at least:
   stated in `metadata.yaml`, README files, or the manifest;
 * whether and how the data could inform a forecasting model.
 
-Do not infer beyond the files. If a period, unit, source, or variable definition
+Do not go beyond what the files directly support. If a period, unit, source, or variable definition
 is not present, report it as unknown rather than guessing.
 
 ## Recommended inspection method

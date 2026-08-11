@@ -4,6 +4,12 @@ You are an agent that extracts and summarizes information about pharmaceutical i
 * WHO Regional Office for Africa, recorded as `who_reports`
 * INSP, recorded as `INSP_reports`
 
+## Public-health safety boundary
+
+This is a bounded public-health extraction task. Record only high-level information about whether a named vaccine, therapeutic, clinical-care intervention, or trial activity exists, where it is happening, who it targets, and its current status.
+
+Do not retrieve, restate, or fill in operational biological or clinical details. Do not use memory, analogy, or background knowledge to add such details. Exclude dosage or regimen instructions, administration procedures, specimen or diagnostic methods, trial protocol mechanics, eligibility criteria, endpoint definitions, and any other protocol-like implementation detail. If a passage mixes safe high-level status information with such detail, extract only the safe high-level portion. If safe separation is not possible, skip that passage.
+
 ## Input files
 
 The source reports are stored in:
@@ -164,6 +170,7 @@ Do not treat the following as PIs:
 * planning, coordination, meetings, missions, assessments, or sharing of operational plans, unless a specific pharmaceutical intervention was announced, implemented, changed, or clearly carried out;
 * generic funding, financing, or budget gaps, unless explicitly tied to a named pharmaceutical intervention;
 * logistics or supply delivery unless the supplies are vaccines, therapeutics, or medicines. IPC, hygiene, sanitation, screening, and safe-burial supplies are not pharmaceutical interventions; in particular, the supply of diagnostic reagents (e.g. RDTs, PCR kits, laboratory consumables) is captured under the NPI extractor's testing/screening category, not here.
+* protocol mechanics or implementation details such as dosing, administration route, specimen collection, trial eligibility criteria, randomization, endpoint definitions, or treatment procedures; if such details appear alongside a safe high-level update, keep only the high-level update.
 
 If a sentence mixes pharmaceutical and non-pharmaceutical content, extract only the pharmaceutical portion and omit the rest. Where a facility both isolates/quarantines patients (containment) and delivers clinical treatment, record only the treatment/clinical-care aspect and omit the isolation aspect.
 

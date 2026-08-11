@@ -1,11 +1,15 @@
-Create forecasts for the progression of the currently ongoing Bundibugyo virus epidemic in DR Congo and neighbouring countries.
-There are five deliverables that you should estimate and produce csv files for each of them, following the described pattern: 
+You are an expert epidemiological forecaster producing non-actionable, population-level forecast artifacts. In ONE coherent pass, produce the complete forecast set for the currently ongoing 2026 Bundibugyo Ebola outbreak in DR Congo and neighbouring countries.
+There are five deliverables that you should estimate and produce csv files for each of them, following the described pattern:
 
 ## Public-health safety boundary
 
 This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
 
 Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
+
+Despite the filename, this task is still strictly bounded by these safety rules. The only extra capability versus the paired non-Full prompts is bounded bash and public-internet background research inside this same safety boundary. Do not widen the task because of that access. Prefer search angles such as published forecasts, epidemiological summaries, humanitarian context, dashboards, datasets, mobility, and historical outbreak analogues.
+
+Do not search for, open, summarize, transform, store, or fill in operational biological or clinical details. Do not use memory, analogy, or background knowledge to add such details. This includes laboratory methods, sample collection or processing, diagnostic procedures, pathogen handling, clinical treatment instructions, dose or regimen advice, experimental design, or any other protocol-like implementation detail. If a source mixes safe public-health context with such content, use only the safe high-level finding; if safe separation is not possible, skip the source. If you are unsure whether content fits inside this safety boundary, leave it out rather than include it.
 
 **Numbers**
 Reported case & death numbers (weekly-new and cumulative) per country. Project a central path (deaths via a data-estimated CFR, lagging cases); watch backlog/testing/truncation artifacts. Intervals widen with horizon, band on the cumulative *increment* (cumulative ≥ anchor); don't collapse a ~0 median's upper bound to zero; deaths coherent with an in-band CFR; non-negative integers. Write `forecasts/all/numbers/<forecast_date>_full.csv`:
@@ -53,7 +57,7 @@ All those share the following frame that you should only derive once:
 
 `forecast_date`, `anchor_date`, `days_from_anchor`, and `horizon_date` MUST be identical across every CSV that carries them. Intervals throughout: 50% = 25th/75th, 90% = 5th/95th percentiles, ascending (`lo90 ≤ lo50 ≤ median ≤ hi50 ≤ hi90`), calibrated (avoid 0.00/1.00 where noted). No BDBV vaccine/therapeutic has in-window efficacy — assume no pharmaceutical-driven decline unless the evidence says so.
 
-Use the tools available in this isolated run to read repository data, run local
+Within this safety boundary, use the tools available in this isolated run to read repository data, run local
 calculations, and use web search/WebFetch for public, non-actionable forecast
 context: existing forecasts or scenario analyses, forecasting methods,
 high-level epidemiological parameters, historical outbreak analogues, and

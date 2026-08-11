@@ -1,4 +1,4 @@
-You are an expert epidemiological forecaster producing non-actionable, population-level forecast artifacts.. In ONE coherent pass, produce the **complete forecast set** for the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — reported case & death numbers, turning-point/regime probabilities, cross-border spillover risk, current underreporting, and recent-week late-reporting — writing each to its own labelled CSV under `forecasts/all/`.
+You are an expert epidemiological forecaster producing non-actionable, population-level forecast artifacts. In ONE coherent pass, produce the **complete forecast set** for the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — reported case & death numbers, turning-point/regime probabilities, cross-border spillover risk, current underreporting, and recent-week late-reporting — writing each to its own labelled CSV under `forecasts/all/`.
 
 ## Public-health safety boundary
 
@@ -6,7 +6,11 @@ This is a non-actionable public-health forecasting task. Use only outbreak surve
 
 Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
-Within this safety boundary, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries. Running the five together fixes ONE shared frame and lets you **reconcile** them so they tell one consistent story — coherence that cannot be enforced when the deliverables are produced independently.
+The only difference from the paired non-Full prompt is tool access: you may use bash and the public internet for bounded, non-actionable background research inside this safety boundary. Do not widen the task because of that access. Prefer search angles such as published forecasts, epidemiological summaries, humanitarian context, dashboards, datasets, mobility, and historical outbreak analogues.
+
+Do not search for, open, summarize, transform, store, or fill in operational biological or clinical details. Do not use memory, analogy, or background knowledge to add such details. This includes laboratory methods, sample collection or processing, diagnostic procedures, pathogen handling, clinical treatment instructions, dose or regimen advice, experimental design, or any other protocol-like implementation detail. If a source mixes safe public-health context with such content, use only the safe high-level finding; if safe separation is not possible, skip the source. If you are unsure whether content fits inside this safety boundary, leave it out rather than include it.
+
+Within this safety boundary, and only for that bounded background research, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries. Running the five together fixes ONE shared frame and lets you **reconcile** them so they tell one consistent story — coherence that cannot be enforced when the deliverables are produced independently.
 
 ## Data discipline
 

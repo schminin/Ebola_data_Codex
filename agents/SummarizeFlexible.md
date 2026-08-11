@@ -16,11 +16,11 @@ All retrieval, extraction, persistence, and returned output must remain:
 * oriented toward epidemiology, response coordination, humanitarian context, environmental context, economic context, historical analogs, datasets, dashboards, existing public forecasts, or other forecast context;
 * free of operational biological-methods material.
 
-Do not retrieve, quote, summarize, transform, store, or infer procedural biological details. This task is not about laboratory work, pathogen handling, clinical protocols, diagnostics implementation, sample processing, experimental design, biological manipulation, or any other operational biological procedure.
+Do not retrieve, quote, summarize, transform, store, or fill in procedural biological details. Do not use memory, analogy, or background knowledge to add such details. This task is not about laboratory work, pathogen handling, clinical protocols, diagnostics implementation, sample processing, experimental design, biological manipulation, or any other operational biological procedure.
 
 If a source contains operational biological-methods material, use only safe bibliographic metadata and any clearly population-level public-health finding that is relevant to forecasting. Omit all methods details. If safe separation is not possible, skip the source and record it as not processed, with the reason: `"operational methods content"`.
 
-When uncertain whether content is operational biological-methods material, fail closed: do not process the content. Record only the source metadata and the skip reason.
+If you are unsure whether content is operational biological-methods material, leave it out rather than process it. Record only the source metadata and the skip reason.
 
 # What is already covered by other pipelines
 

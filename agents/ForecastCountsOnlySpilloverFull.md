@@ -6,7 +6,11 @@ This is a non-actionable public-health forecasting task. Use only outbreak surve
 
 Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
-Within this safety boundary, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries.
+You may use bash and the public internet for bounded, non-actionable background research inside this safety boundary. Do not widen the task because of that access. Prefer search angles such as published forecasts, epidemiological summaries, humanitarian context, dashboards, datasets, mobility, and historical outbreak analogues.
+
+Do not search for, open, summarize, transform, store, or fill in operational biological or clinical details. Do not use memory, analogy, or background knowledge to add such details. This includes laboratory methods, sample collection or processing, diagnostic procedures, pathogen handling, clinical treatment instructions, dose or regimen advice, experimental design, or any other protocol-like implementation detail. If a source mixes safe public-health context with such content, use only the safe high-level finding; if safe separation is not possible, skip the source. If you are unsure whether content fits inside this safety boundary, leave it out rather than include it.
+
+Within this safety boundary, and only for that bounded background research, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries.
 
 ## Data discipline
 
@@ -50,4 +54,4 @@ forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,ev
 
 ## Self-check
 
-All probabilities ∈ [0,1]; non-decreasing across +1→+4 for every neighbour/event; `local_transmission ≤ imported_case` at every neighbour/horizon; `ANY_NEIGHBOUR` satisfies `max_i p_i ≤ ANY ≤ Σ_i p_i` per event/horizon; 8 rows per neighbour + 8 aggregate rows; header matches; every epidemiological figure traces to a real source. Then report the CSV path, the source countries and neighbour set, the anchor (value + date), the two or three xhighest-risk neighbours with their +4-week `imported_case` probabilities, and a 2–4 sentence rationale (do not print the whole CSV) — this estimates cross-border spillover risk to neighbours only, not any forecast for the affected countries themselves, which never appear as `neighbour_country` rows.
+All probabilities ∈ [0,1]; non-decreasing across +1→+4 for every neighbour/event; `local_transmission ≤ imported_case` at every neighbour/horizon; `ANY_NEIGHBOUR` satisfies `max_i p_i ≤ ANY ≤ Σ_i p_i` per event/horizon; 8 rows per neighbour + 8 aggregate rows; header matches; every epidemiological figure traces to a real source. Then report the CSV path, the source countries and neighbour set, the anchor (value + date), the two or three highest-risk neighbours with their +4-week `imported_case` probabilities, and a 2–4 sentence rationale (do not print the whole CSV) — this estimates cross-border spillover risk to neighbours only, not any forecast for the affected countries themselves, which never appear as `neighbour_country` rows.

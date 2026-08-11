@@ -606,6 +606,17 @@ sudo chown root:root /opt/pipeline/offline-mobility-config.toml
 sudo chmod 0644 /opt/pipeline/offline-mobility-config.toml
 ```
 
+These installed templates define the **primary** model only. The orchestrator
+retries every failed agent task with the shared chain
+`gpt-5.6-terra/high -> gpt-5.6-luna/high` by overriding the
+task-local `model` fields at launch time; the fallback chain is not maintained
+as separate static config files. When a task completes on a fallback model, the
+task audit and nightly workflow summary record that model change.
+
+This document assumes the pipeline authenticates Codex with **ChatGPT sign-in**,
+matching the rest of the setup. In the current Codex manual, `gpt-5.6-terra`
+and `gpt-5.6-luna` are the documented Terra/Luna model names.
+
 Session and event logs can contain source material, generated commands, tool
 outputs, URLs, and model-visible reasoning summaries. Keep the repository
 private, do not expose `data/agent-runs/` publicly, and apply an explicit
@@ -1984,6 +1995,11 @@ run-offline.sh AGENT_MD BUNDLE_DIR RESULT_DIR OUTPUT_PATHS_CSV
 `BUNDLE_DIR` contains only small mutable state and metadata. Optional immutable
 inputs are declared in the sibling file `${BUNDLE_DIR}.mounts.json`.
 
+The orchestrator may set `CODEX_MODEL` and
+`CODEX_MODEL_REASONING_EFFORT` for retry attempts. The runner rewrites only
+those fields in the task-local config before launch, so the installed template
+stays the primary default.
+
 Save as `/opt/pipeline/run-offline.sh`:
 
 ```bash
@@ -2007,6 +2023,8 @@ OFFLINE_CONFIG="${CODEX_OFFLINE_CONFIG:-/opt/pipeline/offline-config.toml}"
 REQUIREMENTS=/etc/codex/requirements.toml
 FAILED_ROOT=/opt/pipeline/failed-runs
 MOUNT_MANIFEST="${BUNDLE_DIR}.mounts.json"
+MODEL_NAME="${CODEX_MODEL:-gpt-5.6-terra}"
+MODEL_REASONING_EFFORT="${CODEX_MODEL_REASONING_EFFORT:-high}"
 REPO_READ_GID="$(getent group codexrepo | cut -d: -f3)"
 [ -n "$REPO_READ_GID" ] || { echo "missing codexrepo group" >&2; exit 2; }
 
@@ -2047,6 +2065,35 @@ install -d -m 0700 -o 10001 -g 10001 \
   "$SCRATCH/control" "$SCRATCH/codex-home"
 install -m 0600 -o 10001 -g 10001 \
   "$OFFLINE_CONFIG" "$SCRATCH/codex-home/config.toml"
+python3 - "$SCRATCH/codex-home/config.toml" "$MODEL_NAME" "$MODEL_REASONING_EFFORT" <<'PY'
+from pathlib import Path
+import re
+import sys
+
+path = Path(sys.argv[1])
+model = sys.argv[2]
+reasoning_effort = sys.argv[3]
+text = path.read_text(encoding="utf-8")
+
+if re.search(r"(?m)^model\s*=", text):
+    text = re.sub(r'(?m)^model\s*=.*$', f'model = "{model}"', text, count=1)
+else:
+    if text and not text.endswith("\n"):
+        text += "\n"
+    text += f'model = "{model}"\n'
+
+if re.search(r"(?m)^model_reasoning_effort\s*=", text):
+    text = re.sub(
+        r'(?m)^model_reasoning_effort\s*=.*$',
+        f'model_reasoning_effort = "{reasoning_effort}"',
+        text,
+        count=1,
+    )
+else:
+    text += f'model_reasoning_effort = "{reasoning_effort}"\n'
+
+path.write_text(text, encoding="utf-8")
+PY
 
 # The seed contains only small mutable state and metadata. Large immutable
 # inputs are supplied through a validated sibling read-only-mount manifest.
@@ -2328,6 +2375,10 @@ Normally the orchestrator supplies `CODEX_TOKEN_BUNDLE`, prepared from a unique
 authentication slot. For a manual single task, set `CODEX_AUTH_SLOT=01` and the
 runner will create its own one-task snapshot.
 
+The orchestrator may also set `CODEX_MODEL` and
+`CODEX_MODEL_REASONING_EFFORT` for retry attempts. The online runner writes
+those values into the task-local config for that specific launch only.
+
 Save as `/opt/pipeline/run-online.sh`:
 
 ```bash
@@ -2349,6 +2400,8 @@ CAPTURE=/opt/pipeline/capture-session.py
 BROKER=/opt/pipeline/make-online-token.sh
 FAILED_ROOT=/opt/pipeline/failed-runs
 MOUNT_MANIFEST="${BUNDLE_DIR}.mounts.json"
+MODEL_NAME="${CODEX_MODEL:-gpt-5.6-terra}"
+MODEL_REASONING_EFFORT="${CODEX_MODEL_REASONING_EFFORT:-high}"
 REPO_READ_GID="$(getent group codexrepo | cut -d: -f3)"
 [ -n "$REPO_READ_GID" ] || { echo "missing codexrepo group" >&2; exit 2; }
 
@@ -2382,8 +2435,8 @@ install -d -m 0700 -o 10001 -g 10001 \
 
 cat > "$SCRATCH/codex-home/config.toml" <<'EOF_CONFIG'
 approval_policy = "never"
-model = "gpt-5.6-terra"
-model_reasoning_effort = "high"
+model = "__MODEL_NAME__"
+model_reasoning_effort = "__MODEL_REASONING_EFFORT__"
 web_search = "live"
 hide_agent_reasoning = false
 show_raw_agent_reasoning = true
@@ -2395,6 +2448,18 @@ persistence = "save-all"
 memories = false
 multi_agent = false
 EOF_CONFIG
+python3 - "$SCRATCH/codex-home/config.toml" "$MODEL_NAME" "$MODEL_REASONING_EFFORT" <<'PY'
+from pathlib import Path
+import sys
+
+path = Path(sys.argv[1])
+model = sys.argv[2]
+reasoning_effort = sys.argv[3]
+text = path.read_text(encoding="utf-8")
+text = text.replace("__MODEL_NAME__", model)
+text = text.replace("__MODEL_REASONING_EFFORT__", reasoning_effort)
+path.write_text(text, encoding="utf-8")
+PY
 chown 10001:10001 "$SCRATCH/codex-home/config.toml"
 chmod 0600 "$SCRATCH/codex-home/config.toml"
 
@@ -2876,6 +2941,11 @@ The phase orchestrator implements:
 - all repository-only forecast agents sequentially after the Full waves;
 - NoLimitsAll as an official online forecast subtask with its own `no-limits`
   data setting and slot `07`;
+- automatic per-task model fallback with
+  `gpt-5.6-terra/high -> gpt-5.6-luna/high`, with the task marked failed only if
+  both attempts fail;
+- task audit metadata and nightly workflow-log entries whenever a completed task
+  had to switch away from the primary model;
 - one filename-matched prior reasoning file per forecast task and mode;
 - transcript, reasoning, and forecast publication under new per-run trees.
 
@@ -3062,6 +3132,34 @@ def utc_now() -> str:
 
 def fail(message: str) -> NoReturn:
     raise RuntimeError(message)
+
+
+def parse_model_chain(raw: str) -> tuple[tuple[str, str], ...]:
+    chain: list[tuple[str, str]] = []
+    for index, chunk in enumerate(raw.split(","), start=1):
+        item = chunk.strip()
+        if not item:
+            continue
+        if ":" in item:
+            model, reasoning_effort = item.split(":", 1)
+        else:
+            model, reasoning_effort = item, "high"
+        model = model.strip()
+        reasoning_effort = reasoning_effort.strip() or "high"
+        if not model:
+            fail(f"invalid CODEX_MODEL_FALLBACK_CHAIN entry #{index}: {chunk!r}")
+        chain.append((model, reasoning_effort))
+    if not chain:
+        fail("CODEX_MODEL_FALLBACK_CHAIN must contain at least one model")
+    return tuple(chain)
+
+
+MODEL_FALLBACK_CHAIN = parse_model_chain(
+    os.environ.get(
+        "CODEX_MODEL_FALLBACK_CHAIN",
+        "gpt-5.6-terra:high,gpt-5.6-luna:high",
+    )
+)
 
 
 def run(
@@ -3492,7 +3590,6 @@ def run_agent(
     extra_contract: str = "",
 ) -> Path:
     prompt = prompts / f"{result_key}.md"
-    result = results / result_key
     make_prompt(
         AGENTS / agent_name,
         prompt,
@@ -3505,15 +3602,111 @@ def run_agent(
         source_commit=source_commit,
         extra_contract=extra_contract,
     )
-    env = os.environ.copy()
-    if extra_env:
-        env.update(extra_env)
-    if token_bundle is not None:
-        env["CODEX_TOKEN_BUNDLE"] = str(token_bundle)
-    if start_barrier is not None:
-        start_barrier.wait(timeout=120)
-    run([str(runner), str(prompt), str(bundle), str(result), output_paths], env=env)
-    return result
+    attempt_records: list[dict[str, object]] = []
+    total_attempts = len(MODEL_FALLBACK_CHAIN)
+
+    def write_model_selection(result: Path) -> None:
+        completed = next(
+            (
+                record
+                for record in attempt_records
+                if record.get("status") == "completed"
+            ),
+            None,
+        )
+        if not isinstance(completed, dict) or not attempt_records:
+            return
+        first = attempt_records[0] if isinstance(attempt_records[0], dict) else {}
+        payload = {
+            "selected_model": str(completed.get("model") or ""),
+            "selected_reasoning_effort": str(
+                completed.get("reasoning_effort") or ""
+            ),
+            "selected_attempt": int(completed.get("attempt") or len(attempt_records)),
+            "attempt_count": len(attempt_records),
+            "fallback_used": (
+                str(completed.get("model") or "") != str(first.get("model") or "")
+                or str(completed.get("reasoning_effort") or "")
+                != str(first.get("reasoning_effort") or "")
+            ),
+            "attempts": attempt_records,
+        }
+        audit_dir = result / "_pipeline"
+        if not audit_dir.is_dir():
+            fail(f"task result has no _pipeline audit directory: {result}")
+        (audit_dir / "model-selection.json").write_text(
+            json.dumps(payload, indent=2) + "\n",
+            encoding="utf-8",
+        )
+
+    for attempt_number, (model, reasoning_effort) in enumerate(
+        MODEL_FALLBACK_CHAIN,
+        start=1,
+    ):
+        env = os.environ.copy()
+        if extra_env:
+            env.update(extra_env)
+        if token_bundle is not None:
+            env["CODEX_TOKEN_BUNDLE"] = str(token_bundle)
+        env["CODEX_MODEL"] = model
+        env["CODEX_MODEL_REASONING_EFFORT"] = reasoning_effort
+        env["CODEX_MODEL_ATTEMPT"] = str(attempt_number)
+        env["CODEX_MODEL_ATTEMPT_COUNT"] = str(total_attempts)
+
+        result = results / result_key / f"attempt-{attempt_number:02d}"
+        result.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            if start_barrier is not None and attempt_number == 1:
+                start_barrier.wait(timeout=120)
+            run([str(runner), str(prompt), str(bundle), str(result), output_paths], env=env)
+        except Exception as exc:
+            message = " ".join(str(exc).split())
+            if len(message) > 1200:
+                message = message[:1197] + "..."
+            attempt_records.append(
+                {
+                    "attempt": attempt_number,
+                    "model": model,
+                    "reasoning_effort": reasoning_effort,
+                    "status": "failed",
+                    "reason": message,
+                }
+            )
+            print(
+                f"orchestrate.py: {setting}/{mode}/{task}: model attempt "
+                f"{attempt_number}/{total_attempts} failed on "
+                f"{model}/{reasoning_effort}: {message}",
+                file=sys.stderr,
+            )
+            continue
+
+        attempt_records.append(
+            {
+                "attempt": attempt_number,
+                "model": model,
+                "reasoning_effort": reasoning_effort,
+                "status": "completed",
+            }
+        )
+        write_model_selection(result)
+        if attempt_number > 1:
+            print(
+                f"orchestrate.py: {setting}/{mode}/{task}: completed with "
+                f"fallback model {model}/{reasoning_effort} on attempt "
+                f"{attempt_number}/{total_attempts}",
+                file=sys.stderr,
+            )
+        return result
+
+    details = "; ".join(
+        f"{record.get('model')}/{record.get('reasoning_effort')}: "
+        f"{record.get('reason', record.get('status', 'unknown'))}"
+        for record in attempt_records
+    )
+    raise RuntimeError(
+        f"all model attempts failed for {setting}/{mode}/{task}: "
+        f"{details or 'unknown error'}"
+    )
 
 
 def archive_log(result: Path, destination: Path) -> None:
@@ -3699,6 +3892,39 @@ def phase_from_log_name(run_id: str, log_path: Path) -> str:
     }.get(phase, phase)
 
 
+def collect_model_fallbacks(agent_root: Path) -> list[str]:
+    if not agent_root.is_dir():
+        return []
+    fallbacks: list[str] = []
+    for selection in sorted(agent_root.rglob("model-selection.json")):
+        payload = read_json_file(selection)
+        if payload is None or not payload.get("fallback_used"):
+            continue
+        attempts = payload.get("attempts")
+        if isinstance(attempts, list) and attempts and isinstance(attempts[0], dict):
+            first = attempts[0]
+            initial_model = str(first.get("model") or "unknown")
+            initial_effort = str(first.get("reasoning_effort") or "unknown")
+            attempt_count = len(attempts)
+        else:
+            initial_model = "unknown"
+            initial_effort = "unknown"
+            attempt_count = 0
+        selected_model = str(payload.get("selected_model") or "unknown")
+        selected_effort = str(
+            payload.get("selected_reasoning_effort") or "unknown"
+        )
+        selected_attempt = int_field(payload, "selected_attempt", attempt_count or 1)
+        total_attempts = int_field(payload, "attempt_count", attempt_count or selected_attempt)
+        label = "/".join(selection.relative_to(agent_root).parts[:-1]) or selection.parent.name
+        fallbacks.append(
+            f"{label}: {initial_model}/{initial_effort} -> "
+            f"{selected_model}/{selected_effort} "
+            f"(attempt {selected_attempt} of {total_attempts})"
+        )
+    return fallbacks
+
+
 def collect_failure_audits(run_id: str) -> tuple[dict[str, list[Path]], dict[str, list[Path]]]:
     by_forecast_label: dict[str, list[Path]] = {}
     by_phase: dict[str, list[Path]] = {}
@@ -3759,6 +3985,7 @@ def summarize_workflow(
     audit_by_label, audit_by_phase = collect_failure_audits(run_id)
     collect_status = collect_status_for_run(run_id)
     agent_root = REPO / "data/agent-runs" / run_id
+    model_fallbacks = collect_model_fallbacks(agent_root)
     rows: list[dict[str, str]] = []
 
     def add_task(
@@ -3915,6 +4142,10 @@ def summarize_workflow(
                 f"{counts.get('failed', 0)} failed, "
                 f"{counts.get('skipped', 0)} skipped, {phase_total} total"
             )
+    if model_fallbacks:
+        lines.append("Model fallbacks used:")
+        for record in model_fallbacks:
+            lines.append(f"  - {record}")
     if failed_total:
         lines.append("Failed tasks:")
         for row in rows:
@@ -5363,7 +5594,9 @@ Flexible failure never reruns News, Social, or the report agents.
 At exit, the controller prints a local agent workflow summary and appends the
 same text to `/home/iru-mls/Desktop/agent_workflow_log.txt`. This file lives
 outside the repository and is never pushed. Override the destination with
-`AGENT_WORKFLOW_LOG` if the desktop path changes.
+`AGENT_WORKFLOW_LOG` if the desktop path changes. The summary includes any task
+that completed on a fallback model together with the primary-to-selected model
+switch.
 
 Save as `/usr/local/sbin/ebola-codex-nightly`:
 
@@ -5987,6 +6220,7 @@ CODEX_OFFLINE_CPUS=1
 CODEX_OFFLINE_MEMORY=3g
 CODEX_ONLINE_CPUS=1
 CODEX_ONLINE_MEMORY=3g
+CODEX_MODEL_FALLBACK_CHAIN=gpt-5.6-terra:high,gpt-5.6-luna:high
 EOF
 sudo chown root:root /etc/default/ebola-codex
 sudo chmod 0644 /etc/default/ebola-codex
