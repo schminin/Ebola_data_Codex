@@ -478,5 +478,169 @@
     "flexible_description": "Epiforecasts' BVDOutbreakSize is a live, versioned joint Bayesian renewal-model report last updated 11 July 2026 using data through 8 July. It publishes current-size estimates, one-week-ahead forecasts, time-varying reproduction-number and ascertainment estimates, model code, input observations, and release bundles containing result tables, plots, posterior draws, and an offline report snapshot. Its DRC inputs are INSP reports and its Uganda import inputs are WHO reports; its authors note that the code and analysis were drafted by a language model and reviewed and revised under named human oversight.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": ["IOM Displacement Tracking Matrix"],
+    "source_history": [{
+      "agent": "flexible",
+      "source": "IOM Displacement Tracking Matrix",
+      "source_type": "dataset",
+      "url": "https://dtm.iom.int/reports/uganda-flow-monitoring-ebola-virus-disease-outbreak",
+      "date_published": "2026-05-27",
+      "date_accessed": "2026-08-11",
+      "language": "en"
+    }],
+    "geography": ["Uganda", "Democratic Republic of the Congo"],
+    "starting_date": "2026-05-15",
+    "end_date": "2026-05-24",
+    "topic": "Uganda cross-border flow dataset",
+    "domain": "data-source",
+    "flexible_description": "IOM's Displacement Tracking Matrix published a flow-monitoring product for 15–24 May 2026 at eight Uganda–DRC border crossing points. The public product covers the volume and direction of cross-border flows, stated travel reasons, transport, origin, and intended destination; it is a reusable mobility data source for downstream analysis.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["African Development Bank Group"],
+    "source_history": [{
+      "agent": "flexible",
+      "source": "African Development Bank Group",
+      "source_type": "institutional",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-provide-13-million-bolster-ebola-response-outbreak-democratic-republic-congo-south-sudan-and-uganda-95599",
+      "date_published": "2026-07-20",
+      "date_accessed": "2026-08-11",
+      "language": "en"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Uganda", "South Sudan"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "regional response financing",
+    "domain": "economic",
+    "flexible_description": "On 20 July 2026, the African Development Bank Group announced US$13 million in approved grants for the regional outbreak response: US$10 million from reallocated DRC-portfolio resources to be channelled through WHO and US$3 million through an Africa CDC multi-country emergency project. The Bank states that DRC will receive US$11 million and Uganda and South Sudan US$1 million each.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["UNDP"],
+    "source_history": [{
+      "agent": "flexible",
+      "source": "UNDP",
+      "source_type": "institutional",
+      "url": "https://www.undp.org/fr/drcongo/publications/evaluation-socioeconomique-rapide-des-effets-de-lepidemie-debola-en-rdc-et-dans-la-sous-region",
+      "date_published": "2026-07-01",
+      "date_accessed": "2026-08-11",
+      "language": "fr"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Africa"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "socioeconomic scenario projections",
+    "domain": "economic",
+    "flexible_description": "UNDP's French-language rapid socioeconomic assessment presents three scenarios. Its scenario in which the outbreak remains contained to DRC and Uganda projects a DRC GDP loss exceeding US$1 billion (a 1.64% contraction from baseline) and about 55,000 jobs lost; its worst ‘polycrisis’ scenario projects US$3.6 billion in Africa-wide GDP losses and nearly 328,000 jobs lost. UNDP states that these are modelled economic scenarios, not epidemiological forecasts.",
+    "direction": "economic losses increase with prolonged or compounded crisis",
+    "confidence": "med"
+  },
+  {
+    "source": ["IOM Displacement Tracking Matrix"],
+    "source_history": [{
+      "agent": "flexible",
+      "source": "IOM Displacement Tracking Matrix",
+      "source_type": "dataset",
+      "url": "https://dtm.iom.int/reports/drc-ituri-population-mobility-mapping-epidemic-preparedness-and-response-may-2026",
+      "date_published": "2026-06-24",
+      "date_accessed": "2026-08-11",
+      "language": "en"
+    }],
+    "geography": ["Ituri", "Democratic Republic of the Congo", "Uganda", "South Sudan"],
+    "starting_date": "2026-05-27",
+    "end_date": "2026-05-29",
+    "topic": "Ituri mobility mapping dataset",
+    "domain": "data-source",
+    "flexible_description": "IOM's DTM published an Ituri population-mobility mapping product covering 27–29 May 2026. The public product provides mobility corridors, vulnerability locations, and priority locations in affected and at-risk health zones, including cross-border links with Uganda and South Sudan; it is a reusable geographic-mobility context source for downstream agents.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["Infectious Medicine"],
+    "source_history": [{
+      "agent": "flexible",
+      "source": "Infectious Medicine",
+      "source_type": "literature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42434018/",
+      "date_published": "2026-06-25",
+      "date_accessed": "2026-08-11",
+      "language": "en"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Uganda", "Africa"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "continental response financing",
+    "domain": "institutional",
+    "flexible_description": "A 25 June 2026 peer-reviewed review reports that Africa CDC and WHO issued a six-month Bundibugyo Virus Disease Continental Preparedness and Response Plan under a shared ‘One Team, One Plan, One Budget, and One M&E Framework’ architecture, with a reported budget of US$517.7 million. This is a published coordination-and-financing reference, not an estimate of outbreak burden.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["Cell Reports Medicine"],
+    "source_history": [{
+      "agent": "flexible",
+      "source": "Cell Reports Medicine",
+      "source_type": "literature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34467242/",
+      "date_published": "2021-07-27",
+      "date_accessed": "2026-08-11",
+      "language": "en"
+    }],
+    "geography": ["Isiro", "Province Orientale", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "historical outbreak timing revision",
+    "domain": "historical",
+    "flexible_description": "A retrospective peer-reviewed analysis of the 2012 Isiro BDBV outbreak reports that one historical patient record places the initial emergence 50 days earlier than previously accepted. This is a historical ascertainment-timing observation rather than an estimate for the 2026 outbreak.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["IOM Displacement Tracking Matrix"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/reports/drc-ituri-solutions-and-mobility-index-april-2026",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Democratic Republic of the Congo", "Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Ituri stability and mobility dataset",
+    "domain": "data-source",
+    "flexible_description": "IOM DTM's public April 2026 Ituri Solutions and Mobility Index provides a pre-outbreak, village-level cross-border stability dataset for 716 assessed villages. The product reports a province-wide composite score of 0.65 and includes downloadable data on demographic and mobility patterns, safety and security, access to services and infrastructure, and social cohesion; it is a reusable contextual data source for downstream analysis.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["UNHCR"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "UNHCR",
+        "source_type": "institutional",
+        "url": "https://www.unhcr.org/sites/default/files/2026-06/unhcr-ebola-preparedness-response-plan-june-november-2026.pdf",
+        "date_published": null,
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda", "Burundi", "Rwanda", "South Sudan"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "refugee-response financing appeal",
+    "domain": "economic",
+    "flexible_description": "UNHCR's July–November 2026 Bundibugyo Ebola preparedness and response plan seeks US$14.08 million for refugee, asylum-seeker, internally displaced, and host-community support in the DRC and Uganda, with preparedness coverage also specified for Burundi, Rwanda, and South Sudan. The stated financial requirement is a UNHCR-specific appeal and is separate from the World Bank, African Development Bank, and continental-plan financing figures already recorded.",
+    "direction": null,
+    "confidence": "high"
   }
 ]

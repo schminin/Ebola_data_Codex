@@ -1,6 +1,6 @@
 # BDBV2026 mobility data review for forecasting
 
-Reviewed local mirror: `data/raw/bdbv2026_mobility_data` on 2026-08-03 (offline). The downloader manifest identifies `INRB-UMIE/BDBV2026-Data`, ref `main`, checked at `2026-07-17T18:29:19.386486+00:00`, with content snapshot hash `62c051187b7f51f291aa821ace9cc9a5ed87759094294f28b5bb44d9443c9e84` (68 files). The pipeline's frozen source commit is `a1726739b4a9460123b0b814a1530cd9911a6ca6`. No `README_FR.md` files were present.
+Reviewed local mirror: `data/raw/bdbv2026_mobility_data` on 2026-08-11 (offline; shared issue time `2026-08-11T12:46:37Z`). The downloader manifest identifies `INRB-UMIE/BDBV2026-Data`, ref `main`, checked at `2026-07-17T18:29:19.386486+00:00`, with content snapshot hash `62c051187b7f51f291aa821ace9cc9a5ed87759094294f28b5bb44d9443c9e84` (68 files). The pipeline's frozen source commit is `5eaa48c808a3991cd0664359f9f4b10dce00300c`. No `README_FR.md` files were present.
 
 ### Dataset inventory
 
@@ -19,7 +19,7 @@ Reviewed local mirror: `data/raw/bdbv2026_mobility_data` on 2026-08-03 (offline)
 - Both processed files have 519 rows and 520 columns (`nom` plus 519 destinations): `osrm__travel_time__static.matrix.csv` is car travel time in minutes and `osrm__road_distance__static.matrix.csv` is car road distance in km. They are directed OD values, with 519 diagonal zeros.
 - Each contains 269,361 OD cells: 267,291 numeric and 2,070 literal `NA` values. Numeric ranges are 0--4,453.5 minutes and 0--4,127.615 km, respectively. Bokoro and Idjwi each have 518 missing connections; remaining zones have two `NA`s associated with those routes. `NA` is not a zero-flow value.
 - Source/provenance: OSRM routing over OpenStreetMap roads and DRC health-zone polygons; OSM is ODbL 1.0 and OSRM is BSD-2-Clause. It is a car-profile, modelled routing product, not observed mobility and has no ferry, walking, seasonal-road, or time-varying component.
-- Join on the output `nom` labels only after checking against health-zone identifiers. The README warns that underlying `Nom` labels can collide and recommends `ZSCode` for unambiguous joins.
+- The current processed CSV labels are unique (no duplicate row or destination headers on inspection), but the README warns that the underlying shapefile `Nom` field can collide and recommends `ZSCode` for an unambiguous join. Retain a shapefile identifier if regenerating or joining to the source geometry.
 - Forecast use: suitable as a static impedance/connectivity prior, distance-decay covariate, or accessibility feature. Define an exclusion/imputation treatment for `NA` routes before fitting; do not use it as an observed movement volume.
 
 #### `data/cross-border-movements/`

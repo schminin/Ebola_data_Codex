@@ -1,0 +1,9 @@
+{
+  "phase": "mobility-summary",
+  "run_id": "manual-20260811T110203Z",
+  "started_at_utc": "2026-08-11T11:14:29Z",
+  "source_commit": "6bf5122d6e6c232832f5381c5ba58c943ebafc52",
+  "output_files": [
+    "data/processed/README_bdbv2026_mobility_data.md"
+  ]
+}

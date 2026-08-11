@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-08-11.csv) and [reasoning](/work/reasoning/2026-08-11_numbers-forecast_v2.md). The original reasoning file was read-only, so the updated artifact uses `_v2`.
+
+Countries: DRC (anchor 2026-08-09: 4,381 cases, 2,011 deaths) and Uganda (2026-07-28: 20 cases, 2 deaths). The CSV has 32 rows (16 per country) with validated ordering and anchor-plus-running-sum cumulative arithmetic. It forecasts reported confirmed counts only, not curve-shape change, spillover, or under-ascertainment.

@@ -1,6 +1,6 @@
 [
   {
-    "source": ["Associated Press", "The Guardian", "El País"],
+    "source": ["Associated Press", "The Guardian", "El País", "Al Jazeera"],
     "source_history": [
       {
         "agent": "news",
@@ -37,13 +37,22 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/6/28/qa-why-humanitarian-aid-is-crucial-to-stopping-the-ebola-outbreak",
+        "date_published": "2026-06-28",
+        "date_accessed": "2026-08-11",
+        "language": "en"
       }
     ],
     "geography": ["Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "contact-tracing coverage",
-    "effectiveness_description": "Associated Press reported on 2026-07-23 that only about 77% of known contacts were being monitored nationwide, below the 95% level officials said was needed to interrupt transmission; its data explainer the same day also said most new cases were arising outside monitored contact lists. The Guardian reported about 75% traced on 2026-07-12, with low trust and population mobility hampering the effort. El País reported on 2026-08-10 that tracing was at 75% nationally and 59% in Ituri, and that nine in ten patients admitted to an Ebola treatment centre in Bunia had not been on a previously identified contact list.",
+    "effectiveness_description": "Associated Press reported on 2026-07-23 that only about 77% of known contacts were being monitored nationwide, below the 95% level officials said was needed to interrupt transmission; its data explainer the same day also said most new cases were arising outside monitored contact lists. The Guardian reported about 75% traced on 2026-07-12, with low trust and population mobility hampering the effort. Al Jazeera reported on 2026-06-28 that Africa CDC's director said teams were struggling to conduct contact tracing in three or four major displaced-person camps because insecurity prevented access. El País reported on 2026-08-10 that tracing was at 75% nationally and 59% in Ituri, and that nine in ten patients admitted to an Ebola treatment centre in Bunia had not been on a previously identified contact list.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -96,7 +105,7 @@
     "confidence": "high"
   },
   {
-    "source": ["The Guardian", "Associated Press", "El País"],
+    "source": ["The Guardian", "Associated Press", "El País", "Al Jazeera"],
     "source_history": [
       {
         "agent": "news",
@@ -124,18 +133,27 @@
         "date_published": "2026-07-30",
         "date_accessed": "2026-08-04",
         "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/28/uganda-declares-end-to-ebola-outbreak",
+        "date_published": "2026-07-28",
+        "date_accessed": "2026-08-11",
+        "language": "en"
       }
     ],
     "geography": ["Uganda", "Kampala"],
     "starting_date": "2026-07-16",
     "end_date": null,
     "topic": "Uganda containment response",
-    "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. Associated Press reported on 2026-07-28 that all identified contacts completed institutional quarantine and the mandatory 21-day follow-up without further transmission, after which Uganda declared the outbreak over. El País reported on 2026-07-30 that early case detection, contact tracing and strengthened surveillance had improved Uganda's response capacity, while porous unofficial border crossings from the DRC remained a threat. The Guardian had attributed the rapid response to pre-established treatment facilities, trained emergency teams and pre-positioned supplies.",
+  "effectiveness_description": "The Guardian reported on 2026-07-16 that Uganda discharged its last confirmed patient and began the required 42-day no-new-case countdown. Associated Press and Al Jazeera reported on 2026-07-28 that Uganda declared the outbreak over after a 42-day no-new-case period following the last locally transmitted patient's 2026-06-16 discharge; Al Jazeera said intensive nationwide surveillance continued throughout. Associated Press reported that all identified contacts completed institutional quarantine and mandatory 21-day follow-up without further transmission. El País reported on 2026-07-30 that early case detection, contact tracing and strengthened surveillance had improved Uganda's response capacity, while porous unofficial border crossings from the DRC remained a threat. The Guardian had attributed the rapid response to pre-established treatment facilities, trained emergency teams and pre-positioned supplies.",
     "direction": "working",
     "confidence": "high"
   },
   {
-    "source": ["AFP", "Associated Press", "El País"],
+    "source": ["AFP", "Associated Press", "El País", "Le Monde"],
     "source_history": [
       {
         "agent": "news",
@@ -163,18 +181,27 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "Le Monde",
+        "source_type": "news_outlet",
+        "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/06/as-ebola-spreads-in-drc-declining-international-aid-exposes-the-vulnerable_6756213_124.html",
+        "date_published": "2026-08-06",
+        "date_accessed": "2026-08-11",
+        "language": "en"
       }
     ],
     "geography": ["Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "case detection and testing",
-    "effectiveness_description": "AFP reported on 2026-07-27 that authorities attributed newly identified infections to improved detection and testing, but did not report that this had reduced transmission. Associated Press reported on 2026-08-10 that sequencing placed the outbreak's start in February and that early cases had been misattributed to malaria and typhoid. El País reported on 2026-08-10 that early symptoms resembled endemic diseases and laboratories initially lacked reagents to identify the Bundibugyo strain. Together, the reports indicate substantially delayed early detection despite later testing expansion.",
+  "effectiveness_description": "AFP reported on 2026-07-27 that authorities attributed newly identified infections to improved detection and testing, but did not report that this had reduced transmission. Associated Press reported on 2026-08-10 that sequencing placed the outbreak's start in February and that early cases had been misattributed to malaria and typhoid. El País reported on 2026-08-10 that early symptoms resembled endemic diseases and laboratories initially lacked reagents to identify the Bundibugyo strain. Le Monde reported on 2026-08-06 that 2025 funding cuts had halted community disease-surveillance projects, and a humanitarian official said this contributed to a slower Ebola response. Together, the reports indicate substantially delayed early detection despite later testing expansion.",
     "direction": "mixed",
     "confidence": "med"
   },
   {
-    "source": ["Associated Press"],
+    "source": ["Associated Press", "Al Jazeera"],
     "source_history": [
       {
         "agent": "news",
@@ -184,14 +211,23 @@
         "date_published": "2026-07-30",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/6/30/healthcare-situation-in-dr-congo-improves-amidst-ebola-crisis",
+        "date_published": "2026-06-30",
+        "date_accessed": "2026-08-11",
+        "language": "en"
       }
     ],
     "geography": ["Ituri", "Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre access",
-    "effectiveness_description": "Associated Press reported on 2026-07-30 that Africa CDC said 63% of confirmed Ebola deaths in the preceding two weeks occurred outside treatment centres, which it attributed largely to residents' unsafe handling of infected bodies. The report indicates that treatment-centre use and linked safe-burial control were not adequately interrupting fatal community transmission during that period.",
-    "direction": "not_working",
+    "effectiveness_description": "Associated Press reported on 2026-07-30 that Africa CDC said 63% of confirmed Ebola deaths in the preceding two weeks occurred outside treatment centres, which it attributed largely to residents' unsafe handling of infected bodies. The report indicates that treatment-centre use and linked safe-burial control were not adequately interrupting fatal community transmission during that period. Al Jazeera reported from Bunia on 2026-06-30 that local health workers said more people were going to treatment centres and the healthcare situation had improved since the outbreak began, but also reported that Ebola continued to overwhelm health systems.",
+    "direction": "mixed",
     "confidence": "low"
   },
   {

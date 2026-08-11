@@ -1,6 +1,6 @@
 [
   {
-    "source": ["Associated Press", "The Guardian", "X/Twitter", "Facebook", "El País"],
+    "source": ["Associated Press", "The Guardian", "X/Twitter", "Facebook", "El País", "Al Jazeera", "IFRC community feedback"],
     "source_history": [
       {
         "agent": "news",
@@ -64,18 +64,36 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/6/30/healthcare-situation-in-dr-congo-improves-amidst-ebola-crisis",
+        "date_published": "2026-06-30",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "IFRC community feedback",
+        "source_type": "social_media",
+        "url": "https://www.ifrc.org/fr/press-release/la-confiance-est-essentielle-pour-mettre-fin-a-l-epidemie-d-ebola-en-republique-democratique-du-congo-affirme-l-ifrc",
+        "date_published": "2026-06-18",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
       }
     ],
     "geography": ["Ituri", "Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "care-seeking and trust",
-    "acceptance_description": "Associated Press reported on 2026-07-23 that rumours about treatment centres, fear of isolation and resistance to safe burials led some people in the DRC to avoid testing or seek care only when critically ill; The Guardian reported on 2026-07-12 that low trust in authorities was hampering tracing. Associated Press reported on 2026-07-29 that it saw signs of progress in Mongbwalu, where a resident said the community had a stake in fighting Ebola after earlier attacks on treatment centres. El País reported from Bunia on 2026-08-10 that a clinician said many symptomatic people declined transfer to specialist treatment centres, and an ill displaced resident said he feared hospital because people said patients died there. Public X/Facebook monitoring from 14-18 May found early trust risks, including scattered denial and funding-diversion narratives. In its 15-22 June review, harmful outbreak claims in posts/comments were described as scattered and uncoordinated, while local-radio monitoring reported that communities in Mongbwalu and Mambasa had moved from weeks of mistrust/resistance to voluntarily seeking care; the radio material reflects what communities were told rather than a measured uptake rate.",
+    "acceptance_description": "Associated Press reported on 2026-07-23 that rumours about treatment centres, fear of isolation and resistance to safe burials led some people in the DRC to avoid testing or seek care only when critically ill; The Guardian reported on 2026-07-12 that low trust in authorities was hampering tracing. Associated Press reported on 2026-07-29 that it saw signs of progress in Mongbwalu, where a resident said the community had a stake in fighting Ebola after earlier attacks on treatment centres. El País reported from Bunia on 2026-08-10 that a clinician said many symptomatic people declined transfer to specialist treatment centres, and an ill displaced resident said he feared hospital because people said patients died there. Al Jazeera reported from Bunia on 2026-06-30 that local health workers said more people were going to treatment centres, although the report also said Ebola continued to overwhelm health systems. Public X/Facebook monitoring from 14-18 May found early trust risks, including scattered denial and funding-diversion narratives. In its 15-22 June review, harmful outbreak claims in posts/comments were described as scattered and uncoordinated, while local-radio monitoring reported that communities in Mongbwalu and Mambasa had moved from weeks of mistrust/resistance to voluntarily seeking care; the radio material reflects what communities were told rather than a measured uptake rate.",
     "direction": "mixed",
     "confidence": "med"
   },
   {
-    "source": ["Associated Press", "KPBS Public Media", "The Guardian", "X/Twitter", "Facebook", "El País"],
+    "source": ["Associated Press", "KPBS Public Media", "The Guardian", "X/Twitter", "Facebook", "El País", "IFRC community feedback"],
     "source_history": [
       {
         "agent": "news",
@@ -148,6 +166,15 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "es"
+      },
+      {
+        "agent": "social",
+        "source": "IFRC community feedback",
+        "source_type": "social_media",
+        "url": "https://www.ifrc.org/fr/press-release/la-confiance-est-essentielle-pour-mettre-fin-a-l-epidemie-d-ebola-en-republique-democratique-du-congo-affirme-l-ifrc",
+        "date_published": "2026-06-18",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
       }
     ],
     "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
@@ -180,7 +207,7 @@
     "confidence": "low"
   },
   {
-    "source": ["X/Twitter", "Facebook"],
+    "source": ["X/Twitter", "Facebook", "Studio Hirondelle RDC"],
     "source_history": [
       {
         "agent": "social",
@@ -235,6 +262,15 @@
         "date_published": "2026-06-29",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Studio Hirondelle RDC (social-media fact-check)",
+        "source_type": "social_media",
+        "url": "https://www.studiohirondellerdc.org/recherches-scientifiques-these-ebola-laboratoire-rdc",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
       }
     ],
     "geography": ["Democratic Republic of the Congo", "Ituri"],
@@ -246,7 +282,7 @@
     "confidence": "med"
   },
   {
-    "source": ["X/Twitter", "Facebook"],
+    "source": ["X/Twitter", "Facebook", "Bunia Actualité"],
     "source_history": [
       {
         "agent": "social",
@@ -274,13 +310,31 @@
         "date_published": "2026-07-20",
         "date_accessed": "2026-08-04",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/PatrickMuyaya/status/2074400923447660825",
+        "date_published": "2026-07-07",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Bunia Actualité (community-relay reporting)",
+        "source_type": "social_media",
+        "url": "https://buniaactualite.cd/ituri-ebola-la-population-comprend-progressivement-lexistence-du-virus/",
+        "date_published": "2026-06-29",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
       }
     ],
     "geography": ["Ituri", "Democratic Republic of the Congo"],
     "starting_date": "2026-05-14",
-    "end_date": "2026-05-18",
+    "end_date": "2026-07-07",
     "topic": "prevention-message acceptance",
-    "acceptance_description": "In public posts and comments from 14-18 May, engagement with MSF's planned scale-up in Ituri included supportive responses, offers to volunteer, and isolated statements of intent to follow health guidance. The same monitoring found limited and uneven engagement with specific prevention measures, with some recognition of contact listing and quarantine but substantial uncertainty about basic response information. In 9-15 June, posts by MSF and self-identified health workers/journalists asking people to follow protective measures again drew gratitude, solidarity, offers to volunteer and sharing of awareness resources. A separate public X/Facebook review for 14 June-14 July found consistently supportive, multilingual comments on four MSF posts describing direct Ebola medical response, treatment capacity and mobilisation; by contrast, a conflict-focused MSF post drew hostile comments about its neutrality. This is non-representative online signal rather than a measure of population-wide compliance; the later monitored material was mostly French and mostly posted from outside Ituri.",
+    "acceptance_description": "In public posts and comments from 14-18 May, engagement with MSF's planned scale-up in Ituri included supportive responses, offers to volunteer, and isolated statements of intent to follow health guidance. The same monitoring found limited and uneven engagement with specific prevention measures, with some recognition of contact listing and quarantine but substantial uncertainty about basic response information. In 9-15 June, posts by MSF and self-identified health workers/journalists asking people to follow protective measures again drew gratitude, solidarity, offers to volunteer and sharing of awareness resources. A separate public X/Facebook review for 14 June-14 July found consistently supportive, multilingual comments on four MSF posts describing direct Ebola medical response, treatment capacity and mobilisation; by contrast, a conflict-focused MSF post drew hostile comments about its neutrality. On 7 July, the DRC government spokesperson posted that Bunia drivers and motorcycle-taxi riders had become Ebola-awareness messengers; replies were mixed, including supportive comments and criticisms that outreach was inadequate and frontline workers were unpaid. The official post does not independently establish the scale of community engagement. This is non-representative online signal rather than a measure of population-wide compliance; the later monitored material was mostly French and mostly posted from outside Ituri. A 29 June Bunia Actualité report, drawing on community relays in Andisoma and Solenyama-Centre, described growing recognition of Ebola and uptake of barrier measures after local sensitisation; this is reported community-worker testimony, not a population-wide measure.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -451,5 +505,99 @@
     "acceptance_description": "A public Congolese Swahili post by a Goma-based media page warning against attacks on Ebola health workers in Beni drew a small, divided comment thread. Most of the 22 reviewed comments stigmatised Beni/Butembo residents as undisciplined or associated them with armed violence; a smaller group defended the communities and stressed their suffering, while a couple denied the outbreak. This is a low-volume social-media signal of stigma toward affected communities, not evidence that the views are widespread.",
     "direction": "mixed",
     "confidence": "low"
+  }
+  ,
+  {
+    "source": ["X/Twitter"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/USEmbKinshasa/status/2074078985198223798",
+        "date_published": "2026-07-06",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Bunia", "Ituri", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "traditional-healer referral engagement",
+    "acceptance_description": "A public French-language X post by the U.S. Embassy in Kinshasa reported that 30 traditional healers in Bunia joined training on Ebola signs, symptoms and referral pathways. The post documents participation by a bounded group of trusted, non-formal care providers in an early-referral intervention; it does not show whether referrals occurred or measure wider community acceptance.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["TikTok", "IFRC community feedback"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "TikTok (reported by Data-Check fact-check)",
+        "source_type": "social_media",
+        "url": "https://data-check.org/rdc-comment-la-desinformation-freine-la-riposte-contre-ebola/",
+        "date_published": "2026-07-01",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "IFRC community feedback",
+        "source_type": "social_media",
+        "url": "https://www.ifrc.org/fr/press-release/la-confiance-est-essentielle-pour-mettre-fin-a-l-epidemie-d-ebola-en-republique-democratique-du-congo-affirme-l-ifrc",
+        "date_published": "2026-06-18",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Ituri", "Democratic Republic of the Congo"],
+    "starting_date": "2026-05-17",
+    "end_date": null,
+    "topic": "unproven home-remedy narratives",
+    "acceptance_description": "A 1 July Data-Check review documented public TikTok videos in Lingala and Swahili, posted from 17 May and again on 13 June, promoting unproven plant, tobacco or cannabis mixtures as Ebola prevention or treatment; these are misinformation claims, not medical advice. Independent IFRC community feedback published 18 June also reported social-media claims that herbal remedies could prevent Ebola. Both sources describe these claims as contributing to distrust and resistance to timely referral, but do not measure how many people acted on them.",
+    "direction": "n/a",
+    "confidence": "med"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Okapi (local radio report of social-media rumours)",
+        "source_type": "social_media",
+        "url": "https://www.radiookapi.net/2026/07/08/actualite/societe/des-rumeurs-sur-ebola-affectent-lactivite-des-bouchers-bunia",
+        "date_published": "2026-07-08",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Bunia", "Ituri", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "food-safety misinformation",
+    "acceptance_description": "Radio Okapi reported on 8 July that public social-media messages falsely claimed beef carried Ebola. Bunia butchers said residents were avoiding butcher shops; veterinary authorities said there was no scientific basis for the claim concerning meat from controlled slaughterhouses. This is a local misinformation signal about risk perception, not evidence of food-borne Ebola transmission.",
+    "direction": "n/a",
+    "confidence": "med"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Okapi (local radio report of social-media rumours)",
+        "source_type": "social_media",
+        "url": "https://www.radiookapi.net/2026/06/16/actualite/societe/ebola-en-ituri-des-acteurs-socio-politiques-sensibilisent-la-population",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Djugu", "Iga-Barrière", "Lopa", "Mabanga", "Mongbwalu", "Pluto", "Ituri", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Ebola-related xenophobia",
+    "acceptance_description": "Radio Okapi reported on 16 June that Djugu civil-society and political actors had documented social-media messages falsely blaming people from North and South Kivu for Ebola. They said some local residents were targeting migrant young people working in small trades in several Djugu localities. This is a reported stigma and social-cohesion risk, not evidence that the targeted people introduced infection.",
+    "direction": "n/a",
+    "confidence": "med"
   }
 ]

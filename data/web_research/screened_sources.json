@@ -128,5 +128,112 @@
     "url": "https://www.reddit.com/r/ebola/comments/1vgl6sp/uganda_who_urges_countries_to_lift_ebola_travel/",
     "date_published": "2026-08-05",
     "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-2316ac0838e4383ea443584adc267136",
+    "date_published": "2026-08-11",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/6/30/healthcare-situation-in-dr-congo-improves-amidst-ebola-crisis",
+    "date_published": "2026-06-30",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/6/28/qa-why-humanitarian-aid-is-crucial-to-stopping-the-ebola-outbreak",
+    "date_published": "2026-06-28",
+    "date_accessed": "2026-08-11"
   }
+  ,
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1tg5dop/who_situation_report_16_may_ebola_disease_caused/",
+    "date_published": "2026-05-17",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1v7346y/ebola_outbreak_in_the_drc_dataviz/",
+    "date_published": "2026-07-26",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1ty5cdp/bundibugyo_ebola_outbreak_in_the_drc/",
+    "date_published": "2026-06-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1tlp3e4/18_suspected_ebola_patients_just_escaped_into_the/",
+    "date_published": "2026-05-23",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1tneoe5/young_men_storm_a_congo_hospital_treating_ebola/",
+    "date_published": "2026-05-25",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/PatrickMuyaya/status/2074400923447660825",
+    "date_published": "2026-07-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/USEmbKinshasa/status/2074078985198223798",
+    "date_published": "2026-07-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/06/as-ebola-spreads-in-drc-declining-international-aid-exposes-the-vulnerable_6756213_124.html",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/28/uganda-declares-end-to-ebola-outbreak",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-11"
+  },
+  {"agent":"social","source_type":"social_media","source":"IFRC community feedback","url":"https://www.ifrc.org/fr/press-release/la-confiance-est-essentielle-pour-mettre-fin-a-l-epidemie-d-ebola-en-republique-democratique-du-congo-affirme-l-ifrc","date_published":"2026-06-18","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"IFRC","url":"https://www.ifrc.org/fr/press-release/mouvement-international-croix-rouge-preoccupe-par-lattaque-contre-les-volontaires","date_published":"2026-06-03","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Bunia Actualité","url":"https://buniaactualite.cd/ituri-ebola-la-population-comprend-progressivement-lexistence-du-virus/","date_published":"2026-06-29","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Radio Okapi","url":"https://www.radiookapi.net/2026/07/08/actualite/societe/des-rumeurs-sur-ebola-affectent-lactivite-des-bouchers-bunia","date_published":"2026-07-08","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Data-Check","url":"https://data-check.org/rdc-comment-la-desinformation-freine-la-riposte-contre-ebola/","date_published":"2026-07-01","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Radio Okapi","url":"https://www.radiookapi.net/2026/06/16/actualite/societe/ebola-en-ituri-des-acteurs-socio-politiques-sensibilisent-la-population","date_published":"2026-06-16","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Bunia Actualité","url":"https://buniaactualite.cd/ebola-a-bunia-tout-bigo-confine/","date_published":"2026-06-05","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Studio Hirondelle RDC","url":"https://www.studiohirondellerdc.org/recherches-scientifiques-these-ebola-laboratoire-rdc","date_published":"2026-06-19","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Radio Okapi","url":"https://www.radiookapi.net/2026/06/02/actualite/societe/les-medias-et-leaders-dopinion-appeles-ne-pas-relayer-la-desinformation","date_published":"2026-06-02","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Eleza Fact","url":"https://elezafact.cd/factcheck/article/ebola-en-rdc-des-theories-du-complot-aux-croyances-mystiques-les-dangers-de-la-desinformation","date_published":null,"date_accessed":"2026-08-11"}
 ]
