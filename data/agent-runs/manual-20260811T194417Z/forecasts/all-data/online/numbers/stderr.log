@@ -1,0 +1,6 @@
+2026-08-11T20:42:32.438987Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-08-11_numbers-forecast-full.md:
+weekly case medians remain zero. The non-zero 75th and 95th
+percentiles deliberately preserve a small cross-border reported-case tail
+(+1/+2 in week 1, expanding to +2/+8 in week 4) despite a zero median. Death
+tails are constrained relative to the matching case tail and to the very small
+observed Uganda series.

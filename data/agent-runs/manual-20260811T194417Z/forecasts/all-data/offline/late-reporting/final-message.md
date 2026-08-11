@@ -1,0 +1,6 @@
+Wrote [CSV](/work/forecasts/future_underreporting/2026-08-11.csv) and [reasoning note](/work/reasoning/2026-08-11_future-underreporting_v2.md). The cohort week is ending 2026-08-09; anchors are DRC 2026-08-09 and Uganda 2026-07-28 (stale dashboard).
+
+- DRC: cases 0.670 unreported this week (90%: 0.500–0.830), mostly backfilling +1/+2 (0.300, 0.130); deaths 0.780 (0.600–0.920), with a slower tail (0.250, 0.180, 0.120, 0.060).
+- Uganda: conditional on an August occurrence, cases 0.850 (0.560–0.970) and deaths 0.880 (0.640–0.980), both concentrated in +1 (0.550). Uganda’s outbreak is recorded as ended on 28 July, so these are completeness parameters, not evidence of an August Uganda cohort.
+
+The DRC latest-week revisions, incomplete investigation/laboratory transmission, and low burial-reporting coverage support high right-truncation and a longer death-attribution tail. All 36 CSV rows passed the stated median coherence, bounds, ordering, and row-count checks. This is recoverable reporting-delay/backfill nowcasting; the +4 still-missing fraction is distinct from a permanent-undercount estimate.

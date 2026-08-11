@@ -1,0 +1,239 @@
+{
+  "phase": "forecasts",
+  "run_id": "manual-20260811T194417Z",
+  "forecast_issue_time_utc": "2026-08-11T20:16:00Z",
+  "forecast_date": "2026-08-11",
+  "source_commit": "06f36b347e4fdac7aeeee9dac65ae9a605d30113",
+  "forecast_tasks": 37,
+  "tasks_completed": 18,
+  "tasks_missing": 19,
+  "partial": true,
+  "completed_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "late-reporting"
+    }
+  ],
+  "missing_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "all",
+      "reason": "all model attempts failed for counts-only/offline/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/offline/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/offline/all /tmp/ebola-forecasts.1jz525m9/results/counts-only/offline/all/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/offline/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/offline/all /tmp/ebola-forecasts.1jz525m9/results/counts-only/offline/all/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "numbers",
+      "reason": "all model attempts failed for counts-only/online/numbers: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/online/numbers.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/online/numbers /tmp/ebola-forecasts.1jz525m9/results/counts-only/online/numbers/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/online/numbers.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/online/numbers /tmp/ebola-forecasts.1jz525m9/results/counts-only/online/numbers/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "turning-points",
+      "reason": "all model attempts failed for counts-only/online/turning-points: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/online/turning-points.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/online/turning-points /tmp/ebola-forecasts.1jz525m9/results/counts-only/online/turning-points/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/online/turning-points.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/online/turning-points /tmp/ebola-forecasts.1jz525m9/results/counts-only/online/turning-points/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "all",
+      "reason": "all model attempts failed for counts-only/online/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/online/all /tmp/ebola-forecasts.1jz525m9/results/counts-only/online/all/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-only/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-only/online/all /tmp/ebola-forecasts.1jz525m9/results/counts-only/online/all/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "turning-points",
+      "reason": "all model attempts failed for counts-report-summaries/offline/turning-points: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/turning-points.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/turning-points /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/turning-points/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/turning-points.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/turning-points /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/turning-points/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "spillover",
+      "reason": "all model attempts failed for counts-report-summaries/offline/spillover: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/spillover.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/spillover /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/spillover/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/spillover.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/spillover /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/spillover/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "underreporting",
+      "reason": "all model attempts failed for counts-report-summaries/offline/underreporting: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/underreporting.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/underreporting /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/underreporting/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/underreporting.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/underreporting /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/underreporting/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "late-reporting",
+      "reason": "all model attempts failed for counts-report-summaries/offline/late-reporting: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/late-reporting.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/late-reporting /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/late-reporting/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/late-reporting.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/late-reporting /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/late-reporting/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "all",
+      "reason": "all model attempts failed for counts-report-summaries/offline/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/all /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/all/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/offline/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/offline/all /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/offline/all/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "numbers",
+      "reason": "all model attempts failed for counts-report-summaries/online/numbers: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/online/numbers.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/online/numbers /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/online/numbers/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/online/numbers.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/online/numbers /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/online/numbers/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "spillover",
+      "reason": "all model attempts failed for counts-report-summaries/online/spillover: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/online/spillover.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/online/spillover /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/online/spillover/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/online/spillover.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/online/spillover /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/online/spillover/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "all",
+      "reason": "all model attempts failed for counts-report-summaries/online/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/online/all /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/online/all/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/counts-report-summaries/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/counts-report-summaries/online/all /tmp/ebola-forecasts.1jz525m9/results/counts-report-summaries/online/all/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "numbers",
+      "reason": "all model attempts failed for all-data/offline/numbers: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/numbers.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/numbers /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/numbers/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/numbers.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/numbers /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/numbers/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "turning-points",
+      "reason": "all model attempts failed for all-data/offline/turning-points: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/turning-points.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/turning-points /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/turning-points/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/turning-points.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/turning-points /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/turning-points/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "spillover",
+      "reason": "all model attempts failed for all-data/offline/spillover: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/spillover.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/spillover /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/spillover/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/spillover.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/spillover /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/spillover/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "underreporting",
+      "reason": "all model attempts failed for all-data/offline/underreporting: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/underreporting.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/underreporting /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/underreporting/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/underreporting.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/underreporting /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/underreporting/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "all",
+      "reason": "all model attempts failed for all-data/offline/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/all.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/all /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/all/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/offline/all.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/offline/all /tmp/ebola-forecasts.1jz525m9/results/all-data/offline/all/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "all",
+      "reason": "all model attempts failed for all-data/online/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/online/all /tmp/ebola-forecasts.1jz525m9/results/all-data/online/all/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/all-data/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/all-data/online/all /tmp/ebola-forecasts.1jz525m9/results/all-data/online/all/attempt-02 forecasts,reasoning"
+    },
+    {
+      "setting": "no-limits",
+      "mode": "online",
+      "task": "all",
+      "reason": "all model attempts failed for no-limits/online/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/no-limits/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/no-limits/online/all /tmp/ebola-forecasts.1jz525m9/results/no-limits/online/all/attempt-01 forecasts,reasoning; gpt-5.6-luna/high: command failed (2): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.1jz525m9/prompts/no-limits/online/all.md /tmp/ebola-forecasts.1jz525m9/bundles/no-limits/online/all /tmp/ebola-forecasts.1jz525m9/results/no-limits/online/all/attempt-02 forecasts,reasoning"
+    }
+  ],
+  "full_forecast_concurrency": 6,
+  "full_forecast_auth_slots": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "no_limits_auth_slot": "07",
+  "settings": [
+    "counts-only",
+    "counts-report-summaries",
+    "all-data",
+    "no-limits"
+  ],
+  "input_delivery": "selective-read-only-bind-mounts",
+  "prior_discovery": "task-and-mode-specific filename in reasoning/",
+  "prior_forecast_discovery": "forecasts/index.jsonl; falls back to scanning forecasts/runs/",
+  "forecast_index": "forecasts/index.jsonl"
+}

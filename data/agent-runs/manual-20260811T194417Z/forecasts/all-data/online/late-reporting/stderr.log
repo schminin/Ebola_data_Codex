@@ -1,0 +1,1 @@
+2026-08-11T20:41:40.790271Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 71, 'they are not interpreted as a numerical permanent-undercount parameter.' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'

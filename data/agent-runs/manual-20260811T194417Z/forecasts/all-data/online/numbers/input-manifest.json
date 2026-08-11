@@ -1,0 +1,71 @@
+{
+  "bundle": {
+    "available_at": "2026-08-11T20:16:00Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/context-summaries",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/processed/uganda",
+    "data/raw",
+    "data/raw/bdbv2026_mobility_data",
+    "data/spread-summaries",
+    "data/web_research",
+    "prior_forecasts"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1786479360132453339,
+      "mtime_utc": "2026-08-11T20:16:00.132453Z",
+      "path": "bundle-metadata.json",
+      "sha256": "dbed0975548cb99da2c8354fb8b48d1388234d037b6b93218dad1694321d3647",
+      "size": 120
+    },
+    {
+      "mtime_ns": 1786480711963959977,
+      "mtime_utc": "2026-08-11T20:38:31.963960Z",
+      "path": "data/processed/DRC_numerical_data_daily.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1786480711963959977,
+      "mtime_utc": "2026-08-11T20:38:31.963960Z",
+      "path": "data/processed/DRC_numerical_data_daily_metadata.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1786480711965447705,
+      "mtime_utc": "2026-08-11T20:38:31.965448Z",
+      "path": "data/processed/README_bdbv2026_mobility_data.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1786480711965105019,
+      "mtime_utc": "2026-08-11T20:38:31.965105Z",
+      "path": "data/processed/outdated_INSP_reports.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1786479360132488076,
+      "mtime_utc": "2026-08-11T20:16:00.132488Z",
+      "path": "run-context.json",
+      "sha256": "c0527b388cc65e782b059b7e0b8c7a9018e0ff9a9b0cbafbcfe6844f9087d58b",
+      "size": 272
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "forecasts",
+    "reasoning"
+  ]
+}
