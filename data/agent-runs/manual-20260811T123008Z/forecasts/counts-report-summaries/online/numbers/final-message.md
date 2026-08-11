@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-08-11_full.csv) and [reasoning note](/work/reasoning/2026-08-11_numbers-forecast-full_v2.md).
+
+Countries: DRC (anchor 2026-08-09: 4,381 cases, 2,011 deaths) and Uganda (anchor 2026-07-28: 20 cases, 2 deaths). The CSV has 32 validated rows with Sunday horizons through 2026-09-06; it forecasts reported confirmed counts only, not transmission shape, spillover, or under-ascertainment.

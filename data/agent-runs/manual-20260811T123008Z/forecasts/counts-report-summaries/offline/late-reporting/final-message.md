@@ -1,0 +1,6 @@
+Wrote [CSV](/work/forecasts/future_underreporting/2026-08-11.csv) and [reasoning](/work/reasoning/2026-08-11_future-underreporting.md). Common cohort week ending: 2026-08-09; anchors: DRC 2026-08-09 and Uganda 2026-07-28.
+
+- DRC: cases 0.500 unreported this week (90%: 0.280–0.720); deaths 0.590 (0.360–0.805). Most recoverable backfill is in +1/+2 weeks (cases 0.225/0.135; deaths 0.220/0.165), with a longer death tail.
+- Uganda: cases 0.045 (0.008–0.125); deaths 0.065 (0.012–0.180). Its small residual is mostly +1 week (0.024 cases; 0.030 deaths), consistent with the flat close-out series; it is retained per requested cross-border scope despite the repository noting a 28 July end declaration.
+
+DRC’s incomplete provincial laboratory reporting, absent Tshopo laboratory data, and irregular latest reporting support substantial right-truncation. This is a recoverable reporting-delay/backfill nowcast, not a four-week count forecast; the +4 residual is only the bridge to permanent undercount, not a permanent-undercount estimate.
