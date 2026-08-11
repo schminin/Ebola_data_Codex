@@ -80,12 +80,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "DRC response teams carried out alert management and investigations, active case finding, retrospective reviews of cases and community deaths, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas. On 7 August, teams saw 14,923 of 17,896 contacts under follow-up nationally (83.4%); 305 suspected cases were investigated and 198 were transferred to transit or Ebola treatment centres."
+    "npi_description": "DRC response teams conducted alert management and investigation, active case finding, retrospective case and community-death reviews, contact listing and follow-up, mortality surveillance, and community-based and cross-border surveillance across affected and at-risk areas. On 8 August, contact follow-up reached 84.6% nationally (87.7% in Ituri, 80.2% in North Kivu, and 76.1% in Haut-Uele)."
   },
   {
     "source": [
@@ -178,12 +183,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-20",
     "end_date": null,
-    "npi_description": "DRC operated points of entry and points of control in affected provinces, screening travellers for Ebola symptoms, directing handwashing, providing prevention messages, detecting alerts, isolating suspected cases, and referring validated alerts. On 7 August, 148,287 travellers were checked in Ituri and Haut-Uele, with 98.2% screened; six alerts detected in Ituri and North Kivu were validated, isolated, and referred. Only 10 of 38 points were operational in Haut-Uele, one of 18 strategic points in Ituri operated without interruption, and all priority points in North Kivu were operational."
+    "npi_description": "DRC operated points of entry and points of control in affected provinces to screen travellers, direct handwashing, provide prevention messages, detect alerts, isolate suspected cases, and refer validated alerts. On 8 August, teams screened 135,404 travellers and reported nine alerts; five living alerts in Ituri were validated, isolated, and referred."
   },
   {
     "source": [
@@ -276,12 +286,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-17",
     "end_date": null,
-    "npi_description": "Suspected and confirmed Ebola cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones, including Bunia, Rwampara, Bambu, Kasenyi, and the Rwankole Ebola treatment centre. On 7 August, 595 patients occupied 860 available beds in Ituri, and isolation infrastructure was under construction or improvement at Musienene and Vuhovi in North Kivu."
+    "npi_description": "Suspected and confirmed Ebola cases in DRC were isolated in treatment or transit facilities, while standardized treatment and isolation capacity was established and expanded in affected health zones. On 8 August, DRC reported 722 patients in isolation or Ebola treatment centres; Ituri had 501 patients occupying 840 beds, with saturation in Rwampara, ISTM, Nizi, and Bambu, and Haut-Uele had no standard Ebola treatment-centre capacity in its six affected health zones."
   },
   {
     "source": [
@@ -344,12 +359,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "DRC decentralized diagnostic testing through mobile and point-of-care laboratory capacity across affected provinces. On 7 August, laboratories analysed 326 samples reported from Ituri, North Kivu, and Haut-Uele; Tshopo did not report laboratory data."
+    "npi_description": "DRC maintained decentralized diagnostic testing through mobile and point-of-care laboratory capacity across affected provinces. On 8 August, laboratories analysed 400 samples."
   },
   {
     "source": [
@@ -442,12 +462,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "IPC measures were implemented and reinforced in DRC health facilities through screening and triage improvements, facility assessments, staff training and supervision, biomedical-waste management, hand hygiene, bio-cleaning, PPE use, and distribution of IPC supplies. On 7 August in North Kivu, teams supported 130 health facilities, briefed 453 providers, and delivered IPC supplies to Oicha health zone."
+    "npi_description": "IPC measures were implemented and reinforced in DRC health facilities through screening and triage improvements, facility assessments, staff briefings and supervision, hand hygiene, bio-cleaning, PPE use, and IPC supplies. On 8 August, Ituri opened 25 IPC rings and identified 85 sites; North Kivu supported 76 facilities and briefed 229 providers."
   },
   {
     "source": [
@@ -530,12 +555,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Environmental decontamination was carried out around suspected and confirmed cases in DRC, covering households, health facilities, isolation rooms, ambulances, and other transport vehicles in affected provinces. On 7 August, Ituri teams decontaminated 31 of 32 identified sites and 20 of 66 case households, while North Kivu teams decontaminated nine health facilities where cases had stayed."
+    "npi_description": "Environmental decontamination was carried out around suspected and confirmed cases in DRC, covering households, health facilities, isolation rooms, ambulances, and other transport vehicles in affected provinces. On 8 August, Ituri teams decontaminated 39 sites, while North Kivu teams decontaminated seven locations where cases had stayed."
   },
   {
     "source": [
@@ -608,12 +638,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Safe and dignified burial teams conducted burials and post-mortem infection-control interventions in affected DRC provinces; response staff and local Red Cross teams were trained or briefed on SDB procedures. On 7 August, teams carried out 56 safe and dignified burials in Ituri and 42 in North Kivu, and secured 44 bodies in North Kivu after post-mortem sampling."
+    "npi_description": "Safe and dignified burial teams conducted burials and post-mortem infection-control interventions in affected DRC provinces; response staff and local Red Cross teams were trained or briefed on safe and dignified burial procedures. On 8 August, the safe and dignified burial response remained constrained in Ituri, where 15 burials were postponed."
   },
   {
     "source": [
@@ -759,12 +794,17 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-09",
+        "file_name": "2026-08-08_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "DRC risk communication and community engagement used door-to-door visits, mass sensitization, educational talks, local radio and recorded messages, social listening, religious and community leaders, schools, markets and transport sites to explain Ebola prevention, support alert reporting and contact follow-up, counter rumours, and promote isolation and safe burial. On 7 August, activities included interpersonal risk communication and briefing community ambassadors in Mongbwalu, household outreach around cases and rumour clarification in North Kivu, and home visits and sensitization of motorcycle-taxi drivers in Haut-Uele."
+    "npi_description": "DRC risk communication and community engagement used door-to-door visits, mass sensitization, educational talks, local radio and recorded messages, social listening, religious and community leaders, schools, markets, and transport sites to explain Ebola prevention, support alert reporting and contact follow-up, counter rumours, and promote isolation and safe burial. On 8 August, activities reached 4,213 people through household visits in Ituri, briefed 17 community leaders and clarified 16 rumours in North Kivu, and reached 2,332 people across 749 households in Haut-Uele."
   },
   {
     "source": [

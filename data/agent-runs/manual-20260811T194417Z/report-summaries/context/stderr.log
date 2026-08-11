@@ -1,0 +1,9 @@
+2026-08-11T20:06:45.138369Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/context-summaries/context_summary.json:
+      {
+        "source": "INSP",
+        "date_report": "2026-08-08",
+        "file_name": "2026-08-07_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri and North Kivu provinces",
