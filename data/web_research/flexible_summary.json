@@ -633,5 +633,42 @@
     "flexible_description": "UNHCR's July–November 2026 Bundibugyo Ebola preparedness and response plan seeks US$14.08 million for refugee, asylum-seeker, internally displaced, and host-community support in the DRC and Uganda, with preparedness coverage also specified for Burundi, Rwanda, and South Sudan. The stated financial requirement is a UNHCR-specific appeal and is separate from the World Bank, African Development Bank, and continental-plan financing figures already recorded.",
     "direction": null,
     "confidence": "high"
+  },
+  {
+    "source": [
+      "Epidemiological.org",
+      "INRB–UMIE"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Epidemiological.org",
+        "source_type": "dataset",
+        "url": "https://www.epidemiological.org/t/bundibugyo-ebola-outbreak-2026-real-time-decision-support-with-open-source-data-collation-and-an-interactive-dashboard/14",
+        "date_published": "2026-06-12",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "INRB–UMIE",
+        "source_type": "dataset",
+        "url": "https://github.com/INRB-UMIE/BDBV2026-Data/",
+        "date_published": null,
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "INRB–UMIE dashboard and data repository",
+    "domain": "data-source",
+    "flexible_description": "Epidemiological.org announced the INRB–UMIE/INSP public interactive dashboard (https://inrb-umie.github.io/BDBV2026-Epidemic_Dashboard/) and open data repository (https://github.com/INRB-UMIE/BDBV2026-Data/). The repository states that its epidemiological data are preliminary and work in progress; it publishes a machine-readable manifest and versioned releases and says its public build refreshes automatically after relevant merged data changes. Its catalogue includes contextual geospatial, mobility, demographic, and health-facility data layers; it identifies the DRC epidemiological inputs as transcribed from INSP situation reports.",
+    "direction": null,
+    "confidence": "med"
   }
 ]
