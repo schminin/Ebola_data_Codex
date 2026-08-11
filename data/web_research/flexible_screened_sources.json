@@ -222,5 +222,86 @@
     "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026",
     "date_published": null,
     "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/uganda-flow-monitoring-ebola-virus-disease-outbreak",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-08-11",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "African Development Bank Group",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-provide-13-million-bolster-ebola-response-outbreak-democratic-republic-congo-south-sudan-and-uganda-95599",
+    "date_published": "2026-07-20",
+    "date_accessed": "2026-08-11",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.06.22.26356210v2",
+    "date_published": null,
+    "date_accessed": "2026-08-11",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "FEWS NET",
+    "url": "https://fews.net/southern-africa/democratic-republic-congo/key-message-update/may-2026/print",
+    "date_published": null,
+    "date_accessed": "2026-08-11",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "UNDP",
+    "url": "https://www.undp.org/fr/drcongo/publications/evaluation-socioeconomique-rapide-des-effets-de-lepidemie-debola-en-rdc-et-dans-la-sous-region",
+    "date_published": "2026-07-01",
+    "date_accessed": "2026-08-11",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/drc-ituri-population-mobility-mapping-epidemic-preparedness-and-response-may-2026",
+    "date_published": "2026-06-24",
+    "date_accessed": "2026-08-11",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Infectious Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42434018/",
+    "date_published": "2026-06-25",
+    "date_accessed": "2026-08-11",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Cell Reports Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34467242/",
+    "date_published": "2021-07-27",
+    "date_accessed": "2026-08-11",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "International Journal of Infectious Diseases",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42365920/",
+    "date_published": null,
+    "date_accessed": "2026-08-11",
+    "status": "skipped"
   }
 ]
