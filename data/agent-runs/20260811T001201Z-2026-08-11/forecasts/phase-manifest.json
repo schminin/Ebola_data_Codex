@@ -1,0 +1,249 @@
+{
+  "phase": "forecasts",
+  "run_id": "20260811T001201Z-2026-08-11",
+  "forecast_issue_time_utc": "2026-08-11T06:55:07Z",
+  "forecast_date": "2026-08-11",
+  "source_commit": "45f18d8d70712cf565e23e7fccb4fc11f2ef8013",
+  "forecast_tasks": 37,
+  "tasks_completed": 8,
+  "tasks_missing": 29,
+  "partial": true,
+  "completed_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "numbers"
+    }
+  ],
+  "missing_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "turning-points",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/offline/turning-points.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/offline/turning-points /tmp/ebola-forecasts.a000aktd/results/counts-only/offline/turning-points forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "spillover",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/offline/spillover.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/offline/spillover /tmp/ebola-forecasts.a000aktd/results/counts-only/offline/spillover forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "all",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/offline/all.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/offline/all /tmp/ebola-forecasts.a000aktd/results/counts-only/offline/all forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "numbers",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/online/numbers.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/online/numbers /tmp/ebola-forecasts.a000aktd/results/counts-only/online/numbers forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "turning-points",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/online/turning-points.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/online/turning-points /tmp/ebola-forecasts.a000aktd/results/counts-only/online/turning-points forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "spillover",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/online/spillover.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/online/spillover /tmp/ebola-forecasts.a000aktd/results/counts-only/online/spillover forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "late-reporting",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/online/late-reporting.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/online/late-reporting /tmp/ebola-forecasts.a000aktd/results/counts-only/online/late-reporting forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "all",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-only/online/all.md /tmp/ebola-forecasts.a000aktd/bundles/counts-only/online/all /tmp/ebola-forecasts.a000aktd/results/counts-only/online/all forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "numbers",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/offline/numbers.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/offline/numbers /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/offline/numbers forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "turning-points",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/offline/turning-points.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/offline/turning-points /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/offline/turning-points forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "spillover",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/offline/spillover.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/offline/spillover /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/offline/spillover forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "late-reporting",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/offline/late-reporting.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/offline/late-reporting /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/offline/late-reporting forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "all",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/offline/all.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/offline/all /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/offline/all forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "turning-points",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/online/turning-points.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/online/turning-points /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/online/turning-points forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "spillover",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/online/spillover.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/online/spillover /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/online/spillover forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "late-reporting",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/online/late-reporting.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/online/late-reporting /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/online/late-reporting forecasts,reasoning\n"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "all",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/counts-report-summaries/online/all.md /tmp/ebola-forecasts.a000aktd/bundles/counts-report-summaries/online/all /tmp/ebola-forecasts.a000aktd/results/counts-report-summaries/online/all forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "turning-points",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/offline/turning-points.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/offline/turning-points /tmp/ebola-forecasts.a000aktd/results/all-data/offline/turning-points forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "spillover",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/offline/spillover.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/offline/spillover /tmp/ebola-forecasts.a000aktd/results/all-data/offline/spillover forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "underreporting",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/offline/underreporting.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/offline/underreporting /tmp/ebola-forecasts.a000aktd/results/all-data/offline/underreporting forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "late-reporting",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/offline/late-reporting.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/offline/late-reporting /tmp/ebola-forecasts.a000aktd/results/all-data/offline/late-reporting forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "all",
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/offline/all.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/offline/all /tmp/ebola-forecasts.a000aktd/results/all-data/offline/all forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "numbers",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/online/numbers.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/online/numbers /tmp/ebola-forecasts.a000aktd/results/all-data/online/numbers forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "turning-points",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/online/turning-points.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/online/turning-points /tmp/ebola-forecasts.a000aktd/results/all-data/online/turning-points forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "spillover",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/online/spillover.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/online/spillover /tmp/ebola-forecasts.a000aktd/results/all-data/online/spillover forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "underreporting",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/online/underreporting.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/online/underreporting /tmp/ebola-forecasts.a000aktd/results/all-data/online/underreporting forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "late-reporting",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/online/late-reporting.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/online/late-reporting /tmp/ebola-forecasts.a000aktd/results/all-data/online/late-reporting forecasts,reasoning\n"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "all",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/all-data/online/all.md /tmp/ebola-forecasts.a000aktd/bundles/all-data/online/all /tmp/ebola-forecasts.a000aktd/results/all-data/online/all forecasts,reasoning\n"
+    },
+    {
+      "setting": "no-limits",
+      "mode": "online",
+      "task": "all",
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.a000aktd/prompts/no-limits/online/all.md /tmp/ebola-forecasts.a000aktd/bundles/no-limits/online/all /tmp/ebola-forecasts.a000aktd/results/no-limits/online/all forecasts,reasoning\n"
+    }
+  ],
+  "full_forecast_concurrency": 6,
+  "full_forecast_auth_slots": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "no_limits_auth_slot": "07",
+  "settings": [
+    "counts-only",
+    "counts-report-summaries",
+    "all-data",
+    "no-limits"
+  ],
+  "input_delivery": "selective-read-only-bind-mounts",
+  "prior_discovery": "task-and-mode-specific filename in reasoning/",
+  "prior_forecast_discovery": "forecasts/index.jsonl; falls back to scanning forecasts/runs/",
+  "forecast_index": "forecasts/index.jsonl"
+}

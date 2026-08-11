@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-08-11.csv) and [reasoning](/work/reasoning/2026-08-11_numbers-forecast.md).
+
+Countries: DRC (anchor 2026-08-08: 4,209 confirmed cases, 1,916 deaths) and Uganda (anchor 2026-07-28: 20 confirmed cases, 2 deaths). DRC’s central projection continues substantial but gradually lower reported weekly additions; Uganda remains at zero median additions with small reporting-tail uncertainty. This forecasts reported counts only, not curve-shape change, spillover, or under-ascertainment.

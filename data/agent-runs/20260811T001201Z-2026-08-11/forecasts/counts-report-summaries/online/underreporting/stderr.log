@@ -1,0 +1,1 @@
+2026-08-11T07:17:01.903369Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 89, 'and 0.80 (CFR-neutral plausibility check), with weights 0.50, 0.30, and 0.20:' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'
