@@ -1,0 +1,5 @@
+2026-08-11T11:05:47.471887Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/acceptance_summary.json:
+      "The Guardian",
+      "X/Twitter",
+      "Facebook",
+      "El País"
