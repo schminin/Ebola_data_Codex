@@ -58,13 +58,22 @@
         "date_published": "2026-07-10",
         "date_accessed": "2026-07-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Associated Press",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-ituri-protest-health-workers-1de45c3ecedabb974dce0b176f0dcc3f",
+        "date_published": "2026-08-06",
+        "date_accessed": "2026-08-11",
+        "language": "en"
       }
     ],
     "geography": ["Bunia", "Rwampara", "Ituri", "Democratic Republic of the Congo"],
     "starting_date": "2026-07-10",
     "end_date": null,
     "topic": "response-worker remuneration",
-    "finding_description": "News reporting from 2026-07-10 to 2026-07-25 described an unresolved remuneration dispute among Ebola response workers in Ituri: delayed or unpaid salaries and bonuses prompted protests and strikes, while authorities and Africa CDC sought to accelerate overdue payments.",
+    "finding_description": "News reporting from 2026-07-10 to 2026-08-06 described an unresolved remuneration dispute among Ebola response workers in Ituri: delayed or unpaid salaries and bonuses prompted protests and strikes. Associated Press reported on 2026-08-06 that health workers said they had not received wages or bonuses since the outbreak was declared, and that protesters had abandoned several facilities.",
     "direction": null,
     "confidence": "high"
   },

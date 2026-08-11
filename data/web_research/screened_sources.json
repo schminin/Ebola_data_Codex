@@ -48,4 +48,85 @@
   {"agent":"social","source_type":"social_media","source":"Reddit","url":"https://www.reddit.com/r/worldnews/comments/1tp72zk/uganda_closes_border_with_congo_to_try_to_limit/","date_published":"2026-05-27","date_accessed":"2026-08-04"},
   {"agent":"social","source_type":"social_media","source":"Reddit","url":"https://www.reddit.com/r/publichealth/comments/1ub0gaf/ebola_rages_through_the_congo/","date_published":"2026-06-20","date_accessed":"2026-08-04"},
   {"agent":"social","source_type":"social_media","source":"Reddit","url":"https://no.reddit.com/r/Uganda/comments/1uzdbgt/do_tragedies_in_uganda_seem_to_come_in_clusters/?sort=new","date_published":"2026-07-17","date_accessed":"2026-08-04"}
+  ,
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-who-health-virus-c4f179c021836ee2c9319e660010452a",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/congo-ebola-vessel-quarantine-kinshasa-e992469947e275eb8fa27d2fe7ebd1b3",
+    "date_published": "2026-08-09",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-ituri-protest-health-workers-1de45c3ecedabb974dce0b176f0dcc3f",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/congo-adf-attack-islamic-state-group-9aa74dd808f76180ab00046f7943e358",
+    "date_published": "2026-08-08",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "El País",
+    "url": "https://elpais.com/planeta-futuro/2026-08-10/vivir-morir-y-sobrevivir-a-la-epidemia-de-ebola-de-crecimiento-mas-rapido-jamas-registrado-de-la-historia.html",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1v98bba/uganda_is_officially_declared_ebola_free_today/",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1vae9y1/end_of_ebola_in/",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1vgl6nx/uganda_who_urges_countries_to_lift_ebola_travel/",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1uv6264/the_ebola_epidemic_is_getting_out_of_control/",
+    "date_published": "2026-07-13",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1vgl6sp/uganda_who_urges_countries_to_lift_ebola_travel/",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-08-11"
+  }
 ]

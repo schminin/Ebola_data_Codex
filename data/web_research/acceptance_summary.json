@@ -1,6 +1,6 @@
 [
   {
-    "source": ["Associated Press", "The Guardian", "X/Twitter", "Facebook"],
+    "source": ["Associated Press", "The Guardian", "X/Twitter", "Facebook", "El País"],
     "source_history": [
       {
         "agent": "news",
@@ -55,18 +55,27 @@
         "date_published": "2026-06-29",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-08-10/vivir-morir-y-sobrevivir-a-la-epidemia-de-ebola-de-crecimiento-mas-rapido-jamas-registrado-de-la-historia.html",
+        "date_published": "2026-08-10",
+        "date_accessed": "2026-08-11",
+        "language": "es"
       }
     ],
     "geography": ["Ituri", "Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "care-seeking and trust",
-    "acceptance_description": "Associated Press reported on 2026-07-23 that rumours about treatment centres, fear of isolation and resistance to safe burials led some people in the DRC to avoid testing or seek care only when critically ill; The Guardian reported on 2026-07-12 that low trust in authorities was hampering tracing. Associated Press reported on 2026-07-29 that it saw signs of progress in Mongbwalu, where a resident said the community had a stake in fighting Ebola after earlier attacks on treatment centres. Public X/Facebook monitoring from 14-18 May found early trust risks, including scattered denial and funding-diversion narratives. In its 15-22 June review, harmful outbreak claims in posts/comments were described as scattered and uncoordinated, while local-radio monitoring reported that communities in Mongbwalu and Mambasa had moved from weeks of mistrust/resistance to voluntarily seeking care; the radio material reflects what communities were told rather than a measured uptake rate.",
+    "acceptance_description": "Associated Press reported on 2026-07-23 that rumours about treatment centres, fear of isolation and resistance to safe burials led some people in the DRC to avoid testing or seek care only when critically ill; The Guardian reported on 2026-07-12 that low trust in authorities was hampering tracing. Associated Press reported on 2026-07-29 that it saw signs of progress in Mongbwalu, where a resident said the community had a stake in fighting Ebola after earlier attacks on treatment centres. El País reported from Bunia on 2026-08-10 that a clinician said many symptomatic people declined transfer to specialist treatment centres, and an ill displaced resident said he feared hospital because people said patients died there. Public X/Facebook monitoring from 14-18 May found early trust risks, including scattered denial and funding-diversion narratives. In its 15-22 June review, harmful outbreak claims in posts/comments were described as scattered and uncoordinated, while local-radio monitoring reported that communities in Mongbwalu and Mambasa had moved from weeks of mistrust/resistance to voluntarily seeking care; the radio material reflects what communities were told rather than a measured uptake rate.",
     "direction": "mixed",
     "confidence": "med"
   },
   {
-    "source": ["Associated Press", "KPBS Public Media", "The Guardian", "X/Twitter", "Facebook"],
+    "source": ["Associated Press", "KPBS Public Media", "The Guardian", "X/Twitter", "Facebook", "El País"],
     "source_history": [
       {
         "agent": "news",
@@ -130,13 +139,22 @@
         "date_published": "2026-07-30",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-08-10/vivir-morir-y-sobrevivir-a-la-epidemia-de-ebola-de-crecimiento-mas-rapido-jamas-registrado-de-la-historia.html",
+        "date_published": "2026-08-10",
+        "date_accessed": "2026-08-11",
+        "language": "es"
       }
     ],
     "geography": ["Ituri", "Bunia", "Democratic Republic of the Congo"],
     "starting_date": null,
     "end_date": null,
     "topic": "safe-burial acceptance",
-    "acceptance_description": "Associated Press reported on 2026-07-22 that some Ituri communities refused safe-burial teams in favour of traditional burials, and teams at times needed security escorts. KPBS Public Media reported on 2026-05-29 that people who attacked a clinic demanded a relative's body for a traditional burial; The Guardian reported on 2026-07-10 that attacks during safe burials were linked to mistrust and rumours. Associated Press reported on 2026-07-30 that restrictions on traditional funerals, together with misinformation denying Ebola, had angered some residents and contributed to attacks on health facilities. Public X/Facebook monitoring for 18-24 May reported comment-level endorsement of unsafe burial practices and at least one threat to burn a further health facility after arson attacks at Rwampara and Mongbwalu. Monitoring for 25 May-15 June found a public Ituri video of a coffin being forced open drew mostly criticism of the community plus calls for better awareness; denial was a minority of comments. It also found recurring online questions about safe, dignified burials and a communication gap around their rationale. The reports' social content was mainly French and commenters' location was usually not determinable.",
+    "acceptance_description": "Associated Press reported on 2026-07-22 that some Ituri communities refused safe-burial teams in favour of traditional burials, and teams at times needed security escorts. KPBS Public Media reported on 2026-05-29 that people who attacked a clinic demanded a relative's body for a traditional burial; The Guardian reported on 2026-07-10 that attacks during safe burials were linked to mistrust and rumours. Associated Press reported on 2026-07-30 that restrictions on traditional funerals, together with misinformation denying Ebola, had angered some residents and contributed to attacks on health facilities. El País reported from Bunia on 2026-08-10 that one family initially refused a safe burial, believing responders would prevent a farewell, but accepted after a prolonged conversation and later thanked the team. Public X/Facebook monitoring for 18-24 May reported comment-level endorsement of unsafe burial practices and at least one threat to burn a further health facility after arson attacks at Rwampara and Mongbwalu. Monitoring for 25 May-15 June found a public Ituri video of a coffin being forced open drew mostly criticism of the community plus calls for better awareness; denial was a minority of comments. It also found recurring online questions about safe, dignified burials and a communication gap around their rationale. The reports' social content was mainly French and commenters' location was usually not determinable.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -295,13 +313,31 @@
         "date_published": "2026-06-11",
         "date_accessed": "2026-07-27",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1v98bba/uganda_is_officially_declared_ebola_free_today/",
+        "date_published": "2026-07-28",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1vae9y1/end_of_ebola_in/",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-08-11",
+        "language": "en"
       }
     ],
     "geography": ["Uganda", "Kampala", "Entebbe"],
     "starting_date": "2026-05-20",
-    "end_date": "2026-06-11",
+  "end_date": "2026-07-30",
     "topic": "risk perception and routine activity",
-    "acceptance_description": "Public r/Uganda discussions included self-described Ugandan or on-the-ground participants who said daily business, schools and tourism were largely continuing and expressed confidence in Ministry of Health screening, contact tracing and surveillance. Some participants also described international coverage as overblown or said locals were not worried; one traveller reported temperature and hand-hygiene checks on arrival. This small, non-representative online sample suggests both confidence and risk minimisation, not a measured compliance rate.",
+  "acceptance_description": "Public r/Uganda discussions included self-described Ugandan or on-the-ground participants who said daily business, schools and tourism were largely continuing and expressed confidence in Ministry of Health screening, contact tracing and surveillance. Some participants also described international coverage as overblown or said locals were not worried; one traveller reported temperature and hand-hygiene checks on arrival. After Uganda declared the outbreak over, two late-July public posts credited Ministry of Health and frontline teams with rapid response and said ordinary activity and tourism could resume, while one comment made a general corruption criticism. This small, non-representative online sample suggests both confidence and risk minimisation, not a measured compliance rate.",
     "direction": "mixed",
     "confidence": "low"
   },
