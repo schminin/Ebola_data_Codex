@@ -501,13 +501,23 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-07",
+        "file_name": "2026-08-06_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Epidemiological and operational data remain provisional and subject to revision through laboratory investigation, reclassification, retrospective allocation, harmonization and batch reporting. INSP continued to caution on 5 August that recent fluctuations reflected reporting delays and progressive consolidation. Reports through 7 August also described incomplete reporting across operational pillars and health zones as limiting exhaustive data flow and rapid decision-making."
+    "context_description": "Epidemiological and operational data remain provisional and subject to revision through laboratory investigation, reclassification, retrospective allocation, harmonization and batch reporting. INSP continued to caution on 5 August that recent fluctuations reflected reporting delays and progressive consolidation. Reports through 7 August also described incomplete reporting across operational pillars and health zones as limiting exhaustive data flow and rapid decision-making. Africa CDC reported that frontline health-worker/personnel death data still required reconciliation on 4 August; on 6 August, the contact denominator was carried over because it had not been updated in the source situation report, and embedded chart visuals were not aligned with the updated figures."
   },
   {
     "source": [
@@ -1746,7 +1756,8 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1831,6 +1842,11 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-08",
+        "file_name": "2026-08-07_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "health_system",
@@ -1842,7 +1858,8 @@
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1884,6 +1901,11 @@
         "source": "INSP",
         "date_report": "2026-08-08",
         "file_name": "2026-08-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "surveillance_data_quality",

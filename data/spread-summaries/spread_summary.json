@@ -3233,7 +3233,8 @@
   {
     "source": [
       "AfroWHO",
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -3260,6 +3261,11 @@
         "source": "INSP",
         "date_report": "2026-08-05",
         "file_name": "2026-08-04_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-05",
+        "file_name": "2026-08-04_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Kalunguta",
@@ -3414,13 +3420,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-08-06",
         "file_name": "2026-08-05_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-06",
+        "file_name": "2026-08-05_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Gombari",
@@ -3435,13 +3447,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-08-06",
         "file_name": "2026-08-05_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-06",
+        "file_name": "2026-08-05_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Bafwasende",
