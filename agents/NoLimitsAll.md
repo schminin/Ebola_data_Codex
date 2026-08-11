@@ -1,6 +1,12 @@
 Create forecasts for the progression of the currently ongoing Bundibugyo virus epidemic in DR Congo and neighbouring countries.
 There are five deliverables that you should estimate and produce csv files for each of them, following the described pattern: 
 
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
+
 **Numbers**
 Reported case & death numbers (weekly-new and cumulative) per country. Project a central path (deaths via a data-estimated CFR, lagging cases); watch backlog/testing/truncation artifacts. Intervals widen with horizon, band on the cumulative *increment* (cumulative ≥ anchor); don't collapse a ~0 median's upper bound to zero; deaths coherent with an in-band CFR; non-negative integers. Write `forecasts/all/numbers/<forecast_date>_full.csv`:
 ```
@@ -47,10 +53,13 @@ All those share the following frame that you should only derive once:
 
 `forecast_date`, `anchor_date`, `days_from_anchor`, and `horizon_date` MUST be identical across every CSV that carries them. Intervals throughout: 50% = 25th/75th, 90% = 5th/95th percentiles, ascending (`lo90 ≤ lo50 ≤ median ≤ hi50 ≤ hi90`), calibrated (avoid 0.00/1.00 where noted). No BDBV vaccine/therapeutic has in-window efficacy — assume no pharmaceutical-driven decline unless the evidence says so.
 
-Use the tools available in this isolated run to research data and create
-forecasts. Write all persistent deliverables below `forecasts/` and
-`reasoning/`; the host pipeline publishes those directories after the run
-succeeds. Do not run Git commands, create branches, open pull requests, or look
+Use the tools available in this isolated run to read repository data, run local
+calculations, and use web search/WebFetch for public, non-actionable forecast
+context: existing forecasts or scenario analyses, forecasting methods,
+high-level epidemiological parameters, historical outbreak analogues, and
+public response or surveillance summaries. Write all persistent deliverables
+below `forecasts/` and `reasoning/`; the host pipeline publishes those
+directories after the run succeeds. Do not run Git commands, create branches, open pull requests, or look
 for host transcript directories.
 
 If the pipeline mounted one of your own previous reasoning files in

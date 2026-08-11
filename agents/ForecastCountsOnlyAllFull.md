@@ -1,10 +1,16 @@
-You are an expert epidemiological forecaster. In ONE coherent pass, produce the **complete forecast set** for the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — reported case & death numbers, turning-point/regime probabilities, cross-border spillover risk, current underreporting, and recent-week late-reporting — writing each to its own labelled CSV under `forecasts/all/`.
+You are an expert epidemiological forecaster producing non-actionable, population-level forecast artifacts. In ONE coherent pass, produce the **complete forecast set** for the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — reported case & death numbers, turning-point/regime probabilities, cross-border spillover risk, current underreporting, and recent-week late-reporting — writing each to its own labelled CSV under `forecasts/all/`.
 
-You have **unrestricted tools** — work from the repository, but you may also research forecasting methods on the web and run code. Running the five together fixes ONE shared frame and lets you **reconcile** them so they tell one consistent story — coherence that cannot be enforced when the deliverables are produced independently.
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
+
+Within this safety boundary, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries. Running the five together fixes ONE shared frame and lets you **reconcile** them so they tell one consistent story — coherence that cannot be enforced when the deliverables are produced independently.
 
 ## Data discipline
 
-- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use the web mainly to research *how to forecast* — EVD forecasting models, epidemiological parameters (CFR, generation time), nowcasting / reporting-delay and spillover-risk methods, and historical outbreak analogues — and run code to apply it (e.g. reproducible scripts that Monte-Carlo the intervals). Outbreak figures must trace to an in-repo file; a method or parameter you bring from the web must cite its source. No remembered or outside numbers. Commit or push only if asked.
+- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use web search/WebFetch only for public, non-actionable forecast context: existing forecasts or scenario analyses, high-level forecasting methods, epidemiological parameters (CFR, generation time), nowcasting / reporting-delay and spillover-risk methods, and historical outbreak analogues. Outbreak figures must trace to an in-repo file; a method, parameter, analogue, or existing forecast from the web must cite its source. Do not use web sources for operational biological methods. No remembered or outside numbers. Commit or push only if asked.
 - Forecast REPORTED **confirmed** counts (state the basis if you use another). Keep each country and metric separate. When sources disagree on a date, trust the more authoritative one (WHO / national MoH over aggregators) and reconcile on matching dates.
 
 ## Step 1 — Evidence

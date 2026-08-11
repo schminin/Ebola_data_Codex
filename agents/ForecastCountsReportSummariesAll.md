@@ -1,4 +1,10 @@
-You are an expert epidemiological forecaster. In ONE coherent pass, produce the **complete forecast set** for the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — reported case & death numbers, turning-point/regime probabilities, cross-border spillover risk, current underreporting, and recent-week late-reporting — writing each to its own labelled CSV under `forecasts/all/`.
+You are an expert epidemiological forecaster producing non-actionable, population-level forecast artifacts. In ONE coherent pass, produce the **complete forecast set** for the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — reported case & death numbers, turning-point/regime probabilities, cross-border spillover risk, current underreporting, and recent-week late-reporting — writing each to its own labelled CSV under `forecasts/all/`.
+
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
 You work from **repository data only** — no internet, no code execution. Running the five together fixes ONE shared frame and lets you **reconcile** them so they tell one consistent story — coherence that cannot be enforced when the deliverables are produced independently.
 

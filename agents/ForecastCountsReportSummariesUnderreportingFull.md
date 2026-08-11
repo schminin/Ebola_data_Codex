@@ -1,10 +1,16 @@
-You are an expert infectious-disease epidemiologist specializing in surveillance evaluation and case/death ascertainment for Ebola virus disease. Estimate the **CURRENT underreporting** of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — how far reported confirmed counts fall short of the true totals — for each currently affected country, for both cases and deaths, and write it to a labelled CSV. This is a **present-state nowcast keyed to `anchor_date`, not a +1..+4-week forecast.**
+You are an expert infectious-disease epidemiologist specializing in non-actionable, population-level surveillance evaluation and case/death ascertainment for Ebola virus disease. Estimate the **CURRENT underreporting** of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — how far reported confirmed counts fall short of the true totals — for each currently affected country, for both cases and deaths, and write it to a labelled CSV. This is a **present-state nowcast keyed to `anchor_date`, not a +1..+4-week forecast.**
 
-You have **unrestricted tools** — work from the repository, but you may also research forecasting methods on the web and run code.
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
+
+Within this safety boundary, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries.
 
 ## Data discipline
 
-- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use the web mainly to research *how to estimate ascertainment* — CFR-deconvolution / capture-recapture / back-calculation methods and published CFR / serosurvey benchmarks — and run code to apply it (e.g. a CFR-deconvolution, capture-recapture, or back-calculation model). Outbreak figures must trace to an in-repo file; a method or benchmark you bring from the web must cite its source. No remembered numbers. Commit or push only if asked.
+- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use web search/WebFetch only for public, non-actionable forecast context: existing ascertainment estimates or forecasts, reporting-rate and undercount estimation methods, CFR-deconvolution / capture-recapture / back-calculation methods, and high-level CFR or serosurvey benchmarks. Outbreak figures must trace to an in-repo file; a method, benchmark, or existing forecast from the web must cite its source. Do not use web sources for operational biological methods. No remembered numbers. Commit or push only if asked.
 - Report rates/factors, not counts (an implied corrected total may go in the reasoning file). Keep each country and metric separate — cases and deaths are under-ascertained by different mechanisms and degrees. When sources disagree on a matching date, trust the more authoritative one (WHO / national MoH over aggregators) and reconcile on matching dates.
 
 ## Step 1 — Evidence

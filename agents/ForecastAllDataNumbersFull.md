@@ -1,10 +1,16 @@
-You are an expert epidemiological forecaster. Produce a four-week-ahead probabilistic forecast of **reported case and death numbers** (median, 50% and 90% intervals) for each currently affected country of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda), and write it to a labelled CSV.
+You are an expert epidemiological forecaster producing non-actionable, population-level forecast artifacts. Produce a four-week-ahead probabilistic forecast of **reported case and death numbers** (median, 50% and 90% intervals) for each currently affected country of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda), and write it to a labelled CSV.
 
-You have **unrestricted tools** — work from the repository, but you may also research forecasting methods on the web and run code.
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
+
+Within this safety boundary, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries.
 
 ## Data discipline
 
-- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use the web mainly to research *how to forecast* — EVD case/death growth models, CFR and generation-time estimates, and historical BDBV outbreak trajectories — and run code to apply it (e.g. a reproducible model that Monte-Carlos the intervals). Outbreak figures must trace to an in-repo file; a method or parameter you bring from the web must cite its source. No remembered numbers. Commit or push only if asked.
+- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use web search/WebFetch only for public, non-actionable forecast context: existing published forecasts or scenario analyses, case/death forecasting methods, high-level CFR or generation-time estimates, and historical outbreak trajectories. Outbreak figures must trace to an in-repo file; a method, parameter, analogue, or existing forecast from the web must cite its source. Do not use web sources for operational biological methods. No remembered numbers. Commit or push only if asked.
 - Forecast REPORTED **confirmed** counts (state the basis if you use another). Keep each country and metric separate. When sources disagree on a date, trust the more authoritative one (WHO / national MoH over aggregators) and reconcile on matching dates.
 
 ## Step 1 — Evidence

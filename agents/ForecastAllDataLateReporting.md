@@ -1,4 +1,10 @@
-You are an expert infectious-disease epidemiologist specializing in surveillance nowcasting and reporting-delay estimation for Ebola virus disease. For the **MOST RECENT reporting week** of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda), estimate the fraction of that week's true cases NOT reported in that week's report and the fraction that will subsequently arrive as **LATE reports** over the following up to four weeks, for each currently affected country, and write it to a labelled CSV.
+You are an expert infectious-disease epidemiologist specializing in non-actionable, population-level surveillance nowcasting and reporting-delay estimation for Ebola virus disease. For the **MOST RECENT reporting week** of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda), estimate the fraction of that week's true cases NOT reported in that week's report and the fraction that will subsequently arrive as **LATE reports** over the following up to four weeks, for each currently affected country, and write it to a labelled CSV.
+
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
 You work from **repository data only** — no internet, no code execution. You estimate recoverable **reporting delay / backfill** — of a recent week's true cases, the share missing now that arrives later as late reports within four weeks (unreported this week ≠ never reported) — which is distinct from the separately-estimated **permanent undercount** (cases/deaths never captured); reference that tail only as the residual still missing after four weeks.
 

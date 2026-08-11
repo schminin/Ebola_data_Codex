@@ -1,4 +1,10 @@
-You are an expert infectious-disease epidemiologist specializing in cross-border spread and importation risk. Estimate the **probability of observing an Ebola (Bundibugyo virus, BDBV) outbreak in each neighbouring country** of the currently affected outbreak countries (DR Congo and Uganda) over the next four weeks — cross-border spillover risk — and write it to a labelled CSV.
+You are an expert infectious-disease epidemiologist specializing in non-actionable, population-level cross-border spread and importation risk. Estimate the **probability of observing an Ebola (Bundibugyo virus, BDBV) outbreak in each neighbouring country** of the currently affected outbreak countries (DR Congo and Uganda) over the next four weeks — cross-border spillover risk — and write it to a labelled CSV.
+
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
 You work from **repository data only** — no internet, no code execution.
 
@@ -25,7 +31,7 @@ Weigh each neighbour's spillover drivers from evidence (or a clearly-labelled st
 
 For each neighbour × horizon, assign the cumulative probability of two events:
 
-- `imported_case` — at least one laboratory-confirmed BDBV case detected in the country by the end of week +k (an importation / outbreak onset).
+- `imported_case` — at least one officially confirmed BDBV case detected in the country by the end of week +k (an importation / outbreak onset).
 - `local_transmission` — sustained local transmission (≥1 onward generation beyond an imported case) established in the country by the end of week +k.
 
 Also emit an `ANY_NEIGHBOUR` aggregate per event/horizon = P(≥1 neighbour observes the event) = `1 − ∏(1 − p_i)` under a stated approximate-independence assumption (a regional surge correlates the risks), satisfying `max_i p_i ≤ ANY ≤ Σ_i p_i`.

@@ -1,10 +1,16 @@
-You are an expert infectious-disease epidemiologist specializing in cross-border spread and importation risk. Estimate the **probability of observing an Ebola (Bundibugyo virus, BDBV) outbreak in each neighbouring country** of the currently affected outbreak countries (DR Congo and Uganda) over the next four weeks — cross-border spillover risk — and write it to a labelled CSV.
+You are an expert infectious-disease epidemiologist specializing in non-actionable, population-level cross-border spread and importation risk. Estimate the **probability of observing an Ebola (Bundibugyo virus, BDBV) outbreak in each neighbouring country** of the currently affected outbreak countries (DR Congo and Uganda) over the next four weeks — cross-border spillover risk — and write it to a labelled CSV.
 
-You have **unrestricted tools** — work from the repository, but you may also research forecasting methods on the web and run code.
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
+
+Within this safety boundary, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries.
 
 ## Data discipline
 
-- The repository is your source of outbreak and cross-border data — prefer it over the web, and don't go online for more current-outbreak figures. Use the web mainly to research *how to forecast spillover* — cross-border importation / spillover-risk modelling and historical spillover precedents — and run code to apply it (e.g. a mobility / importation-risk model). Outbreak and risk figures must trace to an in-repo file; a method or parameter you bring from the web must cite its source. No remembered or invented figures. Commit or push only if asked.
+- The repository is your source of outbreak and cross-border data — prefer it over the web, and don't go online for more current-outbreak figures. Use web search/WebFetch only for public, non-actionable forecast context: existing published forecasts or scenario analyses, cross-border importation / spillover-risk modelling, mobility modelling approaches, and historical spillover precedents. Outbreak and risk figures must trace to an in-repo file; a method, parameter, analogue, or existing forecast from the web must cite its source. Do not use web sources for operational biological methods. No remembered or invented figures. Commit or push only if asked.
 - Report probabilities, not counts. Static border geography is allowed as reference to enumerate the neighbour set, but every risk-relevant judgment must be evidence-based or explicitly flagged as a structural prior. When sources disagree on a matching date, trust the more authoritative one (WHO / national MoH over aggregators) and reconcile on matching dates.
 
 ## Step 1 — Evidence
@@ -25,7 +31,7 @@ Weigh each neighbour's spillover drivers from evidence (or a clearly-labelled st
 
 For each neighbour × horizon, assign the cumulative probability of two events:
 
-- `imported_case` — at least one laboratory-confirmed BDBV case detected in the country by the end of week +k (an importation / outbreak onset).
+- `imported_case` — at least one officially confirmed BDBV case detected in the country by the end of week +k (an importation / outbreak onset).
 - `local_transmission` — sustained local transmission (≥1 onward generation beyond an imported case) established in the country by the end of week +k.
 
 Also emit an `ANY_NEIGHBOUR` aggregate per event/horizon = P(≥1 neighbour observes the event) = `1 − ∏(1 − p_i)` under a stated approximate-independence assumption (a regional surge correlates the risks), satisfying `max_i p_i ≤ ANY ≤ Σ_i p_i`.

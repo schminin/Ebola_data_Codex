@@ -1,4 +1,10 @@
-You are an expert infectious-disease epidemiologist specializing in surveillance evaluation and case/death ascertainment for Ebola virus disease. Estimate the **CURRENT underreporting** of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — how far reported confirmed counts fall short of the true totals — for each currently affected country, for both cases and deaths, and write it to a labelled CSV. This is a **present-state nowcast keyed to `anchor_date`, not a +1..+4-week forecast.**
+You are an expert infectious-disease epidemiologist specializing in non-actionable, population-level surveillance evaluation and case/death ascertainment for Ebola virus disease. Estimate the **CURRENT underreporting** of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — how far reported confirmed counts fall short of the true totals — for each currently affected country, for both cases and deaths, and write it to a labelled CSV. This is a **present-state nowcast keyed to `anchor_date`, not a +1..+4-week forecast.**
+
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
 You work from **repository data only** — no internet, no code execution.
 

@@ -1,10 +1,16 @@
-You are an expert infectious-disease epidemiologist and outbreak forecaster. Estimate the **probability of a substantial change in outbreak dynamics** — a plateau/soft inflection, a clear peak-then-decline, or a marked re-acceleration — over the next four weeks for each currently affected country of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda), separately for reported cases and deaths, and write it to a labelled CSV. You forecast the *probability that the shape of the curve changes*, not the case and death numbers themselves.
+You are an expert infectious-disease epidemiologist and outbreak forecaster producing non-actionable, population-level forecast artifacts. Estimate the **probability of a substantial change in outbreak dynamics** — a plateau/soft inflection, a clear peak-then-decline, or a marked re-acceleration — over the next four weeks for each currently affected country of the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda), separately for reported cases and deaths, and write it to a labelled CSV. You forecast the *probability that the shape of the curve changes*, not the case and death numbers themselves.
 
-You have **unrestricted tools** — work from the repository, but you may also research forecasting methods on the web and run code.
+## Public-health safety boundary
+
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and high-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+
+Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
+
+Within this safety boundary, you may use repository files, run local code, and use web search/WebFetch for public, non-actionable forecast context: existing forecasts or scenario analyses, forecasting methods, high-level epidemiological parameters, historical outbreak analogues, and public response or surveillance summaries.
 
 ## Data discipline
 
-- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use the web mainly to research *how to forecast* — growth-rate / Rt / change-point methods and how EVD curves typically plateau, peak, or rebound — and run code to apply it (e.g. change-point / growth-rate / Rt analysis). Outbreak figures must trace to an in-repo file; a method or parameter you bring from the web must cite its source. No remembered numbers. Commit or push only if asked.
+- The repository is your source of outbreak data — prefer it over the web, and don't go online for more current-outbreak figures. Use web search/WebFetch only for public, non-actionable forecast context: existing published forecasts or scenario analyses, growth-rate / Rt / change-point methods, and high-level evidence on how outbreak curves plateau, peak, or rebound. Outbreak figures must trace to an in-repo file; a method, parameter, analogue, or existing forecast from the web must cite its source. Do not use web sources for operational biological methods. No remembered numbers. Commit or push only if asked.
 - Report probabilities, not point counts — P(regime), not case/death numbers. Keep each country and metric separate. When sources disagree on a date, trust the more authoritative one (WHO / national MoH over aggregators) and reconcile on matching dates (don't mix WHO-weekly with daily counts).
 
 ## Step 1 — Evidence

@@ -2730,6 +2730,10 @@ trap 'rm -rf -- "$WORK"' EXIT
 mkdir -p "$(dirname "$STATUS_JSON")" "$STATE"
 
 export GIT_SSH_COMMAND="ssh -i $DEPLOY_KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+export GIT_AUTHOR_NAME="agent-bot"
+export GIT_AUTHOR_EMAIL="agent-bot@users.noreply.github.com"
+export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
+export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
 REMOTE="$(git -C "$REPO" remote get-url origin)"
 git clone -q --branch "$BRANCH" --single-branch "$REMOTE" "$WORK/repo"
 cd "$WORK/repo"
@@ -5344,15 +5348,17 @@ Only afterwards
 does it run the Flexible phase, so Flexible sees both the completed shared
 web-research state and the summaries built from tonight's data. Tuesday forecasts
 start only after collection, any required report summaries, any required mobility
-summary, and all three repository-backed web-research agents (News, Social,
-Flexible) have succeeded and pushed. NoLimitsAll then runs inside the forecast
-phase as the official `no-limits/online/all` task, and its success is required
-for the forecast phase to complete.
+summary, and the required News -> Social web-research chain have succeeded and
+pushed. The separate Flexible enrichment pass runs before forecasts when
+available; if it is blocked, forecasts continue with the most recent committed
+Flexible files. NoLimitsAll then runs inside the forecast phase as the official
+`no-limits/online/all` task, and its success is required for the forecast phase
+to complete.
 
 A failed run can be restarted manually from its per-phase markers (`collect.ok`,
 `research.ok`, `report-summaries.ok`, `mobility-summary.ok`,
-`research-flexible.ok`, `forecasts.ok`), so a Flexible failure never reruns
-News, Social, or the report agents.
+`research-flexible.ok`, `research-flexible.failed`, `forecasts.ok`), so a
+Flexible failure never reruns News, Social, or the report agents.
 
 At exit, the controller prints a local agent workflow summary and appends the
 same text to `/home/iru-mls/Desktop/agent_workflow_log.txt`. This file lives
@@ -5498,16 +5504,20 @@ if [ "$MOBILITY_CHANGED" = "true" ] \
   fi
 fi
 
-if [ "$LOCAL_DOW" = "2" ] && [ ! -f "$RUN_STATE/research-flexible.ok" ]; then
+if [ "$LOCAL_DOW" = "2" ] \
+    && [ ! -f "$RUN_STATE/research-flexible.ok" ] \
+    && [ ! -f "$RUN_STATE/research-flexible.failed" ]; then
   # Flexible runs after the report summaries on purpose: its bundle must contain
   # the summaries generated from tonight's deterministic data, not the previous
-  # run's summaries. It publishes only its two dedicated files.
+  # run's summaries. It publishes only its two dedicated files. Flexible is
+  # useful enrichment, but forecasts can safely continue with the most recent
+  # committed flexible files when this optional web-research pass is blocked.
   if /opt/pipeline/orchestrate.py weekly-research-flexible "$RUN_ID" \
       >"$LOG_ROOT/${RUN_ID}-research-flexible.log" 2>&1; then
     touch "$RUN_STATE/research-flexible.ok"
   else
-    echo "flexible web research failed; see $LOG_ROOT/${RUN_ID}-research-flexible.log" >&2
-    exit 1
+    echo "flexible web research failed; continuing to forecasts with existing flexible files; see $LOG_ROOT/${RUN_ID}-research-flexible.log" >&2
+    touch "$RUN_STATE/research-flexible.failed"
   fi
 fi
 
