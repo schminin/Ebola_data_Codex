@@ -598,5 +598,49 @@
     "flexible_description": "A retrospective peer-reviewed analysis of the 2012 Isiro BDBV outbreak reports that one historical patient record places the initial emergence 50 days earlier than previously accepted. This is a historical ascertainment-timing observation rather than an estimate for the 2026 outbreak.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": ["IOM Displacement Tracking Matrix"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/reports/drc-ituri-solutions-and-mobility-index-april-2026",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Democratic Republic of the Congo", "Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Ituri stability and mobility dataset",
+    "domain": "data-source",
+    "flexible_description": "IOM DTM's public April 2026 Ituri Solutions and Mobility Index provides a pre-outbreak, village-level cross-border stability dataset for 716 assessed villages. The product reports a province-wide composite score of 0.65 and includes downloadable data on demographic and mobility patterns, safety and security, access to services and infrastructure, and social cohesion; it is a reusable contextual data source for downstream analysis.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["UNHCR"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "UNHCR",
+        "source_type": "institutional",
+        "url": "https://www.unhcr.org/sites/default/files/2026-06/unhcr-ebola-preparedness-response-plan-june-november-2026.pdf",
+        "date_published": null,
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Uganda", "Burundi", "Rwanda", "South Sudan"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "refugee-response financing appeal",
+    "domain": "economic",
+    "flexible_description": "UNHCR's July–November 2026 Bundibugyo Ebola preparedness and response plan seeks US$14.08 million for refugee, asylum-seeker, internally displaced, and host-community support in the DRC and Uganda, with preparedness coverage also specified for Burundi, Rwanda, and South Sudan. The stated financial requirement is a UNHCR-specific appeal and is separate from the World Bank, African Development Bank, and continental-plan financing figures already recorded.",
+    "direction": null,
+    "confidence": "high"
   }
 ]
