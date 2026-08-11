@@ -1,0 +1,13 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/opt/Ebola_data_Codex/data/raw/bdbv2026_mobility_data",
+      "target": "data/raw/bdbv2026_mobility_data"
+    }
+  ],
+  "selection": {
+    "mobility_raw_rel": "data/raw/bdbv2026_mobility_data",
+    "output_file": "data/processed/README_bdbv2026_mobility_data.md"
+  }
+}
