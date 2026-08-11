@@ -258,5 +258,31 @@
     "finding_description": "Radio Okapi reported on 8 July that Bunia butchers attributed a noticeable loss of customers to public social-media rumours falsely warning that beef contained Ebola. Their association asked provincial authorities to address the misinformation. This is a reported, local livelihood effect of a rumour, not evidence that beef transmitted Ebola.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Nile Post"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Nile Post",
+        "source_type": "news_outlet",
+        "url": "https://nilepost.co.ug/news/349971/ursb-postpones-business-registration-clinic-in-obongi-over-ebola",
+        "date_published": "2026-06-20",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Obongi District",
+      "Uganda"
+    ],
+    "starting_date": "2026-06-23",
+    "end_date": "2026-06-26",
+    "topic": "outbreak-related administrative-service disruption",
+    "finding_description": "Nile Post reported on 2026-06-20 that Uganda's registration agency postponed a four-day business-registration clinic planned for refugee-hosting communities in Obongi District because of Ebola concerns. The planned clinic was intended to offer business-registration services and awareness to refugees, women, youth and host-community members; a rescheduled date was not confirmed.",
+    "direction": null,
+    "confidence": "low"
   }
 ]
