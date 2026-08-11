@@ -93,25 +93,10 @@
     "fallback_changed_output": true
   },
   "insp_fallback": {
-    "needed": true,
-    "nom": "DRC",
-    "date": "2026-08-07",
+    "needed": false,
     "values": {},
-    "missing_columns": [
-      "national_cumulative_suspected_cases",
-      "national_cumulative_suspected_deaths",
-      "national_suspected_cases_under_investigation"
-    ],
-    "grid_indicators_found": [
-      "national_cumulative_confirmed_cases",
-      "national_cumulative_confirmed_deaths",
-      "national_cumulative_recovered_cases"
-    ],
-    "post_url": "https://insp.cd/sitrep-n085-mvebdb-07-08-2026/",
-    "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SITREP_MVEBDB_085_070826_TK-2.pdf",
-    "filename": "2026-08-07_INSP_report.pdf",
-    "report_number": "85",
-    "downloaded_report": false
+    "missing_columns": [],
+    "error": "404 Client Error: Not Found for url: https://insp.cd/category/sitrep/"
   },
   "insp_gap_fallbacks": [
     {
