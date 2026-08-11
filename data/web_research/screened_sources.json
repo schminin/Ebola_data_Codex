@@ -209,5 +209,31 @@
     "url": "https://x.com/USEmbKinshasa/status/2074078985198223798",
     "date_published": "2026-07-06",
     "date_accessed": "2026-08-11"
-  }
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/06/as-ebola-spreads-in-drc-declining-international-aid-exposes-the-vulnerable_6756213_124.html",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/28/uganda-declares-end-to-ebola-outbreak",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-11"
+  },
+  {"agent":"social","source_type":"social_media","source":"IFRC community feedback","url":"https://www.ifrc.org/fr/press-release/la-confiance-est-essentielle-pour-mettre-fin-a-l-epidemie-d-ebola-en-republique-democratique-du-congo-affirme-l-ifrc","date_published":"2026-06-18","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"IFRC","url":"https://www.ifrc.org/fr/press-release/mouvement-international-croix-rouge-preoccupe-par-lattaque-contre-les-volontaires","date_published":"2026-06-03","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Bunia Actualité","url":"https://buniaactualite.cd/ituri-ebola-la-population-comprend-progressivement-lexistence-du-virus/","date_published":"2026-06-29","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Radio Okapi","url":"https://www.radiookapi.net/2026/07/08/actualite/societe/des-rumeurs-sur-ebola-affectent-lactivite-des-bouchers-bunia","date_published":"2026-07-08","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Data-Check","url":"https://data-check.org/rdc-comment-la-desinformation-freine-la-riposte-contre-ebola/","date_published":"2026-07-01","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Radio Okapi","url":"https://www.radiookapi.net/2026/06/16/actualite/societe/ebola-en-ituri-des-acteurs-socio-politiques-sensibilisent-la-population","date_published":"2026-06-16","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Bunia Actualité","url":"https://buniaactualite.cd/ebola-a-bunia-tout-bigo-confine/","date_published":"2026-06-05","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Studio Hirondelle RDC","url":"https://www.studiohirondellerdc.org/recherches-scientifiques-these-ebola-laboratoire-rdc","date_published":"2026-06-19","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Radio Okapi","url":"https://www.radiookapi.net/2026/06/02/actualite/societe/les-medias-et-leaders-dopinion-appeles-ne-pas-relayer-la-desinformation","date_published":"2026-06-02","date_accessed":"2026-08-11"},
+  {"agent":"social","source_type":"social_media","source":"Eleza Fact","url":"https://elezafact.cd/factcheck/article/ebola-en-rdc-des-theories-du-complot-aux-croyances-mystiques-les-dangers-de-la-desinformation","date_published":null,"date_accessed":"2026-08-11"}
 ]

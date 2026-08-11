@@ -211,5 +211,52 @@
     "finding_description": "Associated Press reported on 2026-08-03 that maternal deaths in Ituri rose after the outbreak spread, alongside a growing share of childbirth deaths outside health centres, according to UNFPA data for 2026-05-25 to 2026-07-19. The article attributed the shadow crisis to women avoiding facilities and to outbreak response demands redirecting staff and supplies from maternal care; it did not establish Ebola infection as the cause of those maternal deaths.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Le Monde"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Le Monde",
+        "source_type": "news_outlet",
+        "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/06/as-ebola-spreads-in-drc-declining-international-aid-exposes-the-vulnerable_6756213_124.html",
+        "date_published": "2026-08-06",
+        "date_accessed": "2026-08-11",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported aid-cut response trade-offs",
+    "finding_description": "Le Monde reported on 2026-08-06 that reduced US-funded humanitarian programmes in the DRC forced aid agencies to curtail services. In Ituri, WFP concentrated resources on Ebola while reducing food assistance elsewhere, and the report linked worsening hunger and sanitation problems in displaced-person camps to the funding shortfall. It also reported that Washington announced additional Ebola funding on 2026-08-05; the article did not assess the funds' operational effect.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Okapi (local radio report of social-media rumours)",
+        "source_type": "social_media",
+        "url": "https://www.radiookapi.net/2026/07/08/actualite/societe/des-rumeurs-sur-ebola-affectent-lactivite-des-bouchers-bunia",
+        "date_published": "2026-07-08",
+        "date_accessed": "2026-08-11",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Bunia", "Ituri", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "rumour-related butcher livelihood impact",
+    "finding_description": "Radio Okapi reported on 8 July that Bunia butchers attributed a noticeable loss of customers to public social-media rumours falsely warning that beef contained Ebola. Their association asked provincial authorities to address the misinformation. This is a reported, local livelihood effect of a rumour, not evidence that beef transmitted Ebola.",
+    "direction": null,
+    "confidence": "med"
   }
 ]
