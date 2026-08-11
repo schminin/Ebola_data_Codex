@@ -1,6 +1,6 @@
 # BDBV2026 mobility data review for forecasting
 
-Reviewed local mirror: `data/raw/bdbv2026_mobility_data` on 2026-08-11 (offline; shared issue time `2026-08-11T11:14:29Z`). The downloader manifest identifies `INRB-UMIE/BDBV2026-Data`, ref `main`, checked at `2026-07-17T18:29:19.386486+00:00`, with content snapshot hash `62c051187b7f51f291aa821ace9cc9a5ed87759094294f28b5bb44d9443c9e84` (68 files). The pipeline's frozen source commit is `6bf5122d6e6c232832f5381c5ba58c943ebafc52`. No `README_FR.md` files were present.
+Reviewed local mirror: `data/raw/bdbv2026_mobility_data` on 2026-08-11 (offline; shared issue time `2026-08-11T12:46:37Z`). The downloader manifest identifies `INRB-UMIE/BDBV2026-Data`, ref `main`, checked at `2026-07-17T18:29:19.386486+00:00`, with content snapshot hash `62c051187b7f51f291aa821ace9cc9a5ed87759094294f28b5bb44d9443c9e84` (68 files). The pipeline's frozen source commit is `5eaa48c808a3991cd0664359f9f4b10dce00300c`. No `README_FR.md` files were present.
 
 ### Dataset inventory
 
