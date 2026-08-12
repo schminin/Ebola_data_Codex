@@ -1,0 +1,1090 @@
+[
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/27/ebola-infections-in-dr-congo-surge-to-3200-with-1405-deaths",
+    "date_published": "2026-07-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+    "date_published": "2026-07-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/22/nearly-1000-people-have-died-from-ebola-in-dr-congo",
+    "date_published": "2026-07-22",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+    "date_published": "2026-07-22",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Xinhua",
+    "url": "https://english.news.cn/africa/20260722/1e1c7cc985844e3a90afd90dca1eaa7a/c.html",
+    "date_published": "2026-07-22",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Euronews",
+    "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+    "date_published": "2026-07-24",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/27/actualite/sante/face-la-resistance-communautaire-contre-ebola-la-societe-civile-plaide",
+    "date_published": "2026-07-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/24/actualite/sante/le-gouvernement-veut-renforcer-la-riposte-contre-lepidemie-debola-en",
+    "date_published": "2026-07-24",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/20/actualite/sante/la-riposte-contre-ebola-freinee-goma-par-la-mefiance-communautaire",
+    "date_published": "2026-07-20",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/15/actualite/sante/debordes-par-lepidemie-debola-9-postes-de-sante-de-djugu-ferment-leurs",
+    "date_published": "2026-07-15",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "MediaCongo",
+    "url": "https://www.mediacongo.net/article-actualite-165930_ituri_reprise_de_la_greve_des_agents_de_la_riposte_au_lendemain_du_sejour_de_judith_suminwa_a_bunia.html",
+    "date_published": "2026-07-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "HumAngle",
+    "url": "https://humanglemedia.com/misinformation-fueling-communal-resistance-amid-renewed-ebola-crisis-in-drc/",
+    "date_published": "2026-07-21",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Canberra Times",
+    "url": "https://www.canberratimes.com.au/story/9312313/ebola-patients-workers-flee-dr-congo-hospital-attack/",
+    "date_published": "2026-07-17",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Matooke Republic",
+    "url": "https://www.matookerepublic.com/news/20260716/uganda-discharges-last-ebola-patient/",
+    "date_published": "2026-07-16",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "KFGO",
+    "url": "https://kfgo.com/2026/07/13/oxford-begins-first-human-trial-of-bundibugyo-ebola-vaccine/",
+    "date_published": "2026-07-13",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Standard",
+    "url": "https://www.standardmedia.co.ke/health/amp/health-science/article/2001551922/clinical-trial-begins-in-drc-to-find-first-effective-bundibugyo-ebola-therapy",
+    "date_published": "2026-07-03",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Business Times Uganda",
+    "url": "https://businesstimesug.com/uganda-closes-drc-border-ebola-outbreak/",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/kabumba_justin/status/2080907007972802870",
+    "date_published": "2026-07-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/RadioOmegafmOfficiel/posts/rdc-des-soignants-debola-menacent-de-faire-gr%C3%A8ve-pour-salaires-impay%C3%A9s-en-premi%C3%A8r/1436334491852440/",
+    "date_published": "2026-07-15",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/UNOCHA/status/2074941112800698432",
+    "date_published": "2026-07-08",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gXMC9sfxPFk",
+    "date_published": "2026-07-02",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/DrTedros/status/2070603917956722689",
+    "date_published": "2026-06-26",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Insprdc/status/2070243676643606694",
+    "date_published": "2026-06-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/Reuters/posts/health-workers-struggle-to-contain-ebola-in-congo-camps-as-distrust-growsclick-t/1577586757565384/",
+    "date_published": "2026-06-14",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/KTNNewsKenya/posts/misinformation-is-hampering-efforts-to-contain-a-deadly-ebola-outbreak-in-the-de/1494022672754253/",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SHf_HEXbm98",
+    "date_published": "2026-06-10",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/trtafrikaSW/status/2064300370940113062",
+    "date_published": "2026-06-09",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/ifrc/status/2061730008092086433",
+    "date_published": "2026-06-02",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HTmuONu6tq0",
+    "date_published": "2026-05-28",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/NTVUganda/posts/traders-at-the-mpondwe-lhubiriha-border-market-in-kasese-district-have-defied-a-/1488959553274624/",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LCSO7mDwmfM",
+    "date_published": "2026-05-26",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TeJthxXeDPI",
+    "date_published": "2026-05-24",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MDdWEAYRCWE",
+    "date_published": "2026-05-21",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/AriseTVNews/posts/ugandan-authorities-say-more-than-100-people-have-been-placed-under-quarantine-a/1560855252713008/",
+    "date_published": "2026-05-20",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/KribiosUniversal1/posts/ebola-en-rdc-l%C3%A9pid%C3%A9mie-en-ituri-est-d%C3%A9sormais-une-urgence-dans-la-r%C3%A9gion-des-gra/1574809684652619/",
+    "date_published": "2026-05-16",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/VoiceOfCongo/posts/%C3%A0-bunia-dans-la-province-de-lituri-l%C3%A9pid%C3%A9mie-debola-d%C3%A9clar%C3%A9e-le-15-mai-2026-boul/1484977540335983/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/dw.africa/videos/health-workers-at-the-elikya-ebola-treatment-centre-in-bunia-have-staged-a-prote/2530490294081712/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/CGTNFrancais/videos/%C3%A9pid%C3%A9mie-debola-en-rdc-les-habitants-de-bunia-sinqui%C3%A8tent-de-labsence-de-mesures/1684154602657009/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/aljazeera/videos/seven-patients-have-left-an-ebola-treatment-centre-in-the-democratic-republic-of/995712403211392/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/03/actualite/sante/les-actes-de-resistance-aux-equipes-de-riposte-contre-ebola-se",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/03/actualite/sante/ituri-des-agents-de-la-riposte-ebola-manifestent-mongbwalu-pour-reclamer",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/30/actualite/sante/au-moins-40-jeunes-formes-pour-renforcer-la-lutte-contre-ebola-en-ituri",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/13/actualite/sante/les-relais-communautaires-face-aux-agressions-et-au-deni-dans-la-traque",
+    "date_published": "2026-07-13",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/31/dr-congo-ebola-epidemic-becomes-worlds-second-largest-outbreak",
+    "date_published": "2026-07-31",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/30/congos-ebola-death-toll-passes-1500-as-it-struggles-to-halt-spread",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/28/uganda-declares-end-to-ebola-outbreak",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Medical Xpress (AFP)",
+    "url": "https://medicalxpress.com/news/2026-08-outbreak-dr-congo.html",
+    "date_published": "2026-08-02",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/world/africa/ebola-outbreak-dr-congo-accelerates-trump-musks-aid-cuts-rcna590212",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Africanews",
+    "url": "https://www.africanews.com/2026/07/25/dr-congo-more-people-seeking-treatment-for-ebola-as-trust-grows/",
+    "date_published": "2026-07-25",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Xinhua",
+    "url": "https://english.news.cn/20260728/b8f2e1310c254e6fa74e6072b4294de6/c.html",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Xinhua",
+    "url": "https://english.news.cn/20260706/1f9bc2b1ba6d41b5a42c5761530753f1/c.html",
+    "date_published": "2026-07-06",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "World Socialist Web Site",
+    "url": "https://www.wsws.org/en/articles/2026/08/03/qoit-a03.html",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/07/22/new-study-supports-testing-of-mercks-ebola-vaccine-in-drc-outbreak/",
+    "date_published": "2026-07-22",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "RTNC",
+    "url": "https://rtnc.cd/ebola-en-ituri-la-riposte-se-renforce/",
+    "date_published": "2026-08-02",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/08/02/ebola-une-nouvelle-zone-de-sante-touchee-dans-la-tshopo-le-gouvernement-renforce-les",
+    "date_published": "2026-08-02",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/07/29/ebola-en-rdc-le-gouvernement-amorce-le-paiement-des-primes-destinees-aux-equipes-de",
+    "date_published": "2026-07-29",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Journal de Kinshasa",
+    "url": "https://www.journaldekinshasa.com/ituri-colere-des-anges-gardiens-de-mongbwalu-salaires-impayes-et-primes-reduites-la-riposte-ebola-au-bord-de-limplosion/",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Scoop Afrique",
+    "url": "https://www.scoop-afrique.com/articles/rdc-ebola-greve-rwampara-salaires-impayes-2026",
+    "date_published": "2026-07-15",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "News Agency of Nigeria",
+    "url": "https://nannews.ng/ebola-drc-health-partners-to-open-new-treatment-centre/",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/08/03/ebola-resistance-butembo-beni/",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Taipei Times (AP)",
+    "url": "https://www.taipeitimes.com/News/world/archives/2026/08/04/2003861920",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://abcnews.com/International/wireStory/pregnant-women-dying-congo-avoid-hospitals-ebola-135316943",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/MinofHealthUG/status/2082029801326465174",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/100069188208124/posts/rdc-r%C3%A9surgence-de-l%C3%A9pid%C3%A9mie-debola-dans-la-province-de-la-tshopoles-autorit%C3%A9s-sa/1346261754356752/",
+    "date_published": "2026-07-08",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/radiookapi/status/2055627756583481769",
+    "date_published": "2026-05-16",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/StanysBujakera/status/2056537037956612276",
+    "date_published": "2026-05-19",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Kivuinfo24/status/2057820080461717564",
+    "date_published": "2026-05-22",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/actualitecd/status/2057849462421168611",
+    "date_published": "2026-05-22",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/WHO/status/2066163134142849080",
+    "date_published": "2026-06-14",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/ReutersAfrica/status/2066621983710699690",
+    "date_published": "2026-06-15",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Com_mediasRDC/status/2082733591721591289",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/WHO/status/2083547606035181809",
+    "date_published": "2026-08-01",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/GlobalRescue/status/2077415949490114969",
+    "date_published": "2026-07-15",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/DrTedros/status/2059984851839647765",
+    "date_published": "2026-05-28",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/voxafrica/status/2061867945035284537",
+    "date_published": "2026-06-02",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/buniaactualite/status/2080502948816211984",
+    "date_published": "2026-07-24",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/actualitecd/status/2080366958835327190",
+    "date_published": "2026-07-23",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/cgtnafrica/videos/drc-launches-ebola-treatment-trial-as-first-patient-enrolledthe-first-patient-ha/1646312053125205/",
+    "date_published": null,
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/cgtnafrica/posts/drc-ebola-burial-teams-face-rising-attacks-and-mistrustin-bunia-eastern-democrat/1499684538864592/",
+    "date_published": null,
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "TikTok",
+    "url": "https://www.tiktok.com/@dw_afrique/video/7642001209397759240",
+    "date_published": null,
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/news.now.go/posts/bunia-rwampara-and-mongbwalu-remain-the-hardest-hit-health-zones-as-congos-ebola/1380684270829025/",
+    "date_published": "2026-06-09",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "news_outlet",
+    "source": "Radio Moto (community radio, Butembo)",
+    "url": "https://www.radiomoto.net/2026/07/30/butembo-lacmprobenne-sensibilise-les-chauffeurs-sur-la-lutte-contre-ebola-apres-un-incident-a-kyaghala/",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-08-04"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/ProfJanabi/status/2068099275347591511",
+    "date_published": "2026-06-19",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/OMSRDCONGO/status/2085020859425521983",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/WHOAFRO/status/2084345860075245786",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Com_mediasRDC/status/2085610369536389551",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/ReutersAfrica/status/2062527406070485293",
+    "date_published": "2026-06-04",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/DrTedros/status/2062848529786098165",
+    "date_published": "2026-06-05",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/MSFcongo/status/2066523880085143837",
+    "date_published": "2026-06-15",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/MSF_WestAfrica/status/2060399037359046902",
+    "date_published": "2026-05-29",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/actualitecd/status/2057386664071217273",
+    "date_published": "2026-05-21",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/IrisNews_/status/2082521330990076030",
+    "date_published": "2026-07-29",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Com_mediasRDC/status/2071713763644821933",
+    "date_published": "2026-06-29",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/KagutaMuseveni/status/2064950765588725996",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/SoftPowerNews/status/2082492841926758844",
+    "date_published": "2026-07-29",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Com_mediasRDC/status/2075327098382602599",
+    "date_published": "2026-07-09",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Dr_JeanKaseya/status/2065745854879666355",
+    "date_published": "2026-06-13",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Dr_JeanKaseya/status/2083277770776273292",
+    "date_published": "2026-07-31",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/AfricaCDC/status/2066846670340407620",
+    "date_published": "2026-06-16",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/OMS_Afrique/status/2057039258783785366",
+    "date_published": "2026-05-20",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/OMSRDCONGO/status/2056994026146906266",
+    "date_published": "2026-05-20",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/croix_rouge_rdc/status/2058282185149284418",
+    "date_published": "2026-05-23",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/outbreakupdates/status/2056153544336486796",
+    "date_published": "2026-05-17",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/AFENETAfrica/posts/-ebola-response-intensifies-in-eastern-drcas-efforts-to-contain-the-ebola-outbre/1435846565251843/",
+    "date_published": "2026-06-16",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/veterinairessansfrontieres/posts/ebola-en-rdc-la-sensibilisation-et-lengagement-communautaire-piliers-de-la-lutte/1422198406608804/",
+    "date_published": "2026-05-29",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/ICRC/posts/ebola-is-affecting-several-health-zones-in-ituri-province-in-the-north-east-of-t/1483143027186142/",
+    "date_published": null,
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/medecinssansfrontieres/posts/%C3%A0-bunia-en-r%C3%A9publique-d%C3%A9mocratique-du-congo-le-centre-de-traitement-ebola-g%C3%A9r%C3%A9-p/1439038114928487/",
+    "date_published": null,
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/MSFrdcongo/posts/alors-que-le-directeur-g%C3%A9n%C3%A9ral-de-loms-est-en-visite-%C3%A0-bunia-le-dr-alan-gonzalez/989281810153881/",
+    "date_published": null,
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/Sante.Gouv/posts/communiqu%C3%A9-ebola-identification-dun-1er-cas-chez-un-m%C3%A9decin-humanitaire-de-retou/1320227533617768/",
+    "date_published": "2026-06-24",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/4/dr-congo-ebola-outbreak-kills-more-than-1700-as-who-accelerates-trials",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/6/dr-congo-ebola-health-workers-protest-unpaid-wages-as-deaths-surpass-1800",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/7/ebola-cases-top-4000-in-drc-as-who-urges-ervebo-vaccine-trial",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/10/drcs-ebola-outbreak-began-months-before-officially-declared-says-who",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://abcnews.com/International/wireStory/chief-arrives-congo-support-ebola-response-cases-4000-135378371",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://abcnews.com/Health/wireStory/dozens-health-workers-epicenter-congos-ebola-outbreak-protest-135414150",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "PBS News (AP)",
+    "url": "https://www.pbs.org/newshour/world/safety-fears-limit-ebola-response-in-congo-with-more-than-12-attacks-on-health-facilities-and-workers-recorded",
+    "date_published": "2026-07-18",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "PBS News (AP)",
+    "url": "https://www.pbs.org/newshour/health/congos-fast-moving-ebola-outbreak-started-month-before-it-was-declared-who-says",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/04/actualite/sante/ituri-ebola-continue-de-faire-des-ravages-tchomia-avec-un-taux-de",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/05/actualite/sante/un-nouveau-centre-de-traitement-de-100-lits-inaugure-bunia-pour-renforcer",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/06/actualite/sante/ebola-en-rdc-felix-tshisekedi-reunit-loms-et-africa-cdc-pour-renforcer-la",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/06/actualite/sante/ebola-les-etats-unis-debloquent-242-millions-usd-supplementaires-pour",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/07/actualite/sante/le-virus-ebola-sinfiltre-dans-les-camps-de-deplaces-lonu-redoute-un",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/07/actualite/sante/ebola-en-ituri-bunia-reste-lepicentre-de-lepidemie-avec-950-cas-confirmes",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/07/actualite/sante/ebola-lunicef-alerte-sur-une-chute-de-plus-de-40-du-recours-aux-soins-de",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/10/actualite/sante/ebola-le-bateau-isole-65-km-de-kinshasa-finalement-libere-apres-des-tests",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/10/actualite/societe/la-desinformation-et-la-mefiance-communautaire-compliquent-la-riposte",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/08/09/nord-kivu-les-premiers-cas-debola-confirmes-dans-la-zone-de-sante-de-lubero/",
+    "date_published": "2026-08-09",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/08/01/monusco-ebola-sensibilisation-djugu/",
+    "date_published": "2026-08-01",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/08/10/ebola-desinformation-nord-kivu/",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Africanews",
+    "url": "https://www.africanews.com/2026/08/07/drc-fear-of-catching-ebola-sees-use-of-hospital-health-services-drop/",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Health Policy Watch",
+    "url": "https://healthpolicy-watch.news/alarming-ebola-spread-raises-question-of-viral-mutation/",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Xinhua",
+    "url": "https://english.news.cn/20260807/a2b7dec5deb64d5cbcb6f69d474674ae/c.html",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Euronews",
+    "url": "https://fr.euronews.com/2026/08/05/moderna-lance-des-essais-humains-pour-un-vaccin-ebola-bundibugyo-lepidemie-se-poursuit-au",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-oms-appelle-a-organiser-un-essai-clinique-avec-l-ancien-vaccin-ervebo-pour-lutter-contre-le-nouveau-variant-d-ebola-qui-sevit-en-republique-democratique-du-congo_8138966.html",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/08/ebola-responders-persevere-in-the-drc-as-uganda-nears-end-of-outbreak/",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "NPR",
+    "url": "https://www.npr.org/2026/05/29/g-s1-124359/ebola-outbreak-trust-death-burial-democratic-republic-congo",
+    "date_published": "2026-05-29",
+    "date_accessed": "2026-08-11"
+  }
+]
