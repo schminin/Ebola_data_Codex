@@ -1182,5 +1182,117 @@
     "url": "https://x.com/nighealthwatch/status/2057118056489365927",
     "date_published": "2026-05-20",
     "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-ituri-protest-health-workers-1de45c3ecedabb974dce0b176f0dcc3f",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-vessel-quarantine-kinshasa-e992469947e275eb8fa27d2fe7ebd1b3",
+    "date_published": "2026-08-09",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/uganda-ebola-outbreak-064e8686c420e194638cd095e0bf89f2",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-ituri-19ec34982849f2799f226bfa6ae04c96",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-adf-attack-islamic-state-group-9aa74dd808f76180ab00046f7943e358",
+    "date_published": "2026-08-08",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1v98bba/uganda_is_officially_declared_ebola_free_today/",
+    "date_published": "2026-07-28",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1vae9y1/end_of_ebola_in/",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1u74ghh/travelling_from_uganda_during_ebola_2026/",
+    "date_published": "2026-06-16",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1vhf6vf/ebola_virus_behind_massive_outbreak_in_drc_could/",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/worldnews/comments/1vfzag8/ebola-kills-1700-in-eastern-congo-as-the/",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/HotZone/comments/1tl8fmm/actualit%C3%A9_nordkivu_la_soci%C3%A9t%C3%A9_civile_d%C3%A9nonce_le/",
+    "date_published": "2026-05-22",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Africa/comments/1ttmwsu/as_ebola_spreads_it_amplifies_mistrust/",
+    "date_published": "2026-06-01",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/NoSpinMedia/comments/1vghul8/congo_ebola_deaths_surpass_1700_as_outbreak/",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Africa_/comments/1tp86iu/ebola_epidemic_spreading_rapidly_and_outpacing/",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-08-12"
   }
 ]

@@ -223,6 +223,24 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-12",
         "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-ituri-19ec34982849f2799f226bfa6ae04c96",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-ituri-protest-health-workers-1de45c3ecedabb974dce0b176f0dcc3f",
+        "date_published": "2026-08-06",
+        "date_accessed": "2026-08-12",
+        "language": "en"
       }
     ],
     "geography": [
@@ -421,6 +439,15 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-12",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-ituri-protest-health-workers-1de45c3ecedabb974dce0b176f0dcc3f",
+        "date_published": "2026-08-06",
+        "date_accessed": "2026-08-12",
+        "language": "en"
       }
     ],
     "geography": [
@@ -430,7 +457,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre service disruption from response-worker strikes",
-    "effectiveness_description": "Strikes over unpaid wages are repeatedly interrupting Ebola treatment-centre operations in Bunia. MediaCongo (25 July 2026) reported response workers at the Elikya Ebola treatment centre resumed strike action less than 24 hours after Prime Minister Suminwa's visit, demanding several months of salary arrears after ministerial promises of payment via a new bank-card system did not materialise; the strike paralysed part of patient care and left multiple patients unattended. Al Jazeera (25 July) reported about 100 workers striking at Elikya that Saturday, and said more than 100 health workers had been infected since the 15 May declaration with roughly 35 deaths. Euronews (24 July, AP) reported strikes by epidemiologists, investigators, drivers and gravediggers blocking access to treatment centres, and exhausted local teams working for weeks with little or no government pay. Al Jazeera (27 July) again cited health-worker strikes over unpaid wages as disrupting the response in some hospitals. Independent social-media corroboration and additional timeline detail: the Facebook page of Radio Omega (15 July 2026, French, roughly 271 reactions) reported that Ebola caregivers owed several weeks of salaries and bonuses had demonstrated on the Monday in Ituri, temporarily blocking access to a treatment facility, and were threatening a general strike, and cited at least 112 health workers infected with 35 deaths; DW Africa's Facebook page posted video of health workers staging a protest at the Elikya Ebola Treatment Centre in Bunia over more than two months of unpaid salaries, warning the response could be at risk without greater government support (post date not shown); and a France 24 journalist based in Goma posted on X on 25 July 2026 (French) that caregivers in Bunia had launched a fresh strike that Saturday, abandoning their posts and leaving many patients without care over several months of salary arrears, with replies questioning whether any payment had been made. The sequence indicates at least three separate escalations - mid-July demonstration and access blockage, a Bunia General Hospital strike reported from 15 July, and the 25 July Elikya walkout - rather than one continuous action. Additional detail on the Rwampara episode: Scoop Afrique (15 July 2026, updated 25 July) reports epidemiologists, health investigators, drivers and gravediggers at the Rwampara treatment centre unpaid since 15 May hardening their action, issuing a 48-hour ultimatum for payment or a complete stoppage with no minimum service, and says highly contagious admitted patients were left without staff. The World Socialist Web Site (3 August 2026) reports Rwampara staff striking over two months of unpaid wages. See the separate record on the late-July to August pay episode for the partial payment start and the halved risk premium. A further independent social-media confirmation of the 15 July Bunia General Hospital episode: a travel-risk company's X account issued a DR Congo travel alert on 15 July 2026 stating that health workers at Bunia General Hospital began a strike on 15 July amid the ongoing Ebola outbreak, that hospital access may be disrupted, and advising avoidance of outbreak-affected areas. The alert corroborates the start date and the access disruption from a source with no stake in the pay dispute, but adds no information on how long the stoppage lasted. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. AP (7 August 2026) adds that hundreds of response workers continued reporting for duty despite unpaid wages, but says strikes and workers walking off the job had disrupted care. It reports the response operations manager saying a mobile-money payment process was under way and arrears were expected to be cleared; AP did not independently verify that resolution.",
+    "effectiveness_description": "Strikes over unpaid wages are repeatedly interrupting Ebola treatment-centre operations in Bunia. MediaCongo (25 July 2026) reported response workers at the Elikya Ebola treatment centre resumed strike action less than 24 hours after Prime Minister Suminwa's visit, demanding several months of salary arrears after ministerial promises of payment via a new bank-card system did not materialise; the strike paralysed part of patient care and left multiple patients unattended. Al Jazeera (25 July) reported about 100 workers striking at Elikya that Saturday, and said more than 100 health workers had been infected since the 15 May declaration with roughly 35 deaths. Euronews (24 July, AP) reported strikes by epidemiologists, investigators, drivers and gravediggers blocking access to treatment centres, and exhausted local teams working for weeks with little or no government pay. Al Jazeera (27 July) again cited health-worker strikes over unpaid wages as disrupting the response in some hospitals. Independent social-media corroboration and additional timeline detail: the Facebook page of Radio Omega (15 July 2026, French, roughly 271 reactions) reported that Ebola caregivers owed several weeks of salaries and bonuses had demonstrated on the Monday in Ituri, temporarily blocking access to a treatment facility, and were threatening a general strike, and cited at least 112 health workers infected with 35 deaths; DW Africa's Facebook page posted video of health workers staging a protest at the Elikya Ebola Treatment Centre in Bunia over more than two months of unpaid salaries, warning the response could be at risk without greater government support (post date not shown); and a France 24 journalist based in Goma posted on X on 25 July 2026 (French) that caregivers in Bunia had launched a fresh strike that Saturday, abandoning their posts and leaving many patients without care over several months of salary arrears, with replies questioning whether any payment had been made. The sequence indicates at least three separate escalations - mid-July demonstration and access blockage, a Bunia General Hospital strike reported from 15 July, and the 25 July Elikya walkout - rather than one continuous action. Additional detail on the Rwampara episode: Scoop Afrique (15 July 2026, updated 25 July) reports epidemiologists, health investigators, drivers and gravediggers at the Rwampara treatment centre unpaid since 15 May hardening their action, issuing a 48-hour ultimatum for payment or a complete stoppage with no minimum service, and says highly contagious admitted patients were left without staff. The World Socialist Web Site (3 August 2026) reports Rwampara staff striking over two months of unpaid wages. See the separate record on the late-July to August pay episode for the partial payment start and the halved risk premium. A further independent social-media confirmation of the 15 July Bunia General Hospital episode: a travel-risk company's X account issued a DR Congo travel alert on 15 July 2026 stating that health workers at Bunia General Hospital began a strike on 15 July amid the ongoing Ebola outbreak, that hospital access may be disrupted, and advising avoidance of outbreak-affected areas. The alert corroborates the start date and the access disruption from a source with no stake in the pay dispute, but adds no information on how long the stoppage lasted. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. AP (7 August 2026) adds that hundreds of response workers continued reporting for duty despite unpaid wages, but says strikes and workers walking off the job had disrupted care. It reports the response operations manager saying a mobile-money payment process was under way and arrears were expected to be cleared; AP did not independently verify that resolution. AP (6 August 2026) separately reported dozens of health workers at the Ituri epicentre protesting unpaid wages, abandoning several facilities and further disrupting care; the report said the workers had not received wages or bonuses since the outbreak was declared.",
     "direction": "not_working",
     "confidence": "high"
   },
@@ -689,7 +716,8 @@
       "Matooke Republic",
       "Al Jazeera",
       "Xinhua",
-      "Health Policy Watch"
+      "Health Policy Watch",
+      "AP"
     ],
     "source_history": [
       {
@@ -727,6 +755,15 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/uganda-ebola-outbreak-064e8686c420e194638cd095e0bf89f2",
+        "date_published": "2026-07-28",
+        "date_accessed": "2026-08-12",
+        "language": "en"
       }
     ],
     "geography": [
@@ -736,7 +773,7 @@
     "starting_date": "2026-07-16",
     "end_date": "2026-08-07",
     "topic": "containment of the Ugandan transmission chain",
-    "effectiveness_description": "Matooke Republic (16 July 2026) reported Uganda discharged its last Ebola patient - a Congolese national treated at the Mulago National Referral Hospital isolation centre - with Health Minister Chris Baryomunsi presiding, starting the 42-day countdown. The article said Uganda would be declared Ebola-free around 27 August 2026 if no new confirmed cases emerge during the window. The article did not discuss border screening, cross-border surveillance or the risk of re-importation from DR Congo, and only one outlet was processed for this milestone in this run. Update: Al Jazeera and Xinhua (both 28 July 2026) report Uganda's Health Minister Chris Baryomunsi declaring the country Ebola-free on Tuesday 28 July, ahead of the date implied by a 42-day countdown from the 16 July discharge. Both report 20 confirmed cases, 18 recoveries and two deaths; Al Jazeera says both deaths were of people from DR Congo. Xinhua reports the ministry justifying the early declaration on the grounds that the outbreak was fully characterised and transmission interrupted, and officials committing to strengthened surveillance and preparedness in border districts with neighbouring countries. Al Jazeera instead reports that the mandatory 42-day period was completed, counted from the 16 June discharge of the last locally infected patient. That inconsistency is recorded as a discrepancy in the other-findings file. Comparative update: Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya contrasting Uganda's outbreak - 20 cases in total and a case-fatality rate of about 10 percent - with DR Congo's 44 percent, and attributing part of the difference to operational quality, saying Uganda averaged more than 40 contacts listed per patient against about 10 in DR Congo and that all Ugandan patients received the antiviral remdesivir. This is one official's causal interpretation reported by one outlet, not a controlled comparison; the two outbreaks also differ greatly in size, setting and security.",
+    "effectiveness_description": "Matooke Republic (16 July 2026) reported Uganda discharged its last Ebola patient - a Congolese national treated at the Mulago National Referral Hospital isolation centre - with Health Minister Chris Baryomunsi presiding, starting the 42-day countdown. The article said Uganda would be declared Ebola-free around 27 August 2026 if no new confirmed cases emerge during the window. The article did not discuss border screening, cross-border surveillance or the risk of re-importation from DR Congo, and only one outlet was processed for this milestone in this run. Update: Al Jazeera and Xinhua (both 28 July 2026) report Uganda's Health Minister Chris Baryomunsi declaring the country Ebola-free on Tuesday 28 July, ahead of the date implied by a 42-day countdown from the 16 July discharge. Both report 20 confirmed cases, 18 recoveries and two deaths; Al Jazeera says both deaths were of people from DR Congo. Xinhua reports the ministry justifying the early declaration on the grounds that the outbreak was fully characterised and transmission interrupted, and officials committing to strengthened surveillance and preparedness in border districts with neighbouring countries. Al Jazeera instead reports that the mandatory 42-day period was completed, counted from the 16 June discharge of the last locally infected patient. That inconsistency is recorded as a discrepancy in the other-findings file. Comparative update: Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya contrasting Uganda's outbreak - 20 cases in total and a case-fatality rate of about 10 percent - with DR Congo's 44 percent, and attributing part of the difference to operational quality, saying Uganda averaged more than 40 contacts listed per patient against about 10 in DR Congo and that all Ugandan patients received the antiviral remdesivir. This is one official's causal interpretation reported by one outlet, not a controlled comparison; the two outbreaks also differ greatly in size, setting and security. AP (28 July 2026) likewise reported Uganda declaring the outbreak over after no further spread was indicated and after a 42-day period counted from the last patient’s mid-June release; this corroborates the June-date account but does not resolve the conflicting chronology reported by Xinhua.",
     "direction": "working",
     "confidence": "med"
   },
@@ -1611,6 +1648,60 @@
     "topic": "RCCE: former combatants recruited as community relays",
     "effectiveness_description": "Congo Quotidien (1 August 2026, French) reports that the UN mission MONUSCO launched a community-focused Ebola prevention project on 30 July 2026 at Miala in Djugu territory, Ituri, mobilising former combatants going through the P-DDRCS disarmament and reintegration programme as community relays to rebuild trust and counter rumours and false narratives that undermine the medical response. A first training session brought together community, religious and traditional leaders and women's and youth representatives; MONUSCO plans to train about 100 beneficiaries and to extend the scheme to Balingina-Sota and Tchomia, aiming to reach more than 20,000 people through community dialogues, radio broadcasts and rumour-tracking, with the local organisations Hope for Peace and Development and the Network of Associations for Sustainable Development implementing. No results, reach achieved or change in community behaviour are reported; the use of former combatants as trusted messengers is unusual and its reception is not documented in the article.",
     "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-vessel-quarantine-kinshasa-e992469947e275eb8fa27d2fe7ebd1b3",
+        "date_published": "2026-08-09",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Kinshasa"
+    ],
+    "starting_date": "2026-08-06",
+    "end_date": "2026-08-09",
+    "topic": "river-boat quarantine screening outcome",
+    "effectiveness_description": "AP (9 August 2026) reported that no Ebola cases were detected among passengers on a river boat quarantined near Kinshasa after a traveler linked to the vessel died with Ebola-like symptoms. This is a single alert and outcome, not a population-level estimate of screening effectiveness.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/HotZone/comments/1tl8fmm/actualit%C3%A9_nordkivu_la_soci%C3%A9t%C3%A9_civile_d%C3%A9nonce_le/",
+        "date_published": "2026-05-22",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Beni",
+      "Lubero",
+      "Butembo",
+      "Goma"
+    ],
+    "starting_date": "2026-05-22",
+    "end_date": null,
+    "topic": "North Kivu civil-society concern over delayed response",
+    "effectiveness_description": "A public r/HotZone post relayed a MediaCongo report of a 22 May 2026 statement by North Kivu civil-society coordinations in Beni, Lubero, Butembo and Goma. The groups said the response was arriving too slowly in their area, warned that weak local involvement and coercive implementation could undermine acceptance, urged residents to follow public-health instructions, and warned against rumors. This is a single social relay of a local civil-society statement, not an independent coverage measure, but it is a ground-level warning that response reach and community engagement were perceived as inadequate.",
+    "direction": "not_working",
     "confidence": "low"
   }
 ]

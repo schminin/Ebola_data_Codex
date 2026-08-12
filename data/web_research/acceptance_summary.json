@@ -8,7 +8,8 @@
       "Facebook",
       "X/Twitter",
       "PBS News (AP)",
-      "NPR"
+      "NPR",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -82,6 +83,15 @@
         "date_published": "2026-05-29",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Africa/comments/1ttmwsu/as_ebola_spreads_it_amplifies_mistrust/",
+        "date_published": "2026-06-01",
+        "date_accessed": "2026-08-12",
+        "language": "en"
       }
     ],
     "geography": [
@@ -93,7 +103,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "safe-burial acceptance",
-    "acceptance_description": "STAT News, carrying Associated Press reporting on 22 July 2026, said some communities refuse to let burial teams operate because they prefer traditional burials, and that on several occasions burial teams have needed security-force escorts to complete safe and dignified burials; it also reported a burial team member injured when assailants threw stones at the team vehicle after a burial in Bunia. Radio Okapi (27 July 2026) reported recurrent refusal of dignified and secure burials alongside refusal of other barrier measures across the five affected provinces. Euronews (24 July 2026, citing AP) listed refusal of safe burials among the factors deterring testing and care-seeking. No outlet quantified the share of burials refused. Social-media corroboration from earlier in the outbreak: an AP Archive video posted to YouTube on 28 May 2026 (footage filmed 23 May 2026 in Rwampara, Ituri) shows Congolese army soldiers and police in riot gear escorting ambulances carrying Ebola victims to cemetery sites, with a named Red Cross team leader saying communities need education on transmission and that bodies must be secured until laid to rest with dignity; the same video reports that residents set fire to an Ebola treatment centre after authorities prevented them from retrieving the body of a local man, and that authorities banned funeral wakes and gatherings of more than 50 people. Further social-media corroboration: CGTN Africa's Facebook page (post date not shown) reported that Ebola burial teams in Bunia, eastern DR Congo, face rising attacks and mistrust and work in 'difficult and complex conditions' shaped by fear and uncertainty, and framed community engagement as central to improving trust. No incident numbers were given and no public comments were retrievable. Responder-side operational account: the DRC Red Cross's own X account posted on 23 May 2026 (French) that its volunteers were carrying out safe and dignified burials of people suspected of having died of Ebola in Bunia, and listed Bunia, Rwampara, Bambu, Nyakunde and Mongbwalu as affected health zones with Mongbwalu as the epicentre. The post documents that the safe-burial system was operating in the epicentre zones in late May but says nothing about refusal rates or community reaction; engagement was very low (around 234 views, 4 likes, no replies). Additional reporting processed on 11 August 2026. Associated Press copy carried by PBS News (18 July 2026) quotes Dr Adelard Lufongola, an operations manager for the response, saying members of the various response teams have been held captive and that burial teams have been threatened in several cemeteries and communities, and reports that restrictions on traditional funerals involving washing and preparing the body have angered residents. NPR (29 May 2026) reports that demands by relatives for a body to be released for traditional burial were the trigger for at least one attack on a treatment centre, and adds two mitigating details: Medecins Sans Frontieres physician Micaela Serafini describes body bags redesigned with a transparent panel through which the face of the deceased can be seen, which NPR says has improved family acceptance, and NPR reports local authorities capping funeral attendance at 50 people. NPR also cites a WHO estimate that funeral practices contributed to about 80 percent of cases in Sierra Leone and 60 percent in Guinea during the 2014-2016 West Africa outbreak, which is historical context rather than a figure for this outbreak.",
+    "acceptance_description": "STAT News, carrying Associated Press reporting on 22 July 2026, said some communities refuse to let burial teams operate because they prefer traditional burials, and that on several occasions burial teams have needed security-force escorts to complete safe and dignified burials; it also reported a burial team member injured when assailants threw stones at the team vehicle after a burial in Bunia. Radio Okapi (27 July 2026) reported recurrent refusal of dignified and secure burials alongside refusal of other barrier measures across the five affected provinces. Euronews (24 July 2026, citing AP) listed refusal of safe burials among the factors deterring testing and care-seeking. No outlet quantified the share of burials refused. Social-media corroboration from earlier in the outbreak: an AP Archive video posted to YouTube on 28 May 2026 (footage filmed 23 May 2026 in Rwampara, Ituri) shows Congolese army soldiers and police in riot gear escorting ambulances carrying Ebola victims to cemetery sites, with a named Red Cross team leader saying communities need education on transmission and that bodies must be secured until laid to rest with dignity; the same video reports that residents set fire to an Ebola treatment centre after authorities prevented them from retrieving the body of a local man, and that authorities banned funeral wakes and gatherings of more than 50 people. Further social-media corroboration: CGTN Africa's Facebook page (post date not shown) reported that Ebola burial teams in Bunia, eastern DR Congo, face rising attacks and mistrust and work in 'difficult and complex conditions' shaped by fear and uncertainty, and framed community engagement as central to improving trust. No incident numbers were given and no public comments were retrievable. Responder-side operational account: the DRC Red Cross's own X account posted on 23 May 2026 (French) that its volunteers were carrying out safe and dignified burials of people suspected of having died of Ebola in Bunia, and listed Bunia, Rwampara, Bambu, Nyakunde and Mongbwalu as affected health zones with Mongbwalu as the epicentre. The post documents that the safe-burial system was operating in the epicentre zones in late May but says nothing about refusal rates or community reaction; engagement was very low (around 234 views, 4 likes, no replies). Additional reporting processed on 11 August 2026. Associated Press copy carried by PBS News (18 July 2026) quotes Dr Adelard Lufongola, an operations manager for the response, saying members of the various response teams have been held captive and that burial teams have been threatened in several cemeteries and communities, and reports that restrictions on traditional funerals involving washing and preparing the body have angered residents. NPR (29 May 2026) reports that demands by relatives for a body to be released for traditional burial were the trigger for at least one attack on a treatment centre, and adds two mitigating details: Medecins Sans Frontieres physician Micaela Serafini describes body bags redesigned with a transparent panel through which the face of the deceased can be seen, which NPR says has improved family acceptance, and NPR reports local authorities capping funeral attendance at 50 people. NPR also cites a WHO estimate that funeral practices contributed to about 80 percent of cases in Sierra Leone and 60 percent in Guinea during the 2014-2016 West Africa outbreak, which is historical context rather than a figure for this outbreak. A public r/Africa post dated 1 June 2026, built around an eastern-DRC artist's dispatches, described continuing skepticism in Butembo and clashes in Bunia between health workers and relatives insisting on customary burials. The post and replies are not a representative survey and provide low-weight corroboration of the same acceptance friction.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -802,7 +812,8 @@
     "source": [
       "ABC News (AP)",
       "Taipei Times (AP)",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "AP"
     ],
     "source_history": [
       {
@@ -830,6 +841,15 @@
         "url": "https://www.pbs.org/newshour/health/congos-fast-moving-ebola-outbreak-started-month-before-it-was-declared-who-says",
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-ituri-19ec34982849f2799f226bfa6ae04c96",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-12",
         "language": "en"
       }
     ],
@@ -927,7 +947,8 @@
   },
   {
     "source": [
-      "X/Twitter"
+      "X/Twitter",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -938,6 +959,24 @@
         "date_published": "2026-07-28",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1v98bba/uganda_is_officially_declared_ebola_free_today/",
+        "date_published": "2026-07-28",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1vae9y1/end_of_ebola_in/",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-08-12",
+        "language": "en"
       }
     ],
     "geography": [
@@ -946,9 +985,9 @@
     "starting_date": "2026-07-28",
     "end_date": null,
     "topic": "trust in Uganda's health ministry after the end-of-outbreak declaration",
-    "acceptance_description": "The Ugandan Ministry of Health's official X account posted on 28 July 2026 that 'Uganda is officially Ebola free', saying the last Ugandan national had been discharged and that, unlike previous outbreaks, the 2026 event arose from a fully documented importation with the source of infection identified, all confirmed cases epidemiologically linked, transmission chains reconstructed and all identified contacts placed in institutional quarantine. The replies surfaced in search extracts were mixed rather than uniformly celebratory. Supportive replies said Ebola had 'once again been defeated'. A critical reply accused Ugandan health officials of 'crying wolf' when nothing serious is happening in order to take money from taxpayers and donors, said they had done the same during COVID-19, and argued Uganda should never have been on the outbreak list at all - an unevidenced allegation about official motives, recorded because it is circulating and not because it is supported. Another reply urged that, alongside the celebration, attention go to helping businesses and affected families. Caveat: the post could not be opened directly (X returned HTTP 402 to the fetcher), so this rests on search-result extracts of the post and its replies obtained in two independent queries; reply volume, engagement and the balance between supportive and hostile replies are unknown. Signals residual distrust of the health ministry in Uganda even after a successful containment, which is relevant to compliance if a further importation occurs.",
+    "acceptance_description": "The Ugandan Ministry of Health's official X account posted on 28 July 2026 that 'Uganda is officially Ebola free', saying the last Ugandan national had been discharged and that, unlike previous outbreaks, the 2026 event arose from a fully documented importation with the source of infection identified, all confirmed cases epidemiologically linked, transmission chains reconstructed and all identified contacts placed in institutional quarantine. The replies surfaced in search extracts were mixed rather than uniformly celebratory. Supportive replies said Ebola had 'once again been defeated'. A critical reply accused Ugandan health officials of 'crying wolf' when nothing serious is happening in order to take money from taxpayers and donors, said they had done the same during COVID-19, and argued Uganda should never have been on the outbreak list at all - an unevidenced allegation about official motives, recorded because it is circulating and not because it is supported. Another reply urged that, alongside the celebration, attention go to helping businesses and affected families. Caveat: the post could not be opened directly (X returned HTTP 402 to the fetcher), so this rests on search-result extracts of the post and its replies obtained in two independent queries; reply volume, engagement and the balance between supportive and hostile replies are unknown. Signals residual distrust of the health ministry in Uganda even after a successful containment, which is relevant to compliance if a further importation occurs. Public r/Uganda threads add a supportive counter-signal: a 28 July post by a local subreddit account praised the Ministry of Health and response teams, described contact-tracing and epidemic-management performance as strong, and said life could return to normal outside border communities while those communities remained vigilant. A second r/Uganda post on 30 July framed the end-of-outbreak declaration as reassurance for tourism and confidence in Uganda's response; this was a travel-oriented account rather than a representative community sample. These are small, non-probability social signals and do not remove the mixed replies or the residual distrust noted above.",
     "direction": "mixed",
-    "confidence": "low"
+    "confidence": "med"
   },
   {
     "source": [
@@ -1268,5 +1307,30 @@
     "acceptance_description": "Africanews and Radio Okapi (both 7 August 2026) report UNICEF figures showing that use of essential health services in the four main outbreak hotspots - Bunia, Mongbwalu, Nizi and Rwampara - fell by about 42 percent between April and June 2026, against a roughly 13 percent decline across Ituri province as a whole. Radio Okapi adds, from the same UNICEF material, that assisted deliveries fell 38 percent in Bunia, 30 percent in Rwampara and 70 percent in Nizi, that first antenatal consultations fell by about 28 percent in those three zones, and that first-dose measles vaccination in Mongbwalu fell 69 percent over the same period; it also cites one health centre whose monthly patient numbers dropped from about 500 before the epidemic to close to zero. UNICEF's DRC representative John Agbor is quoted attributing the fall to fear of infection combined with service disruption deterring children and families from seeking care. Africanews adds a facility-level account from Losha Dhedda, head nurse at Bigo Hospital in Bunia, that deaths among patients the hospital had referred increased fear in the community and discouraged people from attending, and that health workers themselves were afraid to treat Ebola patients because of inadequate personal protective equipment. Both outlets draw on the same UNICEF release, so this is effectively one underlying data source reported by two outlets; the period covered ends in June 2026 and is therefore several weeks older than the publication date.",
     "direction": "falling_acceptance",
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1u74ghh/travelling_from_uganda_during_ebola_2026/",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": "2026-06-16",
+    "end_date": null,
+    "topic": "travel-restriction anxiety and outbreak minimization among Ugandan diaspora",
+    "acceptance_description": "A public r/Uganda thread from a Ugandan living abroad said they wanted to travel home but viewed international Ebola coverage as overblown, while also worrying about travel restrictions when leaving Uganda. A reply from a Ugandan passport holder described completing a 21-day quarantine before onward travel and later reported being able to travel. This is a small diaspora/travel signal rather than evidence of broad in-country compliance; it combines concern about restrictions with willingness to follow them when encountered.",
+    "direction": "mixed",
+    "confidence": "low"
   }
 ]

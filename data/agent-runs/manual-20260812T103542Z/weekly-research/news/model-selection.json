@@ -1,0 +1,24 @@
+{
+  "selected_model": "gpt-5.6-luna",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 2,
+  "attempt_count": 2,
+  "fallback_used": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-5.6-terra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 1,
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-weekly-research.1pdi8ysz/prompts/news.md /tmp/ebola-weekly-research.1pdi8ysz/bundles/news.attempt-01-capacity-retry-01 /tmp/ebola-weekly-research.1pdi8ysz/results/news/attempt-01 data/web_research failed-run audit retained at /opt/pipeline/failed-runs/20260812T104155Z-online-460854 Selected model is at capacity. Please try a different model."
+    },
+    {
+      "attempt": 2,
+      "model": "gpt-5.6-luna",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 1
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+2026-08-12T10:56:32.485983Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 104, 'burial["acceptance_description"] = (' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'
