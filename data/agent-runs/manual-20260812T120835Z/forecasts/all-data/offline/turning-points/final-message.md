@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/turning_points/2026-08-12.csv) and [reasoning note](/work/reasoning/2026-08-12_turning-point-forecast.md).
+
+Assessed: DRC (anchor 10 Aug: 4,449 cases, 2,061 deaths) and Uganda (anchor 28 Jul: 20 cases, 2 deaths). DRC’s most likely regime remains continued reported growth; any substantial case/death shape change rises from 0.20/0.18 at +1 to 0.45/0.40 at +4, with the 6–8 August revision/missing-data pattern flagged as a reporting artifact risk. Uganda’s most likely regime is continued quiescence; its +1→+4 change probability is 0.07→0.16 for cases and 0.05→0.13 for deaths, mostly re-acceleration given stale reporting and cross-border exposure.

@@ -1,0 +1,27 @@
+2026-08-12T15:55:56.165337Z ERROR codex_core::tools::router: error=exec_command failed for `/bin/bash -lc "rm -f forecasts/turning_points/2026-08-12_full.csv && python3 tmp/turning_points_generate.py && python3 - <<'PY'
+import csv
+from collections import Counter, defaultdict
+p='forecasts/turning_points/2026-08-12_full.csv'
+with open(p,newline='') as f: rows=list(csv.DictReader(f))
+assert len(rows)==80
+assert Counter(r['country'] for r in rows)=={'DRC':40,'Uganda':40}
+by=defaultdict(dict)
+for r in rows:
+    assert set(r)=={'forecast_date','anchor_date','days_from_anchor','country','metric','event','horizon','horizon_date','probability'}
+    x=float(r['probability']); assert 0<=x<=1 and len(r['probability'].split('.')[-1])==2
+    by[(r['country'],r['metric'],r['horizon'])][r['event']]=x
+for key,v in by.items():
+    assert abs(v['continued_trend']+v['any_substantial_change']-1)<=.01
+    assert abs(v['any_substantial_change']-v['plateau']-v['peak_decline']-v['reacceleration'])<=.01
+for h in ['+1','+2','+3','+4']:
+    for c in ['DRC','Uganda']:
+        cases=by[(c,'cases',h)]; deaths=by[(c,'deaths',h)]
+        assert deaths['any_substantial_change'] <= cases['any_substantial_change']
+        for e in ('plateau','peak_decline','reacceleration'):
+            assert deaths[e] <= cases[e]
+print('PASS: 80 rows; all sums/ranges/horizons; aggregate and per-regime death<=case constraints')
+for c in ['DRC','Uganda']:
+    for m in ['cases','deaths']:
+        print(c,m,'anchor',next(r['anchor_date'] for r in rows if r['country']==c and r['metric']==m),'any',*[by[(c,m,h)]['any_substantial_change'] for h in ['+1','+2','+3','+4']])
+PY
+wc -l forecasts/turning_points/2026-08-12_full.csv"`: CreateProcess { message: "Rejected(\"`/bin/bash -lc \\\"rm -f forecasts/turning_points/2026-08-12_full.csv && python3 tmp/turning_points_generate.py && python3 - <<'PY'\\nimport csv\\nfrom collections import Counter, defaultdict\\np='forecasts/turning_points/2026-08-12_full.csv'\\nwith open(p,newline='') as f: rows=list(csv.DictReader(f))\\nassert len(rows)==80\\nassert Counter(r['country'] for r in rows)=={'DRC':40,'Uganda':40}\\nby=defaultdict(dict)\\nfor r in rows:\\n    assert set(r)=={'forecast_date','anchor_date','days_from_anchor','country','metric','event','horizon','horizon_date','probability'}\\n    x=float(r['probability']); assert 0<=x<=1 and len(r['probability'].split('.')[-1])==2\\n    by[(r['country'],r['metric'],r['horizon'])][r['event']]=x\\nfor key,v in by.items():\\n    assert abs(v['continued_trend']+v['any_substantial_change']-1)<=.01\\n    assert abs(v['any_substantial_change']-v['plateau']-v['peak_decline']-v['reacceleration'])<=.01\\nfor h in ['+1','+2','+3','+4']:\\n    for c in ['DRC','Uganda']:\\n        cases=by[(c,'cases',h)]; deaths=by[(c,'deaths',h)]\\n        assert deaths['any_substantial_change'] <= cases['any_substantial_change']\\n        for e in ('plateau','peak_decline','reacceleration'):\\n            assert deaths[e] <= cases[e]\\nprint('PASS: 80 rows; all sums/ranges/horizons; aggregate and per-regime death<=case constraints')\\nfor c in ['DRC','Uganda']:\\n    for m in ['cases','deaths']:\\n        print(c,m,'anchor',next(r['anchor_date'] for r in rows if r['country']==c and r['metric']==m),'any',*[by[(c,m,h)]['any_substantial_change'] for h in ['+1','+2','+3','+4']])\\nPY\\nwc -l forecasts/turning_points/2026-08-12_full.csv\\\"` rejected: rm -f style commands are not permitted. Use a safer approach\")" }

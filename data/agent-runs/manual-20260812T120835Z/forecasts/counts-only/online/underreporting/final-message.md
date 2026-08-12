@@ -1,0 +1,6 @@
+Wrote [CSV](/work/forecasts/underreporting/2026-08-12_full.csv) and [reasoning](/work/reasoning/2026-08-12_underreporting-full.md). Validation passed: 12 rows (6/country), required header, ordered intervals, valid ranges, and coherent transformed quantities.
+
+- DRC — anchor 2026-08-10: 4,449 cases; 2,061 deaths. Median underreporting factors: cases 1.67 (90%: 1.21–3.11); deaths 1.33 (1.10–2.14).
+- Uganda — anchor 2026-07-28: 20 cases; 2 deaths. Median factors: cases 1.14 (1.03–1.55); deaths 1.06 (1.01–1.30).
+
+DRC’s elevated apparent CFR, large unresolved-investigation queue, and count-reconciliation discontinuity support lower case capture and wider uncertainty; death capture is higher but not complete. Uganda’s high alert verification and contact-follow-up closure support substantially higher capture, tempered by its stale, very small snapshot. The CFR benchmark is explicitly uncertain and sourced to historical Bundibugyo analyses from [Wamala et al.](https://wwwnc.cdc.gov/eid/article/16/7/09-1525_article) and [MacNeil et al.](https://wwwnc.cdc.gov/eid/article/16/12/10-0627_article); this is a permanent-undercount nowcast, not late backfill or a four-week count forecast.
