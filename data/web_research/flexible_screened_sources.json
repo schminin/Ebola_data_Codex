@@ -886,5 +886,77 @@
     "url": "https://virological.org/latest.json",
     "date_published": null,
     "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Public Health Agency of Canada",
+    "url": "https://www.canada.ca/en/public-health/services/emergency-preparedness-response/rapid-risk-assessments-public-health-professionals/ebola-disease-bundibugyo-virus-democratic-republic-congo-uganda-2026-07-07.html",
+    "date_published": "2026-07-07",
+    "date_accessed": "2026-08-12",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/sites/default/files/documents/modelling-evidence-bundibugyo-virus.pdf",
+    "date_published": "2026-06-17",
+    "date_accessed": "2026-08-12",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/sites/default/files/documents/ebola-estimation-importation-risk-bundibugyo-virus_2.pdf",
+    "date_published": "2026-06-12",
+    "date_accessed": "2026-08-12",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Contingency Fund for Emergencies",
+    "url": "https://www.who.int/emergencies/funding/contingency-fund-for-emergencies/allocations",
+    "date_published": null,
+    "date_accessed": "2026-08-12",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "UNICEF Uganda",
+    "url": "https://www.unicef.org/uganda/reports/bundibugyo-virus-disease-bvd",
+    "date_published": null,
+    "date_accessed": "2026-08-12",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "European Commission",
+    "url": "https://health.ec.europa.eu/health-security-and-infectious-diseases/crisis-management/ebola-virus-outbreak-2026_en",
+    "date_published": null,
+    "date_accessed": "2026-08-12",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20587179/",
+    "date_published": null,
+    "date_accessed": "2026-08-12",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7665115/",
+    "date_published": null,
+    "date_accessed": "2026-08-12",
+    "status": "skipped"
   }
 ]

@@ -2723,5 +2723,97 @@
     "flexible_description": "A recurring French-language information bulletin on Ebola virus disease in displacement sites in Ituri is jointly issued by the CCCM Cluster, IOM and UNHCR (Bulletin no. 1 dated 24 June 2026, Bulletin no. 2 dated 30 July 2026 and posted 4 August 2026). Translated from the French, Bulletin no. 2 states that Ituri remains the epicentre of the epidemic, that community transmission remains active and continues to expand across several health zones, and that sites and collective centres in affected zones present factors likely to increase transmission risk - notably high population density, overcrowding, water/hygiene/sanitation (WASH) shortfalls, and frequent movements between sites, host communities and markets. It concludes that strengthening community-based surveillance, intersectoral coordination and preventive measures remains essential to limit risks in the sites. Recorded here as a periodic, site-level data product other agents can exploit; its case and health-zone counts belong to the situation-report extractors.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "ECDC"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ECDC",
+        "source_type": "institutional",
+        "url": "https://www.ecdc.europa.eu/sites/default/files/documents/modelling-evidence-bundibugyo-virus.pdf",
+        "date_published": "2026-06-17",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda"
+    ],
+    "starting_date": "2026-05-16",
+    "end_date": "2026-06-13",
+    "topic": "independent early outbreak-size model estimates",
+    "domain": "literature",
+    "flexible_description": "ECDC's 17 June 2026 synthesis of contemporaneous modelling reports documented materially different early estimates of unreported infection burden: Imperial College London estimated 1.2-2.4 times the reported case count as of 16 May; Epistorm estimated 1.16 times (90% CrI 0.4-2.7) around the same date; and the continuously updated Epiforecasts estimate was 3.0-10.2 times reported infections (90% CrI) as of 13 June. For the latter snapshot, ECDC reports a model-derived R0 range of 1.29-3.06 (90% CrI) and a model-derived CFR range of 0.28-0.61. ECDC cautions that these estimates are strongly assumption-dependent because surveillance data were aggregate and later reports revised earlier figures.",
+    "direction": "modelled burden exceeded reported burden in all three cited early estimates",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ECDC"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ECDC",
+        "source_type": "institutional",
+        "url": "https://www.ecdc.europa.eu/sites/default/files/documents/ebola-estimation-importation-risk-bundibugyo-virus_2.pdf",
+        "date_published": "2026-06-12",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "ECDC",
+        "source_type": "institutional",
+        "url": "https://www.ecdc.europa.eu/sites/default/files/documents/modelling-evidence-bundibugyo-virus.pdf",
+        "date_published": "2026-06-17",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "North Kivu",
+      "EU/EEA"
+    ],
+    "starting_date": "2026-06-11",
+    "end_date": "2026-06-25",
+    "topic": "EU/EEA general-population travel importation estimate",
+    "domain": "institutional",
+    "flexible_description": "ECDC's 12 June 2026 assessment estimated an average of one BDBV importation to the EU/EEA per 24,000 travellers from Ituri and North Kivu (90% UI 13,000-54,000). For 11-25 June, the probability of at least one importation was estimated at 0.45% (90% UI 0.20%-0.85%) under a hypothetical 100 travellers from the outbreak region; ECDC describes 100 as a conservative upper estimate based on historical flight data and nearby airport closures, so it judged the actual probability likely lower. The assessment applies only to the general population, explicitly excludes deployed healthcare and humanitarian workers, and says the result should be reassessed if transmission expands or travel patterns change; ECDC's 17 June evidence overview reiterates the short-term estimate and its uncertainty from limited prevalence and travel data.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO Contingency Fund for Emergencies"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Contingency Fund for Emergencies",
+        "source_type": "institutional",
+        "url": "https://www.who.int/emergencies/funding/contingency-fund-for-emergencies/allocations",
+        "date_published": "2026-05-19",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda"
+    ],
+    "starting_date": "2026-05-15",
+    "end_date": "2026-05-19",
+    "topic": "WHO emergency bridge financing",
+    "domain": "economic",
+    "flexible_description": "WHO's Contingency Fund for Emergencies allocation ledger records US$500,000 released for the DRC Ebola disease caused by Bundibugyo virus outbreak on 15 May 2026, followed by US$3.4 million released for DRC and Uganda on 19 May 2026. WHO describes the fund as bridge financing that can be released within 24 hours of an emergency request while other mechanisms are pending. This is a disclosed early-response financing input; the ledger's operational activity details are intentionally not reproduced here.",
+    "direction": null,
+    "confidence": "high"
   }
 ]
