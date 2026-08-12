@@ -560,7 +560,9 @@
       "Radio Okapi",
       "Congo Quotidien",
       "NPR",
-      "Reddit"
+      "Reddit",
+      "The Guardian",
+      "BETO"
     ],
     "source_history": [
       {
@@ -643,6 +645,33 @@
         "date_published": null,
         "date_accessed": "2026-08-12",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Guardian",
+        "source_type": "news_outlet",
+        "url": "https://www.theguardian.com/world/2026/may/18/ituri-eastern-drc-ebola-outbreak-panic-fear",
+        "date_published": "2026-05-18",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "BETO",
+        "source_type": "social_media",
+        "url": "https://beto.cd/desintox-non-ebola-nest-pas-une-invention-pour-vendre-des-vaccins-en-ituri/",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-08-12",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Radio Okapi",
+        "source_type": "social_media",
+        "url": "https://www.radiookapi.net/2026/06/02/actualite/societe/les-medias-et-leaders-dopinion-appeles-ne-pas-relayer-la-desinformation",
+        "date_published": "2026-06-02",
+        "date_accessed": "2026-08-12",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -650,7 +679,8 @@
       "Ituri",
       "Bunia",
       "Uganda",
-      "North Kivu"
+      "North Kivu",
+      "Irumu"
     ],
     "starting_date": null,
     "end_date": null,
@@ -1332,5 +1362,89 @@
     "acceptance_description": "A public r/Uganda thread from a Ugandan living abroad said they wanted to travel home but viewed international Ebola coverage as overblown, while also worrying about travel restrictions when leaving Uganda. A reply from a Ugandan passport holder described completing a 21-day quarantine before onward travel and later reported being able to travel. This is a small diaspora/travel signal rather than evidence of broad in-country compliance; it combines concern about restrictions with willingness to follow them when encountered.",
     "direction": "mixed",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "El País"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-07-30/asi-ha-logrado-uganda-poner-fin-al-ultimo-brote-de-ebola-pero-la-amenaza-persiste-en-la-frontera-con-la-republica-democratica-del-congo.html",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-08-12",
+        "language": "es"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Arua",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-07-30",
+    "topic": "community cooperation with border surveillance",
+    "acceptance_description": "El País (30 July 2026) reported an acting district health official in Arua attributing Uganda's successful response in part to vigilant, cooperative communities: residents reportedly alerted authorities quickly when people entered their communities through unofficial crossings. The article also reported a district official's concern that undocumented cross-border movement remained high and fluctuated daily, without a quantified total. This is one locally attributed report, not a representative measure of acceptance.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Bunia Actualité"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Bunia Actualité",
+        "source_type": "social_media",
+        "url": "https://buniaactualite.cd/ebola-a-bunia-tout-bigo-confine/",
+        "date_published": "2026-06-05",
+        "date_accessed": "2026-08-12",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Bigo"
+    ],
+    "starting_date": "2026-06-04",
+    "end_date": "2026-06-05",
+    "topic": "false Bigo health-facility death and confinement rumour (MISINFORMATION)",
+    "acceptance_description": "MISINFORMATION — Bunia Actualité (5 June 2026, French), a public local digital outlet, reported that a message circulated on social media and in multiple discussion groups on 4 June alleging that a staff member at the Emmanuel Bigo Medical Centre had died of Ebola and that the whole Bigo area was under confinement. The centre publicly denied the allegation, and the article says the message caused panic in Bunia. It attributes the confusion to activity observed at the facility, but does not establish the size or origin of the online circulation. This is a location-specific, low-confidence rumour signal, not evidence that the rumour was believed citywide or that it changed care-seeking.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Réseau des Radios et Télévisions Communautaires du Sud-Kivu"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Réseau des Radios et Télévisions Communautaires du Sud-Kivu",
+        "source_type": "social_media",
+        "url": "https://www.ratecordc.org/post/ebola-en-rdc-98-rumeurs-corrig%C3%A9es-sur-142-recens%C3%A9es-par-l-onac-sur-l-infod%C3%A9mie-du-1er-au-30-juin-2",
+        "date_published": "2026-07-07",
+        "date_accessed": "2026-08-12",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "South Kivu",
+      "Kinshasa"
+    ],
+    "starting_date": "2026-06-01",
+    "end_date": "2026-06-28",
+    "topic": "online Ebola misinformation monitoring and correction",
+    "acceptance_description": "RATCO-RDC, a public community-radio network site, reported on 7 July 2026 (French) that the Observatoire du Numerique et de l'Actualite (ONAC) had recorded 142 Ebola-related rumours from 1–28 June and corrected 98. Ituri accounted for 58, followed by North Kivu (39), South Kivu (24) and Kinshasa (21). The post characterises the material as conspiratorial narratives and challenges to prevention guidance, and says it fuelled mistrust of health services, concealment of suspected cases and reduced adherence to prevention measures. These are ONAC's monitoring figures as relayed by one outlet, not a population survey or a measure of belief; nevertheless, the provincial distribution makes Ituri the clearest reported online-rumour hotspot for that period.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
   }
 ]

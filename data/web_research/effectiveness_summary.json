@@ -717,7 +717,8 @@
       "Al Jazeera",
       "Xinhua",
       "Health Policy Watch",
-      "AP"
+      "AP",
+      "El País"
     ],
     "source_history": [
       {
@@ -764,16 +765,27 @@
         "date_published": "2026-07-28",
         "date_accessed": "2026-08-12",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-07-30/asi-ha-logrado-uganda-poner-fin-al-ultimo-brote-de-ebola-pero-la-amenaza-persiste-en-la-frontera-con-la-republica-democratica-del-congo.html",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-08-12",
+        "language": "es"
       }
     ],
     "geography": [
       "Uganda",
-      "Kampala"
+      "Kampala",
+      "Arua",
+      "Democratic Republic of the Congo"
     ],
     "starting_date": "2026-07-16",
     "end_date": "2026-08-07",
     "topic": "containment of the Ugandan transmission chain",
-    "effectiveness_description": "Matooke Republic (16 July 2026) reported Uganda discharged its last Ebola patient - a Congolese national treated at the Mulago National Referral Hospital isolation centre - with Health Minister Chris Baryomunsi presiding, starting the 42-day countdown. The article said Uganda would be declared Ebola-free around 27 August 2026 if no new confirmed cases emerge during the window. The article did not discuss border screening, cross-border surveillance or the risk of re-importation from DR Congo, and only one outlet was processed for this milestone in this run. Update: Al Jazeera and Xinhua (both 28 July 2026) report Uganda's Health Minister Chris Baryomunsi declaring the country Ebola-free on Tuesday 28 July, ahead of the date implied by a 42-day countdown from the 16 July discharge. Both report 20 confirmed cases, 18 recoveries and two deaths; Al Jazeera says both deaths were of people from DR Congo. Xinhua reports the ministry justifying the early declaration on the grounds that the outbreak was fully characterised and transmission interrupted, and officials committing to strengthened surveillance and preparedness in border districts with neighbouring countries. Al Jazeera instead reports that the mandatory 42-day period was completed, counted from the 16 June discharge of the last locally infected patient. That inconsistency is recorded as a discrepancy in the other-findings file. Comparative update: Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya contrasting Uganda's outbreak - 20 cases in total and a case-fatality rate of about 10 percent - with DR Congo's 44 percent, and attributing part of the difference to operational quality, saying Uganda averaged more than 40 contacts listed per patient against about 10 in DR Congo and that all Ugandan patients received the antiviral remdesivir. This is one official's causal interpretation reported by one outlet, not a controlled comparison; the two outbreaks also differ greatly in size, setting and security. AP (28 July 2026) likewise reported Uganda declaring the outbreak over after no further spread was indicated and after a 42-day period counted from the last patient’s mid-June release; this corroborates the June-date account but does not resolve the conflicting chronology reported by Xinhua.",
+    "effectiveness_description": "Matooke Republic (16 July 2026) reported Uganda discharged its last Ebola patient - a Congolese national treated at the Mulago National Referral Hospital isolation centre - with Health Minister Chris Baryomunsi presiding, starting the 42-day countdown. The article said Uganda would be declared Ebola-free around 27 August 2026 if no new confirmed cases emerge during the window. The article did not discuss border screening, cross-border surveillance or the risk of re-importation from DR Congo, and only one outlet was processed for this milestone in this run. Update: Al Jazeera and Xinhua (both 28 July 2026) report Uganda's Health Minister Chris Baryomunsi declaring the country Ebola-free on Tuesday 28 July, ahead of the date implied by a 42-day countdown from the 16 July discharge. Both report 20 confirmed cases, 18 recoveries and two deaths; Al Jazeera says both deaths were of people from DR Congo. Xinhua reports the ministry justifying the early declaration on the grounds that the outbreak was fully characterised and transmission interrupted, and officials committing to strengthened surveillance and preparedness in border districts with neighbouring countries. Al Jazeera instead reports that the mandatory 42-day period was completed, counted from the 16 June discharge of the last locally infected patient. That inconsistency is recorded as a discrepancy in the other-findings file. Comparative update: Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya contrasting Uganda's outbreak - 20 cases in total and a case-fatality rate of about 10 percent - with DR Congo's 44 percent, and attributing part of the difference to operational quality, saying Uganda averaged more than 40 contacts listed per patient against about 10 in DR Congo and that all Ugandan patients received the antiviral remdesivir. This is one official's causal interpretation reported by one outlet, not a controlled comparison; the two outbreaks also differ greatly in size, setting and security. AP (28 July 2026) likewise reported Uganda declaring the outbreak over after no further spread was indicated and after a 42-day period counted from the last patient’s mid-June release; this corroborates the June-date account but does not resolve the conflicting chronology reported by Xinhua. El País (30 July 2026) independently attributed Uganda's containment to early detection, contact follow-up, strengthened surveillance and community cooperation; it also reported continuing concern about re-importation through porous unofficial crossings on the DR Congo border.",
     "direction": "working",
     "confidence": "med"
   },

@@ -1294,5 +1294,61 @@
     "url": "https://www.reddit.com/r/Africa_/comments/1tp86iu/ebola_epidemic_spreading_rapidly_and_outpacing/",
     "date_published": "2026-05-27",
     "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/may/18/ituri-eastern-drc-ebola-outbreak-panic-fear",
+    "date_published": "2026-05-18",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "El País",
+    "url": "https://elpais.com/planeta-futuro/2026-07-30/asi-ha-logrado-uganda-poner-fin-al-ultimo-brote-de-ebola-pero-la-amenaza-persiste-en-la-frontera-con-la-republica-democratica-del-congo.html",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Reuters",
+    "url": "https://uk.marketscreener.com/news/who-s-tedros-says-uganda-should-reconsider-congo-border-closure-over-ebola-ce7f5dd3d88bf423",
+    "date_published": "2026-06-08",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Bunia Actualité",
+    "url": "https://buniaactualite.cd/ebola-a-bunia-tout-bigo-confine/",
+    "date_published": "2026-06-05",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/06/02/actualite/societe/les-medias-et-leaders-dopinion-appeles-ne-pas-relayer-la-desinformation",
+    "date_published": "2026-06-02",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Réseau des Radios et Télévisions Communautaires du Sud-Kivu",
+    "url": "https://www.ratecordc.org/post/ebola-en-rdc-98-rumeurs-corrig%C3%A9es-sur-142-recens%C3%A9es-par-l-onac-sur-l-infod%C3%A9mie-du-1er-au-30-juin-2",
+    "date_published": "2026-07-07",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "BETO",
+    "url": "https://beto.cd/desintox-non-ebola-nest-pas-une-invention-pour-vendre-des-vaccins-en-ituri/",
+    "date_published": "2026-06-19",
+    "date_accessed": "2026-08-12"
   }
 ]
