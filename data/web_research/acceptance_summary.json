@@ -105,7 +105,9 @@
       "STAT News",
       "YouTube",
       "X/Twitter",
-      "Facebook"
+      "Facebook",
+      "AP",
+      "El País"
     ],
     "source_history": [
       {
@@ -179,6 +181,42 @@
         "date_published": null,
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/ebola-congo-unpaid-workers-strikes-c676ddd7dadf8517426962d6cf855efd",
+        "date_published": "2026-08-07",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-who-health-virus-c4f179c021836ee2c9319e660010452a",
+        "date_published": "2026-08-10",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-2316ac0838e4383ea443584adc267136",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-12",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-08-10/vivir-morir-y-sobrevivir-a-la-epidemia-de-ebola-de-crecimiento-mas-rapido-jamas-registrado-de-la-historia.html",
+        "date_published": "2026-08-10",
+        "date_accessed": "2026-08-12",
+        "language": "es"
       }
     ],
     "geography": [
@@ -186,12 +224,13 @@
       "Ituri",
       "North Kivu",
       "Bunia",
-      "Mongbwalu"
+      "Mongbwalu",
+      "Kigonze"
     ],
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre avoidance and late presentation",
-    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet.",
+    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet. More recent reporting strengthens the late-presentation signal. AP (7 August 2026) reported rumours that health workers profit from the outbreak or hospitals withhold care, and said misinformation has made early care-seeking and contact tracing harder; AP (10 and 11 August) again reported people, including some pregnant women, avoiding health centres and said late or absent symptom reporting remains a problem. El País (10 August, reporting from Kigonze displacement camp in Bunia) reported mobile-clinic staff saying many people declined referral to specialised centres, and described a displaced resident who feared hospital care and instead obtained medicine at a pharmacy. These reports do not quantify refusal or late-presentation rates.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -366,7 +405,8 @@
   },
   {
     "source": [
-      "Radio Okapi"
+      "Radio Okapi",
+      "AP"
     ],
     "source_history": [
       {
@@ -377,6 +417,15 @@
         "date_published": "2026-07-27",
         "date_accessed": "2026-07-28",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/ebola-congo-unpaid-workers-strikes-c676ddd7dadf8517426962d6cf855efd",
+        "date_published": "2026-08-07",
+        "date_accessed": "2026-08-12",
+        "language": "en"
       }
     ],
     "geography": [
@@ -387,13 +436,14 @@
     "starting_date": null,
     "end_date": null,
     "topic": "refusal of barrier measures; local-leader engagement as proposed remedy",
-    "acceptance_description": "Radio Okapi (27 July 2026) reported that in villages across the five affected provinces health workers face recurrent refusal of basic barrier measures - handwashing, physical distancing and dignified, secure burials. North Kivu civil society technical secretary Placide Nzilamba and communication specialist Umbo Salama argued that village chiefs, notables and influential opinion leaders must be involved to rebuild trust and secure genuine adherence, saying the infection curve remains reversible if community engagement is prioritised immediately.",
+    "acceptance_description": "Radio Okapi (27 July 2026) reported that in villages across the five affected provinces health workers face recurrent refusal of basic barrier measures - handwashing, physical distancing and dignified, secure burials. North Kivu civil society technical secretary Placide Nzilamba and communication specialist Umbo Salama argued that village chiefs, notables and influential opinion leaders must be involved to rebuild trust and secure genuine adherence, saying the infection curve remains reversible if community engagement is prioritised immediately. AP (7 August 2026) adds an Ituri response-worker account that some communities continue to resist regular handwashing and other basic prevention measures; the same worker said awareness work can lead to threats or assault. AP did not quantify the resistance.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
   {
     "source": [
-      "YouTube"
+      "YouTube",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -403,6 +453,15 @@
         "url": "https://www.youtube.com/watch?v=TeJthxXeDPI",
         "date_published": "2026-05-24",
         "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ebola/comments/1tlp3e4/18_suspected_ebola_patients_just_escaped_into_the/",
+        "date_published": "2026-05-23",
+        "date_accessed": "2026-08-12",
         "language": "en"
       }
     ],
@@ -490,7 +549,8 @@
       "X/Twitter",
       "Radio Okapi",
       "Congo Quotidien",
-      "NPR"
+      "NPR",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -563,6 +623,15 @@
         "url": "https://www.npr.org/2026/05/29/g-s1-124359/ebola-outbreak-trust-death-burial-democratic-republic-congo",
         "date_published": "2026-05-29",
         "date_accessed": "2026-08-11",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1tfbc45/megathread_2026_ebola_outbreak_updates_discussion/",
+        "date_published": null,
+        "date_accessed": "2026-08-12",
         "language": "en"
       }
     ],

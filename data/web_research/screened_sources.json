@@ -1086,5 +1086,101 @@
     "url": "https://www.npr.org/2026/05/29/g-s1-124359/ebola-outbreak-trust-death-burial-democratic-republic-congo",
     "date_published": "2026-05-29",
     "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/ebola-congo-unpaid-workers-strikes-c676ddd7dadf8517426962d6cf855efd",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-2316ac0838e4383ea443584adc267136",
+    "date_published": "2026-08-11",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-who-health-virus-c4f179c021836ee2c9319e660010452a",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-ituri-tedros-tshisekedi-kinshasa-555dadc59c3a976974bb0e492c8ad524",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/06/as-ebola-spreads-in-drc-declining-international-aid-exposes-the-vulnerable_6756213_124.html",
+    "date_published": "2026-08-06",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "El País",
+    "url": "https://elpais.com/planeta-futuro/2026-08-10/vivir-morir-y-sobrevivir-a-la-epidemia-de-ebola-de-crecimiento-mas-rapido-jamas-registrado-de-la-historia.html",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1tlp3e4/18_suspected_ebola_patients_just_escaped_into_the/",
+    "date_published": "2026-05-23",
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1tfbc45/megathread_2026_ebola_outbreak_updates_discussion/",
+    "date_published": null,
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1tneoe5/young_men_storm_a_congo_hospital_treating_ebola/",
+    "date_published": null,
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Africa/comments/1tm7gpg/attacks_on_ebola_centres_intensify_in_eastern_drc/",
+    "date_published": null,
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1vbba3f/congos_ebola_epidemic_started_at_least_4_months/",
+    "date_published": null,
+    "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/nighealthwatch/status/2057118056489365927",
+    "date_published": "2026-05-20",
+    "date_accessed": "2026-08-12"
   }
 ]

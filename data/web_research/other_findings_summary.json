@@ -9,7 +9,8 @@
       "Mongabay",
       "ABC News (AP)",
       "Health Policy Watch",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "El País"
     ],
     "source_history": [
       {
@@ -110,6 +111,15 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-08-10/vivir-morir-y-sobrevivir-a-la-epidemia-de-ebola-de-crecimiento-mas-rapido-jamas-registrado-de-la-historia.html",
+        "date_published": "2026-08-10",
+        "date_accessed": "2026-08-12",
+        "language": "es"
       }
     ],
     "geography": [
@@ -121,7 +131,7 @@
     "starting_date": "2026-07-21",
     "end_date": "2026-08-10",
     "topic": "reporting discrepancy: contact-tracing coverage",
-    "finding_description": "Outlets published sharply divergent contact-tracing coverage figures for essentially the same period. STAT News (22 July 2026, AP) said less than 9 percent of expected contacts were being monitored; Euronews (24 July, AP) reported 77 percent of identified contacts followed against a 95 percent requirement; Al Jazeera (25 July) reported roughly 80 percent of known contacts reached; HumAngle (21 July) reported an 87 percent follow-up rate over 3,009 active contacts in North Kivu. Xinhua (22 July), citing Africa CDC, partially explains the gap: about 97,000 contacts should have been traced but only ~10,000 were identified and 8,500 actively followed. The low and high figures therefore appear to use different denominators (expected contacts versus already-listed contacts), but no outlet states this explicitly. Flagged as unresolved rather than reconciled. The discrepancy persisted into August 2026 and acquired a second axis. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August) and PBS News (10 August) and Al Jazeera (6 August) all report 60 to 70 percent attributed to Africa CDC's Jean Kaseya, while Mongabay (3 August) reports 80 percent citing WHO - a 10 to 20 point gap for essentially the same period, with no outlet acknowledging the other figure. On coverage of listed contacts, Al Jazeera reported about 80 percent followed up daily on 4 August and at least 75 percent traced on 6 August. Health Policy Watch (7 August) adds that Kaseya considers the underlying lists themselves unreliable, at about 10 contacts per patient in DR Congo against more than 40 in Uganda, which would make any percentage-of-listed-contacts measure a weak indicator of real coverage. Flagged as unresolved.",
+    "finding_description": "Outlets published sharply divergent contact-tracing coverage figures for essentially the same period. STAT News (22 July 2026, AP) said less than 9 percent of expected contacts were being monitored; Euronews (24 July, AP) reported 77 percent of identified contacts followed against a 95 percent requirement; Al Jazeera (25 July) reported roughly 80 percent of known contacts reached; HumAngle (21 July) reported an 87 percent follow-up rate over 3,009 active contacts in North Kivu. Xinhua (22 July), citing Africa CDC, partially explains the gap: about 97,000 contacts should have been traced but only ~10,000 were identified and 8,500 actively followed. The low and high figures therefore appear to use different denominators (expected contacts versus already-listed contacts), but no outlet states this explicitly. Flagged as unresolved rather than reconciled. The discrepancy persisted into August 2026 and acquired a second axis. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August) and PBS News (10 August) and Al Jazeera (6 August) all report 60 to 70 percent attributed to Africa CDC's Jean Kaseya, while Mongabay (3 August) reports 80 percent citing WHO - a 10 to 20 point gap for essentially the same period, with no outlet acknowledging the other figure. On coverage of listed contacts, Al Jazeera reported about 80 percent followed up daily on 4 August and at least 75 percent traced on 6 August. Health Policy Watch (7 August) adds that Kaseya considers the underlying lists themselves unreliable, at about 10 contacts per patient in DR Congo against more than 40 in Uganda, which would make any percentage-of-listed-contacts measure a weak indicator of real coverage. Flagged as unresolved. El País (10 August 2026) introduces further unreconciled indicators: it reports 75 percent follow-up nationally and 59 percent in Ituri, while attributing to MSF a finding that nine in ten admissions at its Bunia treatment centre were not on prior contact lists. The article gives no as-of date for these measures and does not reconcile their different denominators with the earlier figures. Flagged as an additional coverage-measure discrepancy, not as a resolved estimate.",
     "direction": null,
     "confidence": "high"
   },
@@ -167,7 +177,8 @@
       "Radio Okapi",
       "Mongabay",
       "Africanews",
-      "Health Policy Watch"
+      "Health Policy Watch",
+      "AP"
     ],
     "source_history": [
       {
@@ -240,6 +251,15 @@
         "url": "https://healthpolicy-watch.news/alarming-ebola-spread-raises-question-of-viral-mutation/",
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-ituri-tedros-tshisekedi-kinshasa-555dadc59c3a976974bb0e492c8ad524",
+        "date_published": "2026-08-06",
+        "date_accessed": "2026-08-12",
         "language": "en"
       }
     ],
@@ -731,7 +751,8 @@
   {
     "source": [
       "World Socialist Web Site",
-      "NBC News"
+      "NBC News",
+      "Le Monde"
     ],
     "source_history": [
       {
@@ -751,6 +772,15 @@
         "date_published": "2026-08-03",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Le Monde",
+        "source_type": "news_outlet",
+        "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/06/as-ebola-spreads-in-drc-declining-international-aid-exposes-the-vulnerable_6756213_124.html",
+        "date_published": "2026-08-06",
+        "date_accessed": "2026-08-12",
+        "language": "en"
       }
     ],
     "geography": [
@@ -759,7 +789,7 @@
     "starting_date": null,
     "end_date": "2026-08-03",
     "topic": "reported decline in US aid to DR Congo",
-    "finding_description": "The World Socialist Web Site (3 August 2026) reports US Agency for International Development funding to DR Congo falling from about US$1.2 billion in fiscal 2024 to US$715 million in fiscal 2025 and to US$67 million in the final quarter of 2025, and reports that US CDC technical support to PEPFAR programmes is due to end on 30 September 2026. NBC News (3 August 2026) frames the outbreak's acceleration against aid cuts attributed to the Trump administration and Elon Musk, reporting officials saying supplies, equipment and operational support no longer reach responders at the scale needed. Recorded as funding figures as reported; the two outlets do not use the same accounting basis and neither reconciles its figures with the Africa CDC appeal totals reported elsewhere.",
+    "finding_description": "The World Socialist Web Site (3 August 2026) reports US Agency for International Development funding to DR Congo falling from about US$1.2 billion in fiscal 2024 to US$715 million in fiscal 2025 and to US$67 million in the final quarter of 2025, and reports that US CDC technical support to PEPFAR programmes is due to end on 30 September 2026. NBC News (3 August 2026) frames the outbreak's acceleration against aid cuts attributed to the Trump administration and Elon Musk, reporting officials saying supplies, equipment and operational support no longer reach responders at the scale needed. Recorded as funding figures as reported; the two outlets do not use the same accounting basis and neither reconciles its figures with the Africa CDC appeal totals reported elsewhere. Le Monde (6 August 2026) reports that the aid cuts forced organisations to scale back and quotes a Kinshasa-based humanitarian official saying community disease-surveillance projects had been halted in 2025 and that stronger funding could have enabled a faster response; the article does not independently establish that counterfactual.",
     "direction": null,
     "confidence": "med"
   },
@@ -1006,7 +1036,8 @@
   {
     "source": [
       "Al Jazeera",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "AP"
     ],
     "source_history": [
       {
@@ -1025,6 +1056,15 @@
         "url": "https://www.pbs.org/newshour/health/congos-fast-moving-ebola-outbreak-started-month-before-it-was-declared-who-says",
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-who-health-virus-c4f179c021836ee2c9319e660010452a",
+        "date_published": "2026-08-10",
+        "date_accessed": "2026-08-12",
         "language": "en"
       }
     ],
