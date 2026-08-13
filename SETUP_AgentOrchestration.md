@@ -3639,6 +3639,95 @@ def run_agent(
             encoding="utf-8",
         )
 
+    def capacity_retry_config() -> tuple[int, int]:
+        try:
+            retry_count = int(os.environ.get("CODEX_MODEL_CAPACITY_RETRIES", "5"))
+            delay_seconds = int(
+                os.environ.get("CODEX_MODEL_CAPACITY_RETRY_DELAY_SECONDS", "60")
+            )
+        except ValueError:
+            fail(
+                "CODEX_MODEL_CAPACITY_RETRIES and "
+                "CODEX_MODEL_CAPACITY_RETRY_DELAY_SECONDS must be integers"
+            )
+        return max(0, retry_count), max(0, delay_seconds)
+
+    def fresh_attempt_bundle(attempt_number: int, run_number: int) -> Path:
+        retry_suffix = "" if run_number == 1 else f"-capacity-retry-{run_number - 1:02d}"
+        attempt_bundle = (
+            bundle.parent / f"{bundle.name}.attempt-{attempt_number:02d}{retry_suffix}"
+        )
+        if attempt_bundle.exists() or attempt_bundle.is_symlink():
+            if attempt_bundle.is_dir() and not attempt_bundle.is_symlink():
+                shutil.rmtree(attempt_bundle)
+            else:
+                attempt_bundle.unlink()
+        shutil.copytree(bundle, attempt_bundle, symlinks=False)
+        manifest = Path(f"{bundle}.mounts.json")
+        if manifest.exists():
+            if manifest.is_symlink() or not manifest.is_file():
+                fail(f"invalid read-only mount manifest: {manifest}")
+            shutil.copy2(manifest, Path(f"{attempt_bundle}.mounts.json"))
+        return attempt_bundle
+
+    def run_runner(args: list[str], env: dict[str, str]) -> subprocess.CompletedProcess[str]:
+        completed = subprocess.run(
+            args,
+            env=env,
+            text=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            check=False,
+        )
+        if completed.stdout:
+            print(completed.stdout, end="", file=sys.stdout)
+        if completed.stderr:
+            print(completed.stderr, end="", file=sys.stderr)
+        return completed
+
+    def audit_dirs_from_completed(
+        completed: subprocess.CompletedProcess[str],
+    ) -> list[Path]:
+        text = "\n".join(part for part in (completed.stdout, completed.stderr) if part)
+        return [Path(match.group("path")) for match in AUDIT_RE.finditer(text)]
+
+    def runner_failure_messages(
+        completed: subprocess.CompletedProcess[str],
+    ) -> list[str]:
+        messages: list[str] = []
+        for audit_dir in audit_dirs_from_completed(completed):
+            for message in failure_messages_from_audit(audit_dir, limit=5):
+                append_unique(messages, message)
+        return messages
+
+    def is_capacity_failure(completed: subprocess.CompletedProcess[str]) -> bool:
+        text = "\n".join(
+            part
+            for part in (
+                completed.stdout,
+                completed.stderr,
+                *runner_failure_messages(completed),
+            )
+            if part
+        ).lower()
+        return "selected model is at capacity" in text or "server_overloaded" in text
+
+    def runner_error_message(
+        args: list[str],
+        completed: subprocess.CompletedProcess[str],
+    ) -> str:
+        details: list[str] = []
+        detail = (completed.stderr or completed.stdout or "").strip()
+        if detail:
+            details.append(detail)
+        details.extend(runner_failure_messages(completed))
+        message = f"command failed ({completed.returncode}): {' '.join(args)}"
+        if details:
+            message += "\n" + "\n".join(details)
+        return message
+
+    capacity_retry_count, capacity_retry_delay = capacity_retry_config()
+
     for attempt_number, (model, reasoning_effort) in enumerate(
         MODEL_FALLBACK_CHAIN,
         start=1,
@@ -3655,20 +3744,45 @@ def run_agent(
 
         result = results / result_key / f"attempt-{attempt_number:02d}"
         result.parent.mkdir(parents=True, exist_ok=True)
-        try:
-            if start_barrier is not None and attempt_number == 1:
+        run_number = 1
+        while True:
+            attempt_bundle = fresh_attempt_bundle(attempt_number, run_number)
+            args = [str(runner), str(prompt), str(attempt_bundle), str(result), output_paths]
+            if start_barrier is not None and attempt_number == 1 and run_number == 1:
                 start_barrier.wait(timeout=120)
-            run([str(runner), str(prompt), str(bundle), str(result), output_paths], env=env)
-        except Exception as exc:
-            message = " ".join(str(exc).split())
+            completed = run_runner(args, env)
+            if completed.returncode == 0:
+                break
+
+            message = " ".join(runner_error_message(args, completed).split())
             if len(message) > 1200:
                 message = message[:1197] + "..."
+            capacity_retry = (
+                is_capacity_failure(completed)
+                and run_number <= capacity_retry_count
+            )
+            if capacity_retry:
+                print(
+                    f"orchestrate.py: {setting}/{mode}/{task}: model attempt "
+                    f"{attempt_number}/{total_attempts} hit model capacity on "
+                    f"{model}/{reasoning_effort}; retrying in "
+                    f"{capacity_retry_delay}s "
+                    f"({run_number}/{capacity_retry_count})",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                if capacity_retry_delay:
+                    time.sleep(capacity_retry_delay)
+                run_number += 1
+                continue
+
             attempt_records.append(
                 {
                     "attempt": attempt_number,
                     "model": model,
                     "reasoning_effort": reasoning_effort,
                     "status": "failed",
+                    "capacity_retries_used": run_number - 1,
                     "reason": message,
                 }
             )
@@ -3678,6 +3792,8 @@ def run_agent(
                 f"{model}/{reasoning_effort}: {message}",
                 file=sys.stderr,
             )
+            break
+        if completed.returncode != 0:
             continue
 
         attempt_records.append(
@@ -3686,6 +3802,7 @@ def run_agent(
                 "model": model,
                 "reasoning_effort": reasoning_effort,
                 "status": "completed",
+                "capacity_retries_used": run_number - 1,
             }
         )
         write_model_selection(result)
@@ -6221,10 +6338,23 @@ CODEX_OFFLINE_MEMORY=3g
 CODEX_ONLINE_CPUS=1
 CODEX_ONLINE_MEMORY=3g
 CODEX_MODEL_FALLBACK_CHAIN=gpt-5.6-terra:high,gpt-5.6-luna:high
+CODEX_MODEL_CAPACITY_RETRIES=5
+CODEX_MODEL_CAPACITY_RETRY_DELAY_SECONDS=120
 EOF
 sudo chown root:root /etc/default/ebola-codex
 sudo chmod 0644 /etc/default/ebola-codex
 ```
+
+`CODEX_MODEL_FALLBACK_CHAIN` is tried left-to-right after the configured
+capacity retries for each model. Use only models and reasoning-effort levels that
+are enabled for the same authenticated Codex slots. If capacity remains a
+recurring issue, prefer adding known-good lower-effort or alternate-model entries
+over repeatedly retrying one saturated high-effort model.
+
+The nightly controller sources `/etc/default/ebola-codex` automatically. Direct
+manual invocations of `/opt/pipeline/orchestrate.py` do not, so prefix them with
+`sudo env CODEX_MODEL_CAPACITY_RETRIES=5 CODEX_MODEL_CAPACITY_RETRY_DELAY_SECONDS=120`
+or source the config before running one-off phases.
 
 ### 10c. Install the cron entry
 
@@ -6366,6 +6496,17 @@ sudo tail -20 /var/log/ebola-codex/auth-check.log
 - **Only one or two Full jobs start** — inspect the six slot status checks,
   `auth-slot.txt`, Codex errors, and workspace rate limits. Distinct auth caches
   prevent file-level collisions but do not guarantee six server-side slots.
+- **You see `failed-run audit retained` during model fallback** — that line is
+  emitted for every failed attempt, even when the next retry or fallback model
+  succeeds. Check the final workflow summary for `Failed tasks: none` and
+  `Model fallbacks used` before treating it as a failed pipeline.
+- **A model reports capacity even though interactive chats work** — the pipeline
+  uses disposable Docker runs, fixed auth slots, long prompts, web-enabled tasks,
+  and sometimes several concurrent agents. That traffic pattern can hit
+  server-side capacity independently of normal chat usage. Increase
+  `CODEX_MODEL_CAPACITY_RETRIES`, lengthen
+  `CODEX_MODEL_CAPACITY_RETRY_DELAY_SECONDS`, or add a known-good fallback model
+  or lower reasoning effort to `CODEX_MODEL_FALLBACK_CHAIN`.
 - **A slot returns 401** — rerun `/opt/pipeline/login-auth-slot.sh NN` for that
   slot. Do not replace it with a copy from another slot.
 - **A weekly research agent changes an unexpected file** — install the revised
