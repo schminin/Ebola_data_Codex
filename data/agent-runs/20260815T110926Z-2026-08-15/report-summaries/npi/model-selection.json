@@ -1,0 +1,24 @@
+{
+  "selected_model": "gpt-5.6-luna",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 2,
+  "attempt_count": 2,
+  "fallback_used": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-5.6-terra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (2): /opt/pipeline/run-offline.sh /tmp/ebola-report-summaries.wxrv7dqw/prompts/npi.md /tmp/ebola-report-summaries.wxrv7dqw/bundles/npi.attempt-01 /tmp/ebola-report-summaries.wxrv7dqw/results/npi/attempt-01 data/npi-summaries stage.py: refusing reserved path: data/npi-summaries/.codex failed-run audit retained at /opt/pipeline/failed-runs/20260815T111917Z-offline-60315 2026-08-15T11:19:16.744397Z ERROR codex_core::session: failed to record rollout items: thread 01a00520-fd44-7cc0-8a15-61988277ff43 not found 2026-08-15T11:19:16.744448Z ERROR codex_core::session: failed to record rollout items: thread 01a00520-fd44-7cc0-8a15-61988277ff43 not found immutable workspace verification failed"
+    },
+    {
+      "attempt": 2,
+      "model": "gpt-5.6-luna",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 0
+    }
+  ]
+}
