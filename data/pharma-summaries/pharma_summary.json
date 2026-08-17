@@ -1984,12 +1984,17 @@
         "source": "INSP",
         "date_report": "2026-07-03",
         "file_name": "2026-07-02_n49_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-15",
+        "file_name": "2026-08-14_INSP_report.pdf"
       }
     ],
     "location": "Mongbwalu Health Zone (Ituri Province)",
     "starting_date": null,
     "end_date": null,
-    "pharma_description": "Installation of an Ebola Treatment Centre (CTE) at Mongbwalu by Médecins Sans Frontières (MSF); installation works were under way and being monitored as reported on 22-23 May 2026. Africa CDC reported that as of 2 June 2026 one Ebola Treatment Centre in Mongbwalu, supported by MSF, was under construction. INSP reported the continuation of fitting-out works at HGR Mongbwalu on 30 June 2026 (reported 1 July) and, for 4 July 2026 (reported 5 July), the continuation of infrastructure works comprising the extension of the CTE Mongbwalu by at least 50 beds, which Africa CDC also reported on 4 July 2026. The CTE Mongbwalu was listed among the operational treatment infrastructure for 5 July 2026 (reported 6 July 2026). INSP reported continuing clinical care and patient outcomes at the CTE Mongbwalu: one death among patients under care and three patients declared cured on 6 July 2026, one death and one patient cured on 7 July, two deaths and one patient cured on 8 July, two deaths on 9 July, one patient cured on 10 July, and four deaths and two patients cured on 11 July 2026. INSP reported six deaths among Ebola patients under care at the CTE Mongbwalu and six patients declared cured there after negative control tests on 2 July 2026 (reported 3 July 2026)."
+    "pharma_description": "Installation of an Ebola Treatment Centre (CTE) at Mongbwalu by Médecins Sans Frontières (MSF); installation works were under way and being monitored as reported on 22-23 May 2026. Africa CDC reported that as of 2 June 2026 one Ebola Treatment Centre in Mongbwalu, supported by MSF, was under construction. INSP reported the continuation of fitting-out works at HGR Mongbwalu on 30 June 2026 (reported 1 July) and, for 4 July 2026 (reported 5 July), the continuation of infrastructure works comprising the extension of the CTE Mongbwalu by at least 50 beds, which Africa CDC also reported on 4 July 2026. The CTE Mongbwalu was listed among the operational treatment infrastructure for 5 July 2026 (reported 6 July 2026). INSP reported continuing clinical care and patient outcomes at the CTE Mongbwalu: one death among patients under care and three patients declared cured on 6 July 2026, one death and one patient cured on 7 July, two deaths and one patient cured on 8 July, two deaths on 9 July, one patient cured on 10 July, and four deaths and two patients cured on 11 July 2026. INSP reported six deaths among Ebola patients under care at the CTE Mongbwalu and six patients declared cured there after negative control tests on 2 July 2026 (reported 3 July 2026). INSP reported for 14 August 2026 (reported 15 August 2026) that the new CTE at Mongbwalu was inaugurated; status at reporting: inaugurated and operational."
   },
   {
     "source": [
@@ -4441,11 +4446,80 @@
         "source": "INSP",
         "date_report": "2026-08-14",
         "file_name": "2026-08-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-16",
+        "file_name": "2026-08-15_INSP_report.pdf"
       }
     ],
     "location": "Tshopo Province",
     "starting_date": null,
     "end_date": null,
-    "pharma_description": "Experimental treatment in Tshopo Province: INSP reported that 17 people had benefited cumulatively as of 12 August 2026. On 13 August 2026, 20 people had benefited cumulatively, including 11 still receiving the treatment; status at reporting: ongoing."
+    "pharma_description": "Experimental treatment in Tshopo Province: INSP reported that 17 people had benefited cumulatively as of 12 August 2026. On 13 August 2026, 20 people had benefited cumulatively, including 11 still receiving the treatment; status at reporting: ongoing. INSP reported for 15 August 2026 (reported 16 August 2026) that 20 high-risk contacts in Tshopo Province were under care, including 11 receiving experimental treatment; status at reporting: ongoing."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-15",
+        "file_name": "2026-08-14_INSP_report.pdf"
+      }
+    ],
+    "location": "Ituri Province (Bunia, Rwampara, Mongbwalu and Nyankunde health zones)",
+    "starting_date": "2026-08-14",
+    "end_date": null,
+    "pharma_description": "Official launch of mass administration of antimalarial medicines (AMMA) in the Bunia, Rwampara, Mongbwalu and Nyankunde health zones of Ituri Province, reported by INSP for 14 August 2026 (reported 15 August 2026); status at reporting: launched."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-15",
+        "file_name": "2026-08-14_INSP_report.pdf"
+      }
+    ],
+    "location": "Kibua health zone (North Kivu Province)",
+    "starting_date": "2026-08-14",
+    "end_date": null,
+    "pharma_description": "Deployment of nutritional-treatment inputs to the Kibua health zone, North Kivu Province, through IMA, reported by INSP among the logistics activities for 14 August 2026 (reported 15 August 2026); status at reporting: deployed."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-16",
+        "file_name": "2026-08-15_INSP_report.pdf"
+      }
+    ],
+    "location": "Haut-Uele Province",
+    "starting_date": "2026-08-15",
+    "end_date": null,
+    "pharma_description": "Receipt in Haut-Uele Province of a 2,650-kg air shipment of nutritional-treatment materials and equipment, reported by INSP for 15 August 2026 (reported 16 August 2026) as supplied with IOM and WFP support; status at reporting: received."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-16",
+        "file_name": "2026-08-15_INSP_report.pdf"
+      }
+    ],
+    "location": "Tshopo Province (Simisimi)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Construction of the standardized Ebola Treatment Centre (CTE) at Simisimi in Tshopo Province for clinical care of Ebola patients. INSP reported ongoing follow-up of the construction works for 15 August 2026 (reported 16 August 2026); status at reporting: construction ongoing."
   }
 ]
