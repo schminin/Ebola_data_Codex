@@ -958,5 +958,41 @@
     "date_published": null,
     "date_accessed": "2026-08-12",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ACLED",
+    "url": "https://acleddata.com/update/africa-overview-june-2026",
+    "date_published": "2026-07-06",
+    "date_accessed": "2026-08-18",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "FEWS NET",
+    "url": "https://fews.net/southern-africa/democratic-republic-congo/food-security-outlook/june-2026",
+    "date_published": null,
+    "date_accessed": "2026-08-18",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/drc-ituri-population-mobility-mapping-epidemic-preparedness-and-response-may-2026",
+    "date_published": "2026-06-24",
+    "date_accessed": "2026-08-18",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/uganda-flow-monitoring-ebola-virus-disease-outbreak",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-08-18",
+    "status": "skipped"
   }
 ]

@@ -2815,5 +2815,35 @@
     "flexible_description": "WHO's Contingency Fund for Emergencies allocation ledger records US$500,000 released for the DRC Ebola disease caused by Bundibugyo virus outbreak on 15 May 2026, followed by US$3.4 million released for DRC and Uganda on 19 May 2026. WHO describes the fund as bridge financing that can be released within 24 hours of an emergency request while other mechanisms are pending. This is a disclosed early-response financing input; the ledger's operational activity details are intentionally not reproduced here.",
     "direction": null,
     "confidence": "high"
+  },
+  {
+    "source": [
+      "ACLED"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ACLED",
+        "source_type": "institutional",
+        "url": "https://acleddata.com/update/africa-overview-june-2026",
+        "date_published": "2026-07-06",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "Irumu",
+      "Djugu",
+      "Mambasa"
+    ],
+    "starting_date": "2026-06-01",
+    "end_date": "2026-06-30",
+    "topic": "ADF-related civilian fatalities in Ituri",
+    "domain": "humanitarian",
+    "flexible_description": "ACLED's Africa Overview: June 2026 reports at least 149 civilian fatalities in Ituri Province during June, equal to the total number of ADF-related civilian fatalities that ACLED recorded there from January through April 2026. It characterises this as the ADF's deadliest civilian-targeting campaign in Ituri since May 2022 and identifies Irumu and Mambasa as territories where ADF operations are frequent. This is a conflict-event dataset signal separate from routine outbreak situation reports; ACLED also notes that incidents in Irumu and Djugu disrupted response activity, but no operational details are retained here.",
+    "direction": "June civilian fatalities exceeded the combined January-April ADF-related total",
+    "confidence": "high"
   }
 ]
