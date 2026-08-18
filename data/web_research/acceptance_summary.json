@@ -1446,5 +1446,57 @@
     "acceptance_description": "RATCO-RDC, a public community-radio network site, reported on 7 July 2026 (French) that the Observatoire du Numerique et de l'Actualite (ONAC) had recorded 142 Ebola-related rumours from 1–28 June and corrected 98. Ituri accounted for 58, followed by North Kivu (39), South Kivu (24) and Kinshasa (21). The post characterises the material as conspiratorial narratives and challenges to prevention guidance, and says it fuelled mistrust of health services, concealment of suspected cases and reduced adherence to prevention measures. These are ONAC's monitoring figures as relayed by one outlet, not a population survey or a measure of belief; nevertheless, the provincial distribution makes Ituri the clearest reported online-rumour hotspot for that period.",
     "direction": "falling_acceptance",
     "confidence": "med"
+  },
+  {
+    "source": [
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-contact-tracing-surveillance-workers-57c20999e2acfb4e8e3ea576078d063d",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Nizi"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-14",
+    "topic": "improving cooperation with familiar surveillance teams in Nizi",
+    "acceptance_description": "AP reported on 15 August 2026 that a surveillance worker in Nizi, Ituri said local cooperation had improved as residents became more familiar with the teams and their work. The worker also said the teams had not been attacked and did not believe suspected infections were widely being concealed locally. This is a named responder's local account, not a survey or a measured rate, and AP separately reported continuing mobility and transport barriers to following contacts in Nizi.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "TikTok"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "TikTok",
+        "source_type": "social_media",
+        "url": "https://www.tiktok.com/@larealite3/video/7646300207193394450",
+        "date_published": "2026-06-13",
+        "date_accessed": "2026-08-18",
+        "language": "sw"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-06-13",
+    "end_date": null,
+    "topic": "false home-remedy claim in Swahili (MISINFORMATION)",
+    "acceptance_description": "MISINFORMATION — A public TikTok account posted a Swahili voice message on 13 June 2026 falsely presenting a non-evidence home remedy as an Ebola medicine and encouraging viewers to share the message and give the remedy to children. The post is a single online claim rather than evidence of uptake or an observed change in care-seeking; its account location is not established, so it is tagged only to the DRC-wide online conversation. The claim is recorded as misinformation, not as medical information.",
+    "direction": "n/a",
+    "confidence": "low"
   }
 ]

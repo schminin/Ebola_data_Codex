@@ -1715,5 +1715,58 @@
     "effectiveness_description": "A public r/HotZone post relayed a MediaCongo report of a 22 May 2026 statement by North Kivu civil-society coordinations in Beni, Lubero, Butembo and Goma. The groups said the response was arriving too slowly in their area, warned that weak local involvement and coercive implementation could undermine acceptance, urged residents to follow public-health instructions, and warned against rumors. This is a single social relay of a local civil-society statement, not an independent coverage measure, but it is a ground-level warning that response reach and community engagement were perceived as inadequate.",
     "direction": "not_working",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-contact-tracing-surveillance-workers-57c20999e2acfb4e8e3ea576078d063d",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Nizi"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-14",
+    "topic": "Nizi surveillance falling behind unmonitored cases",
+    "effectiveness_description": "AP reported on 15 August 2026 that surveillance in Nizi, Ituri was increasingly failing to keep pace: 60% to 70% of new cases were detected among people not already monitored as contacts. AP said this meant infections could be found only after people became ill and had opportunities to expose others. The report attributes the shortfall to understaffing, long workloads, limited supplies, movement linked to mining and conflict, poor roads, and insecurity; it does not separate the contribution of each factor.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-contact-tracing-surveillance-workers-57c20999e2acfb4e8e3ea576078d063d",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Nizi"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Nizi treatment-centre closure during an unpaid-worker strike",
+    "effectiveness_description": "AP reported on 15 August 2026 that health workers at the Nizi Treatment Center went on strike on the preceding Thursday and the facility temporarily closed. AP quoted a surveillance worker saying the workers had gone unpaid for more than three months. This documents a discrete service interruption in Nizi; the article does not state how long the closure lasted or describe its effect on individual patients.",
+    "direction": "not_working",
+    "confidence": "low"
   }
 ]

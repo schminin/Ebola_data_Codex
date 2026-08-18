@@ -1350,5 +1350,77 @@
     "url": "https://beto.cd/desintox-non-ebola-nest-pas-une-invention-pour-vendre-des-vaccins-en-ituri/",
     "date_published": "2026-06-19",
     "date_accessed": "2026-08-12"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-contact-tracing-surveillance-workers-57c20999e2acfb4e8e3ea576078d063d",
+    "date_published": "2026-08-15",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-disease-ituri-bundibugyo-outbreak-d4a5aac8a82a35144ebfe9de96bef7d2",
+    "date_published": "2026-08-17",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "El País",
+    "url": "https://elpais.com/sociedad/2026-08-14/el-brote-de-ebola-ya-supera-los-2000-muertos-y-se-extiende-a-seis-provincias-de-rdc.html",
+    "date_published": "2026-08-14",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/en/opinion/article/2026/08/14/the-ebola-virus-is-outpacing-the-international-response_6756502_23.html",
+    "date_published": "2026-08-14",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "TikTok",
+    "url": "https://www.tiktok.com/@larealite3/video/7646300207193394450",
+    "date_published": "2026-06-13",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1v7346y/ebola_outbreak_in_the_drc_dataviz/",
+    "date_published": "2026-07-26",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1tdxnob/ebola_in_ituri_how_an_epidemic_festered_for_six/",
+    "date_published": "2026-05-15",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/HotZone/comments/1u723om/ebola_in_ituri_health_authorities_warn_against/",
+    "date_published": "2026-06-16",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/HotZone/comments/1tmgvdu/ebola_in_ituri_13_patients_on_the_run_after/",
+    "date_published": "2026-05-24",
+    "date_accessed": "2026-08-18"
   }
 ]

@@ -1254,5 +1254,65 @@
     "finding_description": "Africanews and Radio Okapi (both 7 August 2026), reporting UNICEF figures, describe collateral damage to non-Ebola health services in Ituri between April and June 2026: overall use of essential health services in Bunia, Mongbwalu, Nizi and Rwampara fell about 42 percent (about 13 percent province-wide), first-dose measles vaccination in Mongbwalu fell 69 percent, assisted deliveries fell 38 percent in Bunia, 30 percent in Rwampara and 70 percent in Nizi, and first antenatal consultations fell about 28 percent across those three zones. Radio Okapi also reports more than 300 children have died of Ebola in the outbreak. The immunisation collapse in particular raises a secondary epidemic risk (for example measles) that is separate from Ebola transmission itself; neither outlet reports any resulting measles cases. Both outlets draw on the same UNICEF material, and the data period ends in June 2026, several weeks before publication.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "El País"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-08-10/vivir-morir-y-sobrevivir-a-la-epidemia-de-ebola-de-crecimiento-mas-rapido-jamas-registrado-de-la-historia.html",
+        "date_published": "2026-08-10",
+        "date_accessed": "2026-08-12",
+        "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/sociedad/2026-08-14/el-brote-de-ebola-ya-supera-los-2000-muertos-y-se-extiende-a-seis-provincias-de-rdc.html",
+        "date_published": "2026-08-14",
+        "date_accessed": "2026-08-18",
+        "language": "es"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-12",
+    "topic": "reporting discrepancy: El País contact-tracing coverage measures",
+    "finding_description": "El País' 14 August 2026 report, citing Congolese government data through 12 August, gave the contact-tracing rate as 84.2%. Its 10 August field report had described contact follow-up as 75% nationally and 59% in Ituri. The outlet does not explain whether these figures use different definitions or denominators, so this is recorded as an unreconciled reporting discrepancy rather than a resolved trend.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-disease-ituri-bundibugyo-outbreak-d4a5aac8a82a35144ebfe9de96bef7d2",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported additional UN emergency allocation and staffing",
+    "finding_description": "AP reported on 17 August 2026 that the UN humanitarian chief announced an additional $30.5 million allocation and deployment of 20 more staff to support the frontline response on the preceding Friday. The article does not state whether the funding had been disbursed or how the personnel would be allocated, so this is a reported commitment rather than evidence of delivered response capacity.",
+    "direction": null,
+    "confidence": "low"
   }
 ]
