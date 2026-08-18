@@ -1,0 +1,6 @@
+Wrote [CSV](/work/forecasts/future_underreporting/2026-08-18.csv) and [reasoning](/work/reasoning/2026-08-18_future-underreporting.md). It covers DRC (anchor 2026-08-11) and Uganda (anchor 2026-07-28) for the incomplete week ending 2026-08-16; 36 rows passed the requested coherence and bounds checks.
+
+- DRC: cases 0.840 (90%: 0.650–0.960), deaths 0.900 (0.700–0.980); most recoverable backfill is in +1/+2 weeks (0.350/0.200 cases; 0.300/0.220 deaths).
+- Uganda: cases 0.930 (0.700–0.990), deaths 0.950 (0.750–0.995); conditional on an August cohort, backfill is also front-loaded (+1/+2: 0.500/0.200 cases; 0.490/0.220 deaths).
+
+The high DRC values reflect five unobserved reporting days after the last reliable 11 August cumulative point, malformed later fallback rows, and prior large revisions. Uganda’s profile is especially uncertain because its dashboard ended 28 July and its outbreak had been declared over; it is a conditional surveillance-completeness profile, not evidence of new cases. This is recoverable reporting delay/backfill, not a four-week count forecast; the +4 residual is distinct from permanent undercount.

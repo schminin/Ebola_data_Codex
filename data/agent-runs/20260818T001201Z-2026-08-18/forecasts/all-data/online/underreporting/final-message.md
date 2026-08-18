@@ -1,0 +1,6 @@
+Created [CSV](/work/forecasts/underreporting/2026-08-18_full.csv) and [reasoning note](/work/reasoning/2026-08-18_underreporting-full.md). All format, range, ordering, six-rows-per-country, and cross-quantity transform checks passed.
+
+- DRC — anchor 2026-08-11: 4,566 cases, 2,128 deaths. Median case factor **3.03** (90%: **1.85–6.25**); death factor **2.00** (**1.35–3.57**).
+- Uganda — anchor 2026-07-28: 20 cases, 2 deaths. Median case factor **1.08** (**1.01–1.33**); death factor **1.02** (**1.01–1.18**).
+
+DRC’s undercount is driven by incomplete investigation and provincial reporting, community deaths, access barriers, and reconciliation uncertainty; the observed 46.6% CFR constrains the central case estimate against the historical BDBV benchmark. Uganda’s recognised chain had near-complete contact follow-up, leaving uncertainty mainly around an unrecognised importation or short chain. This is a present-state permanent-undercount nowcast, not late-backfill or a four-week count forecast; calibration references are documented from [ECDC](https://www.ecdc.europa.eu/en/publications-data/overview-available-modelling-evidence-inform-scale-and-potential-spread) and [WHO](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON602).
