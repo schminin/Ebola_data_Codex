@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/tmp/ebola-report-summaries.ckh_zfw6/bundles/pharma-selected-inputs/data/raw",
+      "target": "data/raw"
+    }
+  ],
+  "selection": {
+    "pending_reports": [
+      "data/raw/africacdc_reports/2026-08-12_bundibugyo_sitrep.pdf",
+      "data/raw/africacdc_reports/2026-08-13_bundibugyo_sitrep.pdf",
+      "data/raw/africacdc_reports/2026-08-14_bundibugyo_sitrep.pdf",
+      "data/raw/africacdc_reports/2026-08-15_bundibugyo_sitrep.pdf",
+      "data/raw/who_reports/2026-08-16_afro_who_reports.pdf"
+    ]
+  }
+}
