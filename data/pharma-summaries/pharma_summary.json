@@ -2019,12 +2019,17 @@
         "source": "INSP",
         "date_report": "2026-08-15",
         "file_name": "2026-08-14_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-17",
+        "file_name": "2026-08-16_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Mongbwalu Health Zone (Ituri Province)",
     "starting_date": null,
     "end_date": null,
-    "pharma_description": "Installation of an Ebola Treatment Centre (CTE) at Mongbwalu by Médecins Sans Frontières (MSF); installation works were under way and being monitored as reported on 22-23 May 2026. Africa CDC reported that as of 2 June 2026 one Ebola Treatment Centre in Mongbwalu, supported by MSF, was under construction. INSP reported the continuation of fitting-out works at HGR Mongbwalu on 30 June 2026 (reported 1 July) and, for 4 July 2026 (reported 5 July), the continuation of infrastructure works comprising the extension of the CTE Mongbwalu by at least 50 beds, which Africa CDC also reported on 4 July 2026. The CTE Mongbwalu was listed among the operational treatment infrastructure for 5 July 2026 (reported 6 July 2026). INSP reported continuing clinical care and patient outcomes at the CTE Mongbwalu: one death among patients under care and three patients declared cured on 6 July 2026, one death and one patient cured on 7 July, two deaths and one patient cured on 8 July, two deaths on 9 July, one patient cured on 10 July, and four deaths and two patients cured on 11 July 2026. INSP reported six deaths among Ebola patients under care at the CTE Mongbwalu and six patients declared cured there after negative control tests on 2 July 2026 (reported 3 July 2026). INSP reported for 14 August 2026 (reported 15 August 2026) that the new CTE at Mongbwalu was inaugurated; status at reporting: inaugurated and operational."
+    "pharma_description": "Installation of an Ebola Treatment Centre (CTE) at Mongbwalu by Médecins Sans Frontières (MSF); installation works were under way and being monitored as reported on 22-23 May 2026. Africa CDC reported that as of 2 June 2026 one Ebola Treatment Centre in Mongbwalu, supported by MSF, was under construction. INSP reported the continuation of fitting-out works at HGR Mongbwalu on 30 June 2026 (reported 1 July) and, for 4 July 2026 (reported 5 July), the continuation of infrastructure works comprising the extension of the CTE Mongbwalu by at least 50 beds, which Africa CDC also reported on 4 July 2026. The CTE Mongbwalu was listed among the operational treatment infrastructure for 5 July 2026 (reported 6 July 2026). INSP reported continuing clinical care and patient outcomes at the CTE Mongbwalu: one death among patients under care and three patients declared cured on 6 July 2026, one death and one patient cured on 7 July, two deaths and one patient cured on 8 July, two deaths on 9 July, one patient cured on 10 July, and four deaths and two patients cured on 11 July 2026. INSP reported six deaths among Ebola patients under care at the CTE Mongbwalu and six patients declared cured there after negative control tests on 2 July 2026 (reported 3 July 2026). INSP reported for 14 August 2026 (reported 15 August 2026) that the new CTE at Mongbwalu was inaugurated; status at reporting: inaugurated and operational. Africa CDC reported for 16 August 2026 (published 17 August 2026) that an additional Mongbwalu CTE building had become operational with 60 beds; status at reporting: operational."
   },
   {
     "source": [
