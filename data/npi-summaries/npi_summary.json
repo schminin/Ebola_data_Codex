@@ -13219,5 +13219,105 @@
     "starting_date": "2026-08-15",
     "end_date": null,
     "npi_description": "A school-prevention work session was held in Tshopo province (15 August 2026)."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-18",
+        "file_name": "2026-08-17_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu",
+    "starting_date": "2026-08-17",
+    "end_date": null,
+    "npi_description": "Implementation of an infection-prevention-and-control ring approach around cases: 34 rings were opened, with household and health-facility decontamination reported (17 August 2026)."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-19",
+        "file_name": "2026-08-18_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-20",
+        "file_name": "2026-08-19_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-21",
+        "file_name": "2026-08-20_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-22",
+        "file_name": "2026-08-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-23",
+        "file_name": "2026-08-22_INSP_report.pdf"
+      }
+    ],
+    "location": "Bas-Uele",
+    "starting_date": "2026-08-18",
+    "end_date": null,
+    "npi_description": "Implementation of infection-prevention-and-control rings around cases in Buta and Viadana, including decontamination of affected health facilities and households. The rings remained under IPC monitoring through 22 August 2026."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-19",
+        "file_name": "2026-08-18_INSP_report.pdf"
+      }
+    ],
+    "location": "Ituri",
+    "starting_date": "2026-08-18",
+    "end_date": null,
+    "npi_description": "Installation of 14 hand-washing points in Nizi health zone as an infection-prevention-and-control measure (18 August 2026)."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-20",
+        "file_name": "2026-08-19_INSP_report.pdf"
+      }
+    ],
+    "location": "Tshopo",
+    "starting_date": "2026-08-19",
+    "end_date": null,
+    "npi_description": "Installation of triage units at four health facilities in Tshopo province as part of infection-prevention-and-control activities (19 August 2026)."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-22",
+        "file_name": "2026-08-21_INSP_report.pdf"
+      }
+    ],
+    "location": "Beni health zone (North Kivu)",
+    "starting_date": "2026-08-21",
+    "end_date": null,
+    "npi_description": "Two hand-washing devices were made operational in Butsili with CARITAS Goma support (21 August 2026)."
   }
 ]

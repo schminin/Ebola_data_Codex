@@ -1,0 +1,16 @@
+{
+  "selected_model": "gpt-5.6-terra",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 1,
+  "attempt_count": 1,
+  "fallback_used": false,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-5.6-terra",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 3
+    }
+  ]
+}
