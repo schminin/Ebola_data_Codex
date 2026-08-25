@@ -1,0 +1,3 @@
+Created [forecast CSV](/work/forecasts/turning_points/2026-08-25.csv) and [reasoning](/work/reasoning/2026-08-25_turning-point-forecast.md).
+
+Assessed DRC and Uganda. Anchors: DRC—5,375 cases and 2,557 deaths (20 Aug); Uganda—20 cases and 2 deaths (28 Jul). DRC’s modal regime remains continued reported growth, with any substantial case-curve change rising from 0.24 (+1) to 0.40 (+4); deaths are lower (0.19 to 0.35) because of lag and backfill uncertainty. Uganda remains most likely quiescent, with a small, mainly reacceleration tail; apparent DRC turns should be treated cautiously because the 21–22 August series rows are malformed/revised.
