@@ -1498,5 +1498,119 @@
     "acceptance_description": "MISINFORMATION — A public TikTok account posted a Swahili voice message on 13 June 2026 falsely presenting a non-evidence home remedy as an Ebola medicine and encouraging viewers to share the message and give the remedy to children. The post is a single online claim rather than evidence of uptake or an observed change in care-seeking; its account location is not established, so it is tagged only to the DRC-wide online conversation. The claim is recorded as misinformation, not as medical information.",
     "direction": "n/a",
     "confidence": "low"
+  },
+  {
+    "source": ["AP"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ituri-ebola-gold-mining-bf0ebdd8b41f4276b839e7f79a2df381",
+        "date_published": "2026-08-19",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Iga-Barriere"],
+    "starting_date": null,
+    "end_date": "2026-08-19",
+    "topic": "prevention-measure non-compliance at an artisanal mining site",
+    "acceptance_description": "AP (19 August 2026) reported from the Iga-Barriere artisanal gold-mining site in Ituri that workers said they did not know about Ebola and that prevention measures at the site, including regular handwashing and physical distancing, were not being followed. The report did not quantify awareness or compliance and said there were no known reports of the outbreak reaching mining sites.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/19/actualite/sante/des-motards-vandalisent-des-vehicules-de-la-riposte-contre-ebola-aru",
+        "date_published": "2026-08-18",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/24/actualite/sante/ebola-vandalise-sur-fond-de-tensions-le-centre-de-sante-de-kandoyi-aru",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Aru", "Kandoyi"],
+    "starting_date": "2026-08-17",
+    "end_date": "2026-08-24",
+    "topic": "Kandoyi hostility to the Ebola response and health-facility flight",
+    "acceptance_description": "Radio Okapi reported that, amid community tension over the Ebola response, youths vandalised response vehicles and the Kandoyi health facility in Aru territory on 17 August 2026. Its 24 August follow-up said threats to health staff and the vandalism had caused almost all patients to leave the facility, including recently operated patients and pregnant women; the article does not establish whether departures reflected fear of Ebola measures, fear of violence, or both.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/23/actualite/sante/ebola-butembo-les-jeunes-de-kasesa-kyahala-sengagent-dans-la-riposte",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "North Kivu", "Butembo", "Kasesa-Kyahala"],
+    "starting_date": "2026-08-23",
+    "end_date": null,
+    "topic": "youth commitment to cooperate with response teams",
+    "acceptance_description": "Radio Okapi (23 August 2026) reported that, after several awareness sessions by the Butembo Youth Parliament, young people in Kasesa-Kyahala said they would help response teams and relay prevention messages. The neighbourhood had previously been one where health workers encountered resistance. The youth leader described the commitment as a promise of cooperation and reconciliation with previously threatened health staff; no independently observed change in behaviour or service uptake was reported.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/11/actualite/societe/des-dispositifs-de-prevention-contre-ebola-voles-et-vandalises-au",
+        "date_published": "2026-07-11",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "North Kivu", "Butembo"],
+    "starting_date": "2026-07-09",
+    "end_date": null,
+    "topic": "vandalism of market prevention facilities",
+    "acceptance_description": "Radio Okapi (11 July 2026) reported that water containers and handwashing facilities installed at the entrances to Butembo's central market had been stolen or vandalised, based on a local-authority inspection on 9 July. The perpetrators and motive were not identified, so the incident signals loss of community protection infrastructure rather than a measured refusal rate among market users.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["Euronews"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://www.euronews.com/health/2026/08/24/attacks-on-health-workers-in-dr-congo-making-ebola-fight-harder-red-cross-says",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Haut-Uele", "North Kivu", "Beni"],
+    "starting_date": "2026-08-17",
+    "end_date": "2026-08-19",
+    "topic": "new wave of attacks on Ebola-response volunteers",
+    "acceptance_description": "Euronews (24 August 2026, citing a Red Cross statement) reported attacks on Ebola-response volunteers in Ituri, Haut-Uele and Beni between 17 and 19 August, including a stoned and vandalised ambulance convoy, injuries to volunteers during a burial activity, and destroyed response equipment. It reported that the response organisations counted 11 violent incidents since the outbreak was declared, with 12 volunteers injured. The outlet frames the incidents as a continuing protection and community-relations problem; it does not identify perpetrators or measure broader public sentiment.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
   }
 ]

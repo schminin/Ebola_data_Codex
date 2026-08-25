@@ -1314,5 +1314,35 @@
     "finding_description": "AP reported on 17 August 2026 that the UN humanitarian chief announced an additional $30.5 million allocation and deployment of 20 more staff to support the frontline response on the preceding Friday. The article does not state whether the funding had been disbursed or how the personnel would be allocated, so this is a reported commitment rather than evidence of delivered response capacity.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/19/actualite/sante/des-motards-vandalisent-des-vehicules-de-la-riposte-contre-ebola-aru",
+        "date_published": "2026-08-18",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/24/actualite/sante/ebola-vandalise-sur-fond-de-tensions-le-centre-de-sante-de-kandoyi-aru",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Aru", "Kandoyi"],
+    "starting_date": "2026-08-17",
+    "end_date": "2026-08-24",
+    "topic": "discrete Kandoyi vandalism incident and disruption of local services",
+    "finding_description": "Radio Okapi reported that youths, mainly motorcycle-taxi drivers, vandalised Ebola-response vehicles and the Kandoyi health facility in Aru territory on 17 August 2026 after community members disputed two suspected Ebola alerts. A driver was injured and motorcycle-taxi traffic was subsequently disrupted. Its 24 August follow-up reported that threats and vandalism had emptied the facility of nearly all patients and left only minimal emergency care operating under police protection. The article does not confirm either suspected alert or identify those responsible.",
+    "direction": null,
+    "confidence": "low"
   }
 ]
