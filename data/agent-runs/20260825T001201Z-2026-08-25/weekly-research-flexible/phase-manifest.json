@@ -1,0 +1,24 @@
+{
+  "phase": "weekly-research-flexible",
+  "run_id": "20260825T001201Z-2026-08-25",
+  "started_at_utc": "2026-08-25T00:21:32Z",
+  "source_commit": "c8195d766a70fdcd9aa785019972d640bb0e14cf",
+  "runs_after": [
+    "weekly-research",
+    "report-summaries"
+  ],
+  "flexible_output_files": [
+    "flexible_screened_sources.json",
+    "flexible_summary.json"
+  ],
+  "context_paths": [
+    "data/processed",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/spread-summaries",
+    "data/context-summaries"
+  ],
+  "auth_slots": {
+    "flexible": "03"
+  }
+}

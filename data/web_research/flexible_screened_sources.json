@@ -994,5 +994,41 @@
     "date_published": "2026-05-27",
     "date_accessed": "2026-08-18",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Weekly Epidemiological Record",
+    "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-33",
+    "date_published": null,
+    "date_accessed": "2026-08-25",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON615",
+    "date_published": "2026-08-14",
+    "date_accessed": "2026-08-25",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO",
+    "url": "https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v4",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-08-25",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO IHR Emergency Committee",
+    "url": "https://www.who.int/news/item/24-08-2026-second-meeting-of-the-ihr-emergency-committee-on-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-temporary-recommendations",
+    "date_published": "2026-08-24",
+    "date_accessed": "2026-08-25",
+    "status": "skipped"
   }
 ]

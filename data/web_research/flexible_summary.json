@@ -2845,5 +2845,66 @@
     "flexible_description": "ACLED's Africa Overview: June 2026 reports at least 149 civilian fatalities in Ituri Province during June, equal to the total number of ADF-related civilian fatalities that ACLED recorded there from January through April 2026. It characterises this as the ADF's deadliest civilian-targeting campaign in Ituri since May 2022 and identifies Irumu and Mambasa as territories where ADF operations are frequent. This is a conflict-event dataset signal separate from routine outbreak situation reports; ACLED also notes that incidents in Irumu and Djugu disrupted response activity, but no operational details are retained here.",
     "direction": "June civilian fatalities exceeded the combined January-April ADF-related total",
     "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO Weekly Epidemiological Record"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Weekly Epidemiological Record",
+        "source_type": "institutional",
+        "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-33",
+        "date_published": null,
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Bundibugyo District",
+      "DR Congo",
+      "Haut-Uele",
+      "Isiro",
+      "Viadana"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "historical BDBV spatial containment patterns",
+    "domain": "historical",
+    "flexible_description": "WHO's Weekly Epidemiological Record (issue 33, epidemiological week 10-16 August 2026) contrasts the two recognised BDBV outbreaks before 2026. In Uganda's 2007-08 outbreak, more than 97% of probable and confirmed cases occurred in four of Bundibugyo District's ten subcounties and no sustained transmission was documented outside the district. The 2012 DRC outbreak was likewise geographically concentrated, principally in the regional urban and mining centre of Isiro with a secondary focus in Viadana, about 75 km away; it was declared over after approximately four months. WHO presents these as historical spatially contained analogues occurring in substantially less connected settings than the 2026 outbreak.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO Weekly Epidemiological Record"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Weekly Epidemiological Record",
+        "source_type": "institutional",
+        "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-33",
+        "date_published": null,
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Bundibugyo District",
+      "DR Congo",
+      "Haut-Uele",
+      "Isiro"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "historical outbreak recognition delays",
+    "domain": "historical",
+    "flexible_description": "WHO's Weekly Epidemiological Record (issue 33, epidemiological week 10-16 August 2026) reports that approximately 119 days separated the first alert and confirmation in the 2007-08 Bundibugyo District outbreak. For the 2012 Isiro outbreak, retrospective investigation linked the earliest laboratory-confirmed symptom onset to 28 June, at least 35 days before the 2 August alert; confirmation followed 14 days later. WHO's population-level comparison is that confirmation became faster between the two events, but delay in recognising and escalating transmission remained a recurring feature.",
+    "direction": null,
+    "confidence": "high"
   }
 ]

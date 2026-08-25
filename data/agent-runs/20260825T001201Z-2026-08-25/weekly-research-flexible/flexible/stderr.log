@@ -1,0 +1,2 @@
+2026-08-25T00:23:27.396062Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/flexible_summary.json:
+    "date_published": "2026-08-21",
