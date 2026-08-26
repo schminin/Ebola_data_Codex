@@ -4388,7 +4388,8 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -4400,12 +4401,22 @@
         "source": "INSP",
         "date_report": "2026-08-07",
         "file_name": "2026-08-06_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-18",
+        "file_name": "2026-08-17_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-19",
+        "file_name": "2026-08-18_bundibugyo_sitrep.pdf"
       }
     ],
-    "location": "Ituri Province (Nia-Nia health zone, the CTE of Lita and the CTEs of Rwampara and Mongbwalu)",
+    "location": "Ituri Province (Fataki and Lolwa health zones; Nia-Nia health zone; the CTE of Lita; and the CTEs of Rwampara and Mongbwalu)",
     "starting_date": "2026-08-03",
     "end_date": null,
-    "pharma_description": "Delivery of case-management (PECH) kits for the clinical care of Ebola (Bundibugyo virus disease) patients in Ituri Province. INSP reported among the logistics activities for 3 August 2026 (reported 4 August 2026) the delivery of case-management (PECH) kits to the Nia-Nia health zone, and that case-management (PECH) kits, together with construction materials, were in the course of delivery to the CTE of Lita; status at reporting: delivered to the Nia-Nia health zone and delivery under way to the CTE of Lita. INSP reported for 6 August 2026 (reported 7 August 2026) that deliveries of IPC/WASH and case-management (prise en charge) kits had been made to the CTEs of Rwampara and Mongbwalu, of which only the case-management kits are recorded here; status at reporting: delivered."
+    "pharma_description": "Delivery of case-management (PECH) kits for the clinical care of Ebola (Bundibugyo virus disease) patients in Ituri Province. INSP reported among the logistics activities for 3 August 2026 (reported 4 August 2026) the delivery of case-management (PECH) kits to the Nia-Nia health zone, and that case-management (PECH) kits, together with construction materials, were in the course of delivery to the CTE of Lita; status at reporting: delivered to the Nia-Nia health zone and delivery under way to the CTE of Lita. INSP reported for 6 August 2026 (reported 7 August 2026) that deliveries of IPC/WASH and case-management (prise en charge) kits had been made to the CTEs of Rwampara and Mongbwalu, of which only the case-management kits are recorded here; status at reporting: delivered. Africa CDC reported for 17 August 2026 (published 18 August 2026) delivery of PECH kits to Fataki, Ituri Province; status at reporting: delivered. Africa CDC reported for 18 August 2026 (published 19 August 2026) delivery of 856 kg of PECH kits to Lolwa, Ituri Province; status at reporting: delivered."
   },
   {
     "source": [
@@ -4695,11 +4706,32 @@
         "source": "INSP",
         "date_report": "2026-08-22",
         "file_name": "2026-08-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-24",
+        "file_name": "2026-08-23_INSP_report.pdf"
       }
     ],
     "location": "Tshopo Province (Makiso-Kisangani, Kabondo and Mangobo health zones) and Bas-Uele Province (Buta health zone)",
     "starting_date": "2026-08-19",
     "end_date": null,
-    "pharma_description": "Launch of the compassionate Ebola vaccination process using Ervebo: INSP reported for 19 August 2026 (published 20 August 2026) that 2,000 doses were available in the country and were prioritized for deployment to the Makiso-Kisangani, Kabondo and Mangobo health zones in Tshopo Province and the Buta health zone in Bas-Uele Province; status at reporting: process launched and prioritized deployment reported. INSP reported for 21 August 2026 (published 22 August 2026) that the first Gavi-funded Ervebo shipment, 16,520 doses, had arrived at N’djili International Airport in Kinshasa, out of 50,120 doses expected in total; status at reporting: first shipment received."
+    "pharma_description": "Launch of the compassionate Ebola vaccination process using Ervebo: INSP reported for 19 August 2026 (published 20 August 2026) that 2,000 doses were available in the country and were prioritized for deployment to the Makiso-Kisangani, Kabondo and Mangobo health zones in Tshopo Province and the Buta health zone in Bas-Uele Province; status at reporting: process launched and prioritized deployment reported. INSP reported for 21 August 2026 (published 22 August 2026) that the first Gavi-funded Ervebo shipment, 16,520 doses, had arrived at N’djili International Airport in Kinshasa, out of 50,120 doses expected in total; status at reporting: first shipment received. INSP reported for 23 August 2026 (published 24 August 2026) that provincial trainers and health-zone teams in Tshopo were trained on Ebola vaccination, and that 18 actors in Buta health zone, Bas-Uele Province, were briefed in preparation for vaccination of people at higher risk; status at reporting: preparatory training and briefing under way."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-21",
+        "file_name": "2026-08-20_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Tshopo Province",
+    "starting_date": "2026-08-20",
+    "end_date": null,
+    "pharma_description": "Delivery of 1,100 kg of medical-care inputs to Tshopo Province for Ebola clinical care, reported by Africa CDC for 20 August 2026 (published 21 August 2026); status at reporting: received."
   }
 ]

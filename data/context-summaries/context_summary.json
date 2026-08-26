@@ -19537,13 +19537,23 @@
         "source": "INSP",
         "date_report": "2026-08-20",
         "file_name": "2026-08-20_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-24",
+        "file_name": "2026-08-23_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-25",
+        "file_name": "2026-08-24_INSP_report.pdf"
       }
     ],
     "category": "security_access",
     "location": "Haut-Uele Province",
     "starting_date": "2026-07-30",
     "end_date": null,
-    "context_description": "Health staff in Haut-Uele are being threatened and response facilities are only partly protected: a clinically recovered patient of Boma Mangbetu is uttering threats against the nursing staff, prompting joint risk-communication and case-management action with the health-zone chief medical officer within 48 hours, while protection of the province's laboratory and treatment centres by the national police has been obtained only for the laboratory (reported on 30 July 2026). Protection of the response's facilities in Haut-Uele was extended by 3 August 2026, the securing of the new laboratory and of the treatment centres by the national police being listed among the three recommendations realised in the province. Protection of the response's facilities in Haut-Uele was reinforced on 5 August 2026 by a provincial decision to assign 36 security agents to the treatment centres and laboratories. Africa CDC reports armed resistance affecting interventions in Isiro on 9 August 2026, adding a direct access constraint in Haut-Uele. Health-worker safety remained an access constraint in Haut-Uele on 15 August: the nurse in charge of Apodo health area in Gombari Health Zone was assaulted. On 20 August, Red Cross vehicles accompanying a body were vandalised and volunteers assaulted 10 km from Isiro; an ambulance from Pawa was attacked while transferring a suspected patient, and a joint surveillance-community-engagement team was threatened during an alert investigation in Isiro."
+    "context_description": "Health staff in Haut-Uele are being threatened and response facilities are only partly protected: a clinically recovered patient of Boma Mangbetu is uttering threats against the nursing staff, prompting joint risk-communication and case-management action with the health-zone chief medical officer within 48 hours, while protection of the province's laboratory and treatment centres by the national police has been obtained only for the laboratory (reported on 30 July 2026). Protection of the response's facilities in Haut-Uele was extended by 3 August 2026, the securing of the new laboratory and of the treatment centres by the national police being listed among the three recommendations realised in the province. Protection of the response's facilities in Haut-Uele was reinforced on 5 August 2026 by a provincial decision to assign 36 security agents to the treatment centres and laboratories. Africa CDC reports armed resistance affecting interventions in Isiro on 9 August 2026, adding a direct access constraint in Haut-Uele. Health-worker safety remained an access constraint in Haut-Uele on 15 August: the nurse in charge of Apodo health area in Gombari Health Zone was assaulted. On 20 August, Red Cross vehicles accompanying a body were vandalised and volunteers assaulted 10 km from Isiro; an ambulance from Pawa was attacked while transferring a suspected patient, and a joint surveillance-community-engagement team was threatened during an alert investigation in Isiro. On 23 August, a Red Cross team was assaulted while attempting household decontamination on Avenue Nganzi in Isiro, and a refusal remained unresolved there. On 24 August, INSP reported attacks on response teams at Isiro and Pawa."
   },
   {
     "source": [
@@ -19855,13 +19865,18 @@
         "source": "INSP",
         "date_report": "2026-08-20",
         "file_name": "2026-08-20_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-24",
+        "file_name": "2026-08-23_INSP_report.pdf"
       }
     ],
     "category": "community_behavior",
     "location": "Haut-Uele Province",
     "starting_date": "2026-08-07",
     "end_date": null,
-    "context_description": "Denial of Ebola virus disease and opposition to a safe and dignified burial appeared among the community challenges of the newly affected Haut-Uele province: INSP reports for 7 August 2026 the denial of the disease and opposition to a burial at Isiro, where a body was taken away by the family because of community resistance, listing these among the community factors likely to affect adherence to the response. Community refusal of safe-and-dignified-burial activities persisted in Haut-Uele on 14-15 August: an EDS refusal was reported at Isiro, and at Tuluba health area a body was removed by the community and remained unswabbed. On 20 August, a body was removed from Isiro general referral hospital treatment centre and displayed in town for funeral ceremonies, while a family in Boma Mangbetu refused hospitalisation because of perceived poor care conditions."
+    "context_description": "Denial of Ebola virus disease and opposition to a safe and dignified burial appeared among the community challenges of the newly affected Haut-Uele province: INSP reports for 7 August 2026 the denial of the disease and opposition to a burial at Isiro, where a body was taken away by the family because of community resistance, listing these among the community factors likely to affect adherence to the response. Community refusal of safe-and-dignified-burial activities persisted in Haut-Uele on 14-15 August: an EDS refusal was reported at Isiro, and at Tuluba health area a body was removed by the community and remained unswabbed. On 20 August, a body was removed from Isiro general referral hospital treatment centre and displayed in town for funeral ceremonies, while a family in Boma Mangbetu refused hospitalisation because of perceived poor care conditions. On 23 August, two families refused household decontamination in Haut-Uele, and residents of Avenue Nganzi in Isiro opposed decontamination after an Ebola death."
   },
   {
     "source": [
@@ -20004,13 +20019,43 @@
         "source": "INSP",
         "date_report": "2026-08-22",
         "file_name": "2026-08-22_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-18",
+        "file_name": "2026-08-17_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-19",
+        "file_name": "2026-08-18_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-20",
+        "file_name": "2026-08-19_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-21",
+        "file_name": "2026-08-20_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-24",
+        "file_name": "2026-08-23_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-25",
+        "file_name": "2026-08-24_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Democratic Republic of the Congo",
     "starting_date": "2026-08-09",
     "end_date": null,
-    "context_description": "Africa CDC identifies weak alert escalation and incomplete contact listing around confirmed cases as key operational risks, limiting timely detection and follow-up. For data as of 10 August 2026, the reported 82.7% follow-up rate covers only currently listed contacts: about eight contacts are listed per confirmed case versus an expected 40–60, so Africa CDC estimates actual contact-tracing coverage at only 12–18% and says the headline rate overestimates true coverage. Weak alert notification and incomplete listing and follow-up of contacts around confirmed cases remain national surveillance constraints. INSP reported 84.2% contact follow-up on 12 August 2026, with Haut-Uele lower at 69.7%, and 82.6% nationally on 13 August, below the 85% threshold; Haut-Uele remained at 69.7%. Africa CDC had already warned that the headline follow-up rate covered only currently listed contacts, estimating actual coverage at 12-18% because contact listing was incomplete. National contact follow-up remained fragile: it was 83.2% on 14 August, below the 85% threshold, then 85.3% on 15 August, but North Kivu was at 79.0% and Haut-Uele at 61.8% with four health zones missing from its consolidated report. WHO reports on 16 August 2026 that contact follow-up was 82.2%, below the 95% operational target, with low performance in Bas-Uele (18.9%), North Kivu (80.5%), Ituri (82.4%) and Haut-Uele (83.8%). Africa CDC reported on 16 August that daily contact follow-up was 82.2%, below its 85% operational threshold; performance was weaker in North Kivu, and reporting gaps persisted in affected provinces, including no data transmission from South Kivu. By 22 August, national contact follow-up was 83.4%, below the 85% threshold; performance was particularly low in Haut-Uele (77.9%) and Bas-Uele (53.4%) because of insufficient dedicated teams, while eight Ituri health zones had not submitted contact-follow-up data."
+    "context_description": "Africa CDC identifies weak alert escalation and incomplete contact listing around confirmed cases as key operational risks, limiting timely detection and follow-up. For data as of 10 August 2026, the reported 82.7% follow-up rate covers only currently listed contacts: about eight contacts are listed per confirmed case versus an expected 40–60, so Africa CDC estimates actual contact-tracing coverage at only 12–18% and says the headline rate overestimates true coverage. Weak alert notification and incomplete listing and follow-up of contacts around confirmed cases remain national surveillance constraints. INSP reported 84.2% contact follow-up on 12 August 2026, with Haut-Uele lower at 69.7%, and 82.6% nationally on 13 August, below the 85% threshold; Haut-Uele remained at 69.7%. Africa CDC had already warned that the headline follow-up rate covered only currently listed contacts, estimating actual coverage at 12-18% because contact listing was incomplete. National contact follow-up remained fragile: it was 83.2% on 14 August, below the 85% threshold, then 85.3% on 15 August, but North Kivu was at 79.0% and Haut-Uele at 61.8% with four health zones missing from its consolidated report. WHO reports on 16 August 2026 that contact follow-up was 82.2%, below the 95% operational target, with low performance in Bas-Uele (18.9%), North Kivu (80.5%), Ituri (82.4%) and Haut-Uele (83.8%). Africa CDC reported on 16 August that daily contact follow-up was 82.2%, below its 85% operational threshold; performance was weaker in North Kivu, and reporting gaps persisted in affected provinces, including no data transmission from South Kivu. By 22 August, national contact follow-up was 83.4%, below the 85% threshold; performance was particularly low in Haut-Uele (77.9%) and Bas-Uele (53.4%) because of insufficient dedicated teams, while eight Ituri health zones had not submitted contact-follow-up data. From 17-20 August, Africa CDC recorded daily contact follow-up of 83.6%, 84.0%, 82.9% and 85.5%; the final value reached its 85% operational threshold but performance remained weak in Haut-Uele, Bas-Uele and North Kivu. INSP then reported 83.4% on 23 August and 80.9% on 24 August, both below threshold; performance was particularly low in Haut-Uele (75.2% then 64.3%), Bas-Uele (53.8% then 56.8%) and North Kivu (80.2% then 73.3%), and six then 11 Ituri health zones did not submit follow-up data. INSP attributes the weak Haut-Uele and Bas-Uele results to insufficient dedicated teams."
   },
   {
     "source": [
@@ -20211,10 +20256,11 @@
     "location": "North Kivu Province",
     "starting_date": "2026-08-14",
     "end_date": null,
-    "context_description": "Suspected-patient treatment capacity in North Kivu was near saturation on 14 August (94.3% occupied) and fully saturated on 15 August (100% occupied); only five ambulances were available, constraining isolation and referral capacity. By 22 August, overall occupancy had eased to 81.1%, but suspected patients in Butembo, Masereka, Vuhovi and Kalunguta continued to be isolated in health facilities that are not transit centres.",
+    "context_description": "Suspected-patient treatment capacity in North Kivu was near saturation on 14 August (94.3% occupied) and fully saturated on 15 August (100% occupied); only five ambulances were available, constraining isolation and referral capacity. By 22 August, overall occupancy had eased to 81.1%, but suspected patients in Butembo, Masereka, Vuhovi and Kalunguta continued to be isolated in health facilities that are not transit centres. Africa CDC reported occupancy of 99.5% on 18 August and 82.0% on 20 August; INSP reported 87.9% on 23 August and 86.4% on 24 August. On 24 August, suspected-patient beds were over capacity (143 patients for 142 beds).",
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -20231,6 +20277,21 @@
         "source": "INSP",
         "date_report": "2026-08-22",
         "file_name": "2026-08-22_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-19",
+        "file_name": "2026-08-18_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-24",
+        "file_name": "2026-08-23_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-25",
+        "file_name": "2026-08-24_INSP_report.pdf"
       }
     ]
   },
@@ -20282,13 +20343,18 @@
         "source": "INSP",
         "date_report": "2026-08-19",
         "file_name": "2026-08-19_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-24",
+        "file_name": "2026-08-23_INSP_report.pdf"
       }
     ],
     "category": "community_behavior",
     "location": "Bas-Uele Province",
     "starting_date": "2026-08-17",
     "end_date": null,
-    "context_description": "Families in Bas-Uele repeatedly resisted response activities: on 17 August a family removed a body in Buta before safe-burial procedures, and by 19 August family resistance had prevented decontamination of two households and safe-burial procedures for a suspected death at Likati general referral hospital. Threats also initially limited decontamination of a household in Bambole, Buta Health Zone."
+    "context_description": "Families in Bas-Uele repeatedly resisted response activities: on 17 August a family removed a body in Buta before safe-burial procedures, and by 19 August family resistance had prevented decontamination of two households and safe-burial procedures for a suspected death at Likati general referral hospital. Threats also initially limited decontamination of a household in Bambole, Buta Health Zone. On 23 August, persistent community resistance still prevented decontamination of the household of relatives of Buta's first confirmed case."
   },
   {
     "source": [
@@ -20304,12 +20370,68 @@
         "source": "INSP",
         "date_report": "2026-08-22",
         "file_name": "2026-08-22_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-08-24",
+        "file_name": "2026-08-23_INSP_report.pdf"
       }
     ],
     "category": "health_system",
     "location": "Bas-Uele Province",
     "starting_date": "2026-08-17",
     "end_date": null,
-    "context_description": "Bas-Uele care and referral capacity remains inadequate: the provisional Buta treatment centre has limited accommodation and difficult water supply, construction of a standard centre needs accelerating, and no ambulance is available for the response. By 22 August, the household decontamination response was also constrained by insufficient IPC inputs and no transport for the pillar."
+    "context_description": "Bas-Uele care and referral capacity remains inadequate: the provisional Buta treatment centre has limited accommodation and difficult water supply, construction of a standard centre needs accelerating, and no ambulance is available for the response. By 22 August, the household decontamination response was also constrained by insufficient IPC inputs and no transport for the pillar. On 23 August, several IPC inputs were approaching stockout, delaying the planned briefing of 500 providers in Aketi, Likati, Bondo, Monga and Bili health zones."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-18",
+        "file_name": "2026-08-17_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Haut-Uele Province",
+    "starting_date": "2026-08-17",
+    "end_date": null,
+    "context_description": "Critical confirmed-patient bed saturation was reported at the Wamba and Isiro treatment facilities, indicating strained treatment capacity in Haut-Uele."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-25",
+        "file_name": "2026-08-24_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri Province",
+    "starting_date": "2026-08-24",
+    "end_date": null,
+    "context_description": "Treatment capacity was saturated on 24 August: the Bambu CTE for confirmed patients and the Kilo and Kigonze centres for suspected patients had no remaining capacity."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-25",
+        "file_name": "2026-08-24_INSP_report.pdf"
+      }
+    ],
+    "category": "security_access",
+    "location": "Beni Health Zone",
+    "starting_date": "2026-08-24",
+    "end_date": null,
+    "context_description": "The road to the Bundji cemetery remained impassable, constraining access for safe burials in Beni Health Zone."
   }
 ]

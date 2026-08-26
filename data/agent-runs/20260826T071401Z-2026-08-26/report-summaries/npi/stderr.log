@@ -1,0 +1,1 @@
+2026-08-26T07:22:52.669960Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 3, Unexpected line found in update hunk: 'Warning: truncated output (original token count: 61055)'. Every line should start with ' ' (context line), '+' (added line), or '-' (removed line)
