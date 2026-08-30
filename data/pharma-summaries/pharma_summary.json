@@ -4743,5 +4743,37 @@
     "starting_date": "2026-08-20",
     "end_date": null,
     "pharma_description": "Delivery of 1,100 kg of medical-care inputs to Tshopo Province for Ebola clinical care, reported by Africa CDC for 20 August 2026 (published 21 August 2026); status at reporting: received."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-29",
+        "file_name": "2026-08-28_INSP_report.pdf"
+      }
+    ],
+    "location": "Tshopo Province",
+    "starting_date": "2026-08-28",
+    "end_date": null,
+    "pharma_description": "Receipt of a first lot of Ebola medicines in Tshopo Province, supported by Enabel; status at reporting: received."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-29",
+        "file_name": "2026-08-28_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu Province (Manguredjipa and Biena health zones)",
+    "starting_date": "2026-08-28",
+    "end_date": null,
+    "pharma_description": "Supply of medicines to the newly affected Manguredjipa and Biena health zones in North Kivu Province for the Ebola response; status at reporting: supplied."
   }
 ]
