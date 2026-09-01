@@ -1612,5 +1612,45 @@
     "acceptance_description": "Euronews (24 August 2026, citing a Red Cross statement) reported attacks on Ebola-response volunteers in Ituri, Haut-Uele and Beni between 17 and 19 August, including a stoned and vandalised ambulance convoy, injuries to volunteers during a burial activity, and destroyed response equipment. It reported that the response organisations counted 11 violent incidents since the outbreak was declared, with 12 volunteers injured. The outlet frames the incidents as a continuing protection and community-relations problem; it does not identify perpetrators or measure broader public sentiment.",
     "direction": "falling_acceptance",
     "confidence": "low"
+  },
+  {
+    "source": ["AP"],
+    "source_history": [{
+      "agent": "news",
+      "source": "AP",
+      "source_type": "news_outlet",
+      "url": "https://apnews.com/article/congo-ebola-virus-outbreak-e3bd4026809c9b59199b2bbeae9ac1f9",
+      "date_published": "2026-08-31",
+      "date_accessed": "2026-09-01",
+      "language": "en"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Mambasa"],
+    "starting_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "topic": "Mambasa attack on a funeral-response team",
+    "acceptance_description": "AP (31 August 2026) reported that young people armed with machetes attacked an Ebola response team in Mambasa, Ituri, on 29 August while it was responding to a request to secure a body for burial. The team fled and one member was injured. AP linked the incident to tensions around authority-managed burials and reported the team's subsequent request for greater security; it did not establish the attackers' broader views or quantify local acceptance.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["Reddit"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1twe8fg/the_international_ebola_headlines_about_uganda/",
+        "date_published": "2026-06-04",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda"],
+    "starting_date": "2026-06-04",
+    "end_date": null,
+    "topic": "local risk minimisation and confidence in Uganda response",
+    "acceptance_description": "A public r/Uganda thread dated 4 June 2026 contains a small, mixed local sentiment signal. A self-described Ugandan poster and one commenter described most daily life as continuing normally and characterised international coverage as overstating Uganda-wide risk; the poster expressed confidence in the Ministry of Health's response and encouraged following official updates. A separate participant reported that people were angry at ministry case announcements because Uganda was being conflated with the DRC outbreak, but personally argued that transparent reporting would strengthen long-term trust. This is a handful of self-reported views, not a survey or evidence of intervention uptake; it indicates confidence and risk minimisation alongside some resentment of official communication and stigma from outside Uganda.",
+    "direction": "mixed",
+    "confidence": "low"
   }
 ]

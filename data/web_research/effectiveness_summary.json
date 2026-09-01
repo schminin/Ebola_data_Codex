@@ -1882,5 +1882,24 @@
     "effectiveness_description": "Euronews (24 August 2026, citing a Red Cross statement) reported that attacks between 17 and 19 August injured Ebola-response volunteers and damaged ambulances, vehicles and equipment in Ituri, Haut-Uele and Beni. The statement said such losses reduce emergency-service capacity and make the epidemic harder to contain. The report provides no quantified change in coverage or response time.",
     "direction": "not_working",
     "confidence": "low"
+  },
+  {
+    "source": ["AP"],
+    "source_history": [{
+      "agent": "news",
+      "source": "AP",
+      "source_type": "news_outlet",
+      "url": "https://apnews.com/article/congo-ebola-virus-outbreak-e3bd4026809c9b59199b2bbeae9ac1f9",
+      "date_published": "2026-08-31",
+      "date_accessed": "2026-09-01",
+      "language": "en"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Mambasa"],
+    "starting_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "topic": "interruption of a funeral-response operation after a Mambasa attack",
+    "effectiveness_description": "AP (31 August 2026) reported that an Ebola response team fled after an attack while responding to a request to secure a body for burial in Mambasa, Ituri, on 29 August; one team member was injured. The report documents interruption of that operation and a responder request for more security, but does not state whether the burial was subsequently completed or quantify any wider service effect.",
+    "direction": "not_working",
+    "confidence": "low"
   }
 ]

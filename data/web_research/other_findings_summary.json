@@ -1344,5 +1344,62 @@
     "finding_description": "Radio Okapi reported that youths, mainly motorcycle-taxi drivers, vandalised Ebola-response vehicles and the Kandoyi health facility in Aru territory on 17 August 2026 after community members disputed two suspected Ebola alerts. A driver was injured and motorcycle-taxi traffic was subsequently disrupted. Its 24 August follow-up reported that threats and vandalism had emptied the facility of nearly all patients and left only minimal emergency care operating under police protection. The article does not confirm either suspected alert or identify those responsible.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": ["AP"],
+    "source_history": [{
+      "agent": "news",
+      "source": "AP",
+      "source_type": "news_outlet",
+      "url": "https://apnews.com/article/congo-ebola-virus-outbreak-e3bd4026809c9b59199b2bbeae9ac1f9",
+      "date_published": "2026-08-31",
+      "date_accessed": "2026-09-01",
+      "language": "en"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Mambasa"],
+    "starting_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "topic": "discrete Mambasa attack on a funeral-response team",
+    "finding_description": "AP (31 August 2026) reported that a funeral-response team was attacked in Mambasa, Ituri, on 29 August while answering a request to secure a body. The team fled and one member was injured. AP did not report whether anyone was arrested or whether the burial operation was later completed.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["AP"],
+    "source_history": [{
+      "agent": "news",
+      "source": "AP",
+      "source_type": "news_outlet",
+      "url": "https://apnews.com/article/congo-ebola-ituri-schools-parents-teachers-b048ebe017dd62612ae8ec531679e166",
+      "date_published": "2026-08-28",
+      "date_accessed": "2026-09-01",
+      "language": "en"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia"],
+    "starting_date": "2026-08-27",
+    "end_date": null,
+    "topic": "reported school-reopening concerns",
+    "finding_description": "AP (28 August 2026) reported that parents and teachers in Ituri, including a teachers' union meeting in Bunia, urged authorities to reassess or delay the planned 1 September school reopening because they believed protective measures were inadequate. The report describes concern about disruption to schooling and safety, but does not state the authorities' final decision.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["Le Monde"],
+    "source_history": [{
+      "agent": "news",
+      "source": "Le Monde",
+      "source_type": "news_outlet",
+      "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/27/in-dr-congo-healthcare-workers-on-the-front-lines-of-ebola-face-anger-and-exhaustion-as-they-remain-unpaid_6756889_124.html",
+      "date_published": "2026-08-27",
+      "date_accessed": "2026-09-01",
+      "language": "en"
+    }],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia", "Tshopo", "Kisangani"],
+    "starting_date": "2026-07-01",
+    "end_date": null,
+    "topic": "reported responder-payroll irregularities",
+    "finding_description": "Le Monde (27 August 2026) reported that sporadic strikes by Ebola-response workers had occurred since early July in several towns over unpaid salaries, and that the health minister acknowledged fraudulent entries in an early-August government payroll. The article reported that the discrepancy left frontline workers unpaid despite allocated response funds and that workers and a provincial legislator warned it could further compromise the response. It did not independently establish the scale of the alleged fraud.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

@@ -1,0 +1,4 @@
+2026-09-01T00:15:54.333482Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/other_findings_summary.json:
+  }
+]
+   "direction": null,

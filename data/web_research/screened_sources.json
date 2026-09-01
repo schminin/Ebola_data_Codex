@@ -1558,5 +1558,77 @@
     "url": "https://www.reddit.com/r/worldnews/comments/1tiu46w/ebola_fears_surge_on_the_ground_in_congo_over/",
     "date_published": null,
     "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-virus-outbreak-e3bd4026809c9b59199b2bbeae9ac1f9",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/ebola-outbreak-congo-615dcbccd5b37f68aca89f8e286f4d7b",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-vaccines-e7a52f96763d6e113b51eb97f9edc202",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-ituri-schools-parents-teachers-b048ebe017dd62612ae8ec531679e166",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/27/in-dr-congo-healthcare-workers-on-the-front-lines-of-ebola-face-anger-and-exhaustion-as-they-remain-unpaid_6756889_124.html",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "EFE",
+    "url": "https://efe.com/english/health/2026-08-27/who-announces-end-of-ebola-in-uganda-as-dr-congo-deaths-surpass-2700/",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1w0h4ev/uganda_ends_ebola_outbreak_following_completion/",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1vmnk7o/congos_ebola_outbreak_on_track_to_surpass/",
+    "date_published": "2026-08-12",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1twe8fg/the_international_ebola_headlines_about_uganda/",
+    "date_published": "2026-06-04",
+    "date_accessed": "2026-09-01"
   }
 ]
