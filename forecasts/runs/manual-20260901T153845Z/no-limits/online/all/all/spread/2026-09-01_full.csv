@@ -1,0 +1,81 @@
+forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,event,horizon,horizon_date,probability
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Republic of the Congo,imported_case,+1,2026-09-06,0.070
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Republic of the Congo,imported_case,+2,2026-09-13,0.130
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Republic of the Congo,imported_case,+3,2026-09-20,0.210
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Republic of the Congo,imported_case,+4,2026-09-27,0.280
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Central African Republic,imported_case,+1,2026-09-06,0.100
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Central African Republic,imported_case,+2,2026-09-13,0.180
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Central African Republic,imported_case,+3,2026-09-20,0.280
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Central African Republic,imported_case,+4,2026-09-27,0.370
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,South Sudan,imported_case,+1,2026-09-06,0.180
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,South Sudan,imported_case,+2,2026-09-13,0.320
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,South Sudan,imported_case,+3,2026-09-20,0.450
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,South Sudan,imported_case,+4,2026-09-27,0.560
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Rwanda,imported_case,+1,2026-09-06,0.120
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Rwanda,imported_case,+2,2026-09-13,0.210
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Rwanda,imported_case,+3,2026-09-20,0.300
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Rwanda,imported_case,+4,2026-09-27,0.390
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Burundi,imported_case,+1,2026-09-06,0.080
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Burundi,imported_case,+2,2026-09-13,0.140
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Burundi,imported_case,+3,2026-09-20,0.210
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Burundi,imported_case,+4,2026-09-27,0.290
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Tanzania,imported_case,+1,2026-09-06,0.110
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Tanzania,imported_case,+2,2026-09-13,0.200
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Tanzania,imported_case,+3,2026-09-20,0.290
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Tanzania,imported_case,+4,2026-09-27,0.380
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Zambia,imported_case,+1,2026-09-06,0.060
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Zambia,imported_case,+2,2026-09-13,0.110
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Zambia,imported_case,+3,2026-09-20,0.170
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Zambia,imported_case,+4,2026-09-27,0.230
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Angola,imported_case,+1,2026-09-06,0.035
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Angola,imported_case,+2,2026-09-13,0.065
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Angola,imported_case,+3,2026-09-20,0.100
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Angola,imported_case,+4,2026-09-27,0.140
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Kenya,imported_case,+1,2026-09-06,0.150
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Kenya,imported_case,+2,2026-09-13,0.260
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Kenya,imported_case,+3,2026-09-20,0.370
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Kenya,imported_case,+4,2026-09-27,0.480
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,imported_case,+1,2026-09-06,0.619
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,imported_case,+2,2026-09-13,0.838
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,imported_case,+3,2026-09-20,0.942
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,imported_case,+4,2026-09-27,0.982
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Republic of the Congo,local_transmission,+1,2026-09-06,0.008
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Republic of the Congo,local_transmission,+2,2026-09-13,0.016
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Republic of the Congo,local_transmission,+3,2026-09-20,0.028
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Republic of the Congo,local_transmission,+4,2026-09-27,0.040
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Central African Republic,local_transmission,+1,2026-09-06,0.025
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Central African Republic,local_transmission,+2,2026-09-13,0.050
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Central African Republic,local_transmission,+3,2026-09-20,0.080
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Central African Republic,local_transmission,+4,2026-09-27,0.110
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,South Sudan,local_transmission,+1,2026-09-06,0.070
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,South Sudan,local_transmission,+2,2026-09-13,0.140
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,South Sudan,local_transmission,+3,2026-09-20,0.220
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,South Sudan,local_transmission,+4,2026-09-27,0.300
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Rwanda,local_transmission,+1,2026-09-06,0.045
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Rwanda,local_transmission,+2,2026-09-13,0.090
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Rwanda,local_transmission,+3,2026-09-20,0.140
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Rwanda,local_transmission,+4,2026-09-27,0.190
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Burundi,local_transmission,+1,2026-09-06,0.030
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Burundi,local_transmission,+2,2026-09-13,0.060
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Burundi,local_transmission,+3,2026-09-20,0.100
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Burundi,local_transmission,+4,2026-09-27,0.140
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Tanzania,local_transmission,+1,2026-09-06,0.040
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Tanzania,local_transmission,+2,2026-09-13,0.080
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Tanzania,local_transmission,+3,2026-09-20,0.120
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Tanzania,local_transmission,+4,2026-09-27,0.170
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Zambia,local_transmission,+1,2026-09-06,0.020
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Zambia,local_transmission,+2,2026-09-13,0.040
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Zambia,local_transmission,+3,2026-09-20,0.065
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Zambia,local_transmission,+4,2026-09-27,0.090
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Angola,local_transmission,+1,2026-09-06,0.010
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Angola,local_transmission,+2,2026-09-13,0.020
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Angola,local_transmission,+3,2026-09-20,0.035
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Angola,local_transmission,+4,2026-09-27,0.050
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,Kenya,local_transmission,+1,2026-09-06,0.060
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,Kenya,local_transmission,+2,2026-09-13,0.120
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,Kenya,local_transmission,+3,2026-09-20,0.190
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,Kenya,local_transmission,+4,2026-09-27,0.260
+2026-09-01,2026-08-23,14,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,local_transmission,+1,2026-09-06,0.270
+2026-09-01,2026-08-23,21,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,local_transmission,+2,2026-09-13,0.476
+2026-09-01,2026-08-23,28,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,local_transmission,+3,2026-09-20,0.653
+2026-09-01,2026-08-23,35,Democratic Republic of the Congo;Uganda,ANY_NEIGHBOUR,local_transmission,+4,2026-09-27,0.779

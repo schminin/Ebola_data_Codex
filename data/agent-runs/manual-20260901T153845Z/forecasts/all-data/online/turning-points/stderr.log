@@ -1,0 +1,1 @@
+2026-09-01T16:27:40.828132Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 53, 'out_dir.mkdir(parents=True, exist_ok=True)' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'

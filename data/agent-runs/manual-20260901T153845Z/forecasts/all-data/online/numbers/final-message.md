@@ -1,0 +1,3 @@
+Wrote the validated forecast CSV: [2026-09-01_full.csv](/work/forecasts/numbers/2026-09-01_full.csv), with audit trail: [reasoning v2](/work/reasoning/2026-09-01_numbers-forecast-full_v2.md). The pre-mounted same-date reasoning file was read-only, so the new audit trail is versioned.
+
+Countries: DRC anchor 30 Aug—6,100 cases, 2,950 deaths; Uganda anchor 28 Jul—20 cases, 2 deaths. By 27 Sep, DRC median cumulative forecast is 8,450 cases (90%: 6,810–12,500) and 4,180 deaths (3,325–5,930); Uganda remains zero-median new reporting with a deliberately broad upper tail. This forecasts reported counts only, not curve-shape change, spillover, or under-ascertainment.

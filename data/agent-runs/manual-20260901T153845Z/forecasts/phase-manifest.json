@@ -1,0 +1,223 @@
+{
+  "phase": "forecasts",
+  "run_id": "manual-20260901T153845Z",
+  "forecast_issue_time_utc": "2026-09-01T16:01:42Z",
+  "forecast_date": "2026-09-01",
+  "source_commit": "db1d6c81512cfb49f3f95bc5558c64430c33bd41",
+  "forecast_tasks": 37,
+  "tasks_completed": 34,
+  "tasks_missing": 3,
+  "partial": true,
+  "completed_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "no-limits",
+      "mode": "online",
+      "task": "all"
+    }
+  ],
+  "missing_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "spillover",
+      "reason": "all model attempts failed for counts-only/offline/spillover: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.xo9_8r12/prompts/counts-only/offline/spillover.md /tmp/ebola-forecasts.xo9_8r12/bundles/counts-only/offline/spillover.attempt-01 /tmp/ebola-forecasts.xo9_8r12/results/counts-only/offline/spillover/attempt-01 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20260901T172800Z-offline-38175 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology; gpt-5.6-luna/high: command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.xo9_8r12/prompts/counts-only/offline/spillover.md /tmp/ebola-forecasts.xo9_8r12/bundles/counts-only/offline/spillover.attempt-02 /tmp/ebola-forecasts.xo9_8r12/results/counts-only/offline/spillover/attempt-02 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20260901T172823Z-offline-38676 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "all",
+      "reason": "all model attempts failed for counts-only/online/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.xo9_8r12/prompts/counts-only/online/all.md /tmp/ebola-forecasts.xo9_8r12/bundles/counts-only/online/all.attempt-01 /tmp/ebola-forecasts.xo9_8r12/results/counts-only/online/all/attempt-01 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20260901T160552Z-online-16985 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology; gpt-5.6-luna/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.xo9_8r12/prompts/counts-only/online/all.md /tmp/ebola-forecasts.xo9_8r12/bundles/counts-only/online/all.attempt-02 /tmp/ebola-forecasts.xo9_8r12/results/counts-only/online/all/attempt-02 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20260901T160618Z-online-19604 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "all",
+      "reason": "all model attempts failed for all-data/online/all: gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.xo9_8r12/prompts/all-data/online/all.md /tmp/ebola-forecasts.xo9_8r12/bundles/all-data/online/all.attempt-01 /tmp/ebola-forecasts.xo9_8r12/results/all-data/online/all/attempt-01 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20260901T162224Z-online-29317 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology; gpt-5.6-luna/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.xo9_8r12/prompts/all-data/online/all.md /tmp/ebola-forecasts.xo9_8r12/bundles/all-data/online/all.attempt-02 /tmp/ebola-forecasts.xo9_8r12/results/all-data/online/all/attempt-02 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20260901T171933Z-online-31795 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    }
+  ],
+  "full_forecast_concurrency": 6,
+  "full_forecast_auth_slots": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "no_limits_auth_slot": "07",
+  "settings": [
+    "counts-only",
+    "counts-report-summaries",
+    "all-data",
+    "no-limits"
+  ],
+  "input_delivery": "selective-read-only-bind-mounts",
+  "prior_discovery": "task-and-mode-specific filename in reasoning/",
+  "prior_forecast_discovery": "forecasts/index.jsonl; falls back to scanning forecasts/runs/",
+  "forecast_index": "forecasts/index.jsonl"
+}
