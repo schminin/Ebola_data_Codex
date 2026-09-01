@@ -326,7 +326,8 @@
   },
   {
     "source": [
-      "SSHAP (Social Science in Humanitarian Action Platform)"
+      "SSHAP (Social Science in Humanitarian Action Platform)",
+      "IOM Displacement Tracking Matrix"
     ],
     "source_history": [
       {
@@ -336,6 +337,15 @@
         "url": "https://www.socialscienceinaction.org/resources/ituri-ebola-outbreak-2026-drc-summary-overview-of-context/",
         "date_published": null,
         "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/data-product-series/baseline-assessment-ituri",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
         "language": "en"
       }
     ],
@@ -348,7 +358,7 @@
     "end_date": null,
     "topic": "population denominators and displacement share",
     "domain": "humanitarian",
-    "flexible_description": "The SSHAP May 2026 briefing gives population denominators for the outbreak area that are not in the routine situation-report series: Ituri province has about 7 million inhabitants, of whom roughly 13% are internally displaced, and the Bunia urban area has about 1.5 million inhabitants. It also records over 100 attacks against health workers in Ituri during 2025, and notes precedent from widespread attacks on health workers and facilities during the 2018-2020 Ebola outbreak in the region.",
+    "flexible_description": "The SSHAP May 2026 briefing gives population denominators for the outbreak area that are not in the routine situation-report series: Ituri province has about 7 million inhabitants, of whom roughly 13% are internally displaced, and the Bunia urban area has about 1.5 million inhabitants. IOM DTM's July 2026 baseline assessment, based on data collected 1 June-8 July, estimates 1,011,568 internally displaced people in Ituri (about 14% of the provincial population), a 10% increase from 921,947 in January 2026; Djugu (568,266), Irumu including Bunia (256,086), and Mahagi (142,766) together account for nearly 96% of the displaced population. SSHAP also records over 100 attacks against health workers in Ituri during 2025, and notes precedent from widespread attacks on health workers and facilities during the 2018-2020 Ebola outbreak in the region.",
     "direction": null,
     "confidence": "med"
   },
@@ -2986,5 +2996,84 @@
     "flexible_description": "A medRxiv preprint by Verheyden and Nzanzu Mudogo, posted 12 August 2026, reports a Bayesian back-calculation from the early corrected surveillance series: early confirmed-case growth was estimated at 0.1334 per day (95% highest-density interval 0.1022-0.1697), corresponding to a 5.19-day doubling time (4.08-6.78), and the inferred outbreak onset was 19 April 2026 (9-27 April). The authors explicitly treat an alleged February Mongbwalu cluster as an unconfirmed plausibility bound rather than incorporating it in their formal estimate. These estimates concern reported early growth and are not peer reviewed.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "New Microbes and New Infections"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "New Microbes and New Infections",
+        "source_type": "literature",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13380055/",
+        "date_published": "2026-07-07",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-05-15",
+    "end_date": "2026-06-12",
+    "topic": "early reported-growth R0 estimates and ascertainment caveat",
+    "domain": "literature",
+    "flexible_description": "Fujiwara and Nishiura's peer-reviewed letter (New Microbes and New Infections, 7 July 2026) estimated R0 from early DRC surveillance growth. Using suspected plus confirmed reports through 30 May, it estimated R0 at 3.26 (95% CI 3.01-3.52); using confirmed reports only, it estimated 8.90 (7.17-10.87). The authors state that the much higher confirmed-only estimate should not be read as evidence of intrinsically higher Bundibugyo transmissibility, because evolving case ascertainment and subsequent reclassification materially affected the early surveillance series.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Preprints.org"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Preprints.org",
+        "source_type": "literature",
+        "url": "https://www.preprints.org/manuscript/202608.1151",
+        "date_published": "2026-08-18",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-07-14",
+    "end_date": "2027-01-14",
+    "topic": "six-month conditional scenario projections",
+    "domain": "literature",
+    "flexible_description": "A non-peer-reviewed Preprints.org analysis posted 18 August 2026 projected conditional DRC cumulative totals six months from its 14 July data cutoff. Its rapid-containment logistic scenario was 2,624 cases (bootstrap 95% interval 2,446-2,980), a Gompertz moderate-deceleration scenario was 3,942 (3,519-4,668), and continuation of recent absolute incidence gave 10,839; the latter was explicitly not model-based. The authors present these as planning bounds, not deterministic predictions, and report that earlier Gompertz forecasts consistently under-predicted subsequent observations by 5.7-27.0%, so structural uncertainty remains substantial.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "IOM Displacement Tracking Matrix"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/taxonomy/term/4",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri"
+    ],
+    "starting_date": "2026-08-17",
+    "end_date": "2026-08-23",
+    "topic": "weekly Ituri flow-monitoring dashboard",
+    "domain": "data-source",
+    "flexible_description": "IOM DTM provides a weekly Ituri flow-monitoring dashboard for the Ebola response, offering traveller-movement trends at active Flow Monitoring Points and movement analysis linked to health zones with active transmission. For 17-23 August 2026, it recorded 60,248 travellers at seven active points and conducted 4,358 individual interviews; IOM states that the dashboard will be updated weekly and coverage expanded. This is an independent, recurring mobility-data source for downstream analysts, rather than a routine case report.",
+    "direction": null,
+    "confidence": "high"
   }
 ]

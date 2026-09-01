@@ -1084,5 +1084,77 @@
     "date_published": "2026-08-20",
     "date_accessed": "2026-09-01",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "New Microbes and New Infections",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13380055/",
+    "date_published": "2026-07-07",
+    "date_accessed": "2026-09-01",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Preprints.org",
+    "url": "https://www.preprints.org/manuscript/202608.1151",
+    "date_published": "2026-08-18",
+    "date_accessed": "2026-09-01",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/taxonomy/term/4",
+    "date_published": null,
+    "date_accessed": "2026-09-01",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/data-product-series/baseline-assessment-ituri",
+    "date_published": null,
+    "date_accessed": "2026-09-01",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/drc-beni-north-kivu-population-mobility-mapping-bundibugyo-virus-disease-bvd-preparedness",
+    "date_published": null,
+    "date_accessed": "2026-09-01",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/uganda-arua-district-population-mobility-mapping-bundibugyo-virus-disease-bvd-preparedness",
+    "date_published": null,
+    "date_accessed": "2026-09-01",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON616",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://doi.org/10.64898/2026.08.16.26360542",
+    "date_published": null,
+    "date_accessed": "2026-09-01",
+    "status": "skipped"
   }
 ]
