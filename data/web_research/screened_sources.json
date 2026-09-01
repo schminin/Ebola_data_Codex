@@ -1630,5 +1630,101 @@
     "url": "https://www.reddit.com/r/Uganda/comments/1twe8fg/the_international_ebola_headlines_about_uganda/",
     "date_published": "2026-06-04",
     "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/31/actualite/education/la-rentree-scolaire-sous-surveillance-face-lepidemie-debola-en-ituri",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/29/actualite/sante/la-resistance-communautaire-complique-la-riposte-contre-ebola-en-ituri",
+    "date_published": "2026-08-29",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/29/actualite/education/butembo-les-eleves-reclament-des-mesures-sanitaires-renforcees-avant",
+    "date_published": "2026-08-29",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/29/actualite/sante/la-societe-civile-et-leaders-communautaires-de-beni-formes-la-riposte",
+    "date_published": "2026-08-29",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/28/actualite/sante/ituri-la-monusco-deploie-une-base-operationnelle-mobile-niania-pour",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/01/actualite/education/rentree-scolaire-timide-beni-les-ecoles-renforcent-les-mesures",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-schools-resume-32efe12c400db42f99d554799498bc52",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/en/environment/article/2026/08/28/treatments-and-vaccines-under-trial-amid-the-worst-ebola-epidemic-in-the-democratic-republic-of-congo-s-history_6756919_114.html",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/worldnews/comments/1vzk2u0/who_announces_the_end_of_the_ebola_outbreak_in/",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/worldnews/comments/1vtsfve/ebola_outbreak_out_of_control_in_democratic/",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Africa/comments/1ttu6ca/congos_response_to_ebola_is_late_and_chaotic/",
+    "date_published": "2026-06-01",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ebola/comments/1w231wz/ebola_outbreak_in_the_drc_dataviz/",
+    "date_published": null,
+    "date_accessed": "2026-09-01"
   }
 ]

@@ -436,6 +436,15 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-12",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/29/actualite/sante/la-resistance-communautaire-complique-la-riposte-contre-ebola-en-ituri",
+        "date_published": "2026-08-29",
+        "date_accessed": "2026-09-01",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -446,7 +455,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "refusal of barrier measures; local-leader engagement as proposed remedy",
-    "acceptance_description": "Radio Okapi (27 July 2026) reported that in villages across the five affected provinces health workers face recurrent refusal of basic barrier measures - handwashing, physical distancing and dignified, secure burials. North Kivu civil society technical secretary Placide Nzilamba and communication specialist Umbo Salama argued that village chiefs, notables and influential opinion leaders must be involved to rebuild trust and secure genuine adherence, saying the infection curve remains reversible if community engagement is prioritised immediately. AP (7 August 2026) adds an Ituri response-worker account that some communities continue to resist regular handwashing and other basic prevention measures; the same worker said awareness work can lead to threats or assault. AP did not quantify the resistance.",
+    "acceptance_description": "Radio Okapi (27 July 2026) reported that in villages across the five affected provinces health workers face recurrent refusal of basic barrier measures - handwashing, physical distancing and dignified, secure burials. North Kivu civil society technical secretary Placide Nzilamba and communication specialist Umbo Salama argued that village chiefs, notables and influential opinion leaders must be involved to rebuild trust and secure genuine adherence, saying the infection curve remains reversible if community engagement is prioritised immediately. AP (7 August 2026) adds an Ituri response-worker account that some communities continue to resist regular handwashing and other basic prevention measures; the same worker said awareness work can lead to threats or assault. Radio Okapi (29 August 2026) reported that in named Bunia neighbourhoods and surrounding Ituri localities some residents still deny the disease or refuse to cooperate with response teams, while local chiefs in Baboa Bokoe signed commitments after a dialogue. Neither outlet quantified resistance or verified a sustained change from those commitments.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -1630,6 +1639,27 @@
     "topic": "Mambasa attack on a funeral-response team",
     "acceptance_description": "AP (31 August 2026) reported that young people armed with machetes attacked an Ebola response team in Mambasa, Ituri, on 29 August while it was responding to a request to secure a body for burial. The team fled and one member was injured. AP linked the incident to tensions around authority-managed burials and reported the team's subsequent request for greater security; it did not establish the attackers' broader views or quantify local acceptance.",
     "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/29/actualite/sante/la-societe-civile-et-leaders-communautaires-de-beni-formes-la-riposte",
+        "date_published": "2026-08-29",
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "North Kivu", "Beni"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "community-leader training to counter rumours and stigma",
+    "acceptance_description": "Radio Okapi (29 August 2026) reported that civil-society representatives, community and religious leaders, and traditional practitioners in Beni attended a training workshop on 26 August aimed at countering rumours and stigma and improving links between communities and response teams. The report records participation and the organisers' intended trust-building role, not an observed change in cooperation or care-seeking.",
+    "direction": "n/a",
     "confidence": "low"
   },
   {

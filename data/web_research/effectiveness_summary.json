@@ -1770,6 +1770,48 @@
     "confidence": "low"
   },
   {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/29/actualite/sante/la-resistance-communautaire-complique-la-riposte-contre-ebola-en-ituri",
+        "date_published": "2026-08-29",
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia", "Miala", "Nizi", "Iga-Barriere"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported local association between prevention adherence and fewer new cases",
+    "effectiveness_description": "Radio Okapi (29 August 2026) reported that authorities observed fewer new cases in Ituri neighbourhoods where prevention measures were followed, while reporting continued denial and non-cooperation elsewhere. This is an authority-reported local association rather than a quantified or controlled assessment, so the article does not establish the size or durability of any effect.",
+    "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/28/actualite/sante/ituri-la-monusco-deploie-une-base-operationnelle-mobile-niania-pour",
+        "date_published": "2026-08-28",
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Mambasa", "Niania", "Djugu", "Mongwalu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "security deployment supporting response access",
+    "effectiveness_description": "Radio Okapi (28 August 2026) reported the deployment of a mobile security base in Niania, Mambasa territory, to protect Ebola treatment facilities and response teams after attacks in the area. It also reported local sources saying an earlier deployment in Mongwalu had improved the working conditions of medical and humanitarian teams. The article gives no coverage, access or transmission measure and no outcome yet for the new Niania deployment.",
+    "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
     "source": ["AP"],
     "source_history": [
       {
