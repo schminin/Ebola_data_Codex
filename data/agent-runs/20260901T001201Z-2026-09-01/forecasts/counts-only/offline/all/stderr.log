@@ -1,0 +1,2 @@
+2026-09-01T01:40:52.234872Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-09-01_all-forecast.md:
+This is a non-actionable, population-level forecast of reported confirmed counts and surveillance quantities.  The run is offline, counts-only, with issue time 2026-09-01T00:41:05Z and frozen source commit `fea3e23421d22c399e9c3d8c8db382975fb66c0`.  I read the following repository files once and reused them across the five outputs:

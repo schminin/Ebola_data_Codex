@@ -1,0 +1,5 @@
+Created and validated [CSV](/work/forecasts/turning_points/2026-09-01_full.csv) and [reasoning note](/work/reasoning/2026-09-01_turning-point-forecast-full.md).
+
+Assessed: DRC and Uganda. Anchors: DRC cases 5,945 and deaths 2,862 (2026-08-28); Uganda cases 20 and deaths 2 (2026-07-28).
+
+DRC remains in reported growth with recent deceleration; substantial-change probabilities are 0.50–0.58 for cases and 0.42–0.53 for deaths across +1 to +4 weeks, with continued growth still the largest single regime but plateau increasingly plausible. Uganda is quiescent; continued zero reported incidence/deaths is most likely, with change probability 0.14–0.18 for cases and 0.08–0.12 for deaths. Late DRC apparent declines/spikes are likely reporting/reconciliation artifacts, not evidence of a real transmission turn.

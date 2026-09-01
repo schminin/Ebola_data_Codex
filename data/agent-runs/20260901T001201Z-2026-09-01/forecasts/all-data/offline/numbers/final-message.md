@@ -1,0 +1,3 @@
+Completed the labelled forecast CSV: [2026-09-01.csv](/work/forecasts/numbers/2026-09-01.csv) and audit trail: [2026-09-01_numbers-forecast.md](/work/reasoning/2026-09-01_numbers-forecast.md).
+
+Countries: DRC (anchor 2026-08-28: 5,945 cases, 2,862 deaths) and Uganda (2026-07-28: 20 cases, 2 deaths). DRC’s central path projects continued reported growth with broad uncertainty from surveillance irregularities; Uganda retains zero median new reports with widening non-zero upper bounds due to its stale snapshot. These are forecasts of reported confirmed counts only.
