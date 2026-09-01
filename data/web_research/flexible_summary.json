@@ -2906,5 +2906,85 @@
     "flexible_description": "WHO's Weekly Epidemiological Record (issue 33, epidemiological week 10-16 August 2026) reports that approximately 119 days separated the first alert and confirmation in the 2007-08 Bundibugyo District outbreak. For the 2012 Isiro outbreak, retrospective investigation linked the earliest laboratory-confirmed symptom onset to 28 June, at least 35 days before the 2 August alert; confirmation followed 14 days later. WHO's population-level comparison is that confirmation became faster between the two events, but delay in recognising and escalating transmission remained a recurring feature.",
     "direction": null,
     "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO IHR Emergency Committee"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO IHR Emergency Committee",
+        "source_type": "institutional",
+        "url": "https://www.who.int/news/item/28-08-2026-second-meeting-of-the-ihr-emergency-committee-on-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo---meeting-report",
+        "date_published": "2026-08-28",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-12",
+    "topic": "IHR Committee surveillance-adjusted transmission estimates",
+    "domain": "institutional",
+    "flexible_description": "WHO's IHR Emergency Committee meeting report, published 28 August 2026, states that its 12 August assessment estimated a case-based doubling time of 52 days and Rt of 1.24, while cautioning that low case ascertainment likely makes those values understate true transmission. Using mortality data, the report gives an estimated doubling time of 21 days and Rt of 1.55, and says triangulation across multiple methods and data sources placed the true epidemic size at three to four times the size reflected in surveillance data. The Committee rated growth as 'very high' with moderate confidence; these are institutional model-based estimates, not situation-report counts.",
+    "direction": "mortality-based growth estimate exceeded the case-based estimate",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://doi.org/10.64898/2026.08.12.26360244",
+        "date_published": "2026-08-12",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "Rethy"
+    ],
+    "starting_date": "2026-05-21",
+    "end_date": "2026-07-26",
+    "topic": "health-zone first-case forecast model evaluation",
+    "domain": "literature",
+    "flexible_description": "A medRxiv preprint by Verheyden and Nzanzu Mudogo, posted 12 August 2026, retrospectively evaluated four models for which health zones would next report a first case across eight weekly forecast origins from 21 May to 9 July. The incidence-weighted force-of-infection specification had a 42.6% top-10 hit rate, compared with 32.8% for both road-distance and gravity specifications and 29.5% for a model without a connectivity term; its advantage over road distance was +0.105 (95% CI 0.000 to 0.244). The authors also report a material qualification: the no-connectivity baseline had the best global AUC-PR (0.437 versus 0.409 for force of infection), so connectivity improved the top of the forecast ranking rather than overall discrimination. At the 26 July model cutoff, Rethy (Ituri) was ranked first, with a modelled approximately 75% probability of a first reported case within 14 days if conditions persisted. This is a single, non-peer-reviewed preprint.",
+    "direction": "connectivity model improved top-10 first-case targeting but not global discrimination",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://doi.org/10.64898/2026.08.12.26360240",
+        "date_published": "2026-08-12",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-04-19",
+    "end_date": "2026-05-27",
+    "topic": "early reported-growth and onset back-calculation",
+    "domain": "literature",
+    "flexible_description": "A medRxiv preprint by Verheyden and Nzanzu Mudogo, posted 12 August 2026, reports a Bayesian back-calculation from the early corrected surveillance series: early confirmed-case growth was estimated at 0.1334 per day (95% highest-density interval 0.1022-0.1697), corresponding to a 5.19-day doubling time (4.08-6.78), and the inferred outbreak onset was 19 April 2026 (9-27 April). The authors explicitly treat an alleged February Mongbwalu cluster as an unconfirmed plausibility bound rather than incorporating it in their formal estimate. These estimates concern reported early growth and are not peer reviewed.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

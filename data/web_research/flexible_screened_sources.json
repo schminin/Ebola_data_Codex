@@ -1030,5 +1030,59 @@
     "date_published": "2026-08-24",
     "date_accessed": "2026-08-25",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO IHR Emergency Committee",
+    "url": "https://www.who.int/news/item/28-08-2026-second-meeting-of-the-ihr-emergency-committee-on-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo---meeting-report",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://doi.org/10.64898/2026.08.12.26360244",
+    "date_published": "2026-08-12",
+    "date_accessed": "2026-09-01",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://doi.org/10.64898/2026.08.12.26360240",
+    "date_published": "2026-08-12",
+    "date_accessed": "2026-09-01",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.12.26360299v1.full",
+    "date_published": "2026-08-12",
+    "date_accessed": "2026-09-01",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO",
+    "url": "https://www.who.int/news/item/11-08-2026-strengthening-the-bundibugyo-virus-disease-response-through-community-evidence",
+    "date_published": "2026-08-11",
+    "date_accessed": "2026-09-01",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Gavi",
+    "url": "https://www.gavi.org/news/media-room/gavi-commits-additional-funding-ebola-response",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-09-01",
+    "status": "skipped"
   }
 ]
