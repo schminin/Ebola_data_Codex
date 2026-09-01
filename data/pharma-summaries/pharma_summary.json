@@ -4694,7 +4694,8 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -4721,6 +4722,11 @@
         "source": "INSP",
         "date_report": "2026-08-28",
         "file_name": "2026-08-27_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-27",
+        "file_name": "2026-08-26_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Tshopo Province (Makiso-Kisangani, Kabondo and Mangobo health zones) and Bas-Uele Province (Buta health zone)",
@@ -4746,13 +4752,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-08-29",
         "file_name": "2026-08-28_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-29",
+        "file_name": "2026-08-28_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Tshopo Province",
@@ -4762,18 +4774,40 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-08-29",
         "file_name": "2026-08-28_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-29",
+        "file_name": "2026-08-28_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "North Kivu Province (Manguredjipa and Biena health zones)",
     "starting_date": "2026-08-28",
     "end_date": null,
     "pharma_description": "Supply of medicines to the newly affected Manguredjipa and Biena health zones in North Kivu Province for the Ebola response; status at reporting: supplied."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-08-30",
+        "file_name": "2026-08-29_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu Province (Mabalako health zone)",
+    "starting_date": "2026-08-29",
+    "end_date": null,
+    "pharma_description": "Supply of medicines to Mabalako health zone in North Kivu Province for the Ebola response; status at reporting: supplied."
   }
 ]
