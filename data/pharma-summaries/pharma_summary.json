@@ -4727,12 +4727,27 @@
         "source": "AfricaCDC",
         "date_report": "2026-08-27",
         "file_name": "2026-08-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-30",
+        "file_name": "2026-08-29_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-31",
+        "file_name": "2026-08-30_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-01",
+        "file_name": "2026-08-31_INSP_report.pdf"
       }
     ],
     "location": "Tshopo Province (Makiso-Kisangani, Kabondo and Mangobo health zones) and Bas-Uele Province (Buta health zone)",
     "starting_date": "2026-08-19",
     "end_date": null,
-    "pharma_description": "Launch of the compassionate Ebola vaccination process using Ervebo: INSP reported for 19 August 2026 (published 20 August 2026) that 2,000 doses were available in the country and were prioritized for deployment to the Makiso-Kisangani, Kabondo and Mangobo health zones in Tshopo Province and the Buta health zone in Bas-Uele Province; status at reporting: process launched and prioritized deployment reported. INSP reported for 21 August 2026 (published 22 August 2026) that the first Gavi-funded Ervebo shipment, 16,520 doses, had arrived at N’djili International Airport in Kinshasa, out of 50,120 doses expected in total; status at reporting: first shipment received. INSP reported for 23 August 2026 (published 24 August 2026) that provincial trainers and health-zone teams in Tshopo were trained on Ebola vaccination, and that 18 actors in Buta health zone, Bas-Uele Province, were briefed in preparation for vaccination of people at higher risk; status at reporting: preparatory training and briefing under way. INSP reported for 26 August 2026 (published 27 August 2026) that Ervebo vaccination had begun in Buta health zone, Bas-Uele Province, with 20 frontline people vaccinated; status at reporting: started. INSP reported for 27 August 2026 (published 28 August 2026) the official launch of frontline-worker vaccination at Makiso-Kisangani General Referral Hospital in Tshopo Province, with 122 people vaccinated (64 men and 58 women), including incident-management-system coordination members; status at reporting: launched and ongoing."
+    "pharma_description": "Launch of the compassionate Ebola vaccination process using Ervebo: INSP reported for 19 August 2026 (published 20 August 2026) that 2,000 doses were available in the country and were prioritized for deployment to the Makiso-Kisangani, Kabondo and Mangobo health zones in Tshopo Province and the Buta health zone in Bas-Uele Province; status at reporting: process launched and prioritized deployment reported. INSP reported for 21 August 2026 (published 22 August 2026) that the first Gavi-funded Ervebo shipment, 16,520 doses, had arrived at N’djili International Airport in Kinshasa, out of 50,120 doses expected in total; status at reporting: first shipment received. INSP reported for 23 August 2026 (published 24 August 2026) that provincial trainers and health-zone teams in Tshopo were trained on Ebola vaccination, and that 18 actors in Buta health zone, Bas-Uele Province, were briefed in preparation for vaccination of people at higher risk; status at reporting: preparatory training and briefing under way. INSP reported for 26 August 2026 (published 27 August 2026) that Ervebo vaccination had begun in Buta health zone, Bas-Uele Province, with 20 frontline people vaccinated; status at reporting: started. INSP reported for 27 August 2026 (published 28 August 2026) the official launch of frontline-worker vaccination at Makiso-Kisangani General Referral Hospital in Tshopo Province, with 122 people vaccinated (64 men and 58 women), including incident-management-system coordination members; status at reporting: launched and ongoing. Africa CDC reported for 29 August 2026 (published 30 August 2026) that preparatory work continued in Tshopo; status at reporting: preparation ongoing. Africa CDC reported for 30 August 2026 (published 31 August 2026) that logistics support for Tshopo vaccination teams continued, with no new vaccination-output figures reported; status at reporting: ongoing. INSP reported for 31 August 2026 (published 1 September 2026) support for vaccination of people deprived of liberty in the Mangobo, Kabondo and Makiso-Kisangani health zones in Tshopo Province; status at reporting: vaccination support ongoing."
   },
   {
     "source": [
@@ -4796,13 +4811,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-08-30",
         "file_name": "2026-08-29_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-08-30",
+        "file_name": "2026-08-29_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "North Kivu Province (Mabalako health zone)",
