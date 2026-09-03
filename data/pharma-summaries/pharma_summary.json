@@ -4830,5 +4830,21 @@
     "starting_date": "2026-08-29",
     "end_date": null,
     "pharma_description": "Supply of medicines to Mabalako health zone in North Kivu Province for the Ebola response; status at reporting: supplied."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-09-02",
+        "file_name": "2026-09-01_INSP_report.pdf"
+      }
+    ],
+    "location": "Tshopo Province",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Construction of a high-capacity Ebola Treatment Centre (CTE) in Tshopo Province, reported by INSP among the response logistics activities for 1 September 2026 (published 2 September 2026); status at reporting: construction progress was being monitored. The report did not state the facility's exact location or a construction start date."
   }
 ]
