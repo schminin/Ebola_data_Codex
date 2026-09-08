@@ -280,6 +280,15 @@
         "date_published": "2026-08-06",
         "date_accessed": "2026-08-12",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/amp/news/2026/9/2/who-chief-warns-ebola-response-must-ramp-up-to-stem-drc-outbreak",
+        "date_published": "2026-09-02",
+        "date_accessed": "2026-09-08",
+        "language": "en"
       }
     ],
     "geography": [
@@ -289,7 +298,7 @@
     "starting_date": null,
     "end_date": "2026-08-07",
     "topic": "response funding pledges and appeals as reported",
-    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage.",
+    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage. Al Jazeera (2 September 2026) reported the WHO chief describing a response funding gap of more than US$1 billion. The outlet did not state the gap's accounting basis, how it relates to the earlier US$1.4 billion appeal, or which resources had actually been disbursed.",
     "direction": null,
     "confidence": "high"
   },
@@ -1316,7 +1325,9 @@
     "confidence": "low"
   },
   {
-    "source": ["Radio Okapi"],
+    "source": [
+      "Radio Okapi"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -1337,7 +1348,12 @@
         "language": "fr"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "Aru", "Kandoyi"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Aru",
+      "Kandoyi"
+    ],
     "starting_date": "2026-08-17",
     "end_date": "2026-08-24",
     "topic": "discrete Kandoyi vandalism incident and disruption of local services",
@@ -1346,17 +1362,25 @@
     "confidence": "low"
   },
   {
-    "source": ["AP"],
-    "source_history": [{
-      "agent": "news",
-      "source": "AP",
-      "source_type": "news_outlet",
-      "url": "https://apnews.com/article/congo-ebola-virus-outbreak-e3bd4026809c9b59199b2bbeae9ac1f9",
-      "date_published": "2026-08-31",
-      "date_accessed": "2026-09-01",
-      "language": "en"
-    }],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "Mambasa"],
+    "source": [
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-virus-outbreak-e3bd4026809c9b59199b2bbeae9ac1f9",
+        "date_published": "2026-08-31",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa"
+    ],
     "starting_date": "2026-08-29",
     "end_date": "2026-08-29",
     "topic": "discrete Mambasa attack on a funeral-response team",
@@ -1365,40 +1389,105 @@
     "confidence": "low"
   },
   {
-    "source": ["AP"],
-    "source_history": [{
-      "agent": "news",
-      "source": "AP",
-      "source_type": "news_outlet",
-      "url": "https://apnews.com/article/congo-ebola-ituri-schools-parents-teachers-b048ebe017dd62612ae8ec531679e166",
-      "date_published": "2026-08-28",
-      "date_accessed": "2026-09-01",
-      "language": "en"
-    }],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia"],
+    "source": [
+      "AP",
+      "El País"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-ituri-schools-parents-teachers-b048ebe017dd62612ae8ec531679e166",
+        "date_published": "2026-08-28",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/32efe12c400db42f99d554799498bc52",
+        "date_published": "2026-09-01",
+        "date_accessed": "2026-09-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-09-05/sin-ir-al-colegio-por-miedo-al-ebola-en-el-epicentro-del-virus-es-mejor-un-nino-analfabeto-pero-vivo.html",
+        "date_published": "2026-09-05",
+        "date_accessed": "2026-09-08",
+        "language": "es"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
     "starting_date": "2026-08-27",
     "end_date": null,
     "topic": "reported school-reopening concerns",
-    "finding_description": "AP (28 August 2026) reported that parents and teachers in Ituri, including a teachers' union meeting in Bunia, urged authorities to reassess or delay the planned 1 September school reopening because they believed protective measures were inadequate. The report describes concern about disruption to schooling and safety, but does not state the authorities' final decision.",
+    "finding_description": "AP (28 August 2026) reported that parents and teachers in Ituri, including a teachers' union meeting in Bunia, urged authorities to reassess or delay the planned 1 September school reopening because they believed protective measures were inadequate. AP (1 September) then reported that schools reopened despite those concerns, with low turnout at some public schools; El País (5 September) similarly reported that some Bunia parents kept children home and that in-person classes were also resumed in high-risk areas after the initial remote-learning plan was reversed. Neither later report describes a final attendance level across the province.",
     "direction": null,
     "confidence": "low"
   },
   {
-    "source": ["Le Monde"],
-    "source_history": [{
-      "agent": "news",
-      "source": "Le Monde",
-      "source_type": "news_outlet",
-      "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/27/in-dr-congo-healthcare-workers-on-the-front-lines-of-ebola-face-anger-and-exhaustion-as-they-remain-unpaid_6756889_124.html",
-      "date_published": "2026-08-27",
-      "date_accessed": "2026-09-01",
-      "language": "en"
-    }],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia", "Tshopo", "Kisangani"],
+    "source": [
+      "Le Monde"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Le Monde",
+        "source_type": "news_outlet",
+        "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/08/27/in-dr-congo-healthcare-workers-on-the-front-lines-of-ebola-face-anger-and-exhaustion-as-they-remain-unpaid_6756889_124.html",
+        "date_published": "2026-08-27",
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Tshopo",
+      "Kisangani"
+    ],
     "starting_date": "2026-07-01",
     "end_date": null,
     "topic": "reported responder-payroll irregularities",
     "finding_description": "Le Monde (27 August 2026) reported that sporadic strikes by Ebola-response workers had occurred since early July in several towns over unpaid salaries, and that the health minister acknowledged fraudulent entries in an early-August government payroll. The article reported that the discrepancy left frontline workers unpaid despite allocated response funds and that workers and a provincial legislator warned it could further compromise the response. It did not independently establish the scale of the alleged fraud.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/09/07/ebolardc-refus-disolement-evasions-et-menaces-les-goulots-detranglement-de-la-riposte",
+        "date_published": "2026-09-07",
+        "date_accessed": "2026-09-08",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Katwa",
+      "Lubero"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported threat to a Katwa treatment centre and patient resistance",
+    "finding_description": "Actualite.cd (7 September 2026), compiling response reports dated 30 August–4 September, reported that a confirmed patient left in Katwa, another in Lubero refused transfer to a transit centre, and people threatened to burn a treatment centre under construction in Katwa. The article did not date the individual incidents more precisely, identify the people making the threat, or report whether the centre was damaged.",
     "direction": null,
     "confidence": "low"
   }
