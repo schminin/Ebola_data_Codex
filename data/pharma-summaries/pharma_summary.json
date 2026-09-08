@@ -4920,7 +4920,8 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -4932,12 +4933,17 @@
         "source": "INSP",
         "date_report": "2026-09-04",
         "file_name": "2026-09-03_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-09-03",
+        "file_name": "2026-09-02_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Mangala health zone (Ituri Province)",
     "starting_date": "2026-09-02",
     "end_date": null,
-    "pharma_description": "Site-levelling works for the Ebola Treatment Centre (CTE) at Mangala, Ituri Province, began on 2 September 2026 and continued on 3 September 2026, as reported by INSP; status at reporting: works ongoing."
+    "pharma_description": "Site-levelling works for the Ebola Treatment Centre (CTE) at Mangala, Ituri Province, began on 2 September 2026 and continued on 3 September 2026, as reported by INSP; status at reporting: works ongoing. Africa CDC reported on 2 September 2026 (published 3 September 2026) that logistics supported land-levelling at the Mangala CTE site; status at reporting: works ongoing."
   },
   {
     "source": [

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/tmp/ebola-report-summaries.jtht2k4b/bundles/npi-selected-inputs/data/raw",
+      "target": "data/raw"
+    }
+  ],
+  "selection": {
+    "pending_reports": [
+      "data/raw/africacdc_reports/2026-09-02_bundibugyo_sitrep.pdf",
+      "data/raw/africacdc_reports/2026-09-03_bundibugyo_sitrep.pdf",
+      "data/raw/africacdc_reports/2026-09-04_bundibugyo_sitrep.pdf"
+    ]
+  }
+}

@@ -15240,7 +15240,8 @@
     ],
     "province": "Ituri",
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "spread_description": "Health zone of Ituri Province, DRC (spelled Gethy in the report), recording a re-introduction of the disease. INSP's situation report N°083 for the reporting day of 5 August 2026 lists 1 new confirmed case in Gethy among the 61 new confirmations of Ituri Province that day, the case being a community death confirmed by post-mortem swab, and its health-zone table takes the zone's cumulative total — which includes its earlier episode — to 2 confirmed cases and 1 confirmed death (case fatality 50.0%). The zone's previous episode consisted of a single confirmed case dated 21 May 2026 and had been recorded as ended once the 42-day threshold passed, so this confirmation 76 days later is recorded as a separate re-introduction rather than a continuation of the closed episode. The report does not state how the disease was reintroduced into the zone and gives no onset or laboratory confirmation date beyond the reporting day, so 5 August 2026 is recorded as both the first and the most recent confirmed case date of this episode, which is active. Gety continues to be counted among the 28 affected health zones of Ituri. INSP situation report N°092, for the reporting day of 14 August 2026, records new confirmed cases in this location during the previous 24 hours; its most recent confirmed case date advances to 14 August 2026 and the episode remains active. INSP situation reports recorded new confirmed Ebola cases in this health zone on 2026-08-17; the most recent confirmed case date is 2026-08-17 and the episode is active. INSP SitRep N°105's table labels this health zone ‘Gethy’ and records one new confirmed Ebola case on 27 August 2026; it remains active.",
     "last_confirmed_case_date": "2026-08-27",
@@ -15518,13 +15519,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-09-05",
         "file_name": "2026-09-04_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-09-05",
+        "file_name": "2026-09-04_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Kayna",
@@ -15535,6 +15542,6 @@
     "last_confirmed_case_date": "2026-09-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Newly affected health zone in North Kivu Province, DRC. INSP SitRep No. 113 reports that Kayna became affected during the 24 hours ending 2026-09-04 and records 1 new confirmed Ebola case, taking North Kivu to 16 affected health zones. The report does not state how the disease reached Kayna."
+    "spread_description": "Newly affected health zone in North Kivu Province, DRC. INSP SitRep No. 113 reports that Kayna became affected during the 24 hours ending 2026-09-04 and records 1 new confirmed Ebola case, taking North Kivu to 16 affected health zones. Africa CDC's executive situation brief for 4 September 2026 independently identifies Kayna as newly affected. Neither report states how the disease reached the health zone."
   }
 ]
