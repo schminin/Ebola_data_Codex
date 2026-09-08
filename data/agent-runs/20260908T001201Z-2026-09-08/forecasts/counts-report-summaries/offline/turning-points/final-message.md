@@ -1,0 +1,5 @@
+Wrote [forecast CSV](/work/forecasts/turning_points/2026-09-08.csv) and [reasoning](/work/reasoning/2026-09-08_turning-point-forecast.md).
+
+Assessed DRC and Uganda. Anchors: DRC 6,604 reported cases and 3,175 deaths on 2026-09-05; Uganda 20 cases and 2 deaths on 2026-07-28.
+
+DRC remains the more uncertain trajectory: continued growth is the most likely individual regime, while any substantial case-curve change rises from 0.38 (+1) to 0.49 (+4); deaths rise from 0.27 to 0.43. Recent DRC geographic extension and incomplete response coverage support a reacceleration tail, but the apparent short-term case acceleration may partly reflect reporting timing/revisions. Uganda remains most likely quiescent, with any substantial case-curve change 0.08–0.14 and death-curve change 0.04–0.09 across the four endpoints.

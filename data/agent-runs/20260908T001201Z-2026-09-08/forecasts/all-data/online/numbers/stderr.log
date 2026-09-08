@@ -1,0 +1,4 @@
+2026-09-08T01:08:17.294344Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/tmp/validate_numbers_forecast_2026-09-08.awk:
+  if(n!=32) bad("row count " n);
+2026-09-08T01:09:11.532711Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-09-08_numbers-forecast-full.md:
+The `+4` 90% cumulative upper values are 75 cases and 19 deaths; their 25.3% reported CFR is deliberately broad but remains compatible with the sparse-count, 10% anchor-CFR setting and delayed reporting uncertainty.

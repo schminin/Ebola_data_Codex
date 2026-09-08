@@ -1,0 +1,79 @@
+{
+  "bundle": {
+    "available_at": "2026-09-08T00:39:10Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/context-summaries",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/processed/uganda",
+    "data/raw",
+    "data/raw/bdbv2026_mobility_data",
+    "data/spread-summaries",
+    "data/web_research",
+    "prior_forecasts",
+    "reasoning"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1788827950741739762,
+      "mtime_utc": "2026-09-08T00:39:10.741740Z",
+      "path": "bundle-metadata.json",
+      "sha256": "5bbffb43a618c213610bda3597389c6b88894cbf3adf94989add056259ba3b89",
+      "size": 120
+    },
+    {
+      "mtime_ns": 1788835806200264325,
+      "mtime_utc": "2026-09-08T02:50:06.200264Z",
+      "path": "data/processed/DRC_numerical_data_daily.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788835806200264325,
+      "mtime_utc": "2026-09-08T02:50:06.200264Z",
+      "path": "data/processed/DRC_numerical_data_daily_metadata.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788835806201417537,
+      "mtime_utc": "2026-09-08T02:50:06.201417Z",
+      "path": "data/processed/README_bdbv2026_mobility_data.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788835806201216918,
+      "mtime_utc": "2026-09-08T02:50:06.201217Z",
+      "path": "data/processed/outdated_INSP_reports.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788835806201417537,
+      "mtime_utc": "2026-09-08T02:50:06.201417Z",
+      "path": "reasoning/2026-09-01_underreporting_v2.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788827950741773000,
+      "mtime_utc": "2026-09-08T00:39:10.741773Z",
+      "path": "run-context.json",
+      "sha256": "d4d14377d354cde10732815b1dc4bb533055a72e2ca5f3d126774849fbbe67cb",
+      "size": 284
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "forecasts",
+    "reasoning"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "selected_model": "gpt-5.6-luna",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 2,
+  "attempt_count": 2,
+  "fallback_used": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-5.6-terra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-forecasts.x77ez9ea/prompts/all-data/offline/all.md /tmp/ebola-forecasts.x77ez9ea/bundles/all-data/offline/all.attempt-01 /tmp/ebola-forecasts.x77ez9ea/results/all-data/offline/all/attempt-01 forecasts,reasoning Reading additional input from stdin... failed-run audit retained at /opt/pipeline/failed-runs/20260908T030018Z-offline-180027 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "attempt": 2,
+      "model": "gpt-5.6-luna",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 0
+    }
+  ]
+}

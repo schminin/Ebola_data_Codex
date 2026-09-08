@@ -1,0 +1,219 @@
+{
+  "phase": "forecasts",
+  "run_id": "20260908T001201Z-2026-09-08",
+  "forecast_issue_time_utc": "2026-09-08T00:39:10Z",
+  "forecast_date": "2026-09-08",
+  "source_commit": "79d81d2ebb870673624d6aebb4733bad9988cfda",
+  "forecast_tasks": 37,
+  "tasks_completed": 37,
+  "tasks_missing": 0,
+  "partial": false,
+  "completed_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "turning-points"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "spillover"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "no-limits",
+      "mode": "online",
+      "task": "all"
+    }
+  ],
+  "missing_subtasks": [],
+  "full_forecast_concurrency": 6,
+  "full_forecast_auth_slots": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "no_limits_auth_slot": "07",
+  "settings": [
+    "counts-only",
+    "counts-report-summaries",
+    "all-data",
+    "no-limits"
+  ],
+  "input_delivery": "selective-read-only-bind-mounts",
+  "prior_discovery": "task-and-mode-specific filename in reasoning/",
+  "prior_forecast_discovery": "forecasts/index.jsonl; falls back to scanning forecasts/runs/",
+  "forecast_index": "forecasts/index.jsonl"
+}

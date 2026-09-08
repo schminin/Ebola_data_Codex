@@ -1,0 +1,3 @@
+Wrote the forecast CSV: [2026-09-08.csv](/work/forecasts/numbers/2026-09-08.csv) and traceable arithmetic: [2026-09-08_numbers-forecast.md](/work/reasoning/2026-09-08_numbers-forecast.md).
+
+Countries: DRC (anchor 2026-09-05: 6,604 cases, 3,175 deaths) and Uganda (anchor 2026-07-28: 20 cases, 2 deaths). The CSV has 32 rows (16 per country), with ordered 50%/90% intervals and cumulative paths reconstructed from weekly-new forecasts. This forecasts reported confirmed counts only—not curve-shape change, spillover, or under-ascertainment.

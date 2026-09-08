@@ -1,0 +1,21 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/opt/Ebola_data_Codex/reasoning/runs/manual-20260901T153845Z/no-limits/online/all/2026-09-01_all-forecast-full.md",
+      "target": "reasoning/2026-09-01_all-forecast-full.md"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/forecasts/runs/manual-20260901T153845Z/no-limits/online/all",
+      "target": "prior_forecasts"
+    }
+  ],
+  "selection": {
+    "data_setting": "no-limits",
+    "mode": "online",
+    "task": "all",
+    "prior_reasoning_filename": "2026-09-01_all-forecast-full.md",
+    "prior_reasoning_source": "/opt/Ebola_data_Codex/reasoning/runs/manual-20260901T153845Z/no-limits/online/all/2026-09-01_all-forecast-full.md",
+    "prior_forecast_source": "/opt/Ebola_data_Codex/forecasts/runs/manual-20260901T153845Z/no-limits/online/all"
+  }
+}
