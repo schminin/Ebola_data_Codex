@@ -1156,5 +1156,50 @@
     "date_published": null,
     "date_accessed": "2026-09-01",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Nature Medicine (via PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42277463/",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-09-08",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.20.26360976v1.full",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-09-08",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.17.26360567v1.full",
+    "date_published": "2026-08-17",
+    "date_accessed": "2026-09-08",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.07.21.26358330v2",
+    "date_published": "2026-09-04",
+    "date_accessed": "2026-09-08",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/es/regions/east-horn-and-southern-africa?field_component2_target_id_verf=All&field_country2_target_id_verf=All&field_dataset_region_target_id_verf=All&field_regional_dataset_value=All&field_snapshot_date_value=&field_snapshot_date_value_1=&page=0&title=",
+    "date_published": null,
+    "date_accessed": "2026-09-08",
+    "status": "skipped"
   }
 ]

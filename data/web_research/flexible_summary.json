@@ -3075,5 +3075,60 @@
     "flexible_description": "IOM DTM provides a weekly Ituri flow-monitoring dashboard for the Ebola response, offering traveller-movement trends at active Flow Monitoring Points and movement analysis linked to health zones with active transmission. For 17-23 August 2026, it recorded 60,248 travellers at seven active points and conducted 4,358 individual interviews; IOM states that the dashboard will be updated weekly and coverage expanded. This is an independent, recurring mobility-data source for downstream analysts, rather than a routine case report.",
     "direction": null,
     "confidence": "high"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.08.20.26360976v1.full",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-09-08",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "eastern DR Congo"
+    ],
+    "starting_date": "2026-09-01",
+    "end_date": null,
+    "topic": "school-system introduction-pressure model evaluation",
+    "domain": "literature",
+    "flexible_description": "A medRxiv preprint posted 20 August 2026 presents an exploratory, scenario-based health-zone model of one-week school-system introduction pressure around the September 2026 school return in eastern DR Congo. In retrospective validation, 13 of 24 (54.2%) previously unaffected health zones that subsequently reported a first confirmed case were among the ten highest mobility-ranked zones, and 18 (75.0%) were among the top 20; random selection was expected to capture about 2.05 and 4.10 events, respectively. The authors state that the outputs are model-implied scenario probabilities rather than calibrated forecasts. This is a single, non-peer-reviewed preprint.",
+    "direction": "mobility ranking captured more later first-case zones than random selection",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.08.17.26360567v1.full",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-09-08",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Africa",
+      "global"
+    ],
+    "starting_date": "2026-03-28",
+    "end_date": "2027-04-30",
+    "topic": "R0 estimate and international spillover scenario projections",
+    "domain": "literature",
+    "flexible_description": "A medRxiv preprint posted 17 August 2026 fitted an epidemic model to cumulative confirmed-case data through 31 July 2026 and identified 28 March as its best-fitting start date for sustained transmission (most likely onset window 31 March-3 April). It estimated R0 at 1.83 (95% CI 1.81-1.84). Its status-quo scenario projected continued growth until the end of April 2027; the model also classified 22 countries as very high importation risk by the end of September under that scenario. These are conditional model outputs from one non-peer-reviewed preprint, not observed transmission measures.",
+    "direction": "status-quo scenario projected continued growth and rising international importation risk",
+    "confidence": "low"
   }
 ]

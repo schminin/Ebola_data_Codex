@@ -1,0 +1,73 @@
+{
+  "bundle": {
+    "available_at": "2026-09-08T00:36:36Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/context-summaries",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/spread-summaries",
+    "data/web_research"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1788827796006680357,
+      "mtime_utc": "2026-09-08T00:36:36.006680Z",
+      "path": "bundle-metadata.json",
+      "sha256": "e4205d246db8054e32dab7233519de740949d290231ad4b8095efbf1a7209137",
+      "size": 140
+    },
+    {
+      "mtime_ns": 1788827799499494000,
+      "mtime_utc": "2026-09-08T00:36:39.499494Z",
+      "path": "data/web_research/acceptance_summary.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788827799499494000,
+      "mtime_utc": "2026-09-08T00:36:39.499494Z",
+      "path": "data/web_research/effectiveness_summary.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788278408603575601,
+      "mtime_utc": "2026-09-01T16:00:08.603576Z",
+      "path": "data/web_research/flexible_screened_sources.json",
+      "sha256": "add914b24589c1e87389ffbb82d8150c9d861c287541bf4cc7af4a06eaeba864",
+      "size": 38502
+    },
+    {
+      "mtime_ns": 1788278439314920309,
+      "mtime_utc": "2026-09-01T16:00:39.314920Z",
+      "path": "data/web_research/flexible_summary.json",
+      "sha256": "fa71ee81e4109c70bab0c6afe96868fa1646960c95fa455370bbad132bd19929",
+      "size": 184998
+    },
+    {
+      "mtime_ns": 1788827799500469291,
+      "mtime_utc": "2026-09-08T00:36:39.500469Z",
+      "path": "data/web_research/other_findings_summary.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1788827799500498086,
+      "mtime_utc": "2026-09-08T00:36:39.500498Z",
+      "path": "data/web_research/screened_sources.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "data/web_research"
+  ]
+}
