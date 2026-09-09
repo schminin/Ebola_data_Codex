@@ -114,6 +114,15 @@
       "filename": "2026-08-23_afro_who_reports.pdf",
       "downloaded": true,
       "downloaded_at": "2026-09-05T07:44:18.382320+00:00"
+    },
+    "449c91dc-5a97-4fc6-8646-b696917acbdb": {
+      "url": "https://iris.who.int/server/api/core/bitstreams/449c91dc-5a97-4fc6-8646-b696917acbdb/content",
+      "source": "afro-listing",
+      "report_date": "2026-09-06",
+      "report_number": "17",
+      "filename": "2026-09-06_afro_who_reports.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-09-09T21:06:46.306201+00:00"
     }
   }
 }
