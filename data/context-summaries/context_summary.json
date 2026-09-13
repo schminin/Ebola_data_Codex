@@ -21753,5 +21753,22 @@
       "end_date" : null,
       "context_description" : "The Rubi Lisanga reference health centre in Buta Health Zone was closed for 23 days, interrupting priority activities.",
       "starting_date" : null
+   },
+   {
+      "source" : [
+         "AfroWHO"
+      ],
+      "report_history" : [
+         {
+            "source" : "AfroWHO",
+            "date_report" : "2026-08-09",
+            "file_name" : "2026-08-09_afro_who_reports.pdf"
+         }
+      ],
+      "category" : "health_system",
+      "location" : "Democratic Republic of the Congo",
+      "starting_date" : "2026-08-09",
+      "end_date" : null,
+      "context_description" : "Delayed remuneration of response personnel was reported in some affected areas, with potential to reduce workforce motivation and disrupt the continuity of community-based interventions and operations at points of entry and control."
    }
 ]

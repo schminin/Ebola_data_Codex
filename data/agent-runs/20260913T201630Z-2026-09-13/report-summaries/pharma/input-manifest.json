@@ -1,0 +1,41 @@
+{
+  "bundle": {
+    "available_at": "2026-09-13T20:22:54Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/pharma-summaries",
+    "data/raw"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1789331247741456138,
+      "mtime_utc": "2026-09-13T20:27:27.741456Z",
+      "path": "bundle-metadata.json",
+      "sha256": "7b676ff91286df19e44a873b6805603595f8717282b79e37b89e14f437cb3739",
+      "size": 128
+    },
+    {
+      "mtime_ns": 1789203688036154390,
+      "mtime_utc": "2026-09-12T09:01:28.036155Z",
+      "path": "data/pharma-summaries/pharma_summary.json",
+      "sha256": "ddf04ca397235d20bacd3566bcc148ccaf128bc7857f9716844940c1a1a58d49",
+      "size": 347883
+    },
+    {
+      "mtime_ns": 1789203688086157183,
+      "mtime_utc": "2026-09-12T09:01:28.086157Z",
+      "path": "data/pharma-summaries/screened_reports.json",
+      "sha256": "31415a1c2a5cff3b485d6b34a4c5737428012563e1cb94a2415975c3d0cd6efb",
+      "size": 30212
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "data/pharma-summaries"
+  ]
+}
