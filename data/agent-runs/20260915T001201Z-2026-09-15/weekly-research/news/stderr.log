@@ -1,0 +1,1 @@
+2026-09-15T00:18:08.677054Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 78, Expected update hunk to start with a @@ context marker, got: ']'

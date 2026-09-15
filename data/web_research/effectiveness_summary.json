@@ -268,7 +268,8 @@
   {
     "source": [
       "STAT News",
-      "Facebook"
+      "Facebook",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -288,16 +289,28 @@
         "date_published": null,
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/14/actualite/sante/les-deces-communautaires-compliquent-encore-la-riposte-contre-ebola-bule",
+        "date_published": "2026-09-14",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo",
-      "Ituri"
+      "Ituri",
+      "Djugu",
+      "Bule",
+      "Fataki"
     ],
     "starting_date": null,
-    "end_date": null,
+    "end_date": "2026-09-13",
     "topic": "testing turnaround and patient transfer delays",
-    "effectiveness_description": "STAT News (22 July 2026, Associated Press) reported a humanitarian worker describing poor coordination between response agencies, delays in transferring patients to treatment centres, and waits of more than four days for some Ebola test results, with patients leaving facilities before being diagnosed. Single-outlet finding. Social-media corroboration from the responder side: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view carries no year, so the date is not fixed here), saying the scale and severity of the outbreak remained unknown because hundreds of samples were awaiting analysis, that the speed of the response was lagging behind the rate of transmission, and that testing capacity had to be expanded immediately. No turnaround time is quantified in the post.",
+    "effectiveness_description": "STAT News (22 July 2026, Associated Press) reported a humanitarian worker describing poor coordination between response agencies, delays in transferring patients to treatment centres, and waits of more than four days for some Ebola test results, with patients leaving facilities before being diagnosed. Single-outlet finding. Social-media corroboration from the responder side: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view carries no year, so the date is not fixed here), saying the scale and severity of the outbreak remained unknown because hundreds of samples were awaiting analysis, that the speed of the response was lagging behind the rate of transmission, and that testing capacity had to be expanded immediately. No turnaround time is quantified in the post. Radio Okapi (14 September 2026, French) adds a current, location-specific transfer constraint: in Bule, Fataki health zone, the only ambulance cannot travel after dark because of insecurity, so people arriving in the evening may wait until the next day for transfer. The report does not quantify how often this occurs or its outcomes.",
     "direction": "not_working",
     "confidence": "low"
   },
@@ -981,7 +994,8 @@
       "Africanews",
       "X/Twitter",
       "Radio Okapi",
-      "Health Policy Watch"
+      "Health Policy Watch",
+      "Actualite.cd"
     ],
     "source_history": [
       {
@@ -1028,6 +1042,24 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/09/12/rdc-lepidemie-debola-franchit-la-barre-des-7-000-cas-et-setend-une-septieme-province",
+        "date_published": "2026-09-12",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/14/actualite/sante/les-deces-communautaires-compliquent-encore-la-riposte-contre-ebola-bule",
+        "date_published": "2026-09-14",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1035,9 +1067,9 @@
       "Ituri"
     ],
     "starting_date": null,
-    "end_date": "2026-08-07",
+    "end_date": "2026-09-13",
     "topic": "share of deaths occurring outside treatment centres",
-    "effectiveness_description": "Al Jazeera (30 July 2026) reports that 63 percent of confirmed deaths over the preceding two weeks occurred outside treatment centres, and that unsafe handling of bodies by residents is contributing to transmission - an indication that isolation and treatment capacity is not reaching most fatal cases. Africanews (25 July 2026) similarly reports that most deaths had occurred in communities rather than treatment centres. Neither outlet gives a comparable earlier baseline, so the trend over time cannot be assessed from these reports. Zone-level datapoint from social media: a Congolese press-review account on X reported on 29 July 2026 (French), citing Radio Okapi, that around 100 people had died of Ebola outside care structures in one week in Mambasa, Ituri, describing it as a signal of persistent difficulties of access to care and of surveillance. This is the largest single-zone community-death figure retrieved in this run and it names a health zone - Mambasa - that does not feature among the zones usually cited as the epicentre (Bunia, Rwampara, Mongbwalu, Nizi), so it flags a possible under-watched hotspot. The figure is second-hand in the post and no denominator, confirmation status or date range beyond \"one week\" is given. Early-August figures point the same way and are somewhat higher. Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya saying 67 percent of deaths in the preceding week occurred in communities rather than in health facilities. Radio Okapi (7 August 2026, French), reporting Ituri provincial response data as at 6 August, says that of 47 deaths recorded in 24 hours, 35 occurred in the community and 12 in treatment centres - about 74 percent outside treatment centres, though this is a single 24-hour snapshot for one province rather than a comparable multi-week average. Taken with the 63 percent reported for the two weeks to 30 July, the share is not improving.",
+    "effectiveness_description": "Al Jazeera (30 July 2026) reports that 63 percent of confirmed deaths over the preceding two weeks occurred outside treatment centres, and that unsafe handling of bodies by residents is contributing to transmission - an indication that isolation and treatment capacity is not reaching most fatal cases. Africanews (25 July 2026) similarly reports that most deaths had occurred in communities rather than treatment centres. Neither outlet gives a comparable earlier baseline, so the trend over time cannot be assessed from these reports. Zone-level datapoint from social media: a Congolese press-review account on X reported on 29 July 2026 (French), citing Radio Okapi, that around 100 people had died of Ebola outside care structures in one week in Mambasa, Ituri, describing it as a signal of persistent difficulties of access to care and of surveillance. This is the largest single-zone community-death figure retrieved in this run and it names a health zone - Mambasa - that does not feature among the zones usually cited as the epicentre (Bunia, Rwampara, Mongbwalu, Nizi), so it flags a possible under-watched hotspot. The figure is second-hand in the post and no denominator, confirmation status or date range beyond \"one week\" is given. Early-August figures point the same way and are somewhat higher. Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya saying 67 percent of deaths in the preceding week occurred in communities rather than in health facilities. Radio Okapi (7 August 2026, French), reporting Ituri provincial response data as at 6 August, says that of 47 deaths recorded in 24 hours, 35 occurred in the community and 12 in treatment centres - about 74 percent outside treatment centres, though this is a single 24-hour snapshot for one province rather than a comparable multi-week average. Actualite.cd (12 September 2026, French), reporting an official daily report for 10 September, again found that a majority of reported deaths that day occurred in the community; it also said some bodies in Ituri could not be sampled because teams and supplies were insufficient. Radio Okapi (14 September, reporting a health official contacted the prior day) separately reported several community deaths each day in Bule, Fataki health zone, alongside difficulties securing bodies and arranging safe burials. These later reports reinforce a persistent reach problem but provide no comparable denominator, so they do not establish a province-wide trend.",
     "direction": "not_working",
     "confidence": "high"
   },
@@ -2077,6 +2109,67 @@
     "end_date": null,
     "topic": "school prevention coverage after reopening",
     "effectiveness_description": "AP (1 September 2026) reported low turnout at some public schools in Ituri, a parent saying she saw no increased prevention measures, and constraints from inadequate clean water and funding. El País (5 September 2026) reported that in-person classes resumed even in high-risk areas after a previously announced remote-learning plan was reversed, while available funding did not cover all schools selected for basic water, sanitation and hygiene support. Neither outlet reported transmission outcomes in schools, so implementation impact remains too early to assess.",
+    "direction": "too_early",
+    "confidence": "med"
+  }
+  ,
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/14/actualite/sante/ituri-les-activites-de-riposte-contre-ebola-suspendues-dans-la-zone-de",
+        "date_published": "2026-09-14",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Djugu", "Damas"],
+    "starting_date": "2026-09-13",
+    "end_date": null,
+    "topic": "Damas response-work stoppage over arrears and protective supplies",
+    "effectiveness_description": "Radio Okapi (14 September 2026, French) reported that Ebola-response activities in Damas health zone, Djugu, had been completely suspended since 13 September after health workers stopped work over three months of unpaid risk bonuses and services, as well as irregular supplies of protective equipment. The outlet reported that the stoppage included patient care, treatment-centre maintenance, contact follow-up, safe-burial work and prevention outreach. It did not report when work would resume or any response-authority decision, so this is a current interruption of response capacity rather than a measured transmission effect.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi", "Actualite.cd"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/11/actualite/sante/ebola-en-rdc-lepidemie-sous-controle-assure-lequipe-de-riposte",
+        "date_published": "2026-09-11",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/09/12/rdc-le-gouvernement-affirme-que-lepidemie-debola-est-sous-controle-et-que-le-pic-est",
+        "date_published": "2026-09-12",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/09/13/ebola-en-rdc-judith-suminwa-enjoint-lequipe-de-riposte-de-redoubler-de-vigilance-et",
+        "date_published": "2026-09-13",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": "2026-08-17",
+    "end_date": "2026-09-13",
+    "topic": "officially reported national downtrend requiring continued verification",
+    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness.",
     "direction": "too_early",
     "confidence": "med"
   }

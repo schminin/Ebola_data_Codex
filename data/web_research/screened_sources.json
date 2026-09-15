@@ -1399,4 +1399,149 @@
     "date_published": "2026-08-28",
     "date_accessed": "2026-09-08"
   }
+  ,
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-africa-spread-ituri-58a2b25c752eaa8344ff16564a8e3547",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-africa-cdc-spreading-beyond-ituri-d89532548b1b41245892d7e0cbe594d3",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/11/actualite/sante/ebola-en-rdc-lepidemie-sous-controle-assure-lequipe-de-riposte",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/09/12/rdc-le-gouvernement-affirme-que-lepidemie-debola-est-sous-controle-et-que-le-pic-est",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/13/ebola-en-rdc-judith-suminwa-enjoint-lequipe-de-riposte-de-redoubler-de-vigilance-et",
+    "date_published": "2026-09-13",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/14/actualite/sante/les-deces-communautaires-compliquent-encore-la-riposte-contre-ebola-bule",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/13/ituri-iracan-denonce-des-defaillances-dans-la-surveillance-epidemiologique-face-ebola",
+    "date_published": "2026-09-13",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/12/ebola-le-cousp-note-des-avancees-dans-la-surveillance-grace-la-vaccination",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/12/rdc-lepidemie-debola-franchit-la-barre-des-7-000-cas-et-setend-une-septieme-province",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/14/actualite/sante/ituri-les-activites-de-riposte-contre-ebola-suspendues-dans-la-zone-de",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/13/actualite/sante/ebola-louganda-impose-une-quarantaine-de-21-jours-aux-eleves-en",
+    "date_published": "2026-09-13",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/13/actualite/sante/ebola-djugu-trois-cas-confirmes-au-site-de-deplaces-de-la-plaine-de-savo",
+    "date_published": "2026-09-13",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vSjo2P4seIA",
+    "date_published": "2026-05-22",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iTh-oG5gedc",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.noodl3.net/MinSanteRDC",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://remaja.twstalker.com/CRECMVE17",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.noodl3.net/remeddrc",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://mobile.twstalker.com/UgandaRedCross/status/2085287546943074712",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  }
 ]

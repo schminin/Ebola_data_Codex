@@ -1891,5 +1891,52 @@
     "acceptance_description": "Two French local-media/community-radio posts reported that the public-primary-school teachers' union in Mambasa 3 sought a temporary halt to classes after a 5 September meeting in Nia-Nia, citing fear of Ebola exposure and inadequate school safeguards. Radio Moto described the union as suspending the return to school until the outbreak is sufficiently controlled and suitable safeguards are available; Bunia Actualité described it as requesting a suspension. The posts record the union's conditional opposition to continuing in-person schooling, not a formal closure, province-wide teacher position, or actual attendance rate.",
     "direction": "falling_acceptance",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.noodl3.net/MinSanteRDC",
+        "date_published": "2026-08-31",
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://remaja.twstalker.com/CRECMVE17",
+        "date_published": null,
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.noodl3.net/remeddrc",
+        "date_published": null,
+        "date_accessed": "2026-09-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Irumu",
+      "Baboa-Bakoe",
+      "Mambasa"
+    ],
+    "starting_date": "2026-08-31",
+    "end_date": null,
+    "topic": "community-leader commitments to counter rumours and cooperate with response teams",
+    "acceptance_description": "French-language posts on official response and local NGO X/Twitter accounts documented public community-engagement commitments in Ituri. A Ministry of Health post dated 31 August said that Bira notables, women, young people and civil-society representatives in Baboa-Bakoe (Irumu) used a proximity dialogue to raise concerns, obtain answers and better understand the response; the account framed this as strengthening trust with field teams. The response communication account separately reported that leaders in Baboa-Bakoe and Mambasa committed to counter rumours, mobilise communities and cooperate with response teams. These are organiser- and leader-facing reports of pledges and dialogue, not independent evidence of wider adherence, earlier care-seeking or a sustained reduction in resistance.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
   }
 ]
