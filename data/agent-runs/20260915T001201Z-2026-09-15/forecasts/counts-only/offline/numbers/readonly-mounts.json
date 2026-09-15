@@ -1,0 +1,37 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily.csv",
+      "target": "data/processed/DRC_numerical_data_daily.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily_metadata.json",
+      "target": "data/processed/DRC_numerical_data_daily_metadata.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/outdated_INSP_reports.csv",
+      "target": "data/processed/outdated_INSP_reports.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/uganda",
+      "target": "data/processed/uganda"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/reasoning/runs/20260908T001201Z-2026-09-08/counts-only/offline/numbers/2026-09-08_numbers-forecast.md",
+      "target": "reasoning/2026-09-08_numbers-forecast.md"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/forecasts/runs/20260908T001201Z-2026-09-08/counts-only/offline/numbers",
+      "target": "prior_forecasts"
+    }
+  ],
+  "selection": {
+    "data_setting": "counts-only",
+    "mode": "offline",
+    "task": "numbers",
+    "prior_reasoning_filename": "2026-09-08_numbers-forecast.md",
+    "prior_reasoning_source": "/opt/Ebola_data_Codex/reasoning/runs/20260908T001201Z-2026-09-08/counts-only/offline/numbers/2026-09-08_numbers-forecast.md",
+    "prior_forecast_source": "/opt/Ebola_data_Codex/forecasts/runs/20260908T001201Z-2026-09-08/counts-only/offline/numbers"
+  }
+}

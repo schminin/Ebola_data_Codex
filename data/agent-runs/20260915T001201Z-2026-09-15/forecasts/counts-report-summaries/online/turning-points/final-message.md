@@ -1,0 +1,5 @@
+Completed [forecast CSV](/work/forecasts/turning_points/2026-09-15_full.csv) and [reasoning artifact](/work/reasoning/2026-09-15_turning-point-forecast-full.md).
+
+Assessed: DRC and Uganda. Anchors: DRC—7,200 cases and 3,475 deaths on 2026-09-12; Uganda—20 cases and 2 deaths on 2026-07-28.
+
+DRC’s most likely regime remains continued mild acceleration; `any_substantial_change` ranges from 0.41 to 0.55 for cases and 0.30 to 0.45 for deaths across the four endpoint snapshots. Uganda’s most likely regime is continued reported quiescence; its case-change probability is 0.18–0.28, chiefly possible reacceleration, while the stale dashboard makes the apparent zero-incidence plateau a reporting-freshness caveat. These are probabilities of curve-shape regimes, not count, spillover, or under-ascertainment forecasts.

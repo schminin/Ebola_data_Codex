@@ -1,0 +1,2 @@
+2026-09-15T02:36:11.800971Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-09-15_all-forecast.md:
+The corresponding local-transmission aggregate values are 0.078, 0.143, 0.238, and 0.359; they are non-decreasing, below the imported aggregates, and above the largest individual local probability at each horizon.

@@ -1,0 +1,3 @@
+Wrote the forecast CSV: [2026-09-15.csv](/work/forecasts/numbers/2026-09-15.csv) and supporting arithmetic/source record: [2026-09-15_numbers-forecast.md](/work/reasoning/2026-09-15_numbers-forecast.md).
+
+It covers DRC (anchor 2026-09-12: 7,200 confirmed cases, 3,475 deaths) and Uganda (anchor 2026-07-28: 20 cases, 2 deaths), with 32 validated rows. DRC’s central path is near-level/slightly declining from recent weekly reported counts; Uganda retains a zero central path with broad upper uncertainty due to stale data. This forecasts reported confirmed counts only—not curve-shape change, spillover, or under-ascertainment.

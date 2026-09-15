@@ -1,0 +1,3 @@
+Completed the forecast CSV: [2026-09-15.csv](/work/forecasts/numbers/2026-09-15.csv) and its evidence/calculation record: [2026-09-15_numbers-forecast.md](/work/reasoning/2026-09-15_numbers-forecast.md).
+
+Countries: DRC (anchor 2026-09-12: 7,200 cases, 3,475 deaths) and Uganda (anchor 2026-07-28: 20 cases, 2 deaths). The DRC median maintains the latest reported weekly level with broadening uncertainty; Uganda retains a zero central path but non-zero reporting upside because its evidence is stale. This forecasts reported counts only, not curve-shape change, spillover, or under-ascertainment.

@@ -1,0 +1,65 @@
+{
+  "bundle": {
+    "available_at": "2026-09-15T00:49:06Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/processed",
+    "data/processed/uganda",
+    "prior_forecasts",
+    "reasoning"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1789433346555414225,
+      "mtime_utc": "2026-09-15T00:49:06.555414Z",
+      "path": "bundle-metadata.json",
+      "sha256": "e5d21bac6530e28184744606b464b15d83dc3c336dd0dcc03f5817c4fd22272d",
+      "size": 123
+    },
+    {
+      "mtime_ns": 1789436046619968163,
+      "mtime_utc": "2026-09-15T01:34:06.619968Z",
+      "path": "data/processed/DRC_numerical_data_daily.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1789436046619968163,
+      "mtime_utc": "2026-09-15T01:34:06.619968Z",
+      "path": "data/processed/DRC_numerical_data_daily_metadata.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1789436046621067005,
+      "mtime_utc": "2026-09-15T01:34:06.621067Z",
+      "path": "data/processed/outdated_INSP_reports.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1789436046621142310,
+      "mtime_utc": "2026-09-15T01:34:06.621142Z",
+      "path": "reasoning/2026-09-08_spread-forecast.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1789433346555453325,
+      "mtime_utc": "2026-09-15T00:49:06.555453Z",
+      "path": "run-context.json",
+      "sha256": "f95c7c3052972bc6a62cbc89b716cbacb46f983b49f9d86bd85a8faaba44fd42",
+      "size": 282
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "forecasts",
+    "reasoning"
+  ]
+}

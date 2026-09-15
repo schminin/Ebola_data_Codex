@@ -1,0 +1,3 @@
+Completed: [forecast CSV](/work/forecasts/numbers/2026-09-15_full.csv) and [reasoning note](/work/reasoning/2026-09-15_numbers-forecast-full.md).
+
+Countries and anchors: DRC — 12 Sep, 7,200 confirmed cases / 3,475 deaths; Uganda — 28 Jul, 20 cases / 2 deaths. DRC’s median +4 cumulative forecast is 9,690 cases and 4,723 deaths; Uganda retains a zero median-growth path because its frozen reporting is stale, with widening upper uncertainty. This forecasts reported counts only, not curve-shape change, spillover, or under-ascertainment.
