@@ -893,6 +893,15 @@
         "date_published": null,
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "epiforecasts (BVDOutbreakSize)",
+        "source_type": "dataset",
+        "url": "https://epiforecasts.io/BVDOutbreakSize/stable/analysis",
+        "date_published": null,
+        "date_accessed": "2026-09-15",
+        "language": "en"
       }
     ],
     "geography": [
@@ -903,7 +912,7 @@
     "end_date": null,
     "topic": "live Bayesian outbreak-size nowcast (epiforecasts)",
     "domain": "data-source",
-    "flexible_description": "BVDOutbreakSize is a live, continuously re-run Bayesian analysis maintained by Sam Abbott, Kath Sherratt, Samuel Brand and Sebastian Funk that estimates the current true size of the 2026 DRC Bundibugyo outbreak, including unreported infections. It fits a discrete-time renewal process on a daily grid, jointly fitting DRC suspected cases, deaths, laboratory-confirmed cases and cases exported to Uganda in a single posterior, and estimates latent infections, symptom onsets, deaths, case-fatality ratios and ascertainment rates for each surveillance stream, plus one-week-ahead forecasts. Inputs are INSP situation reports (DRC) and WHO situation reports and Disease Outbreak News (Uganda exportations). Outputs are CSVs, plots, thinned posterior draws and a rendered report at https://epiforecasts.io/BVDOutbreakSize/stable/, rebuilt automatically on each push with model outputs published as GitHub Releases. The README notes the model code was initially drafted by a language model and then reviewed and revised under human oversight. WHO's event page links to this as an external outbreak-size estimation report.",
+    "flexible_description": "BVDOutbreakSize is a live, continuously re-run Bayesian analysis maintained by Sam Abbott, Kath Sherratt, Samuel Brand and Sebastian Funk that estimates the current true size of the 2026 DRC Bundibugyo outbreak, including unreported infections. It offers rendered reports, CSVs, plots, posterior draws and one-week-ahead forecasts at https://epiforecasts.io/BVDOutbreakSize/stable/, automatically rebuilt as data arrive and released through GitHub. Its 4 September 2026 update (data through 1 September) notes that two previously used INSP streams are now frozen because the daily new-suspected-case series ceased on 6 August and the treatment-centre patient-movement table was dropped on 3 August; other streams continue. The source explicitly says recent estimates therefore rest on fewer streams than earlier ones. The authors say the code was drafted by a language model and reviewed and revised under human oversight; it is an external model, not an official estimate.",
     "direction": null,
     "confidence": "high"
   },
@@ -1843,6 +1852,15 @@
         "date_published": "2026-07-20",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "OCHA",
+        "source_type": "institutional",
+        "url": "https://www.unocha.org/news/time-not-our-side-un-relief-chief-warns-ebola-spreads-drc",
+        "date_published": "2026-09-01",
+        "date_accessed": "2026-09-15",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1853,7 +1871,7 @@
     "end_date": null,
     "topic": "CERF allocations for response and cross-border readiness",
     "domain": "economic",
-    "flexible_description": "OCHA daily update of 20 July 2026 quantifies Central Emergency Response Fund (CERF) financing for the outbreak: at the end of June the Emergency Relief Coordinator allocated US$2 million from CERF to strengthen Ebola operational readiness in Burundi, reaching more than 215,000 people; since the outbreak began CERF has allocated a total of US$24 million for rapid response and early action in countries at high risk of cross-border spread; and this forms part of the Emergency Relief Coordinator's broader commitment to allocate up to US$60 million from CERF to accelerate the response in DRC and support preparedness in at-risk neighbouring countries.",
+    "flexible_description": "OCHA's 20 July 2026 update reported US$24 million in CERF allocations for rapid response and early action in countries at high risk of cross-border spread, within a commitment of up to US$60 million for DRC response and neighbouring-country preparedness. In a 1 September OCHA briefing, the Emergency Relief Coordinator reported that more than US$57 million had by then been allocated from CERF for response and preparedness in the DRC and neighbouring countries. This is a funding-status update; operational activity details are not reproduced.",
     "direction": null,
     "confidence": "high"
   },
@@ -1870,6 +1888,15 @@
         "date_published": "2026-07-20",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "OCHA",
+        "source_type": "institutional",
+        "url": "https://www.unocha.org/news/time-not-our-side-un-relief-chief-warns-ebola-spreads-drc",
+        "date_published": "2026-09-01",
+        "date_accessed": "2026-09-15",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1879,7 +1906,7 @@
     "end_date": "2026-12-31",
     "topic": "revised Humanitarian Response Plan requirement",
     "domain": "economic",
-    "flexible_description": "OCHA daily update of 20 July 2026 reports that in the preceding week the UN and humanitarian partners launched a revised 2026 Humanitarian Response Plan for the DRC, raising funding requirements from US$1.4 billion to US$2.3 billion in response to growing humanitarian needs including those linked to the Ebola outbreak, with the plan aiming to provide life-saving assistance to 10.7 million people through the end of the year. OCHA states needs continue to outpace available resources and calls for increased international support.",
+    "flexible_description": "OCHA's 20 July 2026 update reported a revised DRC 2026 Humanitarian Response Plan requirement of US$2.3 billion, aiming to assist 10.7 million people through year-end. In its 1 September briefing, OCHA cited a US$2.1 billion 2026 plan, including US$300 million for Ebola-related activities, and said more than US$1 billion had been secured while half the funding gap remained. The later briefing does not explain the difference from the July figure; both are reported here as OCHA's stated funding positions.",
     "direction": null,
     "confidence": "high"
   },
@@ -3130,5 +3157,41 @@
     "flexible_description": "A medRxiv preprint posted 17 August 2026 fitted an epidemic model to cumulative confirmed-case data through 31 July 2026 and identified 28 March as its best-fitting start date for sustained transmission (most likely onset window 31 March-3 April). It estimated R0 at 1.83 (95% CI 1.81-1.84). Its status-quo scenario projected continued growth until the end of April 2027; the model also classified 22 countries as very high importation risk by the end of September under that scenario. These are conditional model outputs from one non-peer-reviewed preprint, not observed transmission measures.",
     "direction": "status-quo scenario projected continued growth and rising international importation risk",
     "confidence": "low"
+  },
+  {
+    "source": ["medRxiv"],
+    "source_history": [{"agent": "flexible", "source": "medRxiv", "source_type": "literature", "url": "https://www.medrxiv.org/content/10.64898/2026.09.05.26362336v1", "date_published": "2026-09-08", "date_accessed": "2026-09-15", "language": "en"}],
+    "geography": ["DR Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "open-source nowcast validation",
+    "domain": "literature",
+    "flexible_description": "A medRxiv preprint posted 8 September 2026 evaluated an open-source nowcast against later official DRC outbreak totals in a real-time backtest spanning roughly ten weeks. It reports that when the latest official figure was four to five days old for cases or about six days old for deaths, the nowcast was more accurate than simple extrapolation; at a one-week case lag, median error fell from 12.6% to 3.9%. The reported advantage was concentrated at trend changes, while performance was comparable during steady periods; the author also cautions that fast-growth estimates have an asymmetric downside tail. This is a single, non-peer-reviewed preprint and the author discloses a commercial interest in the monitoring system used.",
+    "direction": "open-source nowcasting outperformed simple extrapolation when official data were stale",
+    "confidence": "low"
+  },
+  {
+    "source": ["medRxiv"],
+    "source_history": [{"agent": "flexible", "source": "medRxiv", "source_type": "literature", "url": "https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v1", "date_published": "2026-08-22", "date_accessed": "2026-09-15", "language": "en"}],
+    "geography": ["DR Congo", "Ituri", "North Kivu", "Haut-Uele", "Mongbwalu", "Bunia", "Rwampara", "Katwa", "Butembo"],
+    "starting_date": "2026-08-06",
+    "end_date": "2026-08-06",
+    "topic": "subnational Rt heterogeneity estimates",
+    "domain": "literature",
+    "flexible_description": "A medRxiv preprint posted 22 August 2026 reports divergent subnational Rt estimates for the week of 6 August despite a national estimate near the epidemic threshold. Its hierarchical estimates were 0.91 (95% credible interval 0.68-1.24) for Ituri, 1.23 (0.87-1.72) for North Kivu and 1.79 (1.24-2.67) for Haut-Uele. Within Ituri, Mongbwalu was estimated at 0.36 (0.17-0.74) while Bunia and Rwampara remained at or above the threshold; in North Kivu, Katwa was estimated at 1.39 (0.85-1.99) and Butembo at 0.64 (0.23-1.38). These are model-derived, spatially disaggregated estimates from one non-peer-reviewed preprint, not observed measures.",
+    "direction": "modelled transmission intensity varied materially across provinces and health zones",
+    "confidence": "low"
+  },
+  {
+    "source": ["United Nations Development Programme"],
+    "source_history": [{"agent": "flexible", "source": "United Nations Development Programme", "source_type": "institutional", "url": "https://www.undp.org/speeches/donor-roundtable-ebola-response", "date_published": "2026-09-01", "date_accessed": "2026-09-15", "language": "en"}],
+    "geography": ["DR Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "socioeconomic poverty-risk assessment",
+    "domain": "economic",
+    "flexible_description": "At a 1 September 2026 donor roundtable, UNDP stated that its Socio-Economic Assessment estimated that the outbreak could push nearly one million additional people into poverty in the DRC. UNDP framed this as a conditional development impact alongside disruption to livelihoods and basic services; the speech does not give a time horizon, model specification, or underlying poverty baseline.",
+    "direction": "conditional increase in poverty risk",
+    "confidence": "med"
   }
 ]

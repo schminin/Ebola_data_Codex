@@ -1,0 +1,74 @@
+2026-09-15T00:45:32.716704Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/flexible_summary.json:
+  }
+]
+   "direction": "open-source nowcasting outperformed simple extrapolation when official data were stale",
+   "confidence": "low"
+ },
+ {
+   "source": [
+     "medRxiv"
+   ],
+   "source_history": [
+     {
+       "agent": "flexible",
+       "source": "medRxiv",
+       "source_type": "literature",
+       "url": "https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v1",
+       "date_published": "2026-08-22",
+       "date_accessed": "2026-09-15",
+       "language": "en"
+     }
+   ],
+   "geography": [
+     "DR Congo",
+     "Ituri",
+     "North Kivu",
+     "Haut-Uele",
+     "Mongbwalu",
+     "Bunia",
+     "Rwampara",
+     "Katwa",
+     "Butembo"
+   ],
+   "starting_date": "2026-08-06",
+   "end_date": "2026-08-06",
+   "topic": "subnational Rt heterogeneity estimates",
+   "domain": "literature",
+   "flexible_description": "A medRxiv preprint posted 22 August 2026 reports divergent subnational Rt estimates for the week of 6 August despite a national estimate near the epidemic threshold. Its hierarchical estimates were 0.91 (95% credible interval 0.68-1.24) for Ituri, 1.23 (0.87-1.72) for North Kivu and 1.79 (1.24-2.67) for Haut-Uele. Within Ituri, Mongbwalu was estimated at 0.36 (0.17-0.74) while Bunia and Rwampara remained at or above the threshold; in North Kivu, Katwa was estimated at 1.39 (0.85-1.99) and Butembo at 0.64 (0.23-1.38). These are model-derived, spatially disaggregated estimates from one non-peer-reviewed preprint, not observed measures.",
+   "direction": "modelled transmission intensity varied materially across provinces and health zones",
+   "confidence": "low"
+ },
+ {
+   "source": [
+     "United Nations Development Programme"
+   ],
+   "source_history": [
+     {
+       "agent": "flexible",
+       "source": "United Nations Development Programme",
+       "source_type": "institutional",
+       "url": "https://www.undp.org/speeches/donor-roundtable-ebola-response",
+       "date_published": "2026-09-01",
+       "date_accessed": "2026-09-15",
+       "language": "en"
+     }
+   ],
+   "geography": [
+     "DR Congo"
+   ],
+   "starting_date": null,
+   "end_date": null,
+   "topic": "socioeconomic poverty-risk assessment",
+   "domain": "economic",
+   "flexible_description": "At a 1 September 2026 donor roundtable, UNDP stated that its Socio-Economic Assessment estimated that the outbreak could push nearly one million additional people into poverty in the DRC. UNDP framed this as a conditional development impact alongside disruption to livelihoods and basic services; the speech does not give a time horizon, model specification, or underlying poverty baseline.",
+   "direction": "conditional increase in poverty risk",
+   "confidence": "med"
+ }
+2026-09-15T00:46:02.671778Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/flexible_summary.json:
+    "direction": "status-quo scenario projected continued growth and rising international importation risk",
+    "confidence": "low"
+  }
+]
+   "direction": "open-source nowcasting outperformed simple extrapolation when official data were stale",
+   "confidence": "low"
+   "direction": "modelled transmission intensity varied materially across provinces and health zones",

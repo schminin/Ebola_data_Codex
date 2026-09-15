@@ -1201,5 +1201,68 @@
     "date_published": null,
     "date_accessed": "2026-09-08",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "epiforecasts (BVDOutbreakSize)",
+    "url": "https://epiforecasts.io/BVDOutbreakSize/stable/analysis",
+    "date_published": null,
+    "date_accessed": "2026-09-15",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.09.05.26362336v1",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-15",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v1",
+    "date_published": "2026-08-22",
+    "date_accessed": "2026-09-15",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "United Nations Development Programme",
+    "url": "https://www.undp.org/speeches/donor-roundtable-ebola-response",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-15",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "OCHA",
+    "url": "https://www.unocha.org/news/time-not-our-side-un-relief-chief-warns-ebola-spreads-drc",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-15",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON617",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO",
+    "url": "https://www.who.int/publications/i/item/B09884",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-15",
+    "status": "skipped"
   }
 ]
