@@ -3122,6 +3122,12 @@ FORECAST_PRIOR_STEMS = {
 }
 FORECAST_INDEX_REL = "forecasts/index.jsonl"
 FORECAST_INDEX_SCHEMA = "forecast-index-v1"
+PERSISTENT_CODE_SUFFIXES = (".awk", ".ipynb", ".jl", ".py", ".r", ".sh", ".sql")
+TMP_CODE_REFERENCE_RE = re.compile(
+    r"(?<![A-Za-z0-9_.-])(?:/work/)?tmp/[A-Za-z0-9._/-]+"
+    r"\.(?:awk|ipynb|jl|py|r|sh|sql)\b",
+    re.IGNORECASE,
+)
 
 
 def utc_now() -> str:
@@ -3560,7 +3566,7 @@ def make_prompt(
 - Prior forecast CSV outputs for this exact setting, mode, and task, when available, are mounted read-only below `prior_forecasts/`. Use them only as previous forecast solutions for comparison and calibration; do not copy them as current outputs.
 - The current directory is a repository-shaped isolated workspace. Use the original `data/...`, `forecasts/...`, and `reasoning/...` paths exactly for current inputs and outputs.
 - Treat absent data directories as unavailable. Do not reconstruct omitted current-outbreak data from the internet.
-- Write persistent results only below: **{output_paths}**. Put temporary files, generated code, caches, and intermediate calculations below `tmp/`.
+- Write persistent results only below: **{output_paths}**. Put reproducibility scripts, validation scripts, or other generated code cited by the reasoning below `reasoning/code/`, and cite that persistent path in the Markdown. Put caches and throwaway intermediate calculations below `tmp/`.
 - Do not create symbolic links or executable files outside `tmp/`.
 - Do not run Git commands. The host publishes validated output after the task succeeds.
 {extra_contract}"""
@@ -4837,6 +4843,19 @@ def relative_files(directory: Path, suffix: str) -> list[str]:
     )
 
 
+def relative_files_with_suffixes(directory: Path, suffixes: tuple[str, ...]) -> list[str]:
+    if not directory.is_dir() or directory.is_symlink():
+        return []
+    normalized = tuple(suffix.lower() for suffix in suffixes)
+    return sorted(
+        path.relative_to(REPO).as_posix()
+        for path in directory.rglob("*")
+        if path.is_file()
+        and not path.is_symlink()
+        and path.suffix.lower() in normalized
+    )
+
+
 def collect_forecast_index_entries() -> list[dict[str, object]]:
     """Build a query-friendly index from canonical run-rooted forecast output.
 
@@ -4894,6 +4913,9 @@ def collect_forecast_index_entries() -> list[dict[str, object]]:
             "audit_dir": audit_rel,
             "forecast_files": relative_files(forecast_dir, ".csv"),
             "reasoning_files": relative_files(reasoning_dir, ".md"),
+            "reasoning_code_files": relative_files_with_suffixes(
+                reasoning_dir, PERSISTENT_CODE_SUFFIXES
+            ),
         }
 
     for run_id, payload in manifests.items():
@@ -5133,6 +5155,27 @@ def validate_forecast_result(
         validation_fail(
             f"{setting}/{mode}/{task} produced {csv_count} CSV(s) "
             f"and {reasoning_count} reasoning file(s)"
+        )
+
+    tmp_code_references: list[str] = []
+    for path in sorted(reasoning_dir.rglob("*.md")):
+        try:
+            text = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            text = path.read_text(encoding="utf-8", errors="replace")
+        matches = sorted(set(TMP_CODE_REFERENCE_RE.findall(text)))
+        if matches:
+            display = ", ".join(matches[:5])
+            if len(matches) > 5:
+                display += ", ..."
+            tmp_code_references.append(
+                f"{path.relative_to(reasoning_dir).as_posix()}: {display}"
+            )
+    if tmp_code_references:
+        validation_fail(
+            f"{setting}/{mode}/{task} reasoning cites generated code in disposable "
+            f"tmp/: {'; '.join(tmp_code_references)}. Move cited reproducibility "
+            "scripts under reasoning/code/ and update the Markdown reference."
         )
 
 
