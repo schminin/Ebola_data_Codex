@@ -11,7 +11,7 @@
     "province": null,
     "location": "DRC",
     "spread_pathway": null,
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": "2026-05-14",
     "status": "active",
     "report_history": [
@@ -789,6 +789,16 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ]
   },
@@ -804,7 +814,7 @@
     "province": "Ituri",
     "spread_pathway": null,
     "location": "Ituri",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": "2026-05-14",
     "status": "active",
     "report_history": [
@@ -1577,6 +1587,16 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ]
   },
@@ -1593,7 +1613,7 @@
     "spread_pathway": null,
     "province": "Ituri",
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "status": "active",
     "report_history": [
       {
@@ -2170,11 +2190,21 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ]
   },
   {
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": "2026-05-14",
     "report_history": [
       {
@@ -2771,6 +2801,16 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
@@ -3408,11 +3448,21 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-09-13"
+    "last_confirmed_case_date": "2026-09-15"
   },
   {
     "status": "ended",
@@ -4178,7 +4228,7 @@
   },
   {
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "report_history": [
       {
         "date_report": "2026-05-18",
@@ -4929,6 +4979,16 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
@@ -4945,7 +5005,7 @@
     "spread_pathway": "Not explicitly stated for the province's initial introduction; WHO reported anecdotally on 14 June 2026 that some patients may have travelled from Ituri to North Kivu while already severely ill, arriving during the later stages of disease progression."
   },
   {
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": null,
     "status": "active",
     "report_history": [
@@ -5418,6 +5478,16 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "source": [
@@ -5964,10 +6034,15 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ],
     "status": "active",
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-14",
     "first_case_date": null
   },
   {
@@ -6968,11 +7043,21 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
     "first_case_date": "2026-05-21",
-    "last_confirmed_case_date": "2026-09-13"
+    "last_confirmed_case_date": "2026-09-15"
   },
   {
     "province": "Ituri",
@@ -8314,10 +8399,15 @@
         "source": "INSP",
         "file_name": "2026-09-09_INSP_report.pdf",
         "date_report": "2026-09-10"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "first_case_date": "2026-05-24",
-    "last_confirmed_case_date": "2026-09-09"
+    "last_confirmed_case_date": "2026-09-15"
   },
   {
     "location": "Kalunguta",
@@ -8662,7 +8752,7 @@
     "spread_pathway": null,
     "location": "Beni",
     "province": "North Kivu",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": null,
     "status": "active",
     "report_history": [
@@ -9055,12 +9145,22 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ]
   },
   {
     "first_case_date": "2026-05-28",
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-15",
     "report_history": [
       {
         "date_report": "2026-05-29",
@@ -9251,6 +9351,11 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
@@ -9809,10 +9914,15 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ],
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-14",
     "location": "Komanda",
     "spread_pathway": null,
     "province": "Ituri",
@@ -9838,7 +9948,7 @@
     "spread_pathway": null,
     "province": "Ituri",
     "first_case_date": "2026-05-29",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-14",
     "report_history": [
       {
         "file_name": "Draft_SitRep_MVE_RDC_NA°015_29_05_2026.pdf",
@@ -10224,12 +10334,17 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ],
     "status": "active"
   },
   {
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": null,
     "status": "active",
     "report_history": [
@@ -10587,6 +10702,16 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "source": [
@@ -11409,11 +11534,21 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
     "first_case_date": "2026-06-09",
-    "last_confirmed_case_date": "2026-09-13"
+    "last_confirmed_case_date": "2026-09-15"
   },
   {
     "source": [
@@ -11646,9 +11781,19 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": "2026-06-10"
   },
   {
@@ -12091,10 +12236,20 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "first_case_date": "2026-06-13",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-15",
     "province": "Ituri",
     "spread_pathway": null,
     "location": "Nia-Nia",
@@ -12423,9 +12578,14 @@
         "date_report": "2026-09-02",
         "source": "INSP",
         "file_name": "2026-09-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
-    "last_confirmed_case_date": "2026-09-01",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": "2026-06-16"
   },
   {
@@ -12440,7 +12600,7 @@
     "province": "North Kivu",
     "location": "Musienene",
     "spread_pathway": null,
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-14",
     "first_case_date": "2026-06-16",
     "status": "active",
     "report_history": [
@@ -12733,6 +12893,11 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ]
   },
@@ -13099,10 +13264,20 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": "2026-06-27"
   },
   {
@@ -13117,7 +13292,7 @@
     "province": "Haut-Uélé",
     "location": "Wamba",
     "spread_pathway": "Movement of infected people out of Nia-Nia health zone (Ituri Province): two contacts listed around a confirmed case of Nia-Nia were found symptomatic in Wamba health zone and tested positive there on 25 June 2026; INSP reported on 30 June 2026 two confirmed cases in Wamba - one death and one live case who had fled - coming from Nia-Nia, and on 1 July 2026 five imported cases at Wamba counted under Nia-Nia.",
-    "last_confirmed_case_date": "2026-09-08",
+    "last_confirmed_case_date": "2026-09-14",
     "first_case_date": "2026-06-25",
     "status": "active",
     "report_history": [
@@ -13320,6 +13495,11 @@
         "date_report": "2026-09-09",
         "file_name": "2026-09-08_INSP_report.pdf",
         "source": "INSP"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ]
   },
@@ -13336,7 +13516,7 @@
     "location": "Haut-Uélé",
     "spread_pathway": "Interprovincial spread through movement of infected people out of Nia-Nia health zone (Ituri Province): contacts and cases linked to a confirmed case of Nia-Nia were found symptomatic and tested positive in Wamba health zone, Haut-Uélé Province, from 25 June 2026; INSP reported on 30 June 2026 two confirmed cases there (one death and one live case who had fled) coming from Nia-Nia, and on 1 July 2026 five imported cases at Wamba counted under Nia-Nia.",
     "first_case_date": "2026-06-25",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-14",
     "status": "active",
     "report_history": [
       {
@@ -13723,6 +13903,11 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ]
   },
@@ -13825,7 +14010,7 @@
   },
   {
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-15",
     "status": "active",
     "report_history": [
       {
@@ -14097,6 +14282,11 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "location_level": "province",
@@ -14357,7 +14547,7 @@
     "province": "Tshopo",
     "location": "Makiso-Kisangani",
     "spread_pathway": "Interprovincial importation from Nia-Nia health zone (PK 51 mining site) in Ituri Province: the two cases counted in the zone were confirmed post-mortem after the bodies were transferred to the REKAPI morgue in Kisangani, all Tshopo cases being epidemiologically attached to the Ituri epicentre of Nia-Nia health zone through contacts and population movement towards Kisangani, and they were assigned to the Kisangani health zone in which they were detected while remaining counted under Nia-Nia/Ituri to avoid double counting.",
-    "last_confirmed_case_date": "2026-09-02",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": null,
     "status": "active",
     "report_history": [
@@ -14435,6 +14625,11 @@
         "source": "INSP",
         "file_name": "2026-09-02_INSP_report.pdf",
         "date_report": "2026-09-03"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ]
   },
@@ -14711,7 +14906,7 @@
     "last_confirmed_case_date": "2026-07-27"
   },
   {
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-14",
     "first_case_date": "2026-07-13",
     "report_history": [
       {
@@ -14863,6 +15058,11 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ],
     "status": "active",
@@ -14891,7 +15091,7 @@
     "spread_pathway": null,
     "location": "Boma Mangbetu",
     "first_case_date": "2026-07-13",
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-14",
     "report_history": [
       {
         "date_report": "2026-07-14",
@@ -15017,6 +15217,11 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ],
     "status": "active"
@@ -15034,7 +15239,7 @@
     "location": "Isiro",
     "spread_pathway": null,
     "first_case_date": "2026-07-13",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-14",
     "status": "active",
     "report_history": [
       {
@@ -15281,6 +15486,11 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ]
   },
@@ -15466,7 +15676,7 @@
     "province": "North Kivu",
     "location": "Kalunguta",
     "spread_pathway": null,
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-15",
     "first_case_date": "2026-07-26",
     "status": "active",
     "report_history": [
@@ -15559,6 +15769,16 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ]
   },
@@ -15752,7 +15972,7 @@
   },
   {
     "first_case_date": "2026-08-02",
-    "last_confirmed_case_date": "2026-09-12",
+    "last_confirmed_case_date": "2026-09-15",
     "status": "active",
     "report_history": [
       {
@@ -15814,6 +16034,16 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "source": [
@@ -16003,10 +16233,15 @@
         "source": "INSP",
         "date_report": "2026-09-12",
         "file_name": "2026-09-11_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "first_case_date": "2026-08-01",
-    "last_confirmed_case_date": "2026-09-11"
+    "last_confirmed_case_date": "2026-09-15"
   },
   {
     "status": "silent",
@@ -16088,11 +16323,16 @@
         "date_report": null,
         "source": "AfroWHO",
         "file_name": "2026-08-23_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-16",
+        "file_name": "2026-09-15_INSP_report.pdf"
       }
     ],
     "status": "active",
     "first_case_date": "2026-08-18",
-    "last_confirmed_case_date": "2026-08-18",
+    "last_confirmed_case_date": "2026-09-15",
     "province": "Bas-Uélé",
     "location": "Viadana",
     "spread_pathway": null,
@@ -16194,7 +16434,7 @@
     "spread_pathway": null,
     "location": "Biena",
     "province": "North Kivu",
-    "last_confirmed_case_date": "2026-09-13",
+    "last_confirmed_case_date": "2026-09-14",
     "first_case_date": "2026-08-26",
     "report_history": [
       {
@@ -16231,6 +16471,11 @@
         "source": "INSP",
         "date_report": "2026-09-14",
         "file_name": "2026-09-13_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ],
     "status": "active"
@@ -16262,10 +16507,15 @@
         "file_name": "2026-09-07_INSP_report.pdf",
         "source": "INSP",
         "date_report": "2026-09-08"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-15",
+        "file_name": "2026-09-14_INSP_report.pdf"
       }
     ],
     "first_case_date": "2026-08-26",
-    "last_confirmed_case_date": "2026-09-07",
+    "last_confirmed_case_date": "2026-09-14",
     "province": "North Kivu",
     "spread_pathway": null,
     "location": "Manguredjipa",
@@ -16313,7 +16563,8 @@
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -16325,6 +16576,11 @@
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-09-13_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-09-10",
+        "file_name": "2026-09-09_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Sud Ubangi",
@@ -16334,13 +16590,14 @@
     "first_case_date": "2026-09-10",
     "last_confirmed_case_date": "2026-09-10",
     "status": "active",
-    "spread_pathway": "The confirmed patient had left South Kivu Province on 2026-07-10; the report does not explicitly establish this travel as the infection route.",
-    "spread_description": "Newly affected province in DRC. On 10 September 2026, Sud Ubangi was reached through Bulu Health Zone, which reported its first confirmed Ebola case, a community death. The case was a 23-year-old man who had left South Kivu Province on 10 July 2026; the report does not explicitly establish the travel as the infection route. The province is active. WHO Weekly External Situation Report 18 (data as of 13 September 2026) independently identifies Sud Ubangi as the seventh affected province following the first confirmed case in Bulu Health Zone; it does not identify a transmission pathway."
+    "spread_pathway": "The report associates the case with extensive travel through EVD-active Sud-Kivu, Ituri and Tshopo, including public river transport and stays in multiple high-transmission zones; it does not explicitly establish the infection route.",
+    "spread_description": "Newly affected province in DRC. Bulu Health Zone reported a suspected Ebola case on 7 September 2026, later confirmed on 10 September. The 23-year-old patient had travelled extensively through EVD-active Sud-Kivu, Ituri and Tshopo, using public river transport and staying in multiple high-transmission zones; the report does not explicitly establish the infection route. Sud Ubangi remains active."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -16352,6 +16609,11 @@
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-09-13_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-09-10",
+        "file_name": "2026-09-09_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Bulu",
@@ -16361,7 +16623,7 @@
     "first_case_date": "2026-09-10",
     "last_confirmed_case_date": "2026-09-10",
     "status": "active",
-    "spread_pathway": "The confirmed patient had left South Kivu Province on 2026-07-10; the report does not explicitly establish this travel as the infection route.",
-    "spread_description": "Newly affected health zone in Sud Ubangi Province, DRC. On 10 September 2026, Bulu notified one confirmed Ebola case, a community death, marking the first confirmed case in the health zone. The patient was a 23-year-old man who had left South Kivu Province on 10 July 2026; the report does not explicitly establish the travel as the infection route. The health-zone outbreak is active. WHO Weekly External Situation Report 18 (data as of 13 September 2026) independently identifies Bulu as the latest affected health zone and reports that its first confirmed case expanded the outbreak to Sud Ubangi; it does not identify a transmission pathway."
+    "spread_pathway": "The report associates the case with extensive travel through EVD-active Sud-Kivu, Ituri and Tshopo, including public river transport and stays in multiple high-transmission zones; it does not explicitly establish the infection route.",
+    "spread_description": "Newly affected health zone in Sud Ubangi Province, DRC. Bulu reported a suspected Ebola case on 7 September 2026, later confirmed on 10 September. The 23-year-old patient had travelled extensively through EVD-active Sud-Kivu, Ituri and Tshopo, using public river transport and staying in multiple high-transmission zones; the report does not explicitly establish the infection route. The health-zone outbreak is active."
   }
 ]

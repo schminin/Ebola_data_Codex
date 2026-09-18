@@ -1,0 +1,24 @@
+{
+  "selected_model": "gpt-5.6-luna",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 2,
+  "attempt_count": 2,
+  "fallback_used": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-5.6-terra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-report-summaries.ksczls_q/prompts/npi.md /tmp/ebola-report-summaries.ksczls_q/bundles/npi.attempt-01 /tmp/ebola-report-summaries.ksczls_q/results/npi/attempt-01 data/npi-summaries failed-run audit retained at /opt/pipeline/failed-runs/20260918T062339Z-offline-10817 Reconnecting... 2/5 (stream disconnected before completion: failed to lookup address information: Try again) Reconnecting... 3/5 (stream disconnected before completion: failed to lookup address information: Try again) Reconnecting... 4/5 (stream disconnected before completion: failed to lookup address information: Try again) Reconnecting... 5/5 (stream disconnected before completion: failed to lookup address information: Try again) Falling back from WebSockets to HTTPS transport. stream disconnected before completion: failed to lookup address information: Try again"
+    },
+    {
+      "attempt": 2,
+      "model": "gpt-5.6-luna",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 0
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+2026-09-18T06:46:55.278857Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid patch: The first line of the patch must be '*** Begin Patch'
+2026-09-18T06:47:03.730061Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find context '-18602,7 +18602,7 @@' in /work/data/context-summaries/context_summary.json
