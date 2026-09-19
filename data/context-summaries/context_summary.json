@@ -20257,7 +20257,7 @@
   {
     "end_date": null,
     "location": "Tshopo Province",
-    "context_description": "Patients also abscond from care in the newly affected Tshopo province: INSP reports one escapee for 5 August 2026 at the province's treatment centre, where four patients occupied the 20 available beds (20%). On 3 September 2026, a confirmed patient escaped from the Tshopo treatment centre on the fourth day of hospitalisation. On 10 September 2026, a confirmed case who had escaped the Tshopo treatment centre remained at home.",
+    "context_description": "Patients also abscond from care in the newly affected Tshopo province: INSP reports one escapee for 5 August 2026 at the province's treatment centre, where four patients occupied the 20 available beds (20%). On 3 September 2026, a confirmed patient escaped from the Tshopo treatment centre on the fourth day of hospitalisation. On 10 September 2026, a confirmed case who had escaped the Tshopo treatment centre remained at home. On 17 September 2026, the confirmed patient who escaped the Tshopo treatment centre was still at home.",
     "starting_date": "2026-08-05",
     "source": [
       "INSP"
@@ -20277,6 +20277,11 @@
         "file_name": "2026-09-10_INSP_report.pdf",
         "date_report": "2026-09-11",
         "source": "INSP"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "category": "community_behavior"
@@ -20900,11 +20905,16 @@
         "source": "INSP",
         "date_report": "2026-09-17",
         "file_name": "2026-09-16_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "end_date": null,
     "location": "North Kivu Province",
-    "context_description": "Suspected-patient treatment capacity in North Kivu was near saturation on 14 August (94.3% occupied) and fully saturated on 15 August (100% occupied); only five ambulances were available, constraining isolation and referral capacity. By 22 August, overall occupancy had eased to 81.1%, but suspected patients in Butembo, Masereka, Vuhovi and Kalunguta continued to be isolated in health facilities that are not transit centres. Africa CDC reported occupancy of 99.5% on 18 August and 82.0% on 20 August; INSP reported 87.9% on 23 August and 86.4% on 24 August. On 24 August, suspected-patient beds were over capacity (143 patients for 142 beds). On 25 August 2026, North Kivu reported 94.2% overall treatment-bed occupancy and suspected-patient beds over capacity (163 patients for 142 beds). On 26 August 2026, overall occupancy rose to 103.9% and suspected-patient beds were further over capacity (175 patients for 142 beds). On 27 August, overall occupancy rose again to 105.5%; suspected-patient capacity remained exceeded. On 28 August 2026, North Kivu treatment-bed occupancy rose to 107.3% (236 patients for 220 beds), confirming that capacity was again exceeded. On 30 August 2026, overall North Kivu treatment-bed occupancy rose to 128.2% (282 patients for 220 beds), further worsening the strain. On 31 August 2026, overall North Kivu treatment-bed occupancy rose further to 128.6% (283 patients for 220 beds), worsening the capacity strain. On 1 September 2026, North Kivu's overall treatment-bed occupancy was still over capacity at 105.5% (232 patients for 220 beds), confirming continued strain. North Kivu treatment capacity was again over capacity on 2 September (118.6% occupancy) and remained over capacity on 3 September (102.7%); the latter day, 51.7% of patients were managed in non-standard health facilities. On 4 September 2026, North Kivu treatment-bed occupancy remained above capacity at 107.7%; some patients were being cared for in non-standard health facilities. On 5 September 2026, North Kivu treatment-bed occupancy rose to 115.0%, with patients still managed in non-standard facilities. On 9 September 2026, North Kivu treatment-bed occupancy worsened to 132.2% (291 patients for 220 available beds), confirming severe overcapacity. On 10 September 2026, overall treatment-bed occupancy in North Kivu reached 141.4%, indicating worsening overcapacity. On 12 September 2026, North Kivu treatment-bed occupancy reached 150.0%; no beds were available in the Butembo and Katwa treatment/transit centres, and 49% of patients were managed outside treatment centres. On 13 September 2026, occupancy remained severely above capacity at 145.6%; 45% of hospitalized patients were managed outside designated treatment centres and no beds were available in Butembo or Katwa. On 14 September 2026, North Kivu treatment occupancy reached 152.6%, with 45% of hospitalised patients managed outside designated treatment centres and no beds available in Butembo or Katwa. On 15 September, occupancy eased to 94.7% but remained near saturation; 42.1% of hospitalised patients were still outside designated structures and no beds were available in Butembo or Katwa. On 16 September 2026, treatment-bed occupancy was 96.9%, again near saturation; 42.1% of hospitalised patients were managed outside designated structures, and Butembo and Katwa still had no available beds.",
+    "context_description": "Suspected-patient treatment capacity in North Kivu was near saturation on 14 August (94.3% occupied) and fully saturated on 15 August (100% occupied); only five ambulances were available, constraining isolation and referral capacity. By 22 August, overall occupancy had eased to 81.1%, but suspected patients in Butembo, Masereka, Vuhovi and Kalunguta continued to be isolated in health facilities that are not transit centres. Africa CDC reported occupancy of 99.5% on 18 August and 82.0% on 20 August; INSP reported 87.9% on 23 August and 86.4% on 24 August. On 24 August, suspected-patient beds were over capacity (143 patients for 142 beds). On 25 August 2026, North Kivu reported 94.2% overall treatment-bed occupancy and suspected-patient beds over capacity (163 patients for 142 beds). On 26 August 2026, overall occupancy rose to 103.9% and suspected-patient beds were further over capacity (175 patients for 142 beds). On 27 August, overall occupancy rose again to 105.5%; suspected-patient capacity remained exceeded. On 28 August 2026, North Kivu treatment-bed occupancy rose to 107.3% (236 patients for 220 beds), confirming that capacity was again exceeded. On 30 August 2026, overall North Kivu treatment-bed occupancy rose to 128.2% (282 patients for 220 beds), further worsening the strain. On 31 August 2026, overall North Kivu treatment-bed occupancy rose further to 128.6% (283 patients for 220 beds), worsening the capacity strain. On 1 September 2026, North Kivu's overall treatment-bed occupancy was still over capacity at 105.5% (232 patients for 220 beds), confirming continued strain. North Kivu treatment capacity was again over capacity on 2 September (118.6% occupancy) and remained over capacity on 3 September (102.7%); the latter day, 51.7% of patients were managed in non-standard health facilities. On 4 September 2026, North Kivu treatment-bed occupancy remained above capacity at 107.7%; some patients were being cared for in non-standard health facilities. On 5 September 2026, North Kivu treatment-bed occupancy rose to 115.0%, with patients still managed in non-standard facilities. On 9 September 2026, North Kivu treatment-bed occupancy worsened to 132.2% (291 patients for 220 available beds), confirming severe overcapacity. On 10 September 2026, overall treatment-bed occupancy in North Kivu reached 141.4%, indicating worsening overcapacity. On 12 September 2026, North Kivu treatment-bed occupancy reached 150.0%; no beds were available in the Butembo and Katwa treatment/transit centres, and 49% of patients were managed outside treatment centres. On 13 September 2026, occupancy remained severely above capacity at 145.6%; 45% of hospitalized patients were managed outside designated treatment centres and no beds were available in Butembo or Katwa. On 14 September 2026, North Kivu treatment occupancy reached 152.6%, with 45% of hospitalised patients managed outside designated treatment centres and no beds available in Butembo or Katwa. On 15 September, occupancy eased to 94.7% but remained near saturation; 42.1% of hospitalised patients were still outside designated structures and no beds were available in Butembo or Katwa. On 16 September 2026, treatment-bed occupancy was 96.9%, again near saturation; 42.1% of hospitalised patients were managed outside designated structures, and Butembo and Katwa still had no available beds. On 17 September 2026, occupancy was 95.2%, still near saturation; 46.2% of hospitalised patients were managed outside designated structures, and no beds were available in Butembo or Katwa.",
     "starting_date": "2026-08-14"
   },
   {
@@ -21223,6 +21233,11 @@
         "source": "INSP",
         "date_report": "2026-09-17",
         "file_name": "2026-09-16_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "source": [
@@ -21230,7 +21245,7 @@
       "AfroWHO"
     ],
     "starting_date": "2026-08-26",
-    "context_description": "No decontamination of locations where confirmed cases had stayed was carried out, and decontamination teams were absent in newly affected health zones, limiting infection-prevention capacity. On 5 September 2026, only 6 of 21 identified households in North Kivu had been decontaminated, and IPC reporting was complete for only 7 of 15 health zones, confirming limited infection-prevention capacity. On 7 September 2026, only 13 of 26 identified households had been decontaminated, and teams still required activation and training in Biena, Masereka, Kyondo, Mabalako and Vuhovi Health Zones. On 8 September 2026, the same 13 households had been decontaminated out of 47 identified, indicating that the coverage gap had widened as the number of identified households increased. On 10 September 2026, only 10 of 27 identified households in North Kivu had been decontaminated (37.0%); teams still needed activation, training and motivation in Biena, Masereka, Kyondo, Mabalako and Vuhovi Health Zones, and provincial IPC deployment lacked mobility. On 12 September 2026, only 10 of 66 identified households in North Kivu had been decontaminated (15.2%), and IPC reporting timeliness and completeness covered only 10 of 16 affected health zones (62.5%); deployment remained constrained by teams needing activation, training and motivation, limited mobility and incomplete case-household traceability. On 13 September 2026, WHO reported that only 22.4% of identified affected households in North Kivu had been decontaminated, confirming the continued infection-prevention coverage gap. On 16 September 2026, only 11 of 36 identified households (30.6%) had been decontaminated; teams still needed activation, training and motivation in Biena, Masereka, Kyondo, Mabalako and Vuhovi Health Zones, and deployment lacked mobility.",
+    "context_description": "No decontamination of locations where confirmed cases had stayed was carried out, and decontamination teams were absent in newly affected health zones, limiting infection-prevention capacity. On 5 September 2026, only 6 of 21 identified households in North Kivu had been decontaminated, and IPC reporting was complete for only 7 of 15 health zones, confirming limited infection-prevention capacity. On 7 September 2026, only 13 of 26 identified households had been decontaminated, and teams still required activation and training in Biena, Masereka, Kyondo, Mabalako and Vuhovi Health Zones. On 8 September 2026, the same 13 households had been decontaminated out of 47 identified, indicating that the coverage gap had widened as the number of identified households increased. On 10 September 2026, only 10 of 27 identified households in North Kivu had been decontaminated (37.0%); teams still needed activation, training and motivation in Biena, Masereka, Kyondo, Mabalako and Vuhovi Health Zones, and provincial IPC deployment lacked mobility. On 12 September 2026, only 10 of 66 identified households in North Kivu had been decontaminated (15.2%), and IPC reporting timeliness and completeness covered only 10 of 16 affected health zones (62.5%); deployment remained constrained by teams needing activation, training and motivation, limited mobility and incomplete case-household traceability. On 13 September 2026, WHO reported that only 22.4% of identified affected households in North Kivu had been decontaminated, confirming the continued infection-prevention coverage gap. On 16 September 2026, only 11 of 36 identified households (30.6%) had been decontaminated; teams still needed activation, training and motivation in Biena, Masereka, Kyondo, Mabalako and Vuhovi Health Zones, and deployment lacked mobility. On 17 September 2026, only 11 of 49 identified households (22.4%) had been decontaminated and only 29 of 44 expected IPC rings (65.9%) had opened; teams in Biena, Masereka, Kyondo, Mabalako and Vuhovi remained untrained, and provincial deployment still lacked mobility.",
     "end_date": null,
     "location": "North Kivu Province"
   },
@@ -21717,10 +21732,15 @@
         "source": "INSP",
         "date_report": "2026-09-10",
         "file_name": "2026-09-09_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
-    "context_description": "Point-of-entry/control operations were suboptimal and reporting completeness was low in South Kivu (55.5%), limiting visibility of surveillance performance. For the reporting period ending 5 September 2026, South Kivu did not submit alert data, further limiting assessment of current surveillance performance. On 9 September 2026, South Kivu point-of-entry/control reporting completeness remained low at 55.5% (5 of 9 reports).",
+    "context_description": "Point-of-entry/control operations were suboptimal and reporting completeness was low in South Kivu (55.5%), limiting visibility of surveillance performance. For the reporting period ending 5 September 2026, South Kivu did not submit alert data, further limiting assessment of current surveillance performance. On 9 September 2026, South Kivu point-of-entry/control reporting completeness remained low at 55.5% (5 of 9 reports). On 17 September 2026, South Kivu point-of-entry/control reporting completeness remained low at 55.6% (5 of 9 reports).",
     "location": "South Kivu Province",
     "end_date": null,
     "starting_date": "2026-09-01"
@@ -21814,10 +21834,15 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "category": "health_system",
-    "context_description": "Psychosocial and mental-health support around recent confirmed cases had limited coverage in Ituri, reaching only 6 of the 10 health zones that reported cases (60%). On 2 September 2026, coverage was limited to 5 of the 9 Ituri health zones that reported recent confirmed cases (55.6%). On 9 September 2026, psychosocial and mental-health support around recent confirmed cases remained low in Komanda and Lita Health Zones. On 12 September 2026, psychosocial support around recent confirmed cases in Ituri covered only 5 of the 9 reporting health zones.",
+    "context_description": "Psychosocial and mental-health support around recent confirmed cases had limited coverage in Ituri, reaching only 6 of the 10 health zones that reported cases (60%). On 2 September 2026, coverage was limited to 5 of the 9 Ituri health zones that reported recent confirmed cases (55.6%). On 9 September 2026, psychosocial and mental-health support around recent confirmed cases remained low in Komanda and Lita Health Zones. On 12 September 2026, psychosocial support around recent confirmed cases in Ituri covered only 5 of the 9 reporting health zones. On 17 September 2026, psychosocial support covered only 10 of Ituri's 28 affected health zones.",
     "location": "Ituri Province",
     "end_date": null,
     "starting_date": "2026-09-01"
@@ -21996,7 +22021,7 @@
   },
   {
     "starting_date": "2026-09-09",
-    "context_description": "In North Kivu, 42 of 67 health workers assessed in Beni, Kyondo, Biena and Masereka Health Zones were classified as at high exposure risk, indicating substantial occupational exposure and health-care-associated transmission risk. On 11 September 2026, 38 of 61 health workers assessed in Beni, Kyondo, Biena and Masereka Health Zones were classified as at high exposure risk, confirming substantial occupational exposure and health-care-associated transmission risk.",
+    "context_description": "In North Kivu, 42 of 67 health workers assessed in Beni, Kyondo, Biena and Masereka Health Zones were classified as at high exposure risk, indicating substantial occupational exposure and health-care-associated transmission risk. On 11 September 2026, 38 of 61 health workers assessed in Beni, Kyondo, Biena and Masereka Health Zones were classified as at high exposure risk, confirming substantial occupational exposure and health-care-associated transmission risk. On 17 September 2026, 104 of 198 health workers assessed in North Kivu were classified as at high exposure risk (52.5%), confirming substantial occupational exposure and health-care-associated transmission risk.",
     "location": "North Kivu Province",
     "end_date": null,
     "report_history": [
@@ -22009,6 +22034,11 @@
         "source": "INSP",
         "date_report": "2026-09-12",
         "file_name": "2026-09-11_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "category": "health_system",
@@ -22130,13 +22160,18 @@
         "source": "INSP",
         "date_report": "2026-09-13",
         "file_name": "2026-09-12_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "category": "community_behavior",
     "location": "North Kivu Province",
     "starting_date": "2026-09-12",
     "end_date": null,
-    "context_description": "North Kivu reported multiple community refusals, resistance and sometimes violent incidents, weakening acceptance of response activities."
+    "context_description": "North Kivu reported multiple community refusals, resistance and sometimes violent incidents, weakening acceptance of response activities. On 17 September 2026, refusals of contact listing and household decontamination were reported in Butembo and Biena, alongside denial of the disease, further weakening acceptance of response activities."
   },
   {
     "source": [
@@ -22266,12 +22301,68 @@
         "source": "INSP",
         "date_report": "2026-09-17",
         "file_name": "2026-09-16_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
       }
     ],
     "category": "security_access",
     "location": "North Kivu Province",
     "starting_date": "2026-09-16",
     "end_date": null,
-    "context_description": "Several points of control on the Butembo axis lacked security support and providers faced threats; the security pillar also lacked a permanent vehicle and security personnel had not been paid, weakening protection and response access."
+    "context_description": "Several points of control on the Butembo axis lacked security support and providers faced threats; the security pillar also lacked a permanent vehicle and security personnel had not been paid, weakening protection and response access. On 17 September 2026, security support remained absent at Kangote, Kyaghala, Mususa and Komba points of control on the Butembo axis; the security team still lacked a permanent vehicle, and police and security agents assigned to guard facilities had not been paid."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Katwa Health Zone",
+    "starting_date": "2026-09-17",
+    "end_date": null,
+    "context_description": "Community resistance in Vihole health area prevented a safe and dignified burial on 17 September 2026, limiting control of a community death in Katwa Health Zone."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Isiro Health Zone",
+    "starting_date": "2026-09-17",
+    "end_date": null,
+    "context_description": "Two refusals of safe and dignified burial were reported in Tely health area on 17 September 2026, limiting control of community deaths in Isiro Health Zone."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-09-18",
+        "file_name": "2026-09-17_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Haut-Uele Province",
+    "starting_date": null,
+    "end_date": null,
+    "context_description": "At Matali Secondary Hospital, more than 90% of new antenatal-care patients had dropped out, caesarean deliveries were down 80%, chronic-disease follow-up was down 40%, and half of the safety stock had been used, indicating a major disruption to routine health services."
   }
 ]

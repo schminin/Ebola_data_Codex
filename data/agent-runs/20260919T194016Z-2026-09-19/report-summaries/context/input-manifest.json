@@ -1,0 +1,41 @@
+{
+  "bundle": {
+    "available_at": "2026-09-19T19:53:37Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/context-summaries",
+    "data/raw"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1789848166203579594,
+      "mtime_utc": "2026-09-19T20:02:46.203580Z",
+      "path": "bundle-metadata.json",
+      "sha256": "6b615e44ea77c7f85ca2883437a6a5379bb57606391e22378a7d4d693fddfba2",
+      "size": 128
+    },
+    {
+      "mtime_ns": 1789718230482294136,
+      "mtime_utc": "2026-09-18T07:57:10.482294Z",
+      "path": "data/context-summaries/context_summary.json",
+      "sha256": "517a6c97e6f0d162d603f78290c0e0683b16c85eda788067f0183259574f61c9",
+      "size": 1331659
+    },
+    {
+      "mtime_ns": 1789718230605295671,
+      "mtime_utc": "2026-09-18T07:57:10.605296Z",
+      "path": "data/context-summaries/screened_reports.json",
+      "sha256": "da3edd7dbde5913aad2c143803c7aa9f3213b080ae66103de982d514d552ceea",
+      "size": 31791
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "data/context-summaries"
+  ]
+}
