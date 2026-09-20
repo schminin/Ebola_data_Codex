@@ -9247,7 +9247,7 @@
   },
   {
     "starting_date": "2026-05-25",
-    "context_description": "Demotivation of personnel is listed among the response challenges on 25 May 2026, indicating a risk to the sustainability of front-line staffing. Africa CDC reports on 18 and 19 June 2026 that health-care personnel are experiencing significant fear, demoralisation and absenteeism owing to anxiety about Ebola exposure, a psychological impact on the workforce that compounds the earlier demotivation.",
+    "context_description": "Demotivation of personnel is listed among the response challenges on 25 May 2026, indicating a risk to the sustainability of front-line staffing. Africa CDC reports on 18 and 19 June 2026 that health-care personnel are experiencing significant fear, demoralisation and absenteeism owing to anxiety about Ebola exposure, a psychological impact on the workforce that compounds the earlier demotivation. On 18 September 2026, INSP reported demotivation of Ituri community-engagement actors linked to unpaid allowances, risking reduced response capacity.",
     "location": "Ituri Province",
     "end_date": null,
     "report_history": [
@@ -9265,6 +9265,11 @@
         "file_name": "2026-06-19_bundibugyo_sitrep.pdf",
         "date_report": "2026-06-19",
         "source": "AfricaCDC"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "category": "health_system",
@@ -19880,13 +19885,18 @@
         "file_name": "2026-08-24_INSP_report.pdf",
         "source": "INSP",
         "date_report": "2026-08-25"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "source": [
       "INSP"
     ],
     "starting_date": "2026-07-30",
-    "context_description": "Health staff in Haut-Uele are being threatened and response facilities are only partly protected: a clinically recovered patient of Boma Mangbetu is uttering threats against the nursing staff, prompting joint risk-communication and case-management action with the health-zone chief medical officer within 48 hours, while protection of the province's laboratory and treatment centres by the national police has been obtained only for the laboratory (reported on 30 July 2026). Protection of the response's facilities in Haut-Uele was extended by 3 August 2026, the securing of the new laboratory and of the treatment centres by the national police being listed among the three recommendations realised in the province. Protection of the response's facilities in Haut-Uele was reinforced on 5 August 2026 by a provincial decision to assign 36 security agents to the treatment centres and laboratories. Africa CDC reports armed resistance affecting interventions in Isiro on 9 August 2026, adding a direct access constraint in Haut-Uele. Health-worker safety remained an access constraint in Haut-Uele on 15 August: the nurse in charge of Apodo health area in Gombari Health Zone was assaulted. On 20 August, Red Cross vehicles accompanying a body were vandalised and volunteers assaulted 10 km from Isiro; an ambulance from Pawa was attacked while transferring a suspected patient, and a joint surveillance-community-engagement team was threatened during an alert investigation in Isiro. On 23 August, a Red Cross team was assaulted while attempting household decontamination on Avenue Nganzi in Isiro, and a refusal remained unresolved there. On 24 August, INSP reported attacks on response teams at Isiro and Pawa.",
+    "context_description": "Health staff in Haut-Uele are being threatened and response facilities are only partly protected: a clinically recovered patient of Boma Mangbetu is uttering threats against the nursing staff, prompting joint risk-communication and case-management action with the health-zone chief medical officer within 48 hours, while protection of the province's laboratory and treatment centres by the national police has been obtained only for the laboratory (reported on 30 July 2026). Protection of the response's facilities in Haut-Uele was extended by 3 August 2026, the securing of the new laboratory and of the treatment centres by the national police being listed among the three recommendations realised in the province. Protection of the response's facilities in Haut-Uele was reinforced on 5 August 2026 by a provincial decision to assign 36 security agents to the treatment centres and laboratories. Africa CDC reports armed resistance affecting interventions in Isiro on 9 August 2026, adding a direct access constraint in Haut-Uele. Health-worker safety remained an access constraint in Haut-Uele on 15 August: the nurse in charge of Apodo health area in Gombari Health Zone was assaulted. On 20 August, Red Cross vehicles accompanying a body were vandalised and volunteers assaulted 10 km from Isiro; an ambulance from Pawa was attacked while transferring a suspected patient, and a joint surveillance-community-engagement team was threatened during an alert investigation in Isiro. On 23 August, a Red Cross team was assaulted while attempting household decontamination on Avenue Nganzi in Isiro, and a refusal remained unresolved there. On 24 August, INSP reported attacks on response teams at Isiro and Pawa. On 18 September 2026, response teams in Isiro faced threats, sustaining the safety and access constraint.",
     "end_date": null,
     "location": "Haut-Uele Province"
   },
@@ -19919,17 +19929,22 @@
         "source": "INSP",
         "date_report": "2026-09-15",
         "file_name": "2026-09-14_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "category": "community_behavior",
     "location": "Tshopo Province",
     "end_date": null,
-    "context_description": "Mistrust around the handling of bodies persists in Tshopo without operational follow-up: no operational follow-up is documented of the forcible removal of the body of a confirmed case from the morgue of the Makiso-Kisangani general referral hospital, and the community of PK 17 continues to question the circulation of dead bodies, while contact follow-up in Kabondo Health Zone remains blocked at 0% (reported on 30 July 2026). Mistrust around the handling of bodies and refusal of prophylaxis persisted in Tshopo on 3 August 2026: the provincial incident-management meeting retained for immediate execution the persistent resistance of the high-risk contacts of the body brought to Kabondo, eight high-risk contacts at Kongakonga refused treatment and one experimental treatment among the occupational contacts of the Kisangani reference hospital was interrupted. Refusal of treatment persisted in Tshopo on 4 August 2026: eight high-risk contacts at Kongakonga still refuse the treatment offered and demand family-based care, one experimental treatment among the seven occupational contacts of the Kisangani reference hospital was interrupted, and the approach to the adviser of the Minister of the Interior to extract the high-risk contacts of the body brought to Kabondo was still only under way. Experimental treatment continued to be only partly accepted in Tshopo on 5 August 2026: two high-risk contacts of Madula (Wanie-Rukula) were being treated, one of them discharged after a single dose, alongside six professionals of the Kisangani reference hospital at day six, and one of the province's six hospitalised confirmed cases required a transfer for a comorbidity. On 14 September 2026, among 13 highly exposed frontline personnel at Bafwandambo Health Centre, only one had accepted vaccination and the others had refused, indicating limited acceptance of this response measure.",
+    "context_description": "Mistrust around the handling of bodies persists in Tshopo without operational follow-up: no operational follow-up is documented of the forcible removal of the body of a confirmed case from the morgue of the Makiso-Kisangani general referral hospital, and the community of PK 17 continues to question the circulation of dead bodies, while contact follow-up in Kabondo Health Zone remains blocked at 0% (reported on 30 July 2026). Mistrust around the handling of bodies and refusal of prophylaxis persisted in Tshopo on 3 August 2026: the provincial incident-management meeting retained for immediate execution the persistent resistance of the high-risk contacts of the body brought to Kabondo, eight high-risk contacts at Kongakonga refused treatment and one experimental treatment among the occupational contacts of the Kisangani reference hospital was interrupted. Refusal of treatment persisted in Tshopo on 4 August 2026: eight high-risk contacts at Kongakonga still refuse the treatment offered and demand family-based care, one experimental treatment among the seven occupational contacts of the Kisangani reference hospital was interrupted, and the approach to the adviser of the Minister of the Interior to extract the high-risk contacts of the body brought to Kabondo was still only under way. Experimental treatment continued to be only partly accepted in Tshopo on 5 August 2026: two high-risk contacts of Madula (Wanie-Rukula) were being treated, one of them discharged after a single dose, alongside six professionals of the Kisangani reference hospital at day six, and one of the province's six hospitalised confirmed cases required a transfer for a comorbidity. On 14 September 2026, among 13 highly exposed frontline personnel at Bafwandambo Health Centre, only one had accepted vaccination and the others had refused, indicating limited acceptance of this response measure. On 18 September 2026, acceptance of Ebola vaccination among targeted frontline and priority personnel in Tshopo remained low (28.8%), particularly in Lubunga (10%), Mangobo (18%) and Bafwasende (19%).",
     "starting_date": "2026-07-30"
   },
   {
     "starting_date": "2026-08-01",
-    "context_description": "Public denial of the outbreak and the circulation of distressing images are being treated as active threats to the response in Tshopo: the provincial incident-management meeting of 1 August 2026 retained, for completion by 3 August, advocacy with a religious leader of Kisangani who is broadcasting messages denying the existence of Ebola virus disease, and the organisation of a coordinated reaction to the publication of photographs of patients and of dead bodies on social media. Denial of the outbreak persisted in Tshopo on 5 August 2026: the community feedback collected there was 'the disease does not exist' and 'you are fabricating cases to earn money', while a psychosis was reported among the young people close to the province's sixth case at Kabondo; advocacy was conducted with eight influencers for the continuation of public-health action around the case of the Kabondo motorcyclist and 30 leaders of youth associations were sensitised. Denial of Ebola persists in Tshopo and continues to impede screening. On 12 August 2026, 38 travellers (0.7%) refused screening, and on 13 August four (0.08%) refused; reported reasons included denial of the disease, fear that handwashing water would transmit infection, and fear of admission to an Ebola treatment centre. On 10 September 2026, rumours of an âEbola businessâ and demands for vaccine among frontline personnel generated two infodemics in Tshopo; both were resolved within 48 hours. On 11 September 2026, Tshopo reported three infodemics linked to rumours of an \"Ebola business\", unmet handwashing needs in schools and vaccine demand among frontline personnel; all were reported resolved within 48 hours. On 13 September 2026, a rumour that a US$300 payment was offered for every case or death alert fuelled an infodemic in Tshopo; it was reported resolved within 48 hours.",
+    "context_description": "Public denial of the outbreak and the circulation of distressing images are being treated as active threats to the response in Tshopo: the provincial incident-management meeting of 1 August 2026 retained, for completion by 3 August, advocacy with a religious leader of Kisangani who is broadcasting messages denying the existence of Ebola virus disease, and the organisation of a coordinated reaction to the publication of photographs of patients and of dead bodies on social media. Denial of the outbreak persisted in Tshopo on 5 August 2026: the community feedback collected there was 'the disease does not exist' and 'you are fabricating cases to earn money', while a psychosis was reported among the young people close to the province's sixth case at Kabondo; advocacy was conducted with eight influencers for the continuation of public-health action around the case of the Kabondo motorcyclist and 30 leaders of youth associations were sensitised. Denial of Ebola persists in Tshopo and continues to impede screening. On 12 August 2026, 38 travellers (0.7%) refused screening, and on 13 August four (0.08%) refused; reported reasons included denial of the disease, fear that handwashing water would transmit infection, and fear of admission to an Ebola treatment centre. On 10 September 2026, rumours of an âEbola businessâ and demands for vaccine among frontline personnel generated two infodemics in Tshopo; both were resolved within 48 hours. On 11 September 2026, Tshopo reported three infodemics linked to rumours of an \"Ebola business\", unmet handwashing needs in schools and vaccine demand among frontline personnel; all were reported resolved within 48 hours. On 13 September 2026, a rumour that a US$300 payment was offered for every case or death alert fuelled an infodemic in Tshopo; it was reported resolved within 48 hours. On 18 September 2026, a confirmed patient who escaped a treatment centre remained at home; refusals of contact listing and suspected-case investigation were reported around another case, and only two of five reported community resistances had been resolved.",
     "location": "Tshopo Province",
     "end_date": null,
     "category": "community_behavior",
@@ -19973,6 +19988,11 @@
         "source": "AfroWHO",
         "date_report": "2026-09-13",
         "file_name": "2026-09-13_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "source": [
@@ -20243,6 +20263,11 @@
         "source": "INSP",
         "date_report": "2026-09-16",
         "file_name": "2026-09-15_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "category": "community_behavior",
@@ -20252,7 +20277,7 @@
     "starting_date": "2026-08-07",
     "location": "Haut-Uele Province",
     "end_date": null,
-    "context_description": "Denial of Ebola virus disease and opposition to a safe and dignified burial appeared among the community challenges of the newly affected Haut-Uele province: INSP reports for 7 August 2026 the denial of the disease and opposition to a burial at Isiro, where a body was taken away by the family because of community resistance, listing these among the community factors likely to affect adherence to the response. Community refusal of safe-and-dignified-burial activities persisted in Haut-Uele on 14-15 August: an EDS refusal was reported at Isiro, and at Tuluba health area a body was removed by the community and remained unswabbed. On 20 August, a body was removed from Isiro general referral hospital treatment centre and displayed in town for funeral ceremonies, while a family in Boma Mangbetu refused hospitalisation because of perceived poor care conditions. On 23 August, two families refused household decontamination in Haut-Uele, and residents of Avenue Nganzi in Isiro opposed decontamination after an Ebola death. On 31 August 2026, resistance around bodies persisted in Haut-Uele, where 10 of 24 health areas were mapped as areas of resistance. On 9 September 2026, refusal of enumeration persisted at Tely in Isiro Health Zone, and a rumour circulated that patients were being confined under tents at Isiro General Referral Hospital, further undermining acceptance of the response. On 15 September 2026, one safe and dignified burial in Haut-Uele could not be performed because of community resistance."
+    "context_description": "Denial of Ebola virus disease and opposition to a safe and dignified burial appeared among the community challenges of the newly affected Haut-Uele province: INSP reports for 7 August 2026 the denial of the disease and opposition to a burial at Isiro, where a body was taken away by the family because of community resistance, listing these among the community factors likely to affect adherence to the response. Community refusal of safe-and-dignified-burial activities persisted in Haut-Uele on 14-15 August: an EDS refusal was reported at Isiro, and at Tuluba health area a body was removed by the community and remained unswabbed. On 20 August, a body was removed from Isiro general referral hospital treatment centre and displayed in town for funeral ceremonies, while a family in Boma Mangbetu refused hospitalisation because of perceived poor care conditions. On 23 August, two families refused household decontamination in Haut-Uele, and residents of Avenue Nganzi in Isiro opposed decontamination after an Ebola death. On 31 August 2026, resistance around bodies persisted in Haut-Uele, where 10 of 24 health areas were mapped as areas of resistance. On 9 September 2026, refusal of enumeration persisted at Tely in Isiro Health Zone, and a rumour circulated that patients were being confined under tents at Isiro General Referral Hospital, further undermining acceptance of the response. On 15 September 2026, one safe and dignified burial in Haut-Uele could not be performed because of community resistance. On 18 September 2026, some families in Haut-Uele refused swabbing, further indicating limited acceptance of response activities."
   },
   {
     "end_date": null,
@@ -20555,7 +20580,7 @@
     "starting_date": "2026-08-08",
     "end_date": null,
     "location": "Haut-Uele Province",
-    "context_description": "Response capacity in Haut-Uele is constrained by stockouts of inputs, personal protective equipment and water, non-payment of providers, and insufficient mobility for safe-burial teams in Wamba, Pawa and Boma Mangbetu. By 11 August 2026, personal protective equipment was out of stock at Pawa and hygiene kits were unavailable across all affected health zones, impeding infection-prevention activities. Response capacity in Haut-Uele remains constrained by unpaid providers, inadequate transport for supervision and stockouts of essential inputs. On 12 August 2026 all active points of entry/control lacked inputs and personal protective equipment; on 13 August INSP reported stockouts of inputs, personal protective equipment and water across all active sites, impairing their functionality. On 22 August, five points of control remained on strike because providers had not been paid, while point-of-entry/control reporting was only 45.4% (5 of 11 reports). On 25 August 2026, five Haut-Uele points of control (Dusu, Apodo, Aungba, PK6 Niangara and Gossamu) were non-functional because unpaid providers were on strike; the report describes continuing actor demotivation from non-payment. On 10 September 2026, all Haut-Uele health zones had a total stockout of visibility tools and communication materials, and providers had not been paid for more than two months.",
+    "context_description": "Response capacity in Haut-Uele is constrained by stockouts of inputs, personal protective equipment and water, non-payment of providers, and insufficient mobility for safe-burial teams in Wamba, Pawa and Boma Mangbetu. By 11 August 2026, personal protective equipment was out of stock at Pawa and hygiene kits were unavailable across all affected health zones, impeding infection-prevention activities. Response capacity in Haut-Uele remains constrained by unpaid providers, inadequate transport for supervision and stockouts of essential inputs. On 12 August 2026 all active points of entry/control lacked inputs and personal protective equipment; on 13 August INSP reported stockouts of inputs, personal protective equipment and water across all active sites, impairing their functionality. On 22 August, five points of control remained on strike because providers had not been paid, while point-of-entry/control reporting was only 45.4% (5 of 11 reports). On 25 August 2026, five Haut-Uele points of control (Dusu, Apodo, Aungba, PK6 Niangara and Gossamu) were non-functional because unpaid providers were on strike; the report describes continuing actor demotivation from non-payment. On 10 September 2026, all Haut-Uele health zones had a total stockout of visibility tools and communication materials, and providers had not been paid for more than two months. On 18 September 2026, Haut-Uele also reported logistical constraints, lack of a computer and training needs among providers and hygienists, limiting operational response capacity.",
     "report_history": [
       {
         "file_name": "2026-08-08_INSP_report.pdf",
@@ -20591,6 +20616,11 @@
         "date_report": "2026-09-11",
         "source": "INSP",
         "file_name": "2026-09-10_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "category": "health_system",
@@ -20910,11 +20940,16 @@
         "source": "INSP",
         "date_report": "2026-09-18",
         "file_name": "2026-09-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "end_date": null,
     "location": "North Kivu Province",
-    "context_description": "Suspected-patient treatment capacity in North Kivu was near saturation on 14 August (94.3% occupied) and fully saturated on 15 August (100% occupied); only five ambulances were available, constraining isolation and referral capacity. By 22 August, overall occupancy had eased to 81.1%, but suspected patients in Butembo, Masereka, Vuhovi and Kalunguta continued to be isolated in health facilities that are not transit centres. Africa CDC reported occupancy of 99.5% on 18 August and 82.0% on 20 August; INSP reported 87.9% on 23 August and 86.4% on 24 August. On 24 August, suspected-patient beds were over capacity (143 patients for 142 beds). On 25 August 2026, North Kivu reported 94.2% overall treatment-bed occupancy and suspected-patient beds over capacity (163 patients for 142 beds). On 26 August 2026, overall occupancy rose to 103.9% and suspected-patient beds were further over capacity (175 patients for 142 beds). On 27 August, overall occupancy rose again to 105.5%; suspected-patient capacity remained exceeded. On 28 August 2026, North Kivu treatment-bed occupancy rose to 107.3% (236 patients for 220 beds), confirming that capacity was again exceeded. On 30 August 2026, overall North Kivu treatment-bed occupancy rose to 128.2% (282 patients for 220 beds), further worsening the strain. On 31 August 2026, overall North Kivu treatment-bed occupancy rose further to 128.6% (283 patients for 220 beds), worsening the capacity strain. On 1 September 2026, North Kivu's overall treatment-bed occupancy was still over capacity at 105.5% (232 patients for 220 beds), confirming continued strain. North Kivu treatment capacity was again over capacity on 2 September (118.6% occupancy) and remained over capacity on 3 September (102.7%); the latter day, 51.7% of patients were managed in non-standard health facilities. On 4 September 2026, North Kivu treatment-bed occupancy remained above capacity at 107.7%; some patients were being cared for in non-standard health facilities. On 5 September 2026, North Kivu treatment-bed occupancy rose to 115.0%, with patients still managed in non-standard facilities. On 9 September 2026, North Kivu treatment-bed occupancy worsened to 132.2% (291 patients for 220 available beds), confirming severe overcapacity. On 10 September 2026, overall treatment-bed occupancy in North Kivu reached 141.4%, indicating worsening overcapacity. On 12 September 2026, North Kivu treatment-bed occupancy reached 150.0%; no beds were available in the Butembo and Katwa treatment/transit centres, and 49% of patients were managed outside treatment centres. On 13 September 2026, occupancy remained severely above capacity at 145.6%; 45% of hospitalized patients were managed outside designated treatment centres and no beds were available in Butembo or Katwa. On 14 September 2026, North Kivu treatment occupancy reached 152.6%, with 45% of hospitalised patients managed outside designated treatment centres and no beds available in Butembo or Katwa. On 15 September, occupancy eased to 94.7% but remained near saturation; 42.1% of hospitalised patients were still outside designated structures and no beds were available in Butembo or Katwa. On 16 September 2026, treatment-bed occupancy was 96.9%, again near saturation; 42.1% of hospitalised patients were managed outside designated structures, and Butembo and Katwa still had no available beds. On 17 September 2026, occupancy was 95.2%, still near saturation; 46.2% of hospitalised patients were managed outside designated structures, and no beds were available in Butembo or Katwa.",
+    "context_description": "Suspected-patient treatment capacity in North Kivu was near saturation on 14 August (94.3% occupied) and fully saturated on 15 August (100% occupied); only five ambulances were available, constraining isolation and referral capacity. By 22 August, overall occupancy had eased to 81.1%, but suspected patients in Butembo, Masereka, Vuhovi and Kalunguta continued to be isolated in health facilities that are not transit centres. Africa CDC reported occupancy of 99.5% on 18 August and 82.0% on 20 August; INSP reported 87.9% on 23 August and 86.4% on 24 August. On 24 August, suspected-patient beds were over capacity (143 patients for 142 beds). On 25 August 2026, North Kivu reported 94.2% overall treatment-bed occupancy and suspected-patient beds over capacity (163 patients for 142 beds). On 26 August 2026, overall occupancy rose to 103.9% and suspected-patient beds were further over capacity (175 patients for 142 beds). On 27 August, overall occupancy rose again to 105.5%; suspected-patient capacity remained exceeded. On 28 August 2026, North Kivu treatment-bed occupancy rose to 107.3% (236 patients for 220 beds), confirming that capacity was again exceeded. On 30 August 2026, overall North Kivu treatment-bed occupancy rose to 128.2% (282 patients for 220 beds), further worsening the strain. On 31 August 2026, overall North Kivu treatment-bed occupancy rose further to 128.6% (283 patients for 220 beds), worsening the capacity strain. On 1 September 2026, North Kivu's overall treatment-bed occupancy was still over capacity at 105.5% (232 patients for 220 beds), confirming continued strain. North Kivu treatment capacity was again over capacity on 2 September (118.6% occupancy) and remained over capacity on 3 September (102.7%); the latter day, 51.7% of patients were managed in non-standard health facilities. On 4 September 2026, North Kivu treatment-bed occupancy remained above capacity at 107.7%; some patients were being cared for in non-standard health facilities. On 5 September 2026, North Kivu treatment-bed occupancy rose to 115.0%, with patients still managed in non-standard facilities. On 9 September 2026, North Kivu treatment-bed occupancy worsened to 132.2% (291 patients for 220 available beds), confirming severe overcapacity. On 10 September 2026, overall treatment-bed occupancy in North Kivu reached 141.4%, indicating worsening overcapacity. On 12 September 2026, North Kivu treatment-bed occupancy reached 150.0%; no beds were available in the Butembo and Katwa treatment/transit centres, and 49% of patients were managed outside treatment centres. On 13 September 2026, occupancy remained severely above capacity at 145.6%; 45% of hospitalized patients were managed outside designated treatment centres and no beds were available in Butembo or Katwa. On 14 September 2026, North Kivu treatment occupancy reached 152.6%, with 45% of hospitalised patients managed outside designated treatment centres and no beds available in Butembo or Katwa. On 15 September, occupancy eased to 94.7% but remained near saturation; 42.1% of hospitalised patients were still outside designated structures and no beds were available in Butembo or Katwa. On 16 September 2026, treatment-bed occupancy was 96.9%, again near saturation; 42.1% of hospitalised patients were managed outside designated structures, and Butembo and Katwa still had no available beds. On 17 September 2026, occupancy was 95.2%, still near saturation; 46.2% of hospitalised patients were managed outside designated structures, and no beds were available in Butembo or Katwa. On 18 September 2026, North Kivu had 224 patients in standard facilities with 228 beds (98.2% occupancy); 42.9% of hospitalised patients were managed outside standard structures, and no beds were available in Butembo or Katwa.",
     "starting_date": "2026-08-14"
   },
   {
@@ -21155,12 +21190,17 @@
         "source": "INSP",
         "date_report": "2026-09-10",
         "file_name": "2026-09-09_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
       }
     ],
     "category": "health_system",
     "location": "Haut-Uele Province",
     "end_date": null,
-    "context_description": "Psychosocial support in Haut-Uele covered only two of six affected health zones (33.3%) because there were too few psychosocial workers. On 3 September 2026, insufficient psychosocial staff was reported in Boma Mangbetu; 19 recovered patients had also left Isiro treatment centre without a kit. On 9 September 2026, insufficient psychosocial staff and mobility resources were reported in Boma Mangbetu and Wamba Health Zones.",
+    "context_description": "Psychosocial support in Haut-Uele covered only two of six affected health zones (33.3%) because there were too few psychosocial workers. On 3 September 2026, insufficient psychosocial staff was reported in Boma Mangbetu; 19 recovered patients had also left Isiro treatment centre without a kit. On 9 September 2026, insufficient psychosocial staff and mobility resources were reported in Boma Mangbetu and Wamba Health Zones. On 18 September 2026, 50 recovered patients in Haut-Uele were still awaiting discharge kits, indicating an additional gap in post-treatment psychosocial support.",
     "starting_date": "2026-08-25"
   },
   {
@@ -22364,5 +22404,22 @@
     "starting_date": null,
     "end_date": null,
     "context_description": "At Matali Secondary Hospital, more than 90% of new antenatal-care patients had dropped out, caesarean deliveries were down 80%, chronic-disease follow-up was down 40%, and half of the safety stock had been used, indicating a major disruption to routine health services."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-09-19",
+        "file_name": "2026-09-18_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Tshopo Province",
+    "starting_date": "2026-09-18",
+    "end_date": null,
+    "context_description": "On 18 September 2026, case-management capacity in Tshopo was constrained by the absence of safe blood and limited technical facilities."
   }
 ]
