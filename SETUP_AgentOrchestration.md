@@ -38,7 +38,7 @@ Directory layout created by this guide:
 /var/log/ebola-codex           # local cron and phase logs
 /usr/local/lib/codex-cli       # root-owned standalone Codex release files
 /usr/local/bin/codex           # system-wide Codex executable
-/etc/codex/requirements.toml   # root-enforced policy mounted into offline containers
+/opt/pipeline/codex-requirements/offline.toml # root-owned offline policy; mounted only into offline containers
 /etc/cron.d/ebola-codex        # local schedule
 ```
 
@@ -148,7 +148,7 @@ sudo install -d -m 0755 -o root       -g root       /opt/pip-cache
 for slot in 01 02 03 04 05 06 07; do
   sudo install -d -m 0755 -o codexagent -g codexagent "/opt/pip-cache/slot-$slot"
 done
-sudo install -d -m 0755 -o root       -g root       /etc/codex
+sudo install -d -m 0755 -o root       -g root       /opt/pipeline/codex-requirements
 sudo install -d -m 0700 -o root       -g root       /var/lib/ebola-codex
 sudo install -d -m 0750 -o root       -g adm        /var/log/ebola-codex
 
@@ -236,6 +236,39 @@ trap 'rm -rf -- "$TMP"' EXIT
 chmod 0700 "$TMP"
 cat > "$TMP/config.toml" <<'EOF'
 cli_auth_credentials_store = "file"
+approval_policy = "never"
+default_permissions = "token_refresh"
+web_search = "disabled"
+allow_login_shell = false
+
+[history]
+persistence = "none"
+
+[features]
+memories = false
+multi_agent = false
+
+[shell_environment_policy]
+inherit = "none"
+set = { PATH = "/usr/local/bin:/usr/bin:/bin", LANG = "C.UTF-8", LC_ALL = "C.UTF-8", TZ = "UTC" }
+
+[permissions.token_refresh]
+description = "Refresh a persistent Codex login without reading credentials or project data from agent commands."
+
+[permissions.token_refresh.filesystem]
+":root" = "deny"
+":minimal" = "read"
+"/opt/codex-home" = "deny"
+"/opt/codex-auth" = "deny"
+"/opt/Ebola_data_Codex" = "deny"
+"/opt/pipeline" = "deny"
+"/home/codexagent" = "deny"
+
+[permissions.token_refresh.filesystem.":workspace_roots"]
+"." = "read"
+
+[permissions.token_refresh.network]
+enabled = false
 EOF
 
 CODEX_HOME="$TMP" /usr/local/bin/codex login
@@ -332,13 +365,17 @@ writable paths.
 
 ### 4a. Root-enforced offline permission policy
 
-Run this (it will create `/etc/codex/requirements.toml`). The offline runner mounts this
-root-owned file read-only at the same path inside each offline container. The
-container has ordinary network access so the Codex client can reach OpenAI, but
-the profile creates a network-isolated sandbox for every model-launched command.
+Run this (it creates `/opt/pipeline/codex-requirements/offline.toml`). The
+offline runner bind-mounts this root-owned host source read-only at
+`/etc/codex/requirements.toml` **inside each offline container only**. Do not
+place this file at `/etc/codex/requirements.toml` on the host: that path is a
+system-wide Codex requirements layer and would restrict interactive host
+sessions too. The container has ordinary network access so the Codex client can
+reach OpenAI, but the profile creates a network-isolated sandbox for every
+model-launched command.
 
 ```bash
-sudo tee /etc/codex/requirements.toml >/dev/null <<'EOF'
+sudo tee /opt/pipeline/codex-requirements/offline.toml >/dev/null <<'EOF'
 allowed_approval_policies = ["never"]
 allowed_web_search_modes = []
 default_permissions = "pipeline_offline"
@@ -358,7 +395,8 @@ description = "Read one staged Ebola report-summary bundle; write only summary o
 ":root" = "deny"
 ":minimal" = "read"
 
-# Defense in depth for both the host-side token refresh and the container.
+# Defense in depth for the container. The host-side token broker uses its own
+# `token_refresh` profile in its private CODEX_HOME configuration.
 "/opt/codex-home" = "deny"
 "/opt/codex-auth" = "deny"
 "/opt/Ebola_data_Codex" = "deny"
@@ -400,7 +438,8 @@ description = "Read staged Ebola forecast inputs; write only forecast and reason
 ":root" = "deny"
 ":minimal" = "read"
 
-# Defense in depth for both the host-side token refresh and the container.
+# Defense in depth for the container. The host-side token broker uses its own
+# `token_refresh` profile in its private CODEX_HOME configuration.
 "/opt/codex-home" = "deny"
 "/opt/codex-auth" = "deny"
 "/opt/Ebola_data_Codex" = "deny"
@@ -434,7 +473,8 @@ description = "Read staged mobility inputs; update only the processed mobility R
 ":root" = "deny"
 ":minimal" = "read"
 
-# Defense in depth for both the host-side token refresh and the container.
+# Defense in depth for the container. The host-side token broker uses its own
+# `token_refresh` profile in its private CODEX_HOME configuration.
 "/opt/codex-home" = "deny"
 "/opt/codex-auth" = "deny"
 "/opt/Ebola_data_Codex" = "deny"
@@ -476,20 +516,49 @@ skill_mcp_dependency_install = false
 # Explicitly present and empty: no MCP server is available to offline jobs.
 [mcp_servers]
 EOF
-sudo chown root:root /etc/codex/requirements.toml
-sudo chmod 0644 /etc/codex/requirements.toml
+sudo chown root:root /opt/pipeline/codex-requirements/offline.toml
+sudo chmod 0644 /opt/pipeline/codex-requirements/offline.toml
 ```
 
 Do not add `--sandbox` to the offline task invocation. Permission profiles and
 the older `--sandbox workspace-write` configuration are alternative mechanisms.
 The online profile does not mount this requirements file and continues to use
-`--sandbox danger-full-access`.
+`--sandbox danger-full-access`. The container-side destination remains
+`/etc/codex/requirements.toml`; only the host-side source has moved.
+
+### 4a.1 One policy source per restricted container image
+
+Keep container policies under `/opt/pipeline/codex-requirements/` and select the
+source in the runner that launches the image. The file is authoritative only
+after that runner bind-mounts it into the target container at
+`/etc/codex/requirements.toml`; a file left in this host directory has no effect
+on interactive host Codex sessions.
+
+For another restricted image, create a separate root-owned policy file (for
+example, `/opt/pipeline/codex-requirements/research.toml`) and use it only in
+that image's runner:
+
+```bash
+POLICY=/opt/pipeline/codex-requirements/research.toml
+
+docker run --rm \
+  --mount type=bind,src="$POLICY",dst=/etc/codex/requirements.toml,readonly \
+  research-agent:latest
+```
+
+Do not share a policy merely because two images both run Codex: give each image
+only the profiles, filesystem grants, network rules, feature restrictions, and
+MCP allowlist it needs. Do not bind-mount any policy into an image that is meant
+to use the normal Codex configuration. Never install a per-image policy at the
+host path `/etc/codex/requirements.toml`.
 
 ### 4b. Offline host and container configuration
 
 The persistent host credential directory is used only to refresh the offline
 authentication stream. It retains no task transcript and exposes no project
-data:
+data. Unlike the task templates below, this is host-side configuration, so it
+defines its own narrow `token_refresh` profile rather than selecting a
+container-only `pipeline_*` profile:
 
 ```bash
 sudo tee /opt/codex-home/config.toml >/dev/null <<'EOF_CONFIG'
@@ -497,7 +566,7 @@ sudo tee /opt/codex-home/config.toml >/dev/null <<'EOF_CONFIG'
 # broker refreshes and rereads the same file-backed auth.json.
 cli_auth_credentials_store = "file"
 approval_policy = "never"
-default_permissions = "pipeline_offline"
+default_permissions = "token_refresh"
 web_search = "disabled"
 allow_login_shell = false
 hide_agent_reasoning = true
@@ -512,9 +581,39 @@ multi_agent = false
 [shell_environment_policy]
 inherit = "none"
 set = { PATH = "/usr/local/bin:/usr/bin:/bin", LANG = "C.UTF-8", LC_ALL = "C.UTF-8", TZ = "UTC" }
+
+[permissions.token_refresh]
+description = "Refresh a persistent Codex login without reading credentials or project data from agent commands."
+
+[permissions.token_refresh.filesystem]
+":root" = "deny"
+":minimal" = "read"
+"/opt/codex-home" = "deny"
+"/opt/codex-auth" = "deny"
+"/opt/Ebola_data_Codex" = "deny"
+"/opt/pipeline" = "deny"
+"/home/codexagent" = "deny"
+
+[permissions.token_refresh.filesystem.":workspace_roots"]
+"." = "read"
+
+[permissions.token_refresh.network]
+enabled = false
 EOF_CONFIG
 sudo chown codexagent:codexagent /opt/codex-home/config.toml
 sudo chmod 0600 /opt/codex-home/config.toml
+```
+
+If upgrading an existing installation, apply the same private broker profile to
+the already-created online credential slots without touching their `auth.json`
+files:
+
+```bash
+for slot in 01 02 03 04 05 06 07; do
+  sudo install -m 0600 -o codexagent -g codexagent \
+    /opt/codex-home/config.toml \
+    "/opt/codex-auth/slot-$slot/config.toml"
+done
 ```
 
 Each offline task receives a fresh, task-local `CODEX_HOME` containing this
@@ -2020,7 +2119,7 @@ MOUNTS=/opt/pipeline/mount-manifest.py
 CAPTURE=/opt/pipeline/capture-session.py
 BROKER=/opt/pipeline/make-offline-token.sh
 OFFLINE_CONFIG="${CODEX_OFFLINE_CONFIG:-/opt/pipeline/offline-config.toml}"
-REQUIREMENTS=/etc/codex/requirements.toml
+REQUIREMENTS=/opt/pipeline/codex-requirements/offline.toml
 FAILED_ROOT=/opt/pipeline/failed-runs
 MOUNT_MANIFEST="${BUNDLE_DIR}.mounts.json"
 MODEL_NAME="${CODEX_MODEL:-gpt-5.6-terra}"
@@ -6152,7 +6251,7 @@ sudo docker run --rm --init \
   --mount type=bind,src="$SMOKE/work",dst=/work \
   --mount type=bind,src="$SMOKE/control",dst=/run-output \
   --mount type=bind,src="$SMOKE/codex-home",dst=/home/appuser/.codex \
-  --mount type=bind,src=/etc/codex/requirements.toml,dst=/etc/codex/requirements.toml,readonly \
+  --mount type=bind,src=/opt/pipeline/codex-requirements/offline.toml,dst=/etc/codex/requirements.toml,readonly \
   "${READONLY_MOUNT_ARGS[@]}" \
   --entrypoint /bin/bash \
   codex-agent:latest -lc '
@@ -6581,11 +6680,13 @@ sudo tail -20 /var/log/ebola-codex/auth-check.log
   capability, seccomp, and AppArmor options; do not silently fall back to
   `danger-full-access`.
 - **An offline task says `codex-linux-sandbox: Permission denied` inside the
-  agent's final message** — check `/etc/codex/requirements.toml`. It must not
-  deny the entire `/home/appuser/.codex` tree, because Codex creates helper
-  dispatch paths below `CODEX_HOME` while launching sandboxed shell commands.
-  Deny `/home/appuser/.codex/auth.json`, `config.toml`, and transcript/log
-  paths instead, as shown in Section 4a.
+  agent's final message** — check the host source
+  `/opt/pipeline/codex-requirements/offline.toml` (mounted as
+  `/etc/codex/requirements.toml` inside the container). It must not deny the
+  entire `/home/appuser/.codex` tree, because Codex creates helper dispatch
+  paths below `CODEX_HOME` while launching sandboxed shell commands. Deny
+  `/home/appuser/.codex/auth.json`, `config.toml`, and transcript/log paths
+  instead, as shown in Section 4a.
 - **The laptop runs out of disk during forecasts** — forecast input trees should
   not be copied per task. Inspect the task audit's `readonly-mounts.json` and
   compare it with `input-manifest.json`: large `data/processed`, summary, web, or
