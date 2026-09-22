@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-09-22_full.csv) and [reasoning](/work/reasoning/2026-09-22_numbers-forecast-full.md).
+
+Countries/anchors: DRC — 7,672 cases and 3,699 deaths on 2026-09-19; Uganda — 20 cases and 2 deaths on 2026-07-28. The DRC median projects 9,757 cumulative cases and 4,714 deaths by 2026-10-18; Uganda’s median remains at its stale-snapshot anchor, with non-zero upper uncertainty. Validation passed for all 32 rows, intervals, Sunday horizons, cumulative arithmetic, and CFR consistency.

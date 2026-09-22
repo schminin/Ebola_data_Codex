@@ -1,0 +1,6 @@
+Wrote and validated [CSV](/work/forecasts/future_underreporting/2026-09-22_full.csv) and [reasoning note](/work/reasoning/2026-09-22_future-underreporting-full.md). Current cohort: week ending 2026-09-20; anchors are DRC 2026-09-19 and Uganda 2026-07-28.
+
+- DRC: cases unreported this week: 0.680 (90% interval 0.490–0.860); deaths: 0.790 (0.560–0.945). Median recoverable backfill is front-loaded: cases +1…+4 = 0.300, 0.160, 0.085, 0.050; deaths = 0.300, 0.210, 0.115, 0.070.
+- Uganda: cases: 0.700 (0.200–0.945); deaths: 0.800 (0.245–0.970). Late reports are also centered in +1/+2 weeks, but intervals are intentionally much wider because the retained Uganda snapshot is stale.
+
+DRC’s incomplete Sunday reporting edge and documented surveillance/data-completeness gaps support substantial recoverable delay, especially for deaths; the model uses an explicit PMF because the repository lacks event-date/report-date vintages. Uganda’s results are conditional sensitivity estimates, not evidence of current incidence. This is a recoverable reporting-delay nowcast, not a four-week count forecast; the +4 residual is only the bridge to separately estimated permanent undercount.

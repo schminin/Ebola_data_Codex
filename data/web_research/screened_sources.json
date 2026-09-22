@@ -1543,5 +1543,117 @@
     "url": "https://mobile.twstalker.com/UgandaRedCross/status/2085287546943074712",
     "date_published": null,
     "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-bundibugyo-world-health-organization-9b4aa71b0354b8fa000ea9dc5de5979d",
+    "date_published": "2026-09-16",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/ebola-vaccine-congo-bundibugyo-ervebo-3f28becb36c401084cb3b19183edb940",
+    "date_published": "2026-09-19",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AFP (via Vidal)",
+    "url": "https://www.vidal.fr/actualites/38336-ebola-lancement-de-lessai-clinique-du-vaccin-ervebo-en-ituri.html",
+    "date_published": "2026-09-21",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/21/actualite/sante/le-vaccin-ervebo-administre-aux-agents-de-la-riposte-contre-ebola-en",
+    "date_published": "2026-09-21",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/20/actualite/sante/ebola-en-ituri-15-patients-gueris-au-centre-de-traitement-de-logo",
+    "date_published": "2026-09-20",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/18/actualite/sante/le-crmd-renforce-la-prevention-contre-ebola-avec-la-production-locale-de",
+    "date_published": "2026-09-18",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/17/actualite/sante/la-riposte-contre-ebola-la-frontiere-de-kasindi-perturbe-les-echanges",
+    "date_published": "2026-09-17",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/16/actualite/sante/dr-muyembe-demande-au-gouvernement-de-renforcer-le-systeme-de",
+    "date_published": "2026-09-16",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/16/actualite/sante/kisangani-lancement-du-projet-fleuve-congo-sans-ebola-pour-sensibiliser",
+    "date_published": "2026-09-16",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/16/actualite/sante/dr-muyembe-plusieurs-doses-du-vaccin-ervebo-disponibles-pour-lutter",
+    "date_published": "2026-09-16",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1wh0gn7/ebola_outbreak_in_drc_has_peaked_say_authorities/",
+    "date_published": "2026-09-15",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1w3my0t/congos_ebola_virus_outbreak_surpasses_6000_cases/",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "WHO AFRO / AIRA social listening",
+    "url": "https://www.afro.who.int/sites/default/files/2026-06/Infodemic%20Insights%20report%201-15%20may,%202026-%20177.pdf",
+    "date_published": "2026-06-17",
+    "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "WHO AFRO / AIRA social listening",
+    "url": "https://www.afro.who.int/sites/default/files/2026-06/Infodemic%20Insights%20report%2016-31%20may,%202026-%20178%20copy.pdf",
+    "date_published": "2026-06-18",
+    "date_accessed": "2026-09-22"
   }
 ]

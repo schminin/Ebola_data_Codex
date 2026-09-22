@@ -1,0 +1,10 @@
+2026-09-22T00:15:56.112474Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/effectiveness_summary.json:
+  "source": [
+    "STAT News",
+    "Al Jazeera",
+    "franceinfo"
+2026-09-22T00:17:16.769828Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/data/web_research/effectiveness_summary.json:
+    "source": [
+      "STAT News",
+      "Al Jazeera",
+      "franceinfo"

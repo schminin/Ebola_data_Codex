@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-09-22_full.csv) and [reasoning note](/work/reasoning/2026-09-22_numbers-forecast-full.md).
+
+Anchors: DRC (19 Sep) 7,672 confirmed cases and 3,699 deaths; Uganda (28 Jul) 20 cases and 2 deaths. DRC’s central path modestly decelerates while retaining a broad right tail; Uganda remains zero-median with wide upper uncertainty because its frozen national series is stale. This forecasts reported counts only, not transmission-shape change, spillover, or under-ascertainment.

@@ -314,7 +314,8 @@
   },
   {
     "source": [
-      "Business Times Uganda"
+      "Business Times Uganda",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -325,6 +326,15 @@
         "date_published": "2026-05-27",
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/17/actualite/sante/la-riposte-contre-ebola-la-frontiere-de-kasindi-perturbe-les-echanges",
+        "date_published": "2026-09-17",
+        "date_accessed": "2026-09-22",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -333,14 +343,17 @@
       "Mpondwe",
       "Bunagana",
       "Goli",
-      "Arua"
+      "Arua",
+      "North Kivu",
+      "Beni",
+      "Kasindi"
     ],
     "starting_date": "2026-05-27",
     "end_date": null,
     "topic": "cross-border trade and livelihood impact of border closure",
-    "finding_description": "Business Times Uganda (27 May 2026) reported Uganda announcing closure of its border with DR Congo for an initial four-week period, suspending public transport and non-essential movement and requiring 21-day self-isolation for people returning from DRC, while cargo trucks, fuel, food supplies and humanitarian operations were permitted under strict health screening. Crossings named were Mpondwe, Bunagana, Goli and Arua. The outlet cited 2024/25 bilateral trade of more than US$1 billion, with Ugandan exports to DRC of about US$964.5 million against imports of roughly US$42.7 million, and said informal traders, many of them women, bear the heaviest burden. This item predates the current reporting window; more recent reporting on whether the closure was extended, eased or lifted could not be retrieved in this run.",
+    "finding_description": "Business Times Uganda (27 May 2026) reported Uganda announcing closure of its border with DR Congo for an initial four-week period, suspending public transport and non-essential movement and requiring 21-day self-isolation for people returning from DRC, while cargo trucks, fuel, food supplies and humanitarian operations were permitted under strict health screening. Crossings named were Mpondwe, Bunagana, Goli and Arua. The outlet cited 2024/25 bilateral trade of more than US$1 billion, with Ugandan exports to DRC of about US$964.5 million against imports of roughly US$42.7 million, and said informal traders, many of them women, bear the heaviest burden. Radio Okapi (17 September 2026, French) reported that the closure at Kasindi, North Kivu, was raising prices of everyday goods in Beni and disrupting traders' ability to source goods in Uganda, causing delays and reduced income; residents described worsening pressure on already economically strained households. This provides current, location-specific reporting that the livelihood impact is ongoing.",
     "direction": null,
-    "confidence": "low"
+    "confidence": "med"
   },
   {
     "source": [

@@ -1380,7 +1380,9 @@
     "source": [
       "STAT News",
       "Al Jazeera",
-      "franceinfo"
+      "franceinfo",
+      "AP",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -1409,13 +1411,31 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/ebola-vaccine-congo-bundibugyo-ervebo-3f28becb36c401084cb3b19183edb940",
+        "date_published": "2026-09-19",
+        "date_accessed": "2026-09-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/21/actualite/sante/le-vaccin-ervebo-administre-aux-agents-de-la-riposte-contre-ebola-en",
+        "date_published": "2026-09-21",
+        "date_accessed": "2026-09-22",
+        "language": "fr"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": null,
-    "end_date": "2026-08-07",
+    "end_date": "2026-09-21",
     "topic": "repurposing Merck's Ervebo vaccine for Bundibugyo",
     "effectiveness_description": "STAT News (22 July 2026) reports a New England Journal of Medicine study providing evidence that Merck's Ervebo vaccine, licensed against the Zaire species, may offer some cross-protection against the Bundibugyo species driving the DRC outbreak. It reports, citing Bloomberg, that Africa CDC plans a trial of a two-dose regimen in health workers in partnership with Medecins Sans Frontieres - Ervebo followed by an experimental Sudan-virus vaccine - and that IAVI said it intends to supply doses of its investigational Sudan virus vaccine pending agreement among collaborators. Study first author Edouard Lhomme is quoted arguing the question should be tested in a carefully designed prospective study rather than debated. STAT reports that WHO raised doubts about whether cross-protection would translate into real-world benefit and warned it could create a false sense of security among communities and responders, and that WHO's expert panel would discuss the proposal at its early-October meeting. Bundibugyo-specific vaccines are described as probably still months away from field trials. No efficacy data against Bundibugyo exist and no deployment is reported. Major update: the WHO expert review happened far earlier than STAT reported it would. Al Jazeera and franceinfo (both 7 August 2026) report that WHO experts recommended on Friday that Ervebo be evaluated in a full-scale human trial in the current Bundibugyo outbreak rather than waiting for the previously flagged early-October panel. franceinfo reports that preliminary data are considered sufficient to go directly to a phase 3 trial - normally involving thousands of participants - because of the large existing safety database for Ervebo, and that no major safety concerns were identified. Al Jazeera reports the supporting animal data: three of four non-human primates vaccinated with Ervebo survived Bundibugyo challenge, and a ferret study showed 100 percent protection. On supply, franceinfo reports about 500,000 Ervebo doses exist worldwide in the Gavi-managed stockpile, with some permanently stored in DR Congo; Al Jazeera says doses have already been deployed to DR Congo. Al Jazeera also reports that two Bundibugyo-specific candidates are in early clinical trials and a third in development, and that these remain the preferred approach for this outbreak. No efficacy data in humans against Bundibugyo exist and no trial had begun as of these reports.",
     "direction": "too_early",
@@ -1594,7 +1614,8 @@
   {
     "source": [
       "Al Jazeera",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -1614,6 +1635,15 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/16/actualite/sante/dr-muyembe-demande-au-gouvernement-de-renforcer-le-systeme-de",
+        "date_published": "2026-09-16",
+        "date_accessed": "2026-09-22",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1621,9 +1651,9 @@
       "Ituri"
     ],
     "starting_date": null,
-    "end_date": "2026-08-10",
+    "end_date": "2026-09-16",
     "topic": "early detection failure before the outbreak was declared",
-    "effectiveness_description": "Al Jazeera and Associated Press copy carried by PBS News (both 10 August 2026) report WHO saying the outbreak began in February 2026, months before it was officially declared on 15 May, with the WHO regional director for Africa (named by Al Jazeera as Mohamed Janabi and by AP as Dr Mohamed Yakub Janabi) saying genomic sequencing indicated the start date and that some early cases were wrongly attributed to other diseases including malaria and typhoid. Al Jazeera adds that diagnostic delays occurred because testing initially focused on the more common Zaire species rather than the rare Bundibugyo species actually circulating. AP quotes Janabi saying the response is chasing the virus and the virus is ahead. This is retrospective evidence that routine surveillance and laboratory triage failed to detect the outbreak for roughly three months; neither outlet quantifies how many cases occurred before the declaration.",
+    "effectiveness_description": "Al Jazeera and Associated Press copy carried by PBS News (both 10 August 2026) report WHO saying the outbreak began in February 2026, months before it was officially declared on 15 May, with the WHO regional director for Africa (named by Al Jazeera as Mohamed Janabi and by AP as Dr Mohamed Yakub Janabi) saying genomic sequencing indicated the start date and that some early cases were wrongly attributed to other diseases including malaria and typhoid. Al Jazeera adds that diagnostic delays occurred because testing initially focused on the more common Zaire species rather than the rare Bundibugyo species actually circulating. AP quotes Janabi saying the response is chasing the virus and the virus is ahead. This is retrospective evidence that routine surveillance and laboratory triage failed to detect the outbreak for roughly three months; neither outlet quantifies how many cases occurred before the declaration. Radio Okapi (16 September 2026, French) separately reported the INRB director saying the outbreak likely began in January or February but the response began in May; he called the surveillance system very ineffective and cited insecurity, health-facility closures, funding shortages and lack of fully operational laboratories. That retrospective account corroborates the detection-failure signal, while its causal attributions remain reported claims rather than an independent evaluation.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -2135,7 +2165,7 @@
     "confidence": "low"
   },
   {
-    "source": ["Radio Okapi", "Actualite.cd"],
+    "source": ["Radio Okapi", "Actualite.cd", "AP"],
     "source_history": [
       {
         "agent": "news",
@@ -2163,14 +2193,23 @@
         "date_published": "2026-09-13",
         "date_accessed": "2026-09-15",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-bundibugyo-world-health-organization-9b4aa71b0354b8fa000ea9dc5de5979d",
+        "date_published": "2026-09-16",
+        "date_accessed": "2026-09-22",
+        "language": "en"
       }
     ],
     "geography": ["Democratic Republic of the Congo"],
     "starting_date": "2026-08-17",
-    "end_date": "2026-09-13",
+    "end_date": "2026-09-16",
     "topic": "officially reported national downtrend requiring continued verification",
-    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness.",
-    "direction": "too_early",
+    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed.",
+    "direction": "mixed",
     "confidence": "med"
   }
 ]

@@ -1,0 +1,5 @@
+Created and validated [forecast CSV](/work/forecasts/turning_points/2026-09-22_full.csv) and [reasoning note](/work/reasoning/2026-09-22_turning-point-forecast-full.md). Reproducible validator: [script](/work/reasoning/code/turning_points_2026-09-22.py).
+
+Assessed: DRC and Uganda. Anchors: DRC—7,672 cases and 3,699 deaths on 2026-09-19; Uganda—20 cases and 2 deaths on 2026-07-28.
+
+DRC’s reported curve is still growing but decelerated in the latest week, so a shape change is 0.49/0.55/0.57/0.57 for cases and 0.37/0.43/0.48/0.51 for deaths across +1 to +4. A one-week apparent downturn may be a reporting artifact—especially right truncation, reconciliation, or death backfill—rather than a confirmed peak. Uganda remains most likely to retain its quiescent reported trajectory; its change probability is dominated by reacceleration, but the reasoning flags that the repository itself describes Uganda’s prior episode as formally closed despite the task’s requested inclusion.

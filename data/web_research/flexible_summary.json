@@ -3193,5 +3193,27 @@
     "flexible_description": "At a 1 September 2026 donor roundtable, UNDP stated that its Socio-Economic Assessment estimated that the outbreak could push nearly one million additional people into poverty in the DRC. UNDP framed this as a conditional development impact alongside disruption to livelihoods and basic services; the speech does not give a time horizon, model specification, or underlying poverty baseline.",
     "direction": "conditional increase in poverty risk",
     "confidence": "med"
+  },
+  {
+    "source": ["Emerging Infectious Diseases (via PubMed)"],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Emerging Infectious Diseases (via PubMed)",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42749685/",
+        "date_published": "2026-09-16",
+        "date_accessed": "2026-09-22",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "historical 2007 transmissibility, severity and underascertainment",
+    "domain": "historical",
+    "flexible_description": "A peer-reviewed reanalysis of the 2007 Uganda Bundibugyo virus outbreak, published in Emerging Infectious Diseases on 16 September 2026, estimated an effective reproduction number of 1.55, falling below 1 after control measures. It reported a model-derived case-fatality estimate of 31%, declining to 25%, and an underascertainment rate of 15%. These are retrospective historical estimates, not measurements from the 2026 outbreak.",
+    "direction": "historical effective reproduction number fell below the epidemic threshold after control measures",
+    "confidence": "high"
   }
 ]

@@ -1,0 +1,5 @@
+Wrote [forecast CSV](/work/forecasts/turning_points/2026-09-22.csv) and [reasoning note](/work/reasoning/2026-09-22_turning-point-forecast.md).
+
+Assessed: DRC and Uganda. Anchors: DRC—7,672 reported confirmed cases and 3,699 deaths (2026-09-19); Uganda—20 cases and 2 deaths (2026-07-28).
+
+DRC’s most likely single regime remains continued growth, though cases have slowed; P(any substantial shape change) is 0.40→0.52 for cases and 0.27→0.47 for deaths across +1 to +4 weeks. The case slowdown may be a reporting artifact because surveillance completeness, delayed reporting, and backfill remain material uncertainties. Uganda’s frozen series is quiescent, with P(any substantial change) only 0.05→0.08 for cases and 0.03→0.06 for deaths; its source summary also records formal closure, despite its inclusion in the requested scope.

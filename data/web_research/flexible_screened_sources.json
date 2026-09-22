@@ -1264,5 +1264,41 @@
     "date_published": "2026-09-01",
     "date_accessed": "2026-09-15",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Emerging Infectious Diseases (via PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42749685/",
+    "date_published": "2026-09-16",
+    "date_accessed": "2026-09-22",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "The Lancet Infectious Diseases (via PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42685736/",
+    "date_published": "2026-09-02",
+    "date_accessed": "2026-09-22",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "The Lancet Infectious Diseases (via PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42641633/",
+    "date_published": null,
+    "date_accessed": "2026-09-22",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "SSRN",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7002982",
+    "date_published": null,
+    "date_accessed": "2026-09-22",
+    "status": "skipped"
   }
 ]
