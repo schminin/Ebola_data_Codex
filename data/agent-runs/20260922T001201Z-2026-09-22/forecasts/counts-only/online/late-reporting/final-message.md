@@ -1,0 +1,6 @@
+Created and validated [CSV](/work/forecasts/future_underreporting/2026-09-22_full.csv) and [reasoning note](/work/reasoning/2026-09-22_future-underreporting-full.md). Current week: **2026-09-20**; anchors: **DRC 2026-09-19**, **Uganda 2026-07-28**.
+
+- DRC: cases missing this week **0.285** (90%: 0.180–0.425); deaths **0.375** (0.250–0.510). Most recoverable backfill is +1/+2 weeks (cases 0.125/0.055; deaths 0.155/0.085).
+- Uganda: cases **0.997** (0.978–0.999); deaths **0.998** (0.980–0.999). With the retained series 54 days behind the cohort, backfill is assumed slower and highly uncertain, concentrating in +3/+4 weeks with large residuals after +4.
+
+DRC’s continuous daily reporting and no isolated backlog dump support a short, front-loaded delay tail, while the missing Sunday and absent report-date/occurrence-date linkage retain uncertainty. Uganda’s stale public series is treated as a timeliness gap—not zero transmission—so nearly all current-cohort reporting is assumed delayed. This is a recoverable reporting-delay nowcast, distinct from permanent undercount; the +4 residual is only the bridge to that separate issue.

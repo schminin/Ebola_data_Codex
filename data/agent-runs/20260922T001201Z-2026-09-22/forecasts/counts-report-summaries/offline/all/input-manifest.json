@@ -1,0 +1,69 @@
+{
+  "bundle": {
+    "available_at": "2026-09-22T00:29:23Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/context-summaries",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/processed/uganda",
+    "data/spread-summaries",
+    "prior_forecasts",
+    "reasoning"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1790036963936839534,
+      "mtime_utc": "2026-09-22T00:29:23.936840Z",
+      "path": "bundle-metadata.json",
+      "sha256": "3ad27a29c52c19872dbdf58c27503dd63e5d1e22199c89d9dc78c231e604c09a",
+      "size": 135
+    },
+    {
+      "mtime_ns": 1790042246567476558,
+      "mtime_utc": "2026-09-22T01:57:26.567477Z",
+      "path": "data/processed/DRC_numerical_data_daily.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1790042246567476558,
+      "mtime_utc": "2026-09-22T01:57:26.567477Z",
+      "path": "data/processed/DRC_numerical_data_daily_metadata.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1790042246569325832,
+      "mtime_utc": "2026-09-22T01:57:26.569326Z",
+      "path": "data/processed/outdated_INSP_reports.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1790042246569504551,
+      "mtime_utc": "2026-09-22T01:57:26.569504Z",
+      "path": "reasoning/2026-09-15_all-forecast.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1790036963936874184,
+      "mtime_utc": "2026-09-22T00:29:23.936874Z",
+      "path": "run-context.json",
+      "sha256": "8067e65941943dfe4ebccb609f90c4d178a656b6edbecb20bfe2a70e4b4c7b5f",
+      "size": 288
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "forecasts",
+    "reasoning"
+  ]
+}

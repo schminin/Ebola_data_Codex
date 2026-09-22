@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-09-22.csv) and [reasoning](/work/reasoning/2026-09-22_numbers-forecast.md).
+
+Countries: DRC (anchor 19 Sep: 7,672 cases, 3,699 deaths) and Uganda (anchor 28 Jul: 20 cases, 2 deaths). DRC’s central weekly reported counts decline modestly from the latest observed week, with wide upside intervals for active expansion and reporting uncertainty; Uganda retains a zero central path but non-zero upper tail because its data are stale. This forecasts reported counts only, not curve-shape change, spillover, or under-ascertainment.
