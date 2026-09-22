@@ -624,7 +624,7 @@ strips the access-token variables from model-launched command environments:
 sudo tee /opt/pipeline/offline-config.toml >/dev/null <<'EOF_CONFIG'
 approval_policy = "never"
 default_permissions = "pipeline_offline"
-model = "gpt-5.6-terra"
+model = "gpt-6-astra"
 model_reasoning_effort = "high"
 web_search = "disabled"
 allow_login_shell = false
@@ -654,7 +654,7 @@ writable:
 sudo tee /opt/pipeline/offline-forecast-config.toml >/dev/null <<'EOF_CONFIG'
 approval_policy = "never"
 default_permissions = "pipeline_offline_forecast"
-model = "gpt-5.6-terra"
+model = "gpt-6-astra"
 model_reasoning_effort = "high"
 web_search = "disabled"
 allow_login_shell = false
@@ -683,7 +683,7 @@ offline agent allowed to update the processed mobility README:
 sudo tee /opt/pipeline/offline-mobility-config.toml >/dev/null <<'EOF_CONFIG'
 approval_policy = "never"
 default_permissions = "pipeline_offline_mobility"
-model = "gpt-5.6-terra"
+model = "gpt-6-astra"
 model_reasoning_effort = "high"
 web_search = "disabled"
 allow_login_shell = false
@@ -707,14 +707,14 @@ sudo chmod 0644 /opt/pipeline/offline-mobility-config.toml
 
 These installed templates define the **primary** model only. The orchestrator
 retries every failed agent task with the shared chain
-`gpt-5.6-terra/high -> gpt-5.6-luna/high` by overriding the
-task-local `model` fields at launch time; the fallback chain is not maintained
-as separate static config files. When a task completes on a fallback model, the
-task audit and nightly workflow summary record that model change.
+`gpt-6-astra:high` -> `gpt-5.6-sol:high` -> `gpt-5.6-terra:high` ->
+`gpt-5.6-luna:high` by overriding the task-local `model` fields at launch time;
+the fallback chain is not maintained as separate static config files. When a
+task completes on a fallback model, the task audit and nightly workflow summary
+record that model change.
 
 This document assumes the pipeline authenticates Codex with **ChatGPT sign-in**,
-matching the rest of the setup. In the current Codex manual, `gpt-5.6-terra`
-and `gpt-5.6-luna` are the documented Terra/Luna model names.
+matching the rest of the setup.
 
 Session and event logs can contain source material, generated commands, tool
 outputs, URLs, and model-visible reasoning summaries. Keep the repository
@@ -2122,7 +2122,7 @@ OFFLINE_CONFIG="${CODEX_OFFLINE_CONFIG:-/opt/pipeline/offline-config.toml}"
 REQUIREMENTS=/opt/pipeline/codex-requirements/offline.toml
 FAILED_ROOT=/opt/pipeline/failed-runs
 MOUNT_MANIFEST="${BUNDLE_DIR}.mounts.json"
-MODEL_NAME="${CODEX_MODEL:-gpt-5.6-terra}"
+MODEL_NAME="${CODEX_MODEL:-gpt-6-astra}"
 MODEL_REASONING_EFFORT="${CODEX_MODEL_REASONING_EFFORT:-high}"
 REPO_READ_GID="$(getent group codexrepo | cut -d: -f3)"
 [ -n "$REPO_READ_GID" ] || { echo "missing codexrepo group" >&2; exit 2; }
@@ -2499,7 +2499,7 @@ CAPTURE=/opt/pipeline/capture-session.py
 BROKER=/opt/pipeline/make-online-token.sh
 FAILED_ROOT=/opt/pipeline/failed-runs
 MOUNT_MANIFEST="${BUNDLE_DIR}.mounts.json"
-MODEL_NAME="${CODEX_MODEL:-gpt-5.6-terra}"
+MODEL_NAME="${CODEX_MODEL:-gpt-6-astra}"
 MODEL_REASONING_EFFORT="${CODEX_MODEL_REASONING_EFFORT:-high}"
 REPO_READ_GID="$(getent group codexrepo | cut -d: -f3)"
 [ -n "$REPO_READ_GID" ] || { echo "missing codexrepo group" >&2; exit 2; }
@@ -3041,8 +3041,8 @@ The phase orchestrator implements:
 - NoLimitsAll as an official online forecast subtask with its own `no-limits`
   data setting and slot `07`;
 - automatic per-task model fallback with
-  `gpt-5.6-terra/high -> gpt-5.6-luna/high`, with the task marked failed only if
-  both attempts fail;
+  `gpt-6-astra:high -> gpt-5.6-sol:high -> gpt-5.6-terra:high ->
+  gpt-5.6-luna:high`, with the task marked failed only if all four attempts fail;
 - task audit metadata and nightly workflow-log entries whenever a completed task
   had to switch away from the primary model;
 - one filename-matched prior reasoning file per forecast task and mode;
@@ -3262,7 +3262,7 @@ def parse_model_chain(raw: str) -> tuple[tuple[str, str], ...]:
 MODEL_FALLBACK_CHAIN = parse_model_chain(
     os.environ.get(
         "CODEX_MODEL_FALLBACK_CHAIN",
-        "gpt-5.6-terra:high,gpt-5.6-luna:high",
+        "gpt-6-astra:high,gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high",
     )
 )
 
@@ -6479,13 +6479,121 @@ CODEX_OFFLINE_CPUS=1
 CODEX_OFFLINE_MEMORY=3g
 CODEX_ONLINE_CPUS=1
 CODEX_ONLINE_MEMORY=3g
-CODEX_MODEL_FALLBACK_CHAIN=gpt-5.6-terra:high,gpt-5.6-luna:high
+CODEX_MODEL_FALLBACK_CHAIN=gpt-6-astra:high,gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high
 CODEX_MODEL_CAPACITY_RETRIES=5
 CODEX_MODEL_CAPACITY_RETRY_DELAY_SECONDS=120
 EOF
 sudo chown root:root /etc/default/ebola-codex
 sudo chmod 0644 /etc/default/ebola-codex
 ```
+
+To update an existing installation so Astra is the primary model for scheduled
+runs, direct orchestrator runs, and direct runner invocations, run this guarded
+migration. It first backs up every file it changes under `/var/backups/`:
+
+```bash
+sudo bash <<'EOF'
+set -euo pipefail
+
+CHAIN='gpt-6-astra:high,gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high'
+BACKUP_DIR="$(mktemp -d /var/backups/ebola-codex-models.XXXXXXXX)"
+chmod 0700 "$BACKUP_DIR"
+
+FILES=(
+  /etc/default/ebola-codex
+  /opt/pipeline/orchestrate.py
+  /opt/pipeline/offline-config.toml
+  /opt/pipeline/offline-forecast-config.toml
+  /opt/pipeline/offline-mobility-config.toml
+  /opt/pipeline/run-offline.sh
+  /opt/pipeline/run-online.sh
+)
+
+for path in "${FILES[@]}"; do
+  [ -f "$path" ] && [ ! -L "$path" ] || {
+    echo "missing, non-regular, or symbolic-link file: $path" >&2
+    exit 2
+  }
+done
+
+grep -q '^CODEX_MODEL_FALLBACK_CHAIN=' /etc/default/ebola-codex
+grep -q '"CODEX_MODEL_FALLBACK_CHAIN",' /opt/pipeline/orchestrate.py
+for path in \
+  /opt/pipeline/offline-config.toml \
+  /opt/pipeline/offline-forecast-config.toml \
+  /opt/pipeline/offline-mobility-config.toml; do
+  grep -q '^model = ' "$path"
+done
+for path in /opt/pipeline/run-offline.sh /opt/pipeline/run-online.sh; do
+  grep -q '^MODEL_NAME=' "$path"
+done
+
+for path in "${FILES[@]}"; do
+  cp -a -- "$path" "$BACKUP_DIR/"
+done
+
+sed -i -E \
+  "s|^CODEX_MODEL_FALLBACK_CHAIN=.*$|CODEX_MODEL_FALLBACK_CHAIN=$CHAIN|" \
+  /etc/default/ebola-codex
+
+sed -i -E \
+  '/"CODEX_MODEL_FALLBACK_CHAIN",/{n;s|^[[:space:]]*".*",[[:space:]]*$|        "gpt-6-astra:high,gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high",|;}' \
+  /opt/pipeline/orchestrate.py
+
+for path in \
+  /opt/pipeline/offline-config.toml \
+  /opt/pipeline/offline-forecast-config.toml \
+  /opt/pipeline/offline-mobility-config.toml; do
+  sed -i -E 's|^model = .*$|model = "gpt-6-astra"|' "$path"
+done
+
+for path in /opt/pipeline/run-offline.sh /opt/pipeline/run-online.sh; do
+  sed -i -E 's|^MODEL_NAME=.*$|MODEL_NAME="${CODEX_MODEL:-gpt-6-astra}"|' "$path"
+done
+
+chown root:root "${FILES[@]}"
+chmod 0644 \
+  /etc/default/ebola-codex \
+  /opt/pipeline/offline-config.toml \
+  /opt/pipeline/offline-forecast-config.toml \
+  /opt/pipeline/offline-mobility-config.toml
+chmod 0755 \
+  /opt/pipeline/orchestrate.py \
+  /opt/pipeline/run-offline.sh \
+  /opt/pipeline/run-online.sh
+
+bash -n /opt/pipeline/run-offline.sh
+bash -n /opt/pipeline/run-online.sh
+python3 -m py_compile /opt/pipeline/orchestrate.py
+
+grep -qxF "CODEX_MODEL_FALLBACK_CHAIN=$CHAIN" /etc/default/ebola-codex
+grep -qF "        \"$CHAIN\"," /opt/pipeline/orchestrate.py
+for path in \
+  /opt/pipeline/offline-config.toml \
+  /opt/pipeline/offline-forecast-config.toml \
+  /opt/pipeline/offline-mobility-config.toml; do
+  grep -qxF 'model = "gpt-6-astra"' "$path"
+done
+for path in /opt/pipeline/run-offline.sh /opt/pipeline/run-online.sh; do
+  grep -qxF 'MODEL_NAME="${CODEX_MODEL:-gpt-6-astra}"' "$path"
+done
+
+grep -HnE '^(model =|MODEL_NAME=|CODEX_MODEL_FALLBACK_CHAIN=)' \
+  /etc/default/ebola-codex \
+  /opt/pipeline/offline-config.toml \
+  /opt/pipeline/offline-forecast-config.toml \
+  /opt/pipeline/offline-mobility-config.toml \
+  /opt/pipeline/run-offline.sh \
+  /opt/pipeline/run-online.sh
+grep -A3 'CODEX_MODEL_FALLBACK_CHAIN' /opt/pipeline/orchestrate.py
+echo "Backups: $BACKUP_DIR"
+EOF
+```
+
+Every reported `model` and `MODEL_NAME` value must be `gpt-6-astra`, and both
+fallback chains must begin with `gpt-6-astra:high`. No service restart is
+required; the nightly controller reads `/etc/default/ebola-codex` at the start
+of every run.
 
 `CODEX_MODEL_FALLBACK_CHAIN` is tried left-to-right after the configured
 capacity retries for each model. Use only models and reasoning-effort levels that
