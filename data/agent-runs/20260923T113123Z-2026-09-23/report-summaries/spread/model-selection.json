@@ -1,0 +1,24 @@
+{
+  "selected_model": "gpt-5.6-sol",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 2,
+  "attempt_count": 2,
+  "fallback_used": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-6-astra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-offline.sh /tmp/ebola-report-summaries.zzh5ti6x/prompts/spread.md /tmp/ebola-report-summaries.zzh5ti6x/bundles/spread.attempt-01 /tmp/ebola-report-summaries.zzh5ti6x/results/spread/attempt-01 data/spread-summaries failed-run audit retained at /opt/pipeline/failed-runs/20260923T115727Z-offline-157759 Model metadata for `gpt-6-astra` not found. Defaulting to fallback metadata; this can degrade performance and cause issues. {\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6-astra' model requires a newer version of Codex. Please upgrade to the latest app or CLI and try again.\"}}"
+    },
+    {
+      "attempt": 2,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 0
+    }
+  ]
+}
