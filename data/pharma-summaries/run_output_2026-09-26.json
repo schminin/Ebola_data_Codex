@@ -1,0 +1,54 @@
+{
+  "date_of_screening": "2026-09-26",
+  "reports_discovered": 5,
+  "skipped_already_screened": 0,
+  "successfully_screened": 5,
+  "could_not_process": 0,
+  "new_pi_entries_added": 2,
+  "existing_pi_entries_updated_with_additional_source": 5,
+  "existing_pi_entries_updated_with_revised_descriptions_or_dates": 3,
+  "report_history_records_appended_to_existing_entries": 11,
+  "failures": [],
+  "source_updated_entry_indices": [
+    53,
+    58,
+    79,
+    87,
+    88
+  ],
+  "description_updated_entry_indices": [
+    58,
+    66,
+    67
+  ],
+  "notes": [
+    "The two September 22 INSP reports have identical extracted text; both exact filenames were screened. The archived copy caused no duplicate PI or history entry.",
+    "Publication dates are taken from report headers, one day after each reporting date.",
+    "Repeated findings with no new details, epidemiological counts, containment-only facilities, unspecified non-medicine supplies and protocol details were excluded from updates.",
+    "Unknown intervention start dates remain null; report dates and vaccine expiry dates were not used as intervention start or end dates.",
+    "The September 24 medicine-stockout statement repeats September 23 without new details.",
+    "Existing data were preserved; updates contain only high-level pharmaceutical status information."
+  ],
+  "reports": [
+    {
+      "file_name": "2026-09-22_INSP_report.pdf",
+      "sha256": "9e1103987171c058e1e48f5b2fa0008de62f2acdb485b1e54b88fa82662f6b64"
+    },
+    {
+      "file_name": "2026-09-23_INSP_report.pdf",
+      "sha256": "d9d7d42202ef31ed9f80c5a163fa798cc462a839ccd391dc1c4ad2e69bef8986"
+    },
+    {
+      "file_name": "2026-09-24_INSP_report.pdf",
+      "sha256": "b9c2fec259f7fc9d2af901538c5f11393e17ca9351cc2e5b2c0423acab163aae"
+    },
+    {
+      "file_name": "2026-09-22_n131_INSP_report.pdf",
+      "sha256": "9e1103987171c058e1e48f5b2fa0008de62f2acdb485b1e54b88fa82662f6b64"
+    },
+    {
+      "file_name": "2026-09-21_bundibugyo_sitrep.pdf",
+      "sha256": "e4d7588d6865c816bd27593e8d32b541a0a1edf837c80d1acf8aa3f85a8d9608"
+    }
+  ]
+}

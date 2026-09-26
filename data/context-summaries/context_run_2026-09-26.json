@@ -1,0 +1,33 @@
+{
+  "report_files_discovered": 5,
+  "skipped_already_screened": 0,
+  "successfully_screened": 5,
+  "could_not_be_processed": 0,
+  "new_factor_entries": 14,
+  "existing_entries_additional_source": 6,
+  "existing_entries_revised_description_or_dates": 22,
+  "report_history_appended_to_existing_entries": 41,
+  "failures": [],
+  "screening_date": "2026-09-26",
+  "validation": "Passed; existing order, explicit dates, screening records and report histories preserved. No new duplicate filenames, sources or histories.",
+  "notes": [
+    "The September 22 INSP report and the file in outdated_reports have identical extracted text. Both were reviewed and screened; the second caused no factor changes.",
+    "Publication dates were taken from the report headers: September 22 for Africa CDC; September 23 for both September 22 INSP files; September 24 and 25 for the remaining INSP files.",
+    "The September 24 INSP report states North Kivu occupancy of 81.5% while listing 251 patients in standard structures and 354 beds, an inconsistent denominator. The reported percentage is retained as reported; no inferred correction was added.",
+    "Repeated factors without new details or an additional source did not receive duplicate entries or histories."
+  ],
+  "pre_existing_data_issues": [
+    {
+      "entry_index_zero_based": 156,
+      "category": "surveillance_data_quality",
+      "location": "Tshopo Province",
+      "issue": "Existing report_history includes AfricaCDC, absent from existing source array; preserved without unrelated repair."
+    },
+    {
+      "entry_index_zero_based": 165,
+      "category": "security_access",
+      "location": "Haut-Uele Province",
+      "issue": "Existing report_history includes AfricaCDC, absent from existing source array; preserved without unrelated repair."
+    }
+  ]
+}
