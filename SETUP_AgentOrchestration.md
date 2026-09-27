@@ -107,6 +107,61 @@ sudo env \
   git -C /opt/Ebola_data_Codex ls-remote origin main
 ```
 
+### 1a. Ubuntu 24.04: load the host Bubblewrap AppArmor profile
+
+The host credential brokers also use Codex's sandbox, before starting any Docker
+container. On Ubuntu 24.04, installing `bubblewrap` alone may leave its AppArmor
+profile unavailable. With `kernel.apparmor_restrict_unprivileged_userns=1`, this
+can make even the broker's trivial `Reply with the single word OK.` request fail
+while Codex loads instructions:
+
+```text
+failed to load AGENTS.md instructions for environment `local`
+bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted
+```
+
+Load Ubuntu's packaged `bwrap-userns-restrict` profile as recommended by the
+[official OpenAI sandbox documentation](https://learn.chatgpt.com/docs/sandboxing#prerequisites).
+It allows `/usr/bin/bwrap` to create its sandbox and use the required namespace
+capabilities, then restricts capabilities in the programs it launches. The host's
+global user-namespace restriction stays enabled. This applies to both credential
+brokers; Docker's `--security-opt apparmor=unconfined` affects only the later
+container and cannot fix this host-side failure.
+
+Run this once on the Ubuntu host, including when repairing an existing setup:
+
+```bash
+sudo bash <<'EOF_APPARMOR'
+set -euo pipefail
+apt-get update
+apt-get install -y bubblewrap apparmor-profiles apparmor-utils
+
+profile_source=/usr/share/apparmor/extra-profiles/bwrap-userns-restrict
+profile_path=/etc/apparmor.d/bwrap-userns-restrict
+if [ ! -e "$profile_path" ]; then
+  if [ ! -r "$profile_source" ]; then
+    echo "Ubuntu's bwrap-userns-restrict profile is missing; check the installed apparmor-profiles package." >&2
+    exit 1
+  fi
+  install -o root -g root -m 0644 "$profile_source" "$profile_path"
+fi
+apparmor_parser -r "$profile_path"
+grep -E '^(bwrap|unpriv_bwrap) ' /sys/kernel/security/apparmor/profiles
+sysctl kernel.apparmor_restrict_unprivileged_userns
+EOF_APPARMOR
+```
+
+Expected output includes `bwrap (enforce)`, `unpriv_bwrap (enforce)`, and
+`kernel.apparmor_restrict_unprivileged_userns = 1`. Loading the profile takes
+effect immediately for new processes, and placing it in `/etc/apparmor.d` makes
+it available on subsequent boots. An existing profile file is preserved and
+reloaded. No reboot or Docker image rebuild is needed for this host repair.
+
+After the `codexagent` account and credential brokers exist, run both checks in
+Section 8b. For an existing failed installation, then follow Section 10d.1 to
+resume the nightly run. Keep the broker's `token_refresh` filesystem and network
+restrictions from Section 4b enabled.
+
 ## 2. Dedicated user, repository-read group, and shared directories
 
 Agent tasks do not run directly on the host. Both offline and online agents run
@@ -2001,6 +2056,9 @@ host-side request with no project data, and writes only a current access token
 and account identifier to a root-only temporary bundle. The refresh token never
 enters the task container.
 
+This host-side request requires a working Bubblewrap sandbox. On Ubuntu 24.04,
+complete Section 1a and the host check in Section 8b before invoking the broker.
+
 Save as `/opt/pipeline/make-offline-token.sh`:
 
 ```bash
@@ -3640,15 +3698,37 @@ def make_prompt(
     source: Path,
     destination: Path,
     *,
-    task: str,
     mode: str,
     setting: str,
     output_paths: str,
     run_date: str,
     issue_time: str,
-    source_commit: str,
     extra_contract: str = "",
 ) -> None:
+    forecast_task = setting in SETTINGS or setting == NO_LIMITS_SETTING
+    if forecast_task:
+        written = " and ".join(f"`{path}/`" for path in output_paths.split(","))
+        # A same-date rerun would otherwise collide with the read-only prior.
+        prior_note = (
+            " If it has the same filename as the reasoning file you must write (a rerun on "
+            "the same date), save yours with the next free `_vN` suffix."
+        )
+    else:
+        written = f"**{output_paths}**"
+        prior_note = ""
+    if forecast_task and mode == "offline":
+        # Offline forecast prompts forbid code; the validator rejects cited tmp/ paths.
+        write_rule = (
+            f"Write persistent results only below {written}. Put any scratch notes below "
+            "`tmp/`, and do not cite `tmp/` paths in the reasoning."
+        )
+    else:
+        write_rule = (
+            f"Write persistent results only below: {written}. Put reproducibility scripts, "
+            "validation scripts, or other generated code cited by the reasoning below "
+            "`reasoning/code/`, and cite that persistent path in the Markdown. Put caches and "
+            "throwaway intermediate calculations below `tmp/`."
+        )
     contract = f"""
 
 ---
@@ -3657,15 +3737,9 @@ def make_prompt(
 
 - Current UTC date for this run: **{run_date}**.
 - Shared issue time for the frozen data: **{issue_time}**.
-- Frozen source commit: **{source_commit}**.
-- Task identifier: **{task}**.
-- Execution mode: **{mode}**.
-- Data setting: **{setting}**.
-- A prior reasoning file for this exact setting, mode, and task, when available, is mounted read-only in `reasoning/` under its original filename. Discover it using the filename convention in this prompt. Never use a `-full` prior for an offline task or a non-Full prior for a Full task.
-- Prior forecast CSV outputs for this exact setting, mode, and task, when available, are mounted read-only below `prior_forecasts/`. Use them only as previous forecast solutions for comparison and calibration; do not copy them as current outputs.
+- A prior reasoning file for this exact setting, mode, and task, when available, is mounted read-only in `reasoning/` under its original filename. Discover it using the filename convention in this prompt.{prior_note}
 - The current directory is a repository-shaped isolated workspace. Use the original `data/...`, `forecasts/...`, and `reasoning/...` paths exactly for current inputs and outputs.
-- Treat absent data directories as unavailable. Do not reconstruct omitted current-outbreak data from the internet.
-- Write persistent results only below: **{output_paths}**. Put reproducibility scripts, validation scripts, or other generated code cited by the reasoning below `reasoning/code/`, and cite that persistent path in the Markdown. Put caches and throwaway intermediate calculations below `tmp/`.
+- {write_rule}
 - Do not create symbolic links or executable files outside `tmp/`.
 - Do not run Git commands. The host publishes validated output after the task succeeds.
 {extra_contract}"""
@@ -3685,7 +3759,6 @@ def run_agent(
     output_paths: str,
     run_date: str,
     issue_time: str,
-    source_commit: str,
     prompts: Path,
     results: Path,
     result_key: str,
@@ -3698,13 +3771,11 @@ def run_agent(
     make_prompt(
         AGENTS / agent_name,
         prompt,
-        task=task,
         mode=mode,
         setting=setting,
         output_paths=output_paths,
         run_date=run_date,
         issue_time=issue_time,
-        source_commit=source_commit,
         extra_contract=extra_contract,
     )
     attempt_records: list[dict[str, object]] = []
@@ -4527,7 +4598,6 @@ def phase_report_summaries(
                 output_paths=state_rel,
                 run_date=run_date,
                 issue_time=run_start,
-                source_commit=source_commit,
                 prompts=prompts,
                 results=results,
                 result_key=task,
@@ -4691,7 +4761,6 @@ def phase_weekly_research(run_id: str) -> None:
                 output_paths="data/web_research",
                 run_date=run_date,
                 issue_time=run_start,
-                source_commit=source_commit,
                 prompts=prompts,
                 results=results,
                 result_key=task,
@@ -4818,7 +4887,6 @@ def phase_weekly_flexible(run_id: str) -> None:
             output_paths="data/web_research",
             run_date=run_date,
             issue_time=run_start,
-            source_commit=source_commit,
             prompts=prompts,
             results=results,
             result_key="flexible",
@@ -5352,7 +5420,6 @@ def phase_forecasts(run_id: str) -> None:
                     output_paths="forecasts,reasoning",
                     run_date=forecast_date,
                     issue_time=issue_time,
-                    source_commit=source_commit,
                     prompts=prompts,
                     results=results,
                     result_key=f"{setting}/{mode}/{task}",
@@ -5650,7 +5717,6 @@ def phase_mobility_summary(run_id: str) -> None:
             output_paths=output_rel,
             run_date=run_date,
             issue_time=run_start,
-            source_commit=source_commit,
             prompts=prompts,
             results=results,
             result_key="mobility-summary",
@@ -6100,18 +6166,50 @@ sudo bash -n \
 
 ### 8b. Authentication checks
 
-```bash
-sudo /opt/pipeline/make-offline-token.sh /tmp/token-offline.json
-sudo jq '{auth_slot,created_at,has_access_token:(.access_token|length>0),has_id_token:(.id_token|length>0)}' \
-  /tmp/token-offline.json
-sudo rm -f /tmp/token-offline.json
+First exercise host sandbox creation as the same unprivileged account used by
+the brokers. This makes no model request and does not read a credential file.
+Run it after installing the Section 1a AppArmor profile and after future Codex,
+Bubblewrap, AppArmor, or kernel upgrades:
 
-for slot in 01 02 03 04 05 06 07; do
-  sudo /opt/pipeline/make-online-token.sh "$slot" "/tmp/token-$slot.json"
-  sudo jq '{auth_slot,created_at,has_access_token:(.access_token|length>0),has_id_token:(.id_token|length>0)}' "/tmp/token-$slot.json"
-  sudo rm -f "/tmp/token-$slot.json"
-done
+```bash
+sudo -u codexagent env -i \
+  HOME=/home/codexagent PATH=/usr/bin:/bin \
+  /usr/bin/bwrap \
+    --unshare-user --unshare-pid --unshare-net --die-with-parent \
+    --ro-bind / / --proc /proc --dev /dev --chdir /tmp \
+    -- /bin/echo "Host Bubblewrap OK"
 ```
+
+Expected: `Host Bubblewrap OK` and exit status 0. A `loopback`/`RTM_NEWADDR`
+error means the host sandbox still cannot start; inspect the AppArmor denial
+before proceeding. This checks namespace creation; the existing offline
+container boundary test in Section 8c checks the task's file/network isolation.
+
+Then test actual token refresh for the offline stream and all seven online
+slots. These make trivial model requests through the installed brokers. Token
+bundles stay in a private temporary directory and are removed on exit; output
+contains only slot names, timestamps, and presence checks:
+
+```bash
+sudo bash <<'EOF_BROKER_CHECK'
+set -euo pipefail
+token_check_dir=$(mktemp -d /tmp/ebola-token-check.XXXXXX)
+trap 'rm -rf -- "$token_check_dir"' EXIT
+
+/opt/pipeline/make-offline-token.sh "$token_check_dir/offline.json"
+jq -e '{auth_slot,created_at,has_access_token:(.access_token|length>0),has_id_token:(.id_token|length>0)} | select(.has_access_token and .has_id_token)' \
+  "$token_check_dir/offline.json"
+for slot in 01 02 03 04 05 06 07; do
+  /opt/pipeline/make-online-token.sh "$slot" "$token_check_dir/$slot.json"
+  jq -e '{auth_slot,created_at,has_access_token:(.access_token|length>0),has_id_token:(.id_token|length>0)} | select(.has_access_token and .has_id_token)' \
+    "$token_check_dir/$slot.json"
+done
+EOF_BROKER_CHECK
+```
+
+`codex login status` alone does not exercise sandbox creation or a server-side
+request, so it cannot replace these checks. A broker error before Docker starts
+appears in the nightly phase log even if no failed-run audit directory exists.
 
 ### 8b.1. Forecast index bootstrap
 
@@ -6663,14 +6761,39 @@ sudo test -f "/var/lib/ebola-codex/runs/$(date +%F)/complete" \
   || echo "Ebola pipeline did not complete for $(date +%F)"
 ```
 
+### 10d.1. Resume after repairing host sandbox startup
+
+After Sections 1a and 8b pass, rerun the controller on the host:
+
+```bash
+sudo /usr/local/sbin/ebola-codex-nightly
+sudo test -f "/var/lib/ebola-codex/runs/$(date -u +%F)/complete" \
+  && echo "Today's Ebola pipeline is complete"
+```
+
+With this guide's UTC configuration, a same-day retry reuses that day's run ID
+and successful phase markers. For the September 26, 2026 failure, collection
+already succeeded, so the retry resumes report summaries. Phase logs for a
+retried phase are overwritten; save a copy first if you need the original error
+log. Check the new workflow summary for `Nightly exit code: 0` and the completion
+marker above. If another controller is already running, the new invocation exits
+without doing work; wait for the active run before checking completion.
+
+On a later date the controller starts that date's run. Summary agents select all
+unscreened reports, so they also pick up the backlog from the failed dates.
+Previous dates' incomplete run markers remain historical; do not delete phase
+markers or change the system clock to replay them.
+
 ### 10e. Daily authentication health check
 
 A cron job at 16:00 UTC checks whether every credential slot can still
 authenticate before the 00:12 UTC nightly run. It uses `codex login status`,
 which reads the local `auth.json` without making a model API call. This catches
-missing or clearly invalid credentials. A server-side token revocation that
-slips past the 16:00 check will be detected when the broker runs during the
-nightly pipeline and logged under `/opt/pipeline/failed-runs/`.
+missing or clearly invalid credentials, but does not check sandbox startup or
+server-side token validity. Run Section 8b after host sandbox changes. Failures
+during the nightly broker request are recorded in the phase log under
+`/var/log/ebola-codex/`; failures before container startup do not create a
+`/opt/pipeline/failed-runs/` audit directory.
 
 Save as `/opt/pipeline/check-auth.sh`:
 
@@ -6743,6 +6866,20 @@ sudo tail -20 /var/log/ebola-codex/auth-check.log
 
 ## 11. What to check first if something breaks
 
+- **`bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted` while loading
+  `AGENTS.md`** — check the host kernel log with
+  `sudo journalctl -k --since "10 minutes ago" | grep -E 'apparmor=|bwrap'`.
+  `profile="unprivileged_userns"`, `comm="bwrap"`, and
+  `capname="net_admin"` identify the host AppArmor failure seen on September 25
+  and 26, 2026. Install/load Ubuntu's `bwrap-userns-restrict` profile in Section
+  1a, run Section 8b, then resume via Section 10d.1. The failure occurs inside
+  the token broker before Docker starts; model fallbacks encounter the same
+  host error.
+- **Nightly exits with code 1 but the summary says `0 total` / `Failed tasks:
+  none`** — inspect the failing phase's `/var/log/ebola-codex/<RUN_ID>-*.log`.
+  The summary counts published task manifests and retained failure audits; an
+  early broker failure can leave neither. Use the nightly exit code and
+  completion marker to judge whether the run succeeded.
 - **Only one or two Full jobs start** — inspect the six slot status checks,
   `auth-slot.txt`, Codex errors, and workspace rate limits. Distinct auth caches
   prevent file-level collisions but do not guarantee six server-side slots.
