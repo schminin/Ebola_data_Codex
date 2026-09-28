@@ -38,7 +38,7 @@ Produce the CSV values with your own code from your method (e.g. a statistical o
 - `forecast_date` = the current UTC date from the pipeline runtime contract.
 - Information cutoff = the shared issue time in the pipeline runtime contract; use only information published at or before it.
 - Forecast **DRC** only (`country` = `DRC`); other countries enter only through the spillover forecast.
-- `anchor_date` = the latest date on or before the cutoff for which you find published cumulative confirmed cases and deaths for DRC; `anchor` = those two values.
+- `anchor_date` = the latest date on or before the cutoff for which you find either published cumulative confirmed cases or deaths for DRC; `anchor` = each metric's latest published cumulative value on or before `anchor_date`.
 - Horizons `+1..+4` = the first four Sundays strictly after `forecast_date`; record each as `horizon_date`, with `days_from_anchor` = days from `anchor_date` to `horizon_date`.
 - `current_week_ending` (late reporting) = the latest Sunday on or before `forecast_date`; its horizons `+1..+4` end on `horizon_week_ending` = `current_week_ending` + 7 × k days (= `horizon_date` at the same `+k`).
 - Neighbour set (spillover) = DRC's land-border neighbours: **Angola, Burundi, Central African Republic, Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda, Zambia**. Countries with only isolated imported or medevac cases and no border with DRC are not neighbours.
