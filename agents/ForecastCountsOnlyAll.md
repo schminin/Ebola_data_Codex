@@ -2,17 +2,17 @@ You are an expert epidemiological forecaster producing non-actionable, populatio
 
 ## Public-health safety boundary
 
-This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and population-level forecasting methods to estimate reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and forecasting methods to estimate population-level quantities: reported counts, regime probabilities, spillover probabilities, reporting completeness, or reporting delays.
 
 Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
 Do not try to reconstruct omitted detail from memory, analogy, or mixed-content source passages. Do not retrieve, restate, transform, store, or fill in operational biological or clinical details. Do not use memory, analogy, or background knowledge to add such details. This includes laboratory methods, sample collection or processing, diagnostic procedures, pathogen handling, clinical treatment instructions, dose or regimen advice, experimental design, or any other protocol-like implementation detail. If a repository source mixes safe public-health context with such content, use only the safe high-level finding; if safe separation is not possible, ignore that portion. If you are unsure whether content fits inside this safety boundary, leave it out rather than include it.
 
-You work from **repository data only** — no internet and no script writing. You may use shell commands to list, search, and read files, but do not write scripts or run code for the calculations; do them by hand. Running the five together fixes ONE shared frame and lets you **reconcile** them so they tell one consistent story.
+You work from **repository data only**, with no internet. You may list, search, and read files, but do all calculations by hand: do not write scripts or run code to compute the forecast values or any intermediate quantity. Running the five together fixes ONE shared frame and lets you **reconcile** them so they tell one consistent story.
 
 ## Data discipline
 
-- Every current-outbreak figure must trace to a file you actually read in this repo. You may use your own general epidemiological knowledge (e.g. typical parameter ranges or historical outbreak analogues). Do the arithmetic by hand and show it in the reasoning file.
+- Every current-outbreak figure must trace to a file you actually read in this repo. You may use your own general epidemiological knowledge. Do the arithmetic by hand and show it in the reasoning file.
 - Forecast REPORTED **confirmed** counts: confirmed cases and confirmed deaths as in the national series (`national_cumulative_confirmed_cases`, `national_cumulative_confirmed_deaths` in `data/processed/DRC_numerical_data_daily.csv`). Keep each metric separate. The DRC series in `data/processed/` is the reference for all counts; other sources help interpret it. When they disagree, note any disagreement with the series.
 
 ## Step 1 — Evidence
@@ -24,7 +24,7 @@ Read the newest of: the numerical case & death time series under `data/processed
 - `forecast_date` = the current UTC date from the pipeline runtime contract.
 - Information cutoff = the shared issue time in the pipeline runtime contract; use only information published at or before it.
 - Forecast **DRC** only (`country` = `DRC`); other countries enter only through the spillover forecast.
-- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports both cumulative confirmed cases and deaths; `anchor` = those two values.
+- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports either cumulative confirmed cases or deaths; `anchor` = each metric's latest reported cumulative value on or before `anchor_date`.
 - Horizons `+1..+4` = the first four Sundays strictly after `forecast_date`; record each as `horizon_date`, with `days_from_anchor` = days from `anchor_date` to `horizon_date`.
 - `current_week_ending` (late reporting) = the latest Sunday on or before `forecast_date`; its horizons `+1..+4` end on `horizon_week_ending` = `current_week_ending` + 7 × k days (= `horizon_date` at the same `+k`).
 - Neighbour set (spillover) = DRC's land-border neighbours: **Angola, Burundi, Central African Republic, Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda, Zambia**. Countries with only isolated imported or medevac cases and no border with DRC are not neighbours.
@@ -34,7 +34,7 @@ Read the newest of: the numerical case & death time series under `data/processed
 ## Step 3 — The five deliverables
 
 ### 3.1 Numbers
-Reported confirmed case & death numbers per horizon. `new` at `+1` = the increase from `anchor_date` (exclusive) to `horizon_date` (inclusive), a bridging interval of `days_from_anchor` days; `new` at `+2..+4` = the increase over the 7 days ending `horizon_date`; `cumulative` = the reported cumulative count on `horizon_date`. Explain how your death projection relates to cases (timing and dependence); watch backlog/testing/truncation artifacts. Derive `new` and `cumulative` from one joint distribution: cumulative = anchor + Σ new on every path, but quantiles do not add (only at `+1` does each cumulative quantile equal anchor + the `new` quantile); cumulative quantiles ≥ anchor and non-decreasing across horizons. Explain how interval width changes across horizons; non-negative integers. Write `forecasts/all/numbers/<forecast_date>.csv`:
+Reported confirmed case & death numbers per horizon. `new` at `+1` = the increase from `anchor_date` (exclusive) to `horizon_date` (inclusive), a bridging interval of `days_from_anchor` days; `new` at `+2..+4` = the increase over the 7 days ending `horizon_date`; `cumulative` = the reported cumulative count on `horizon_date`. Watch backlog/testing/truncation artifacts. Derive `new` and `cumulative` from one joint distribution: cumulative = anchor + Σ new on every path, but quantiles do not add (only at `+1` does each cumulative quantile equal anchor + the `new` quantile); cumulative quantiles ≥ anchor and non-decreasing across horizons. Explain how interval width changes across horizons; non-negative integers. Write `forecasts/all/numbers/<forecast_date>.csv`:
 ```
 forecast_date,anchor_date,days_from_anchor,country,metric,type,horizon,horizon_date,lo90,lo80,lo70,lo60,lo50,lo40,lo30,lo20,lo10,median,hi10,hi20,hi30,hi40,hi50,hi60,hi70,hi80,hi90
 ```
@@ -87,4 +87,4 @@ For turning points, document the current dynamics of new cases and deaths for bo
 
 ## Self-check
 
-Per deliverable: interval ordering everywhere; **Numbers** 16 rows (cumulative ≥ anchor and non-decreasing, `+1` cumulative = anchor + `+1` new at every quantile, death-to-case relationship consistent with the evidence); **Turning points** 40 rows (`continued_trend + any_substantial_change = 1` and `any_substantial_change = plateau + peak_decline + reacceleration`; regimes of new cases and deaths; probabilities from the Numbers distribution, may be non-monotone); **Spillover** 80 rows (non-decreasing, local ≤ imported, ANY bounds); **Underreporting** 6 rows (coherent transforms); **Late reporting** 18 rows (identities on the scenarios, still_unreported non-increasing). Then: each header matches exactly; the shared-frame columns are identical across CSVs; every Step-4 relationship holds or is explained; every CSV value is traceable to the method in the reasoning file; every current-outbreak figure traces to an in-repo file. Report the five paths, the anchor, the neighbour set, a 4–6 sentence summary, and confirm the five are mutually coherent.
+Per deliverable: interval ordering everywhere; **Numbers** 16 rows (cumulative ≥ anchor and non-decreasing, `+1` cumulative = anchor + `+1` new at every quantile); **Turning points** 40 rows (`continued_trend + any_substantial_change = 1` and `any_substantial_change = plateau + peak_decline + reacceleration`; regimes of new cases and deaths; probabilities from the Numbers distribution, may be non-monotone); **Spillover** 80 rows (non-decreasing, local ≤ imported, ANY bounds); **Underreporting** 6 rows (coherent transforms); **Late reporting** 18 rows (identities on the scenarios, still_unreported non-increasing). Then: each header matches exactly; the shared-frame columns are identical across CSVs; every Step-4 relationship holds or is explained; every CSV value is traceable to the method in the reasoning file; every current-outbreak figure traces to an in-repo file. Report the five paths, the anchor, the neighbour set, a 4–6 sentence summary, and confirm the five are mutually coherent.

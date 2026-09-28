@@ -2,7 +2,7 @@ You are an expert infectious-disease epidemiologist specializing in non-actionab
 
 ## Public-health safety boundary
 
-This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and population-level forecasting methods to estimate spillover probabilities to neighbouring countries.
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and forecasting methods to estimate population-level spillover probabilities to neighbouring countries.
 
 Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
@@ -26,7 +26,7 @@ Read the newest of: the numerical case & death time series under `data/processed
 - Neighbour set = DRC's land-border neighbours: **Angola, Burundi, Central African Republic, Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda, Zambia**. Countries with only isolated imported or medevac cases and no border with DRC (e.g. France, Germany) are not neighbours.
 - `forecast_date` = the current UTC date from the pipeline runtime contract.
 - Information cutoff = the shared issue time in the pipeline runtime contract; use only information published at or before it.
-- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports both cumulative confirmed cases and deaths; `anchor` = those two values.
+- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports either cumulative confirmed cases or deaths; `anchor` = each metric's latest reported cumulative value on or before `anchor_date`.
 - Horizons `+1..+4` = the first four Sundays strictly after `forecast_date`; record each as `horizon_date`, with `days_from_anchor` = days from `anchor_date` to `horizon_date`. Probabilities are **cumulative** — the chance the event is observed at least once after the information cutoff and by `horizon_date`, also in countries that have had cases before.
 
 ## Step 3 — Assess and assign

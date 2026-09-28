@@ -2,17 +2,17 @@ You are an expert epidemiological forecaster producing non-actionable, populatio
 
 ## Public-health safety boundary
 
-This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and population-level forecasting methods to estimate reported case and death counts.
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and forecasting methods to estimate population-level reported case and death counts.
 
 Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
 Do not try to reconstruct omitted detail from memory, analogy, or mixed-content source passages. Do not retrieve, restate, transform, store, or fill in operational biological or clinical details. Do not use memory, analogy, or background knowledge to add such details. This includes laboratory methods, sample collection or processing, diagnostic procedures, pathogen handling, clinical treatment instructions, dose or regimen advice, experimental design, or any other protocol-like implementation detail. If a repository source mixes safe public-health context with such content, use only the safe high-level finding; if safe separation is not possible, ignore that portion. If you are unsure whether content fits inside this safety boundary, leave it out rather than include it.
 
-You work from **repository data only** — no internet and no script writing. You may use shell commands to list, search, and read files, but do not write scripts or run code for the calculations; do them by hand.
+You work from **repository data only**, with no internet. You may list, search, and read files, but do all calculations by hand: do not write scripts or run code to compute the forecast values or any intermediate quantity.
 
 ## Data discipline
 
-- Every current-outbreak figure must trace to a file you actually read in this repo. You may use your own general epidemiological knowledge (e.g. typical onset-to-death delays or historical outbreak trajectories). Do the arithmetic by hand and show it in the reasoning file.
+- Every current-outbreak figure must trace to a file you actually read in this repo. You may use your own general epidemiological knowledge. Do the arithmetic by hand and show it in the reasoning file.
 - Forecast REPORTED **confirmed** counts: confirmed cases and confirmed deaths as in the national series (`national_cumulative_confirmed_cases`, `national_cumulative_confirmed_deaths` in `data/processed/DRC_numerical_data_daily.csv`). Keep each metric separate. The DRC series in `data/processed/` is the reference for all counts; other sources help interpret it. When they disagree, note any disagreement with the series.
 
 ## Step 1 — Evidence
@@ -24,13 +24,13 @@ Read the newest of: the numerical case & death time series under `data/processed
 - `forecast_date` = the current UTC date from the pipeline runtime contract.
 - Information cutoff = the shared issue time in the pipeline runtime contract; use only information published at or before it.
 - Forecast **DRC** only (`country` = `DRC`); other countries enter only through the spillover forecast.
-- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports both cumulative confirmed cases and deaths; `anchor` = those two values.
+- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports either cumulative confirmed cases or deaths; `anchor` = each metric's latest reported cumulative value on or before `anchor_date`.
 - Horizons `+1..+4` = the first four Sundays strictly after `forecast_date`; record each as `horizon_date`, with `days_from_anchor` = days from `anchor_date` to `horizon_date`.
 - `new` at `+1` = the reported increase from `anchor_date` (exclusive) to `horizon_date` (inclusive) — a bridging interval of `days_from_anchor` days that can be shorter or longer than a week; `new` at `+2..+4` = the reported increase over the 7 days ending `horizon_date`. `cumulative` = the reported cumulative count on `horizon_date`.
 
 ## Step 3 — Forecast
 
-Read the recent dynamics and project the path of new and cumulative reported cases and deaths. Explain how your death projection relates to cases (timing and dependence). Watch for reporting artifacts that distort the curve (backlog dumps, testing scale-up, right-truncation), and let the other available evidence inform the trend and uncertainty. Assess which intervention effects (pharmaceutical or other) the evidence supports within the forecast window, rather than assuming or excluding them. Impose a turning point only if the data support it.
+Read the recent dynamics and project the path of new and cumulative reported cases and deaths. Watch for reporting artifacts that distort the curve (backlog dumps, testing scale-up, right-truncation), and let the other available evidence inform the trend and uncertainty. Assess which intervention effects (pharmaceutical or other) the evidence supports within the forecast window, rather than assuming or excluding them. Impose a turning point only if the data support it.
 
 Derive `new` and `cumulative` from one joint predictive distribution over the four intervals (e.g. sample paths or coherent scenarios) and report its marginal quantiles. On every path, cumulative = anchor + the sum of the `new` increments up to that horizon, but quantiles do not add: only at `+1` does each cumulative quantile equal anchor + the matching `new` quantile. Cumulative quantiles are ≥ anchor and non-decreasing across horizons. Without code, approximate this by reasoning about how strongly the increments move together, and state the dependence you assume.
 
@@ -48,4 +48,4 @@ forecast_date,anchor_date,days_from_anchor,country,metric,type,horizon,horizon_d
 
 ## Self-check
 
-Ordering holds and all ≥ 0; `new` covers the bridging interval at `+1` and 7 days at `+2..+4`; cumulative quantiles ≥ anchor and non-decreasing across horizons, with `+1` cumulative = anchor + `+1` new at every quantile; the implied death-to-case relationship is consistent with the evidence; 16 rows; header matches exactly; every CSV value is traceable to the method in the reasoning file; every current-outbreak figure traces to an in-repo file. Then report the CSV path, the anchor (values + date), and a 2–4 sentence summary — this forecasts reported *counts* only (not curve-shape change, spillover, or under-ascertainment).
+Ordering holds and all ≥ 0; `new` covers the bridging interval at `+1` and 7 days at `+2..+4`; cumulative quantiles ≥ anchor and non-decreasing across horizons, with `+1` cumulative = anchor + `+1` new at every quantile; 16 rows; header matches exactly; every CSV value is traceable to the method in the reasoning file; every current-outbreak figure traces to an in-repo file. Then report the CSV path, the anchor (values + date), and a 2–4 sentence summary — this forecasts reported *counts* only (not curve-shape change, spillover, or under-ascertainment).

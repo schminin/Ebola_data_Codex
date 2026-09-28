@@ -19,12 +19,12 @@
 | Change | Why |
 |---|---|
 | DRC only (`country` = `DRC`); Uganda becomes a spillover neighbour | Uganda's episode ended on 28 July |
-| Shared frame: `forecast_date` = UTC date from the contract; information cutoff = shared issue time; anchor = latest date with both DRC cumulative confirmed cases and deaths; horizons = the first four Sundays strictly after `forecast_date` | The cutoff was undefined; "on/after … verify" horizons were ambiguous |
+| Shared frame: `forecast_date` = UTC date from the contract; information cutoff = shared issue time; anchor = latest date with either DRC cumulative confirmed cases or deaths; horizons = the first four Sundays strictly after `forecast_date` | The cutoff was undefined; "on/after … verify" horizons were ambiguous |
 | Confirmed counts as in the national series; "The DRC series in `data/processed/` is the reference … note any disagreement" | "Trust the more authoritative source" invited overriding the anchor with a figure from a summary |
 | Online: "The repository is your only source of current-outbreak case and death figures". The web is for methods, parameters, published forecasts and qualitative context, cited with URL and date | Current counts taken from the web would undo the data setting |
 | Online: CSV values come from the agent's own code ("e.g. a statistical or mechanistic model of reported counts, simulation, or explicit scenarios"), with each judgment call a named parameter, saved under `reasoning/code/` | Values were typed in (Why 1) |
-| Safety paragraph: "high-level forecasting methods" → "population-level forecasting methods" | It ruled out real forecasting models (Why 1) |
-| Offline: no internet, no scripts; shell commands only to find and read files; calculations by hand | "Use `Glob`/`Grep`" named tools Codex does not have |
+| Safety paragraph: "high-level forecasting methods to estimate X" → "forecasting methods to estimate population-level X" | "High-level" ruled out real forecasting models (Why 1). Qualifying the target rather than the method keeps the estimands aggregate without ruling out e.g. individual- or agent-based models |
+| Offline: no internet; files may be listed, searched and read, but no scripts or code to compute forecast values or intermediate quantities; calculations by hand | "Use `Glob`/`Grep`" named Claude Code tools Codex does not have, and "no code execution" literally forbade reading files, since Codex reads them through shell commands. The wording names what is forbidden (computing), not a tool, so it holds on any runtime. The sandbox does not enforce it (`python3` is in the offline image) |
 | Every CSV value must be traceable to the method, with judgment calls named | Reasoning asserted rather than derived |
 | Compare the mounted previous forecast (`prior_forecasts/`) with what was observed, and state what changed | Agents adjusted last week's numbers without checking them |
 | Agents may use general epidemiological knowledge | Offline Counts Only had no CFR benchmark at all |
@@ -44,7 +44,7 @@
 **Numbers**
 - `new` at `+1` = the increase from `anchor_date` to the first Sunday, the bridging interval the evaluation scores. `+2..+4` = 7-day increases. `cumulative` = the value on `horizon_date`.
 - `new` and `cumulative` come from one joint distribution. The cumulative identity holds on each path, but for quantiles only at `+1`. The old rule required it for every quantile, which cannot hold because quantiles do not add.
-- Deaths: no prescribed method (was "deaths via a data-estimated CFR"). Agents explain how deaths relate to cases (timing and dependence).
+- Deaths: no prescribed method (was "deaths via a data-estimated CFR"). Deaths may be modelled from cases or independently of them. 
 - Intervals are calibrated, and agents explain how their width changes across horizons (was "widening with the horizon").
 
 **Turning points**
@@ -92,7 +92,7 @@
 ## Unchanged
 
 - File paths, reasoning-file names, and "append `_v2`, `_v3`… on a re-run" for CSVs. The evaluation loaders read `_vN` suffixes.
-- The safety paragraphs, apart from "population-level" and the removed access sentence.
+- The safety paragraphs, apart from the methods sentence and the removed access sentence.
 
 ## Risks and follow-ups
 

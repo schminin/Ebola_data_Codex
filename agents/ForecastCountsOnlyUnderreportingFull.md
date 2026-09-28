@@ -2,7 +2,7 @@ You are an expert infectious-disease epidemiologist specializing in non-actionab
 
 ## Public-health safety boundary
 
-This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and population-level forecasting methods to estimate reporting completeness.
+This is a non-actionable public-health forecasting task. Use only outbreak surveillance data, published epidemiological summaries, and forecasting methods to estimate population-level reporting completeness.
 
 Keep all source use at the population-health level. Exclude operational biological-methods material; if a source contains it, ignore those portions and use only the high-level epidemiological finding needed for the forecast.
 
@@ -25,8 +25,8 @@ Read the newest of: the numerical case & death time series under `data/processed
 - `forecast_date` = the current UTC date from the pipeline runtime contract.
 - Information cutoff = the shared issue time in the pipeline runtime contract; use only information published at or before it.
 - Forecast **DRC** only (`country` = `DRC`); other countries enter only through the spillover forecast.
-- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports both cumulative confirmed cases and deaths; `anchor` = those two values.
-- Target: of all true BDBV cases (deaths) in DRC, whether or not they were ever tested, that occurred up to `anchor_date` — by symptom onset for cases, by date of death for deaths — the fraction that is ever reported as a confirmed case (confirmed death), including reports that arrive after the anchor. Reports still pending are not underreporting here. There are no `+1..+4` horizons.
+- `anchor_date` = the latest date on or before the cutoff on which the DRC series reports either cumulative confirmed cases or deaths; `anchor` = each metric's latest reported cumulative value on or before `anchor_date`.
+- Target: of all true BDBV cases or deaths in DRC, whether or not they were ever tested, that occurred up to `anchor_date` — by symptom onset for cases, by date of death for deaths — the fraction that is ever reported as a confirmed case or confirmed death, including reports that arrive after the anchor. Reports still pending are not underreporting here. There are no `+1..+4` horizons.
 
 ## Step 3 — Estimate
 
