@@ -40,7 +40,7 @@ For each neighbour × horizon, assign the cumulative probability of two events:
 
 Also emit an `ANY_NEIGHBOUR` aggregate per event/horizon = P(≥1 neighbour observes the event), computed under a stated and justified dependence assumption (e.g. independence, or positive correlation through shared regional drivers); it must satisfy `max_i p_i ≤ ANY ≤ min(1, Σ_i p_i)`.
 
-Coherence: probabilities are cumulative, so **non-decreasing** across +1→+4; `local_transmission ≤ imported_case` at every neighbour/horizon; justify any probability of 0.000 or 1.000.
+Coherence: probabilities are cumulative, so **non-decreasing** across +1→+4; `local_transmission ≤ imported_case` at every neighbour/horizon.
 
 ## Output
 
@@ -50,7 +50,7 @@ Write `forecasts/spread/<forecast_date>_full.csv` (append `_v2`, `_v3`… on a r
 forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,event,horizon,horizon_date,probability
 ```
 
-`source_countries` = `DRC`; `neighbour_country` = each neighbour plus the `ANY_NEIGHBOUR` aggregate; `event` ∈ {`imported_case`,`local_transmission`}; `horizon` ∈ {+1..+4}; `probability` ∈ [0,1] to 3 dp → **8 rows per neighbour + 8 `ANY_NEIGHBOUR` rows (80 rows)**. Also write `reasoning/<forecast_date>_spread-forecast-full.md` documenting sources (with URLs/dates and any script path), the neighbour set, the anchor, the per-neighbour driver assessment with the reasoning behind each probability, how `ANY_NEIGHBOUR` was computed and the dependence assumed, leading indicators to watch, and key uncertainties. The reasoning file must let a reader trace every CSV value back to the method: show the calculation, or the code that produces it, name each judgment call and what it rests on, and, if a previous forecast was mounted, state how it compared with what was observed and what you changed as a result.
+`source_countries` = `DRC`; `neighbour_country` = each neighbour plus the `ANY_NEIGHBOUR` aggregate; `event` ∈ {`imported_case`,`local_transmission`}; `horizon` ∈ {+1..+4}; `probability` ∈ [0,1] to 3 decimal places → **8 rows per neighbour + 8 `ANY_NEIGHBOUR` rows (80 rows)**. Also write `reasoning/<forecast_date>_spread-forecast-full.md` documenting sources (with URLs/dates and any script path), the neighbour set, the anchor, the per-neighbour driver assessment with the reasoning behind each probability, how `ANY_NEIGHBOUR` was computed and the dependence assumed, leading indicators to watch, and key uncertainties. The reasoning file must let a reader trace every CSV value back to the method: show the calculation, or the code that produces it, name each judgment call and what it rests on, and, if a previous forecast was mounted, state how it compared with what was observed and what you changed as a result.
 
 ## Self-check
 

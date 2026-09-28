@@ -35,7 +35,7 @@ Read the recent dynamics and project the path of new and cumulative reported cas
 
 Derive `new` and `cumulative` from one joint predictive distribution over the four intervals (e.g. sample paths or coherent scenarios) and report its marginal quantiles. On every path, cumulative = anchor + the sum of the `new` increments up to that horizon, but quantiles do not add: only at `+1` does each cumulative quantile equal anchor + the matching `new` quantile. Cumulative quantiles are ≥ anchor and non-decreasing across horizons.
 
-Report calibrated central 10%, 20%, …, 90% intervals, where `loX`/`hiX` = the (50 − X/2)th/(50 + X/2)th percentiles (`lo10`/`hi10` = 45th/55th, `lo50`/`hi50` = 25th/75th, `lo90`/`hi90` = 5th/95th), ascending (`lo90 ≤ lo80 ≤ … ≤ lo10 ≤ median ≤ hi10 ≤ … ≤ hi90`). Let the width reflect the genuine uncertainty at each horizon (noisy, contested, or under-reported data; the length of the `+1` bridging interval) and explain how it changes across horizons; justify any degenerate interval (e.g. `hi90 = 0`). Non-negative integers.
+Report calibrated central 10%, 20%, …, 90% intervals, where `loX`/`hiX` = the (50 − X/2)th/(50 + X/2)th percentiles (`lo10`/`hi10` = 45th/55th, `lo50`/`hi50` = 25th/75th, `lo90`/`hi90` = 5th/95th), ascending (`lo90 ≤ lo80 ≤ … ≤ lo10 ≤ median ≤ hi10 ≤ … ≤ hi90`). Let the width reflect the genuine uncertainty at each horizon (noisy, contested, or under-reported data; the length of the `+1` bridging interval) and explain how it changes across horizons. Non-negative integers.
 
 ## Output
 
