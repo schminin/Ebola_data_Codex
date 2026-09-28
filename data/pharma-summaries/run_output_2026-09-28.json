@@ -1,0 +1,39 @@
+{
+  "task": "pharma",
+  "date_of_screening": "2026-09-28",
+  "issue_time": "2026-09-28T06:34:04Z",
+  "frozen_source_commit": "219596257d492acbea3a9942cd5b2364aefd56eb",
+  "report_files_discovered": 2,
+  "reports_skipped_already_screened": 0,
+  "reports_successfully_screened": 2,
+  "reports_could_not_be_processed": 0,
+  "new_pi_entries_added": 1,
+  "existing_pi_entries_updated_with_additional_source": 0,
+  "existing_pi_entries_updated_with_revised_descriptions_or_dates": 2,
+  "report_history_records_appended_to_existing_pi_entries": 3,
+  "failures": [],
+  "reports": [
+    {
+      "file_name": "2026-09-25_INSP_report.pdf",
+      "source": "INSP",
+      "date_report": "2026-09-26",
+      "sha256": "b11171d33723cb0ac44a38b63787136218d09cfcf46a8f7c2ee4f068a8ed6730"
+    },
+    {
+      "file_name": "2026-09-26_INSP_report.pdf",
+      "source": "INSP",
+      "date_report": "2026-09-27",
+      "sha256": "e70dce5c4963a1fd56785eb6286856bb6165e56a6742ef0ede366f0030a86e00"
+    }
+  ],
+  "review_notes": [
+    "Publication dates were taken from report headers; filename dates denote reporting days.",
+    "Updated existing vaccination and UG-PDSS medicine-supply entries; each report supplied new vaccination details.",
+    "Kept the vaccination of 20 staff at a visited Tshopo facility separate because the vaccine and link to the existing Ebola vaccination campaign were not explicit. No start date was inferred.",
+    "Repeated North Kivu vaccination-not-started status, Haut-Uele medicine stockouts and ongoing Musienene/Bafwasende construction added no substantive details to existing entries.",
+    "Excluded epidemiology, admissions/discharges alone, isolation, nutritional support without a pharmaceutical treatment, equipment-only deliveries, assessments, and non-pharmaceutical activities. Routine-vaccination loss to follow-up appeared only as an assessment finding, without a specific intervention change.",
+    "The 25 September report vaccination challenges state that Ituri data were absent, but its main-actions section explicitly reports Bunia vaccinations; the specific main-actions figures were retained.",
+    "New extraction contains only high-level status, location, population, supply and vaccination totals; no dosing, administration, diagnostic or trial-protocol details were added.",
+    "Existing records, order, source arrays and explicit PI dates were preserved. No prior reasoning directory was available."
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "report_files_discovered": 2,
+  "skipped_already_screened": 0,
+  "successfully_screened": 2,
+  "could_not_process": 0,
+  "new_location_entries_added": 0,
+  "existing_entries_updated_with_additional_source": 0,
+  "existing_entries_updated_with_revised_dates_pathway_or_description": 28,
+  "report_history_records_appended_to_existing_entries": 41,
+  "failures": [],
+  "reports": [
+    {
+      "file_name": "2026-09-25_INSP_report.pdf",
+      "source": "INSP",
+      "date_report": "2026-09-26",
+      "reporting_date": "2026-09-25",
+      "sha256": "b11171d33723cb0ac44a38b63787136218d09cfcf46a8f7c2ee4f068a8ed6730",
+      "updated_entry_indices": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        12,
+        13,
+        21,
+        26,
+        27,
+        30,
+        36,
+        38,
+        42,
+        43,
+        44,
+        53
+      ],
+      "evidence": "Explicit new confirmations for the reporting day in Table 2 (pages 2–3), corroborated by the daily narrative and provincial laboratory results. Daily confirmations advance last-case dates; cumulative totals alone do not.",
+      "confirmed_cases_by_health_zone": {
+        "Ituri": {
+          "Bambu": 4,
+          "Fataki": 1,
+          "Lita": 2,
+          "Mambasa": 2,
+          "Mandima": 9,
+          "Mangala": 4,
+          "Mongbwalu": 1,
+          "Nia-Nia": 2,
+          "Nizi": 2,
+          "Rwampara": 4
+        },
+        "North Kivu": {
+          "Beni": 5,
+          "Butembo": 2,
+          "Katwa": 2
+        },
+        "Haut-Uélé": {
+          "Pawa": 2,
+          "Wamba": 1
+        }
+      }
+    },
+    {
+      "file_name": "2026-09-26_INSP_report.pdf",
+      "source": "INSP",
+      "date_report": "2026-09-27",
+      "reporting_date": "2026-09-26",
+      "sha256": "e70dce5c4963a1fd56785eb6286856bb6165e56a6742ef0ede366f0030a86e00",
+      "updated_entry_indices": [
+        0,
+        1,
+        3,
+        4,
+        8,
+        10,
+        13,
+        14,
+        18,
+        21,
+        25,
+        26,
+        36,
+        37,
+        42,
+        43,
+        44,
+        53,
+        59,
+        67,
+        70,
+        71
+      ],
+      "evidence": "Explicit new confirmations for the reporting day in Table 2 (pages 2–3), corroborated by the daily narrative and provincial laboratory results. Daily confirmations advance last-case dates; cumulative totals alone do not.",
+      "confirmed_cases_by_health_zone": {
+        "Ituri": {
+          "Bunia": 5,
+          "Kilo": 1,
+          "Komanda": 4,
+          "Lita": 1,
+          "Mandima": 25,
+          "Nia-Nia": 7,
+          "Nizi": 6,
+          "Rwampara": 8
+        },
+        "North Kivu": {
+          "Beni": 6,
+          "Kalunguta": 1,
+          "Katwa": 2,
+          "Mabalako": 6,
+          "Mutwanga": 1,
+          "Oicha": 1
+        },
+        "Haut-Uélé": {
+          "Pawa": 1,
+          "Wamba": 2
+        },
+        "Bas-Uélé": {
+          "Viadana": 1
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Counts of updated existing entries are distinct entry counts across this run; report-history counts include each report-entry update.",
+    "Both reports explicitly state that no new health zone was affected. All locations with new daily confirmations match existing open episodes; no re-introduction record is required.",
+    "Publication dates are 26 and 27 September 2026; confirmed-case reporting days are 25 and 26 September 2026, respectively. First-case dates and existing pathways are preserved.",
+    "The repeated transfer of a confirmed patient from Viadana to Isiro is already represented in the existing records and supplies no new transfer date or pathway detail.",
+    "The unswabbed body arriving from Uganda and symptomatic travellers are unconfirmed alerts, so they do not establish international spread. Preparedness references to South Sudan and river-corridor provinces are excluded.",
+    "No silence/end status is calculated using last-case dates imported from earlier reports: neither current report supplies per-zone last-case dates or explicit 21-/42-day gaps for zones with no daily confirmation.",
+    "Existing narratives, source arrays, episode order, and screening records are preserved; concise updates are appended to existing narratives."
+  ]
+}
