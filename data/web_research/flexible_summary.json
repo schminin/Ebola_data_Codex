@@ -984,6 +984,15 @@
         "date_published": null,
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "FEWS NET",
+        "source_type": "institutional",
+        "url": "https://fews.net/southern-africa/democratic-republic-congo/food-security-outlook-update/august-2026",
+        "date_published": null,
+        "date_accessed": "2026-09-29",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1001,7 +1010,7 @@
     "end_date": "2027-01-31",
     "topic": "food security and market impacts of the outbreak",
     "domain": "humanitarian",
-    "flexible_description": "FEWS NET analysis note (July 2026) on the epidemic's food-security impact. Ituri is classified 77% Crisis (IPC Phase 3) and 23% Emergency (IPC Phase 4), with 1.0-1.49 million people in Phase 4; North Kivu 1.5-2.0 million in Phase 3 and 500,000-749,000 in Phase 4; South Kivu 1.5-2.0 million in Phase 3 and 250,000-499,999 in Phase 4. Between 20 May and 17 June 2026 white maize flour prices rose about 20% in Beni and Bukavu, while mixed beans in Bunia fell 9% and vegetable oil in Goma fell 14%. Border closures by Rwanda and Uganda disrupted cross-border traders' income and transport costs were elevated through informal payments. Farmers continued season-A harvest activities despite barrier measures and mining operations in Mongbwalu continued without major disruption; FEWS NET judges conflict, not Ebola, to be the primary constraint on agricultural production and land access. Ebola exposure is documented in Ituri displacement camps. Projection period October 2026 - January 2027.",
+  "flexible_description": "FEWS NET's July 2026 analysis documented the epidemic's food-security impact: Ituri was classified 77% Crisis (IPC Phase 3) and 23% Emergency (IPC Phase 4), with 1.0-1.49 million people in Phase 4; North Kivu had 1.5-2.0 million people in Phase 3 and 500,000-749,000 in Phase 4; and South Kivu had 1.5-2.0 million in Phase 3 and 250,000-499,999 in Phase 4. Between 20 May and 17 June, white-maize-flour prices rose about 20% in Beni and Bukavu, while mixed beans in Bunia fell 9% and vegetable oil in Goma fell 14%; FEWS NET judged conflict, rather than Ebola, the primary constraint on agricultural production and land access. Its August outlook (information through 25 August) says the epidemic is disrupting food supplies and cross-border livelihoods and anticipates greater market dependence as the lean season approaches; it projects Crisis outcomes to persist in eastern DRC through January 2027, while explicitly identifying conflict as the continuing main driver.",
     "direction": null,
     "confidence": "high"
   },
@@ -3215,5 +3224,34 @@
     "flexible_description": "A peer-reviewed reanalysis of the 2007 Uganda Bundibugyo virus outbreak, published in Emerging Infectious Diseases on 16 September 2026, estimated an effective reproduction number of 1.55, falling below 1 after control measures. It reported a model-derived case-fatality estimate of 31%, declining to 25%, and an underascertainment rate of 15%. These are retrospective historical estimates, not measurements from the 2026 outbreak.",
     "direction": "historical effective reproduction number fell below the epidemic threshold after control measures",
     "confidence": "high"
+  },
+  {
+    "source": [
+      "SSRN"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "SSRN",
+        "source_type": "literature",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7449638",
+        "date_published": "2026-09-15",
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "North Kivu",
+      "Mongbwalu"
+    ],
+    "starting_date": "2026-08-26",
+    "end_date": "2026-09-09",
+    "topic": "subnational Rt update and peak assessment",
+    "domain": "literature",
+    "flexible_description": "An SSRN preprint posted 15 September 2026 by Verheyden, Mudogo and Jacquet extended its subnational Bayesian Rt analysis through INSP SitRep 118 (data to 9 September). It reports that national Rt increased from 0.83 on 26 August to 1.08 (95% credible interval 1.00-1.17) on 9 September; North Kivu's weekly median Rt was 1.79 (1.48-2.16) for 3-9 September; and Mongbwalu's estimate was 1.66 (0.90-3.00). The authors conclude that their analyses did not support the government's 10 September statement that the epidemic had passed its peak. These are model-derived estimates from a single, non-peer-reviewed preprint, not observed transmission measures.",
+    "direction": "the preprint's estimates did not support a peak-passed assessment at its 9 September cutoff",
+    "confidence": "low"
   }
 ]

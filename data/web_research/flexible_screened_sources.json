@@ -1300,5 +1300,50 @@
     "date_published": null,
     "date_accessed": "2026-09-22",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.07.28.26359159v1.full",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-09-29",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "SSRN",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7449638",
+    "date_published": "2026-09-15",
+    "date_accessed": "2026-09-29",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "FEWS NET",
+    "url": "https://fews.net/southern-africa/democratic-republic-congo/food-security-outlook-update/august-2026",
+    "date_published": null,
+    "date_accessed": "2026-09-29",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/sites/default/files/documents/communicable-disease-threats-report-week-39-2026.pdf",
+    "date_published": null,
+    "date_accessed": "2026-09-29",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42546723/",
+    "date_published": "2026-08-03",
+    "date_accessed": "2026-09-29",
+    "status": "skipped"
   }
 ]

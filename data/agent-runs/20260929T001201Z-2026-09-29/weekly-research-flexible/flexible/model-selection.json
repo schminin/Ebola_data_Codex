@@ -1,0 +1,32 @@
+{
+  "selected_model": "gpt-5.6-terra",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 3,
+  "attempt_count": 3,
+  "fallback_used": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-6-astra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-weekly-flexible.ztvcwl6p/prompts/flexible.md /tmp/ebola-weekly-flexible.ztvcwl6p/bundles/flexible.attempt-01 /tmp/ebola-weekly-flexible.ztvcwl6p/results/flexible/attempt-01 data/web_research failed-run audit retained at /opt/pipeline/failed-runs/20260929T083838Z-online-25711 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "attempt": 2,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-weekly-flexible.ztvcwl6p/prompts/flexible.md /tmp/ebola-weekly-flexible.ztvcwl6p/bundles/flexible.attempt-02 /tmp/ebola-weekly-flexible.ztvcwl6p/results/flexible/attempt-02 data/web_research failed-run audit retained at /opt/pipeline/failed-runs/20260929T084500Z-online-26125 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "attempt": 3,
+      "model": "gpt-5.6-terra",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 0
+    }
+  ]
+}
