@@ -148,7 +148,8 @@
       "AP",
       "El País",
       "Actualite.cd",
-      "WHO AFRO / AIRA social listening"
+      "WHO AFRO / AIRA social listening",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -276,6 +277,15 @@
         "date_published": "2026-06-18",
         "date_accessed": "2026-09-22",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1ws6idi/on_the_ground_at_the_ebola_epicentre/",
+        "date_published": "2026-09-28",
+        "date_accessed": "2026-09-29",
+        "language": "en"
       }
     ],
     "geography": [
@@ -289,7 +299,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre avoidance and late presentation",
-    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet. More recent reporting strengthens the late-presentation signal. AP (7 August 2026) reported rumours that health workers profit from the outbreak or hospitals withhold care, and said misinformation has made early care-seeking and contact tracing harder; AP (10 and 11 August) again reported people, including some pregnant women, avoiding health centres and said late or absent symptom reporting remains a problem. El País (10 August, reporting from Kigonze displacement camp in Bunia) reported mobile-clinic staff saying many people declined referral to specialised centres, and described a displaced resident who feared hospital care and instead obtained medicine at a pharmacy. These reports do not quantify refusal or late-presentation rates. Actualite.cd (7 September 2026), compiling response reports for 30 August–4 September, documented continued refusals of isolation in Ituri and reported that a confirmed patient left in Katwa while another in Lubero refused transfer to a transit centre. It did not establish rates or motives for the individual events.",
+    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet. More recent reporting strengthens the late-presentation signal. AP (7 August 2026) reported rumours that health workers profit from the outbreak or hospitals withhold care, and said misinformation has made early care-seeking and contact tracing harder; AP (10 and 11 August) again reported people, including some pregnant women, avoiding health centres and said late or absent symptom reporting remains a problem. El País (10 August, reporting from Kigonze displacement camp in Bunia) reported mobile-clinic staff saying many people declined referral to specialised centres, and described a displaced resident who feared hospital care and instead obtained medicine at a pharmacy. These reports do not quantify refusal or late-presentation rates. Actualite.cd (7 September 2026), compiling response reports for 30 August–4 September, documented continued refusals of isolation in Ituri and reported that a confirmed patient left in Katwa while another in Lubero refused transfer to a transit centre. It did not establish rates or motives for the individual events. A public English-language ABC News account's Reddit post dated 28 September 2026 relays a Bunia psychosocial responder's account of persistent fear surrounding treatment centres, circulating rumours and efforts to restore dialogue with families. The responder describes reassuring families through conversation and listening. This adds a recent responder perspective on fear, but does not measure avoidance, earlier presentation or changed acceptance; the underlying observation dates are not specified.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -549,7 +559,8 @@
       "X/Twitter",
       "ABC News (AP)",
       "Taipei Times (AP)",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "Telegram"
     ],
     "source_history": [
       {
@@ -596,6 +607,15 @@
         "date_published": "2026-07-18",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/entre_guerras?before=108311",
+        "date_published": null,
+        "date_accessed": "2026-09-29",
+        "language": "es"
       }
     ],
     "geography": [
@@ -1179,7 +1199,8 @@
   },
   {
     "source": [
-      "X/Twitter"
+      "X/Twitter",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -1189,6 +1210,15 @@
         "url": "https://x.com/WHO/status/2066163134142849080",
         "date_published": "2026-06-14",
         "date_accessed": "2026-08-04",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1ws6idi/on_the_ground_at_the_ebola_epicentre/",
+        "date_published": "2026-09-28",
+        "date_accessed": "2026-09-29",
         "language": "en"
       }
     ],
@@ -1361,7 +1391,8 @@
   {
     "source": [
       "Africanews",
-      "Radio Okapi"
+      "Radio Okapi",
+      "AP"
     ],
     "source_history": [
       {
@@ -1390,6 +1421,15 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-virus-3e3b17dca67b96371a4a3629c4814543",
+        "date_published": "2026-09-28",
+        "date_accessed": "2026-09-29",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1402,7 +1442,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "fear-driven avoidance of routine (non-Ebola) health services",
-    "acceptance_description": "Africanews and Radio Okapi (both 7 August 2026) report UNICEF figures showing that use of essential health services in the four main outbreak hotspots - Bunia, Mongbwalu, Nizi and Rwampara - fell by about 42 percent between April and June 2026, against a roughly 13 percent decline across Ituri province as a whole. Radio Okapi adds, from the same UNICEF material, that assisted deliveries fell 38 percent in Bunia, 30 percent in Rwampara and 70 percent in Nizi, that first antenatal consultations fell by about 28 percent in those three zones, and that first-dose measles vaccination in Mongbwalu fell 69 percent over the same period; it also cites one health centre whose monthly patient numbers dropped from about 500 before the epidemic to close to zero. UNICEF's DRC representative John Agbor is quoted attributing the fall to fear of infection combined with service disruption deterring children and families from seeking care. Africanews adds a facility-level account from Losha Dhedda, head nurse at Bigo Hospital in Bunia, that deaths among patients the hospital had referred increased fear in the community and discouraged people from attending, and that health workers themselves were afraid to treat Ebola patients because of inadequate personal protective equipment. Both outlets draw on the same UNICEF release, so this is effectively one underlying data source reported by two outlets; the period covered ends in June 2026 and is therefore several weeks older than the publication date.",
+    "acceptance_description": "Africanews and Radio Okapi (both 7 August 2026) report UNICEF figures showing that use of essential health services in the four main outbreak hotspots - Bunia, Mongbwalu, Nizi and Rwampara - fell by about 42 percent between April and June 2026, against a roughly 13 percent decline across Ituri province as a whole. Radio Okapi adds, from the same UNICEF material, that assisted deliveries fell 38 percent in Bunia, 30 percent in Rwampara and 70 percent in Nizi, that first antenatal consultations fell by about 28 percent in those three zones, and that first-dose measles vaccination in Mongbwalu fell 69 percent over the same period; it also cites one health centre whose monthly patient numbers dropped from about 500 before the epidemic to close to zero. UNICEF's DRC representative John Agbor is quoted attributing the fall to fear of infection combined with service disruption deterring children and families from seeking care. Africanews adds a facility-level account from Losha Dhedda, head nurse at Bigo Hospital in Bunia, that deaths among patients the hospital had referred increased fear in the community and discouraged people from attending, and that health workers themselves were afraid to treat Ebola patients because of inadequate personal protective equipment. Both outlets draw on the same UNICEF release, so this is effectively one underlying data source reported by two outlets; the period covered ends in June 2026 and is therefore several weeks older than the publication date. AP (28 September 2026), citing OCHA, also attributed reduced routine-care demand to fear of infection and isolation, alongside reduced service availability.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -1792,6 +1832,24 @@
         "date_published": "2026-06-04",
         "date_accessed": "2026-09-01",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1tidtm8/what_are_your_thoughts_on_the_recent_ebola_news/",
+        "date_published": "2026-05-20",
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1tih0ka/uganda_ebola_is_it_safe_to_travel_now/",
+        "date_published": null,
+        "date_accessed": "2026-09-29",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1800,7 +1858,7 @@
     "starting_date": "2026-06-04",
     "end_date": null,
     "topic": "local risk minimisation and confidence in Uganda response",
-    "acceptance_description": "A public r/Uganda thread dated 4 June 2026 contains a small, mixed local sentiment signal. A self-described Ugandan poster and one commenter described most daily life as continuing normally and characterised international coverage as overstating Uganda-wide risk; the poster expressed confidence in the Ministry of Health's response and encouraged following official updates. A separate participant reported that people were angry at ministry case announcements because Uganda was being conflated with the DRC outbreak, but personally argued that transparent reporting would strengthen long-term trust. This is a handful of self-reported views, not a survey or evidence of intervention uptake; it indicates confidence and risk minimisation alongside some resentment of official communication and stigma from outside Uganda.",
+    "acceptance_description": "A public r/Uganda thread dated 4 June 2026 contains a small, mixed local sentiment signal. A self-described Ugandan poster and one commenter described most daily life as continuing normally and characterised international coverage as overstating Uganda-wide risk; the poster expressed confidence in the Ministry of Health's response and encouraged following official updates. A separate participant reported that people were angry at ministry case announcements because Uganda was being conflated with the DRC outbreak, but personally argued that transparent reporting would strengthen long-term trust. This is a handful of self-reported views, not a survey or evidence of intervention uptake; it indicates confidence and risk minimisation alongside some resentment of official communication and stigma from outside Uganda. Additional older English-language r/Uganda discussions provide similar anecdotal views: a 20 May 2026 thread includes participants expressing little fear and no intention to change travel plans; an undated travel thread includes a self-described hospital worker expressing confidence in precautions and a visitor reporting normal daily activity. Account roles and residence are unverified. These earlier conversations corroborate the existence of reassuring and risk-minimising views, not a September trend or measured intervention uptake.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -2066,5 +2124,217 @@
     "acceptance_description": "WHO AFRO/AIRA's public social-listening report for 16-31 May recorded Uganda-focused comments linking Ebola concern to cross-border movement and religious gatherings. Some called for the DRC-Uganda border to be closed temporarily or expressed concern about Congolese pilgrims already in Uganda; it also recorded confusion about the name Bundibugyo. This is an anxiety and stigma signal rather than evidence of actual border compliance, policy, or a representative Ugandan view. The report provides no individual post URLs or local district-level attribution.",
     "direction": "mixed",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Reuters",
+      "AP",
+      "The Guardian"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://kelo.com/2026/09/28/congo-politician-beaten-to-death-after-urging-ebola-prevention-on-radio-party-says/",
+        "date_published": "2026-09-28",
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-outbreak-virus-3e3b17dca67b96371a4a3629c4814543",
+        "date_published": "2026-09-28",
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Guardian",
+        "source_type": "news_outlet",
+        "url": "https://www.theguardian.com/world/2026/sep/28/drc-politician-beaten-death-radio-appearance-ebola",
+        "date_published": "2026-09-28",
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo"
+    ],
+    "starting_date": "2026-09-27",
+    "end_date": "2026-09-27",
+    "topic": "alleged hostility toward an Ebola-awareness advocate in Butembo",
+    "acceptance_description": "Reuters (28 September 2026, via KELO) reported the UDPS allegation that Marie-Celestin Karondwa was attacked for defending Ebola awareness. Reuters said the attackers and motive were not established. AP and The Guardian (28 September) also reported the party's account; The Guardian cited Reuters. This documents an alleged hostility incident, not a measured change in community acceptance.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Mfumunkento Magazine"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Mfumunkento Magazine",
+        "source_type": "news_outlet",
+        "url": "https://mfumunkentomagazine.com/2026/09/24/nord-kivu-la-riposte-contre-ebola-montre-des-signes-damelioration-malgre-des-defis-persistants/",
+        "date_published": "2026-09-24",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "improving community access in North Kivu in late September",
+    "acceptance_description": "Mfumunkento Magazine (24 September 2026) reported response manager Steve Ahuka saying teams had better community access than several weeks earlier, when resistance was greater. He described growing involvement of customary chiefs, religious leaders and elected representatives. This is a response official's qualitative account; the article did not quantify acceptance or establish a sustained change.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/nord-kivu-lengagement-des-leaders-communautaires-recommande-pour-arreter-la-propagation-debola/",
+        "date_published": "2026-09-25",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": "2026-09-25",
+    "end_date": "2026-09-25",
+    "topic": "North Kivu legislators pledge to counter rumours and stigma",
+    "acceptance_description": "ACP (25 September 2026) reported that provincial legislators collectively pledged at a Beni dialogue to support the response, counter misinformation and stigma, and strengthen community trust. The vice-governor sought greater involvement from community leaders. This records public commitments, without evidence that wider cooperation had already improved.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "DW"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "DW",
+        "source_type": "news_outlet",
+        "url": "https://amp.dw.com/fr/rdc-vacciner-les-soignants-contre-ebola/a-79438633",
+        "date_published": "2026-09-25",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported stigma and hostility affecting health workers in Tshopo",
+    "acceptance_description": "DW (25 September 2026) reported a Kisangani public-health physician describing stigma and, in some circumstances, community reluctance or hostility among pressures on health workers. The account did not quantify these experiences or establish a trend in community acceptance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1wqwz9x/uganda_2026_the_year_that_refused_to_give_us_peace/",
+        "date_published": "2026-09-26",
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "outbreak fatigue amid wider political grievances",
+    "acceptance_description": "In an English-language r/Uganda post dated 26 September 2026, a self-described Ugandan community participant portrayed Ebola and the border disruption as another burden in an exhausting year of political and economic crises. This is one strongly frustrated personal account; residence is unverified. It does not state refusal of health measures or distrust of a particular health responder, and provides no evidence of changing compliance or a population-wide trend.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/RFI_Fr?before=63542",
+        "date_published": null,
+        "date_accessed": "2026-09-29",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "community refusal limiting response-team engagement after deaths",
+    "acceptance_description": "A publicly readable French-language RFI Telegram post reports continuing community resistance to response-team engagement following deaths in Ituri, citing a report dated 1 September 2026. Only the refusal and resulting difficulty engaging communities are retained here. The post's exact publication date is unavailable. This is a broadcaster's report, not direct resident testimony; it gives no community acceptance denominator, no independent corroboration within this run, and no measurable change over time.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1tih0ka/uganda_ebola_is_it_safe_to_travel_now/",
+        "date_published": null,
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/AfricaTravel/comments/1tjus7j/ebola_fear_uganda_gorilla_trek/",
+        "date_published": null,
+        "date_accessed": "2026-09-29",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "visitor travel anxiety and mixed reassurance",
+    "acceptance_description": "Two English-language public Reddit travel threads contain repeated visitor anxiety about Ebola-related travel disruption and being unable to return home or continue to another country. Some participants consider postponement, while others intend to proceed and express confidence in Uganda's response. The discussion includes a self-described former resident, but is predominantly visitor commentary rather than affected-community testimony. These are mainly older discussions; the first thread also has a reassurance comment explicitly dated 26 September 2026. Exact opening dates are unavailable. Mixed opinion is visible across the threads, but no reliable trend in local intervention acceptance or actual compliance can be inferred.",
+    "direction": "mixed",
+    "confidence": "med"
   }
 ]

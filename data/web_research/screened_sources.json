@@ -1398,8 +1398,7 @@
     "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1w0h4ev/uganda_ends_ebola_outbreak_following_completion/",
     "date_published": "2026-08-28",
     "date_accessed": "2026-09-08"
-  }
-  ,
+  },
   {
     "agent": "news",
     "source_type": "news_outlet",
@@ -1655,5 +1654,381 @@
     "url": "https://www.afro.who.int/sites/default/files/2026-06/Infodemic%20Insights%20report%2016-31%20may,%202026-%20178%20copy.pdf",
     "date_published": "2026-06-18",
     "date_accessed": "2026-09-22"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-outbreak-virus-3e3b17dca67b96371a4a3629c4814543",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://apnews.com/article/congo-ebola-world-health-organization-29cfe29c1d1885e398d87cadd38368f2",
+    "date_published": "2026-09-23",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/9/28/ebola-cases-surpass-8000-as-drc-struggles-to-control-outbreak",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Uganda Broadcasting Corporation",
+    "url": "https://ubc.go.ug/2026/09/26/uae-eases-ebola-related-entry-restrictions-on-ugandans/",
+    "date_published": "2026-09-26",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/27/actualite/sante/la-situation-debola-evolue-favorablement-en-rdc-selon-le-ministere-de-la",
+    "date_published": "2026-09-27",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP",
+    "url": "https://acp.cd/province/riposte-contre-ebola-securite-un-front-commun-indissociable-pour-la-monusco-en-ituri/",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "DW",
+    "url": "https://amp.dw.com/fr/rdc-vacciner-les-soignants-contre-ebola/a-79438633",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP",
+    "url": "https://acp.cd/province/nord-kivu-lengagement-des-leaders-communautaires-recommande-pour-arreter-la-propagation-debola/",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP",
+    "url": "https://acp.cd/province/ituri-renforcement-des-capacites-des-journalistes-sur-la-couverture-de-riposte-contre-ebola/",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Vision d'Aru News",
+    "url": "https://visiondarunews.com/riposte-contre-ebola-aru-partage-son-modele-avec-des-experts-dafrique-de-lest-et-du-sud/",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Inter",
+    "url": "https://congointer.info/2026/09/25/ebola-en-rdc-les-etats-unis-debloquent-267-millions-usd-supplementaires-pour-la-riposte/",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Mfumunkento Magazine",
+    "url": "https://mfumunkentomagazine.com/2026/09/24/nord-kivu-la-riposte-contre-ebola-montre-des-signes-damelioration-malgre-des-defis-persistants/",
+    "date_published": "2026-09-24",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP",
+    "url": "https://acp.cd/science-sante-environnement/ebola-au-haut-uele-un-depute-reaffirme-son-engagement-a-lutter-contre-lepidemie/",
+    "date_published": "2026-09-24",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Forum des As",
+    "url": "https://forumdesas.cd/riposte-ebola-onu-femmes-mobilise-les-acteurs-cles-pour-une-reponse-au-genre",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/sep/28/drc-politician-beaten-death-radio-appearance-ebola",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Reuters",
+    "url": "https://www.timeslive.co.za/news/africa/2026-09-28-drc-ebola-infections-cross-8000-confirms-government/",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Montage Africa",
+    "url": "https://montageafrica.com/2026/09/28/ebola-cases-in-dr-congo-cross-8000-as-eu-us-pledge-further-financial-support/",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Reuters",
+    "url": "https://kelo.com/2026/09/28/congo-politician-beaten-to-death-after-urging-ebola-prevention-on-radio-party-says/",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AP",
+    "url": "https://www.washingtonpost.com/world/2026/09/23/congo-ebola-world-health-organization/baac124a-b75f-11f1-94cb-d3d8f22a8c8b_story.html",
+    "date_published": "2026-09-23",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/Uganda/comments/1tih0ka/uganda_ebola_is_it_safe_to_travel_now/",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/AMA/comments/1wdp4a5/traveling_during_the_ebola_outbreak_ask_us/",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1wblmr0/what_do_you_make_of_this/",
+    "date_published": "2026-09-09",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/Uganda/comments/1wqwz9x/uganda_2026_the_year_that_refused_to_give_us_peace/",
+    "date_published": "2026-09-26",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/AfricaTravel/comments/1tjus7j/ebola_fear_uganda_gorilla_trek/",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1weoa18/distribution_of_ebola_cases_as_of_september_10/",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/peacecorps/comments/1tfu20v/ugandaebola/",
+    "date_published": "2026-05-17",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1ws6idi/on_the_ground_at_the_ebola_epicentre/",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Dailymotion",
+    "source_type": "social_media",
+    "url": "https://www.dailymotion.com/video/xabq21u",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "LinkedIn",
+    "source_type": "social_media",
+    "url": "https://www.linkedin.com/posts/mosokaf_early-this-morning-in-bunia-ituri-province-activity-7493058159737987074-LuNw",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1tdxnob/ebola_in_ituri_how_an_epidemic_festered_for_six/",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/RFI_Fr?before=63542",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/entre_guerras/111099",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?before=5271",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/xinhua_news_agency_en/501812",
+    "date_published": "2026-06-12",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/entre_guerras?before=108311",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/estrategiamed/18851",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/habaritz?before=384792",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/theeastafrican?before=24237",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/u_Fluid_Connection_703/comments/1wfrpdi/homepage_european_centre_for_disease_prevention/",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1wecuk9/ebola_cases_in_congo_spread_to_a_seventh_province/",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/Maps/comments/1wjszlp/2026_ebola_outbreak_in_drc_affected_provinces_and/",
+    "date_published": "2026-09-18",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/france/comments/1vqxejm/l%C3%A9pid%C3%A9mie_debola_devient_la_plus_meurtri%C3%A8re_de/",
+    "date_published": null,
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/Uganda/comments/1tidtm8/what_are_your_thoughts_on_the_recent_ebola_news/",
+    "date_published": "2026-05-20",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1u9dwep/ebola_cases_increase_almost_40_in_a_week_as_death/",
+    "date_published": "2026-06-18",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/Smartymeapp/comments/1wjoi5u/did_you_know_right_now_congo_is_fighting_the/",
+    "date_published": "2026-09-18",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "Reddit",
+    "source_type": "social_media",
+    "url": "https://www.reddit.com/r/worldnews/comments/1vzk2u0/who_announces_the_end_of_the_ebola_outbreak_in/",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "social",
+    "source": "U-Report",
+    "source_type": "social_media",
+    "url": "https://www.ureport.ug/opinion/13542/",
+    "date_published": "2026-05-19",
+    "date_accessed": "2026-09-29"
   }
 ]

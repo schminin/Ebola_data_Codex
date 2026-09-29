@@ -14,7 +14,8 @@
       "Health Policy Watch",
       "PBS News (AP)",
       "AP",
-      "El País"
+      "El País",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -250,6 +251,15 @@
         "date_published": "2026-09-03",
         "date_accessed": "2026-09-08",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/27/actualite/sante/la-situation-debola-evolue-favorablement-en-rdc-selon-le-ministere-de-la",
+        "date_published": "2026-09-27",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -261,7 +271,7 @@
     "starting_date": null,
     "end_date": "2026-08-10",
     "topic": "contact tracing coverage",
-    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures. El País (10 August 2026) reports contact follow-up at 75 percent nationally and 59 percent in Ituri, both below the 95 percent target it cites, and says MSF reported that nine in ten patients admitted to its Bunia treatment centre were not previously on contact lists. The article does not state an as-of date for these three indicators, and its measures are not directly reconciled with the other coverage metrics above. AP (3 September 2026) reported that 81% of listed contacts were followed but only 19% of contacts expected from recently confirmed cases had been traced, explicitly illustrating the same denominator problem rather than resolving it.",
+    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures. El País (10 August 2026) reports contact follow-up at 75 percent nationally and 59 percent in Ituri, both below the 95 percent target it cites, and says MSF reported that nine in ten patients admitted to its Bunia treatment centre were not previously on contact lists. The article does not state an as-of date for these three indicators, and its measures are not directly reconciled with the other coverage metrics above. AP (3 September 2026) reported that 81% of listed contacts were followed but only 19% of contacts expected from recently confirmed cases had been traced, explicitly illustrating the same denominator problem rather than resolving it. Radio Okapi (27 September 2026), citing the health ministry, reported contact follow-up of 78.3% as of 22 September. The article did not establish completeness of contact identification or demonstrate a transmission effect.",
     "direction": "not_working",
     "confidence": "high"
   },
@@ -524,7 +534,8 @@
       "Euronews",
       "Al Jazeera",
       "X/Twitter",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "ACP"
     ],
     "source_history": [
       {
@@ -580,6 +591,15 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/riposte-contre-ebola-securite-un-front-commun-indissociable-pour-la-monusco-en-ituri/",
+        "date_published": "2026-09-25",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -750,7 +770,8 @@
       "Xinhua",
       "Health Policy Watch",
       "AP",
-      "El País"
+      "El País",
+      "Uganda Broadcasting Corporation"
     ],
     "source_history": [
       {
@@ -806,6 +827,15 @@
         "date_published": "2026-07-30",
         "date_accessed": "2026-08-12",
         "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "Uganda Broadcasting Corporation",
+        "source_type": "news_outlet",
+        "url": "https://ubc.go.ug/2026/09/26/uae-eases-ebola-related-entry-restrictions-on-ugandans/",
+        "date_published": "2026-09-26",
+        "date_accessed": "2026-09-29",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1254,7 +1284,8 @@
       "Xinhua",
       "Facebook",
       "Radio Okapi",
-      "Radio Moto"
+      "Radio Moto",
+      "AP"
     ],
     "source_history": [
       {
@@ -1301,6 +1332,15 @@
         "date_published": "2026-08-09",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-world-health-organization-29cfe29c1d1885e398d87cadd38368f2",
+        "date_published": "2026-09-23",
+        "date_accessed": "2026-09-29",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1314,7 +1354,7 @@
     "starting_date": null,
     "end_date": "2026-08-09",
     "topic": "treatment and transit capacity expansion",
-    "effectiveness_description": "The News Agency of Nigeria (3 August 2026), citing UN OCHA, reports that health partners will inaugurate the DRC's largest Ebola treatment centre, with 100 beds, during that week; the article does not name its location. It also reports that UN agencies and partners including the United States and the International Medical Corps set up an Ebola transit centre at the Kigonze displacement camp on the outskirts of Bunia to identify suspected cases faster and refer confirmed patients to treatment centres, with a nurse quoted saying the centre matters because the population is very mobile and contacts frequent. Xinhua (6 July 2026) had reported an emergency health centre opening at the same site on 2 July offering free primary care and Ebola screening. No occupancy, throughput or outcome data are reported, so the impact of the added capacity cannot yet be judged; the WHO warning quoted by NAN is that a substantial scaling up of response activities is still needed. Provider-side occupancy datapoint from social media: MSF's international Facebook page posted (French; the retrieved view shows no date, so no date is asserted here) that the MSF-run Ebola treatment centre in Bunia was then holding 37 patients in a structure originally designed for 38, with works under way to raise capacity to 70 beds. Effectively full occupancy at the main non-governmental centre in the epicentre indicates that the constraint at that point was beds rather than demand, which cuts against a purely avoidance-driven reading of low presentation; it does not by itself show that people were presenting early. The unnamed 100-bed centre is identified in later reporting. Radio Okapi (5 August 2026, French) reports that the 100-bed facility was inaugurated on 4 August at Rwankole near Bunia in Ituri and describes it as the largest treatment centre built since the start of this outbreak; it was opened by Ituri's military governor General Gaby Kasongo Mulumba Batoka alongside the Africa CDC Director-General and the WHO regional director for Africa, with officials saying it should improve patient care and strengthen the intervention capacity of health teams. The same report says community leaders were engaged at the event to raise awareness and counter misinformation, and that motorcycle-taxi drivers in Bunia were given thermometers and hand sanitiser to support early case detection and barrier measures. Radio Moto (9 August 2026, French) reports a further Ebola treatment centre under construction at Musienene in North Kivu to make care more accessible there. No occupancy or outcome data are reported for any of these facilities.",
+    "effectiveness_description": "The News Agency of Nigeria (3 August 2026), citing UN OCHA, reports that health partners will inaugurate the DRC's largest Ebola treatment centre, with 100 beds, during that week; the article does not name its location. It also reports that UN agencies and partners including the United States and the International Medical Corps set up an Ebola transit centre at the Kigonze displacement camp on the outskirts of Bunia to identify suspected cases faster and refer confirmed patients to treatment centres, with a nurse quoted saying the centre matters because the population is very mobile and contacts frequent. Xinhua (6 July 2026) had reported an emergency health centre opening at the same site on 2 July offering free primary care and Ebola screening. No occupancy, throughput or outcome data are reported, so the impact of the added capacity cannot yet be judged; the WHO warning quoted by NAN is that a substantial scaling up of response activities is still needed. Provider-side occupancy datapoint from social media: MSF's international Facebook page posted (French; the retrieved view shows no date, so no date is asserted here) that the MSF-run Ebola treatment centre in Bunia was then holding 37 patients in a structure originally designed for 38, with works under way to raise capacity to 70 beds. Effectively full occupancy at the main non-governmental centre in the epicentre indicates that the constraint at that point was beds rather than demand, which cuts against a purely avoidance-driven reading of low presentation; it does not by itself show that people were presenting early. The unnamed 100-bed centre is identified in later reporting. Radio Okapi (5 August 2026, French) reports that the 100-bed facility was inaugurated on 4 August at Rwankole near Bunia in Ituri and describes it as the largest treatment centre built since the start of this outbreak; it was opened by Ituri's military governor General Gaby Kasongo Mulumba Batoka alongside the Africa CDC Director-General and the WHO regional director for Africa, with officials saying it should improve patient care and strengthen the intervention capacity of health teams. The same report says community leaders were engaged at the event to raise awareness and counter misinformation, and that motorcycle-taxi drivers in Bunia were given thermometers and hand sanitiser to support early case detection and barrier measures. Radio Moto (9 August 2026, French) reports a further Ebola treatment centre under construction at Musienene in North Kivu to make care more accessible there. No occupancy or outcome data are reported for any of these facilities. AP (23 September 2026) reported WHO officials saying treatment beds were being added, but facilities lacked staff and operating partners, especially in North Kivu. Added beds therefore did not establish usable care capacity.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -2141,10 +2181,11 @@
     "effectiveness_description": "AP (1 September 2026) reported low turnout at some public schools in Ituri, a parent saying she saw no increased prevention measures, and constraints from inadequate clean water and funding. El País (5 September 2026) reported that in-person classes resumed even in high-risk areas after a previously announced remote-learning plan was reversed, while available funding did not cover all schools selected for basic water, sanitation and hygiene support. Neither outlet reported transmission outcomes in schools, so implementation impact remains too early to assess.",
     "direction": "too_early",
     "confidence": "med"
-  }
-  ,
+  },
   {
-    "source": ["Radio Okapi"],
+    "source": [
+      "Radio Okapi"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -2156,7 +2197,12 @@
         "language": "fr"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "Djugu", "Damas"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Djugu",
+      "Damas"
+    ],
     "starting_date": "2026-09-13",
     "end_date": null,
     "topic": "Damas response-work stoppage over arrears and protective supplies",
@@ -2165,7 +2211,11 @@
     "confidence": "low"
   },
   {
-    "source": ["Radio Okapi", "Actualite.cd", "AP"],
+    "source": [
+      "Radio Okapi",
+      "Actualite.cd",
+      "AP"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -2202,14 +2252,87 @@
         "date_published": "2026-09-16",
         "date_accessed": "2026-09-22",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/09/27/actualite/sante/la-situation-debola-evolue-favorablement-en-rdc-selon-le-ministere-de-la",
+        "date_published": "2026-09-27",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/congo-ebola-world-health-organization-29cfe29c1d1885e398d87cadd38368f2",
+        "date_published": "2026-09-23",
+        "date_accessed": "2026-09-29",
+        "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo"],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": "2026-08-17",
     "end_date": "2026-09-16",
     "topic": "officially reported national downtrend requiring continued verification",
-    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed.",
+    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention.",
     "direction": "mixed",
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Mfumunkento Magazine"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Mfumunkento Magazine",
+        "source_type": "news_outlet",
+        "url": "https://mfumunkentomagazine.com/2026/09/24/nord-kivu-la-riposte-contre-ebola-montre-des-signes-damelioration-malgre-des-defis-persistants/",
+        "date_published": "2026-09-24",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported safe-burial coverage in North Kivu in late September",
+    "effectiveness_description": "Mfumunkento Magazine (24 September 2026), quoting response manager Steve Ahuka, reported safe burials for all identified community deaths in North Kivu. He cautioned against treating early improvements as conclusive and said community deaths remained a challenge. Coverage of identified deaths does not establish completeness or a measured transmission effect.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Vision d'Aru News"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Vision d'Aru News",
+        "source_type": "news_outlet",
+        "url": "https://visiondarunews.com/riposte-contre-ebola-aru-partage-son-modele-avec-des-experts-dafrique-de-lest-et-du-sud/",
+        "date_published": "2026-09-25",
+        "date_accessed": "2026-09-29",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Aru"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "community engagement credited with local improvement in Aru",
+    "effectiveness_description": "Vision d'Aru News (25 September 2026) reported the Aru health-zone chief attributing a progressive decline in cases to community engagement and cooperation with local authorities. Community relays supported early alert reporting. This is an official's attribution, without a comparative effectiveness analysis. He stressed that response efforts continued and no local end-of-outbreak declaration had been made.",
+    "direction": "partially_working",
+    "confidence": "low"
   }
 ]
