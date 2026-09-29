@@ -1,0 +1,395 @@
+{
+  "runtime": {
+    "run_id": "20260929T001201Z-2026-09-29",
+    "forecast_date": "2026-09-29",
+    "issue_time_utc": "2026-09-29T08:48:40Z",
+    "source_commit": "116c22208607e19150d5e65a1d33b405b55ca498",
+    "data_setting": "counts-only",
+    "execution_mode": "online",
+    "forecast_task": "late-reporting"
+  },
+  "python_version": "3.12.14",
+  "parameters": {
+    "draws": 200000,
+    "seed": 20260929,
+    "headline_logit_sd_inflation": 1.5,
+    "hazard_logit_sd": 0.5,
+    "shared_severity_loading": 0.5,
+    "headline_logit_center_shift": 0.0,
+    "weekly_hazard_logit_center_shift": 0.0,
+    "stationary_scale_days": 7,
+    "rounding_decimals": 3,
+    "median_closure_tolerance": 0.025,
+    "quantile_method": "linear interpolation at (n-1)*p",
+    "beyond_four_weeks": "repeat sampled fourth-week hazard; eventual survival tends to zero",
+    "cross_metric_dependence": "independent; no combined case/death total is estimated"
+  },
+  "forecast_date": "2026-09-29",
+  "current_week_ending": "2026-09-27",
+  "cohort_start": "2026-09-21",
+  "anchor_date": "2026-09-26",
+  "input_sha256": {
+    "run-context.json": "9965e20698b5f6db913164374d764b4547dd836f45e2833118e01c8cbcd18b6a",
+    "bundle-metadata.json": "4a451be290b3df10e63a746f86e5f7c343f0ae3da1bc07d38f018e397ddaa564",
+    "data/processed/DRC_numerical_data_daily.csv": "99508264da8df0211b3a57aad5cee37b35600c582ecd27eb24b7e8974027dd88",
+    "data/processed/DRC_numerical_data_daily_metadata.json": "812adb1035c1abae10d08b543bdfeb6eff628781d88c3b9f2d3e5d4c058df4a5",
+    "data/processed/outdated_INSP_reports.csv": "7ec23b8b6c6e49db6f207246ffb506c0ced1940ef49a2ea8e2e02a8ac4ad0a8e",
+    "prior_forecasts/future_underreporting/2026-09-22_full.csv": "8b7ce46ca8c2abbb7992761530be56e1e485a9526dec0c707f21f3b7f95917a9",
+    "reasoning/2026-09-22_future-underreporting-full.md": "24ab499b54ab62e08e68e49a8bbc39250df3c5e674e3faf186bf02120c6ebfc7"
+  },
+  "code_sha256": "33f0d823cf68a41985492ef8c2afd49196ebc09ce9674d27ad577a6b030006fc",
+  "calibration": {
+    "cases": {
+      "prior_headline_median": 0.285,
+      "prior_headline_lo90": 0.18,
+      "prior_headline_hi90": 0.425,
+      "prior_logit_sd": 0.3690500472510962,
+      "current_logit_sd": 0.5535750708766443,
+      "central_conditional_hazards": [
+        0.4385964912280702,
+        0.34375000000000006,
+        0.20952380952380956,
+        0.12048192771084339
+      ],
+      "central_tail": 0.073,
+      "max_path_identity_error": 1.1102230246251565e-16,
+      "median_headline_closure_error": 0.015097428664504392,
+      "median_share_initially_missing_recovered_by_two": 0.6396218002804348
+    },
+    "deaths": {
+      "prior_headline_median": 0.375,
+      "prior_headline_lo90": 0.25,
+      "prior_headline_hi90": 0.51,
+      "prior_logit_sd": 0.3461151815046586,
+      "current_logit_sd": 0.5191727722569879,
+      "central_conditional_hazards": [
+        0.41333333333333333,
+        0.3863636363636364,
+        0.34814814814814815,
+        0.26136363636363635
+      ],
+      "central_tail": 0.065,
+      "max_path_identity_error": 1.3877787807814457e-16,
+      "median_headline_closure_error": 0.02217455114184526,
+      "median_share_initially_missing_recovered_by_two": 0.647933906098274
+    }
+  },
+  "evidence": {
+    "cases": {
+      "anchor": 8067,
+      "full_weeks": [
+        {
+          "ending": "2026-08-16",
+          "start_cumulative": 4381,
+          "end_cumulative": 5021,
+          "increment": 640
+        },
+        {
+          "ending": "2026-08-23",
+          "start_cumulative": 5021,
+          "end_cumulative": 5584,
+          "increment": 563
+        },
+        {
+          "ending": "2026-08-30",
+          "start_cumulative": 5584,
+          "end_cumulative": 6100,
+          "increment": 516
+        },
+        {
+          "ending": "2026-09-06",
+          "start_cumulative": 6100,
+          "end_cumulative": 6686,
+          "increment": 586
+        },
+        {
+          "ending": "2026-09-13",
+          "start_cumulative": 6686,
+          "end_cumulative": 7258,
+          "increment": 572
+        },
+        {
+          "ending": "2026-09-20",
+          "start_cumulative": 7258,
+          "end_cumulative": 7733,
+          "increment": 475
+        }
+      ],
+      "partial_increment": 334,
+      "observed_days": 6,
+      "recent_increments": [
+        [
+          "2026-09-21",
+          1,
+          40
+        ],
+        [
+          "2026-09-22",
+          1,
+          47
+        ],
+        [
+          "2026-09-23",
+          1,
+          70
+        ],
+        [
+          "2026-09-24",
+          1,
+          56
+        ],
+        [
+          "2026-09-25",
+          1,
+          43
+        ],
+        [
+          "2026-09-26",
+          1,
+          78
+        ]
+      ],
+      "scale_proxy": 389.6666666666667,
+      "proxy_vs_previous_week_ratio": 0.8203508771929825,
+      "recent_max_to_daily_mean": 1.4011976047904193,
+      "july22_increment": 369,
+      "july26_week_increment": 839,
+      "prior_anchor_value_now": 7672,
+      "prior_week_ending_value_now": 7733,
+      "new_prior_sunday_addition": 61,
+      "post_prior_week_reports_through_anchor": 334,
+      "negative_cumulative_steps": [],
+      "missing_recent_fields": []
+    },
+    "deaths": {
+      "anchor": 3901,
+      "full_weeks": [
+        {
+          "ending": "2026-08-16",
+          "start_cumulative": 2011,
+          "end_cumulative": 2378,
+          "increment": 367
+        },
+        {
+          "ending": "2026-08-23",
+          "start_cumulative": 2378,
+          "end_cumulative": 2680,
+          "increment": 302
+        },
+        {
+          "ending": "2026-08-30",
+          "start_cumulative": 2680,
+          "end_cumulative": 2950,
+          "increment": 270
+        },
+        {
+          "ending": "2026-09-06",
+          "start_cumulative": 2950,
+          "end_cumulative": 3226,
+          "increment": 276
+        },
+        {
+          "ending": "2026-09-13",
+          "start_cumulative": 3226,
+          "end_cumulative": 3510,
+          "increment": 284
+        },
+        {
+          "ending": "2026-09-20",
+          "start_cumulative": 3510,
+          "end_cumulative": 3732,
+          "increment": 222
+        }
+      ],
+      "partial_increment": 169,
+      "observed_days": 6,
+      "recent_increments": [
+        [
+          "2026-09-21",
+          1,
+          27
+        ],
+        [
+          "2026-09-22",
+          1,
+          20
+        ],
+        [
+          "2026-09-23",
+          1,
+          20
+        ],
+        [
+          "2026-09-24",
+          1,
+          34
+        ],
+        [
+          "2026-09-25",
+          1,
+          19
+        ],
+        [
+          "2026-09-26",
+          1,
+          49
+        ]
+      ],
+      "scale_proxy": 197.16666666666666,
+      "proxy_vs_previous_week_ratio": 0.8881381381381381,
+      "recent_max_to_daily_mean": 1.7396449704142012,
+      "july22_increment": 236,
+      "july26_week_increment": 470,
+      "prior_anchor_value_now": 3699,
+      "prior_week_ending_value_now": 3732,
+      "new_prior_sunday_addition": 33,
+      "post_prior_week_reports_through_anchor": 169,
+      "negative_cumulative_steps": [],
+      "missing_recent_fields": [
+        "2026-09-16"
+      ]
+    }
+  },
+  "illustrative_counts_from_stationary_flow_proxy": {
+    "cases": {
+      "unreported_this_week:0": 111.05500000000028,
+      "late_report_fraction:1": 46.63148951313462,
+      "still_unreported_fraction:1": 61.321051229578735,
+      "late_report_fraction:2": 20.19013999776599,
+      "still_unreported_fraction:2": 39.527602635653714,
+      "late_report_fraction:3": 7.96535241621257,
+      "still_unreported_fraction:3": 30.773101696125572,
+      "late_report_fraction:4": 3.579349249943421,
+      "still_unreported_fraction:4": 26.805704120008464
+    },
+    "deaths": {
+      "unreported_this_week:0": 73.937500000015,
+      "late_report_fraction:1": 29.200029781515077,
+      "still_unreported_fraction:1": 42.67955281031947,
+      "late_report_fraction:2": 15.757810965704367,
+      "still_unreported_fraction:2": 25.69881458402544,
+      "late_report_fraction:3": 8.563818010888442,
+      "still_unreported_fraction:3": 16.417725667202482,
+      "late_report_fraction:4": 4.1170895187887195,
+      "still_unreported_fraction:4": 11.926669389651243
+    }
+  },
+  "sensitivity": {
+    "prior_width": {
+      "cases": {
+        "unreported_this_week:0": {
+          "lo90": 0.1778612595444848,
+          "median": 0.2850000000041003,
+          "hi90": 0.4234366351516624
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.021952054552041578,
+          "median": 0.06902076034058233,
+          "hi90": 0.16585957716861566
+        }
+      },
+      "deaths": {
+        "unreported_this_week:0": {
+          "lo90": 0.25295702071452647,
+          "median": 0.3750000000016105,
+          "hi90": 0.5153081832746462
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.01771443182614117,
+          "median": 0.06085553072126401,
+          "hi90": 0.1539213637575254
+        }
+      }
+    },
+    "wider_width": {
+      "cases": {
+        "unreported_this_week:0": {
+          "lo90": 0.10507953056540095,
+          "median": 0.2850000000164014,
+          "hi90": 0.575036597017056
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.013534474912260083,
+          "median": 0.0687012992996201,
+          "hi90": 0.2205906745287043
+        }
+      },
+      "deaths": {
+        "unreported_this_week:0": {
+          "lo90": 0.16043693983804572,
+          "median": 0.37500000000644196,
+          "hi90": 0.6532440042932073
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.011772699112587513,
+          "median": 0.060345093214658606,
+          "hi90": 0.19168994826174834
+        }
+      }
+    },
+    "independent_hazards": {
+      "cases": {
+        "unreported_this_week:0": {
+          "lo90": 0.13747033933383354,
+          "median": 0.28500000000922576,
+          "hi90": 0.49921865883170824
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.026876587453264704,
+          "median": 0.06660719598974423,
+          "hi90": 0.14077943313523547
+        }
+      },
+      "deaths": {
+        "unreported_this_week:0": {
+          "lo90": 0.20279085650483325,
+          "median": 0.37500000000362366,
+          "hi90": 0.585960408999625
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.023881953638807102,
+          "median": 0.05818808548451272,
+          "hi90": 0.12142975124046941
+        }
+      }
+    },
+    "stronger_shared_severity": {
+      "cases": {
+        "unreported_this_week:0": {
+          "lo90": 0.13747033933383354,
+          "median": 0.28500000000922576,
+          "hi90": 0.49921865883170824
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.013105768908886787,
+          "median": 0.07111530537299583,
+          "hi90": 0.2301851103118827
+        }
+      },
+      "deaths": {
+        "unreported_this_week:0": {
+          "lo90": 0.20279085650483325,
+          "median": 0.37500000000362366,
+          "hi90": 0.585960408999625
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.010376307266402363,
+          "median": 0.06286638375692347,
+          "hi90": 0.21386625328129388
+        }
+      }
+    }
+  },
+  "validation": {
+    "passed": true,
+    "row_count": 18,
+    "header_exact": true,
+    "all_cells_match_regeneration": true,
+    "quantile_order_and_bounds": true,
+    "residual_quantile_monotonicity": true,
+    "median_closure_tolerance": 0.025
+  },
+  "csv_path": "forecasts/future_underreporting/2026-09-29_full.csv",
+  "reasoning_path": "reasoning/2026-09-29_future-underreporting-full.md",
+  "csv_sha256": "9bc3e7cc8a2fc60b896a6bec03cab16802930f3b3e6ec19c4a57a4b2e0d37995"
+}

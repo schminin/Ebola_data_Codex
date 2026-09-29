@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/numbers/2026-09-29_full.csv) and [method note](/work/reasoning/2026-09-29_numbers-forecast-full.md), with reproducible generator/validator at [forecast_2026-09-29_numbers_full.py](/work/reasoning/code/forecast_2026-09-29_numbers_full.py).
+
+Anchor: DRC, 2026-09-26 — 8,067 confirmed reported cases and 3,901 confirmed reported deaths. The forecast covers Sundays 2026-10-04 through 2026-10-25, using coherent joint sampled paths and validated quantile/order/anchor identities. It forecasts reported counts only, not curve-shape change, spillover, or under-ascertainment.

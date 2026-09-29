@@ -1,0 +1,3 @@
+Wrote [forecast CSV](/work/forecasts/turning_points/2026-09-29.csv) and [reasoning](/work/reasoning/2026-09-29_turning-point-forecast.md). Anchor: 26 September 2026 — 8,067 confirmed cases and 3,901 confirmed deaths.
+
+The largest single outcome remains continued decelerating positive growth, but substantial-change probability rises from 0.55→0.62 for cases and 0.44→0.58 for deaths across +1 to +4. Two consecutive lower weekly additions support plateau/decline, while incomplete reporting, delayed confirmation, and death reconciliation remain likely artifacts that could mimic either a turn or re-acceleration.

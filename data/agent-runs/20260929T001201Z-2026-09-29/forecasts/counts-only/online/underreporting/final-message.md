@@ -1,0 +1,3 @@
+Wrote [CSV](/work/forecasts/underreporting/2026-09-29_full.csv) and [reasoning note](/work/reasoning/2026-09-29_underreporting-full.md). Anchor: 2026-09-26 — 8,067 confirmed cases and 3,901 confirmed deaths.
+
+Median underreporting factors: cases **1.89** (90% interval **1.17–5.61**; 47.1% unreported); deaths **1.56** (**1.10–4.16**; 36.0% unreported). The dominant drivers are the 48.4% apparent CFR relative to the historical Bundibugyo benchmark, plus access/surveillance uncertainty described by WHO; deaths retain higher central capture than cases. This excludes late reporting and is not a count forecast. Validation passed all six-row, schema, range, ordering, and transform-coherence checks.

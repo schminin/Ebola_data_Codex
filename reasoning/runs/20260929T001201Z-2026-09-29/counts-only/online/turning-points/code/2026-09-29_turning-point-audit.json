@@ -1,0 +1,431 @@
+{
+  "forecast_date": "2026-09-29",
+  "issue_time_utc": "2026-09-29T08:48:40Z",
+  "source_commit": "116c22208607e19150d5e65a1d33b405b55ca498",
+  "anchor_date": "2026-09-26",
+  "horizons": [
+    "2026-10-04",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-10-25"
+  ],
+  "days": [
+    8,
+    15,
+    22,
+    29
+  ],
+  "parameters": {
+    "seed": 20260929,
+    "simulation_paths_per_metric": 120000,
+    "week_days": 7,
+    "history_weeks": 7,
+    "recent_growth_weight": 0.65,
+    "growth_innovation_sd_floor_per_sqrt_week": 0.12,
+    "growth_mean_reversion_half_life_days": 28.0,
+    "long_run_weekly_log_growth": 0.0,
+    "daily_variability_window_days": 28,
+    "report_log_sd_floor": {
+      "cases": 0.08,
+      "deaths": 0.12
+    },
+    "report_noise_half_life_days": 3.5,
+    "report_pulse_probability_per_week": {
+      "cases": 0.1,
+      "deaths": 0.15
+    },
+    "report_pulse_factor": 1.35,
+    "report_pulse_positive_probability": 0.5,
+    "report_pulse_half_life_days": 7.0,
+    "substantial_factor": 1.15,
+    "sustained_decline_factor": 1.05,
+    "sensitivity_substantial_factors": [
+      1.1,
+      1.2
+    ],
+    "horizon_count": 4,
+    "intervention_drift_per_week": 0.0,
+    "cross_metric_lag_days": null
+  },
+  "inputs": {
+    "cases": {
+      "anchor_value": 8067,
+      "anchor_value_date": "2026-09-26",
+      "weekly": [
+        {
+          "start": "2026-08-08",
+          "end": "2026-08-15",
+          "start_cumulative": 4294,
+          "end_cumulative": 4945,
+          "new_reports": 651
+        },
+        {
+          "start": "2026-08-15",
+          "end": "2026-08-22",
+          "start_cumulative": 4945,
+          "end_cumulative": 5514,
+          "new_reports": 569
+        },
+        {
+          "start": "2026-08-22",
+          "end": "2026-08-29",
+          "start_cumulative": 5514,
+          "end_cumulative": 6041,
+          "new_reports": 527
+        },
+        {
+          "start": "2026-08-29",
+          "end": "2026-09-05",
+          "start_cumulative": 6041,
+          "end_cumulative": 6604,
+          "new_reports": 563
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-09-12",
+          "start_cumulative": 6604,
+          "end_cumulative": 7200,
+          "new_reports": 596
+        },
+        {
+          "start": "2026-09-12",
+          "end": "2026-09-19",
+          "start_cumulative": 7200,
+          "end_cumulative": 7672,
+          "new_reports": 472
+        },
+        {
+          "start": "2026-09-19",
+          "end": "2026-09-26",
+          "start_cumulative": 7672,
+          "end_cumulative": 8067,
+          "new_reports": 395
+        }
+      ],
+      "weekly_log_growth": [
+        -0.13462920808223838,
+        -0.07667988558496862,
+        0.0660790795983281,
+        0.05696103892565932,
+        -0.23326168147979442,
+        -0.17809322068443353
+      ],
+      "g0_per_week": -0.19740218196280984,
+      "g0_per_day": -0.028200311708972834,
+      "recent_daily_growth": -0.02544188866920479,
+      "recent_halving_days": 27.244328814273135,
+      "baseline_halving_days": 24.579415565091015,
+      "empirical_growth_sd": 0.12340181312239677,
+      "process_sd": 0.12340181312239677,
+      "initial_growth_sd": 0.09110029680320883,
+      "daily_cv": 0.22272600820777724,
+      "report_log_sd": 0.08418251831770134,
+      "daily_increments_used": 28,
+      "missing_daily_differences": [],
+      "last_daily_increment": 78,
+      "previous_daily_increment": 43
+    },
+    "deaths": {
+      "anchor_value": 3901,
+      "anchor_value_date": "2026-09-26",
+      "weekly": [
+        {
+          "start": "2026-08-08",
+          "end": "2026-08-15",
+          "start_cumulative": 1960,
+          "end_cumulative": 2325,
+          "new_reports": 365
+        },
+        {
+          "start": "2026-08-15",
+          "end": "2026-08-22",
+          "start_cumulative": 2325,
+          "end_cumulative": 2642,
+          "new_reports": 317
+        },
+        {
+          "start": "2026-08-22",
+          "end": "2026-08-29",
+          "start_cumulative": 2642,
+          "end_cumulative": 2911,
+          "new_reports": 269
+        },
+        {
+          "start": "2026-08-29",
+          "end": "2026-09-05",
+          "start_cumulative": 2911,
+          "end_cumulative": 3175,
+          "new_reports": 264
+        },
+        {
+          "start": "2026-09-05",
+          "end": "2026-09-12",
+          "start_cumulative": 3175,
+          "end_cumulative": 3475,
+          "new_reports": 300
+        },
+        {
+          "start": "2026-09-12",
+          "end": "2026-09-19",
+          "start_cumulative": 3475,
+          "end_cumulative": 3699,
+          "new_reports": 224
+        },
+        {
+          "start": "2026-09-19",
+          "end": "2026-09-26",
+          "start_cumulative": 3699,
+          "end_cumulative": 3901,
+          "new_reports": 202
+        }
+      ],
+      "weekly_log_growth": [
+        -0.1409955797052109,
+        -0.16419039427544144,
+        -0.01876227645552289,
+        0.127833371509885,
+        -0.29213642280116114,
+        -0.10337835445383507
+      ],
+      "g0_per_week": -0.1694436783753992,
+      "g0_per_day": -0.02420623976791417,
+      "recent_daily_growth": -0.014768336350547867,
+      "recent_halving_days": 46.934682695944375,
+      "baseline_halving_days": 28.635062166025676,
+      "empirical_growth_sd": 0.14228478366235897,
+      "process_sd": 0.14228478366235897,
+      "initial_growth_sd": 0.10504048274691592,
+      "daily_cv": 0.2755129795535902,
+      "report_log_sd": 0.12,
+      "daily_increments_used": 26,
+      "missing_daily_differences": [
+        "2026-09-16",
+        "2026-09-17"
+      ],
+      "last_daily_increment": 49,
+      "previous_daily_increment": 19
+    }
+  },
+  "simulation_counts": {
+    "cases": {
+      "base": {
+        "8": [
+          57999,
+          39840,
+          18393,
+          3768
+        ],
+        "15": [
+          78784,
+          22659,
+          12527,
+          6030
+        ],
+        "22": [
+          80039,
+          17047,
+          10074,
+          12840
+        ],
+        "29": [
+          77933,
+          13989,
+          8818,
+          19260
+        ]
+      },
+      "factor_1.10": {
+        "8": [
+          54784,
+          26847,
+          27321,
+          11048
+        ],
+        "15": [
+          59648,
+          15373,
+          20734,
+          24245
+        ],
+        "22": [
+          59271,
+          11670,
+          17463,
+          31596
+        ],
+        "29": [
+          57394,
+          9643,
+          15349,
+          37614
+        ]
+      },
+      "factor_1.20": {
+        "8": [
+          53309,
+          52418,
+          11950,
+          2323
+        ],
+        "15": [
+          78552,
+          29798,
+          7147,
+          4503
+        ],
+        "22": [
+          84482,
+          22416,
+          5526,
+          7576
+        ],
+        "29": [
+          85907,
+          18317,
+          4706,
+          11070
+        ]
+      },
+      "no_future_reporting_variation": {
+        "8": [
+          72965,
+          37141,
+          9408,
+          486
+        ],
+        "15": [
+          85373,
+          21688,
+          9232,
+          3707
+        ],
+        "22": [
+          82971,
+          16851,
+          8760,
+          11418
+        ],
+        "29": [
+          79383,
+          14054,
+          8125,
+          18438
+        ]
+      }
+    },
+    "deaths": {
+      "base": {
+        "8": [
+          41272,
+          42346,
+          26041,
+          10341
+        ],
+        "15": [
+          62450,
+          25967,
+          18374,
+          13209
+        ],
+        "22": [
+          68908,
+          18925,
+          15348,
+          16819
+        ],
+        "29": [
+          70857,
+          15023,
+          13722,
+          20398
+        ]
+      },
+      "factor_1.10": {
+        "8": [
+          41954,
+          29199,
+          34362,
+          14485
+        ],
+        "15": [
+          52176,
+          17713,
+          26336,
+          23775
+        ],
+        "22": [
+          53396,
+          13069,
+          22814,
+          30721
+        ],
+        "29": [
+          52796,
+          10199,
+          20705,
+          36300
+        ]
+      },
+      "factor_1.20": {
+        "8": [
+          38891,
+          54375,
+          19380,
+          7354
+        ],
+        "15": [
+          63440,
+          33647,
+          12164,
+          10749
+        ],
+        "22": [
+          70880,
+          24602,
+          9831,
+          14687
+        ],
+        "29": [
+          73110,
+          19633,
+          8752,
+          18505
+        ]
+      },
+      "no_future_reporting_variation": {
+        "8": [
+          57046,
+          47186,
+          13581,
+          2187
+        ],
+        "15": [
+          70493,
+          27011,
+          13715,
+          8781
+        ],
+        "22": [
+          72570,
+          19517,
+          13366,
+          14547
+        ],
+        "29": [
+          72749,
+          15370,
+          12833,
+          19048
+        ]
+      }
+    }
+  },
+  "input_sha256": "99508264da8df0211b3a57aad5cee37b35600c582ecd27eb24b7e8974027dd88",
+  "validation": {
+    "rows": 40,
+    "unique_keys": 40,
+    "exact_probability_identities": true,
+    "bounds_dates_header": true,
+    "monotonicity_imposed": false
+  }
+}

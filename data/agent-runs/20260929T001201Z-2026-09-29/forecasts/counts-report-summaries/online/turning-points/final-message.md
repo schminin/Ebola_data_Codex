@@ -1,0 +1,3 @@
+Created [forecast CSV](/work/forecasts/turning_points/2026-09-29_full.csv) and [reasoning note](/work/reasoning/2026-09-29_turning-point-forecast-full.md); the reproducible generator is [here](/work/reasoning/code/turning_points_2026-09-29.py). Anchor: 26 Sep 2026 — 8,067 confirmed cases and 3,901 confirmed deaths.
+
+Continued but decelerating growth is the most likely individual regime at all horizons. Any substantial change is 0.57→0.63 for cases and 0.43→0.55 for deaths across +1→+4; right truncation, delayed reconciliation, and death backfill remain important interpretation risks. I removed the preliminary generated CSV artifacts, leaving the finalized primary file only.

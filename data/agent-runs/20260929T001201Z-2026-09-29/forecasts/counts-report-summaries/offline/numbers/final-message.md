@@ -1,0 +1,3 @@
+Created the [forecast CSV](/work/forecasts/numbers/2026-09-29.csv) and [reasoning file](/work/reasoning/2026-09-29_numbers-forecast.md).
+
+The anchor is **8,067 confirmed cases and 3,901 confirmed deaths on 26 September 2026**. The 16-row CSV covers Sundays 4–25 October, with medians and all requested central intervals. By 25 October, cumulative medians are **9,667 cases and 4,716 deaths**, with widening uncertainty; these forecasts concern reported confirmed counts only.
