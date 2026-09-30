@@ -59,6 +59,15 @@ Approved source families:
 
 Do not search for, open, summarize, or store sources whose primary value is operational biological methods. If such sources appear in search results, skip them unless a clearly separable, safe, high-level public-health finding is available.
 
+# Output boundary
+
+Create or modify only `data/web_research/flexible_screened_sources.json` and
+`data/web_research/flexible_summary.json`. Do not create other files or
+subdirectories under `data/web_research/`, including dated run reports, logs,
+backups, or scripts. The News/Social files are read-only inputs. Put all scripts
+and temporary files under `tmp/`. Give completion counts and skipped-source
+explanations in your final response.
+
 # Screening log
 
 Use your own provenance and deduplication log, kept separate from the news/social shared log to avoid write contention:

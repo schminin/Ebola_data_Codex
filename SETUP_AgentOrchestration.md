@@ -3598,13 +3598,13 @@ def pending_report_paths(raw_root: Path, screened: set[str]) -> list[str]:
 
 def require_json_array(path: Path) -> list[object]:
     if not path.is_file():
-        fail(f"report-summary agent did not create required file: {path}")
+        fail(f"agent did not create required file: {path}")
     try:
         value = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         raise RuntimeError(f"invalid JSON output {path}: {exc}") from exc
     if not isinstance(value, list):
-        fail(f"report-summary output must be a JSON array: {path}")
+        fail(f"agent output must be a JSON array: {path}")
     return value
 
 
@@ -3716,7 +3716,34 @@ def make_prompt(
     else:
         written = f"**{output_paths}**"
         prior_note = ""
-    if forecast_task and mode == "offline":
+    prior_rule = (
+        "- A prior reasoning file for this exact setting, mode, and task, when available, "
+        "is mounted read-only in `reasoning/` under its original filename. Discover it "
+        f"using the filename convention in this prompt.{prior_note}\n"
+        if forecast_task else ""
+    )
+    if setting in ("weekly-web-research", "weekly-web-research-flexible"):
+        allowed = (
+            FLEXIBLE_WEB_RESEARCH_FILES
+            if setting == "weekly-web-research-flexible"
+            else SHARED_WEB_RESEARCH_FILES
+        )
+        filenames = ", ".join(f"`data/web_research/{name}`" for name in sorted(allowed))
+        write_rule = (
+            f"The only persistent output files you may create or modify are: {filenames}. "
+            "Each must remain a valid UTF-8 JSON array. Do not create any other file or "
+            "subdirectory under `data/web_research/`, including dated run reports, "
+            "logs, backups, or scripts. Put completion counts and skipped-source "
+            "explanations in your final response, not in a new file. Put all scratch "
+            "work, scripts, and temporary files under `tmp/`."
+        )
+    elif not forecast_task:
+        write_rule = (
+            f"Write persistent results only to the output files specified by this prompt "
+            f"within {written}. Put completion notes in your final response. Put all "
+            "scratch work, scripts, caches, and temporary files under `tmp/`."
+        )
+    elif mode == "offline":
         # Offline forecast prompts forbid code; the validator rejects cited tmp/ paths.
         write_rule = (
             f"Write persistent results only below {written}. Put any scratch notes below "
@@ -3737,8 +3764,7 @@ def make_prompt(
 
 - Current UTC date for this run: **{run_date}**.
 - Shared issue time for the frozen data: **{issue_time}**.
-- A prior reasoning file for this exact setting, mode, and task, when available, is mounted read-only in `reasoning/` under its original filename. Discover it using the filename convention in this prompt.{prior_note}
-- The current directory is a repository-shaped isolated workspace. Use the original `data/...`, `forecasts/...`, and `reasoning/...` paths exactly for current inputs and outputs.
+{prior_rule}- The current directory is a repository-shaped isolated workspace. Use the paths specified by this prompt exactly for current inputs and outputs.
 - {write_rule}
 - Do not create symbolic links or executable files outside `tmp/`.
 - Do not run Git commands. The host publishes validated output after the task succeeds.
@@ -4022,10 +4048,11 @@ def archive_validation_failure(
         FAILED_ROOT
         / f"{dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')}-{phase}-{label}-{os.getpid()}"
     )
-    destination.mkdir(parents=True, exist_ok=False)
+    destination.mkdir(mode=0o700, parents=True, exist_ok=False)
     files: list[str] = []
     if result.exists():
-        shutil.copytree(result, destination / "result", symlinks=False)
+        # Preserve rejected links as links; never follow them while archiving.
+        shutil.copytree(result, destination / "result", symlinks=True)
         files = sorted(
             path.relative_to(result).as_posix()
             for path in result.rglob("*")
@@ -4240,10 +4267,41 @@ def collect_failure_audits(run_id: str) -> tuple[dict[str, list[Path]], dict[str
                         forecast_label = forecast_match.group("label")
                         break
             if forecast_label:
-                by_forecast_label.setdefault(forecast_label, []).append(audit_path)
+                paths = by_forecast_label.setdefault(forecast_label, [])
             else:
-                by_phase.setdefault(phase, []).append(audit_path)
+                paths = by_phase.setdefault(phase, [])
+            if audit_path not in paths:
+                paths.append(audit_path)
     return by_forecast_label, by_phase
+
+
+def record_phase_status(run_id: str, phase: str, status: str, reason: str = "") -> None:
+    """Persist host-side failures even when no container or task audit exists."""
+    LOG_ROOT.mkdir(parents=True, exist_ok=True)
+    destination = LOG_ROOT / f"{run_id}-{phase}.status.json"
+    payload = {
+        "run_id": run_id, "phase": phase, "status": status,
+        "updated_at_utc": utc_now(), "reason": reason,
+    }
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=LOG_ROOT,
+                                     prefix=".phase-status-", delete=False) as handle:
+        temporary = Path(handle.name)
+        try:
+            json.dump(payload, handle, indent=2)
+            handle.write("\n")
+            handle.flush()
+            os.replace(temporary, destination)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
+def collect_phase_statuses(run_id: str) -> dict[str, dict[str, object]]:
+    records: dict[str, dict[str, object]] = {}
+    for path in LOG_ROOT.glob(f"{run_id}-*.status.json"):
+        record = read_json_file(path)
+        if record and record.get("run_id") == run_id and isinstance(record.get("phase"), str):
+            records[str(record["phase"])] = record
+    return records
 
 
 def forecast_label(item: object) -> str:
@@ -4279,6 +4337,9 @@ def summarize_workflow(
     collect_status = collect_status_for_run(run_id)
     agent_root = REPO / "data/agent-runs" / run_id
     model_fallbacks = collect_model_fallbacks(agent_root)
+    phase_statuses = collect_phase_statuses(run_id)
+    completed_phases: set[str] = set()
+    phase_failures: dict[str, str] = {}
     rows: list[dict[str, str]] = []
 
     def add_task(
@@ -4298,6 +4359,7 @@ def summarize_workflow(
 
     report = read_json_file(agent_root / "report-summaries" / "phase-manifest.json")
     if report is not None:
+        completed_phases.add("report-summaries")
         pending = report.get("pending_reports_per_task")
         skipped = {
             str(task)
@@ -4326,6 +4388,7 @@ def summarize_workflow(
 
     weekly = read_json_file(agent_root / "weekly-research" / "phase-manifest.json")
     if weekly is not None:
+        completed_phases.add("weekly-research")
         order = weekly.get("repository_agent_order")
         tasks = order if isinstance(order, list) and order else ["news", "social"]
         for task in tasks:
@@ -4335,14 +4398,17 @@ def summarize_workflow(
         agent_root / "weekly-research-flexible" / "phase-manifest.json"
     )
     if flexible is not None:
+        completed_phases.add("weekly-research-flexible")
         add_task("weekly-research-flexible", "flexible", "completed")
 
     mobility = read_json_file(agent_root / "mobility-summary" / "phase-manifest.json")
     if mobility is not None:
+        completed_phases.add("mobility-summary")
         add_task("mobility-summary", "mobility-summary", "completed")
 
     forecasts = read_json_file(agent_root / "forecasts" / "phase-manifest.json")
     if forecasts is not None:
+        completed_phases.add("forecasts")
         completed = forecasts.get("completed_subtasks")
         if isinstance(completed, list):
             for item in completed:
@@ -4366,18 +4432,38 @@ def summarize_workflow(
                     append_unique(messages, message)
             add_task("forecasts", label, "failed", "; ".join(messages))
 
-    known_failed = {
-        (row["phase"], row["task"])
-        for row in rows
-        if row["status"] == "failed"
-    }
+    # Attempt audits are diagnostic evidence, not terminal task outcomes. A
+    # successful fallback may leave several of them, including repeated log refs.
+    for phase, record in phase_statuses.items():
+        status = record.get("status")
+        if status == "completed":
+            completed_phases.add(phase)
+        elif status in ("failed", "running"):
+            phase_failures[phase] = str(record.get("reason") or
+                                       "phase started but no completion was recorded")
     for phase, audit_paths in sorted(audit_by_phase.items()):
-        for audit_path in audit_paths:
-            task = audit_path.name
-            if (phase, task) in known_failed:
-                continue
-            messages = failure_messages_from_audit(audit_path)
-            add_task(phase, task, "failed", "; ".join(messages))
+        if phase not in completed_phases and phase not in phase_failures and audit_paths:
+            messages = failure_messages_from_audit(audit_paths[-1])
+            phase_failures[phase] = "; ".join(messages) or "phase has unpublished failure audits"
+
+    # Compatibility with runs made before phase status records were installed,
+    # including the September 29 rejection that left no retained task audit.
+    for path in sorted(LOG_ROOT.glob(f"{run_id}-*.log")):
+        phase = phase_from_log_name(run_id, path)
+        if phase in completed_phases or phase in phase_statuses:
+            continue
+        try:
+            lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+        except OSError:
+            continue
+        for line in lines:
+            if line.startswith("orchestrate.py: ") and " changed files outside its contract:" in line:
+                phase_failures[phase] = line.removeprefix("orchestrate.py: ")
+
+    if exit_code and not phase_failures and not any(row["status"] == "failed" for row in rows):
+        phase_failures["controller"] = (
+            f"nightly exited with code {exit_code}; inspect collection and phase logs in {LOG_ROOT}"
+        )
 
     phase_order: list[str] = []
     phase_counts: dict[str, dict[str, int]] = {}
@@ -4402,6 +4488,7 @@ def summarize_workflow(
             "Agent tasks: "
             f"{completed_total} succeeded, {failed_total} failed, "
             f"{skipped_total} skipped, {total} total"
+            if total else "Agent tasks: no published task records"
         ),
     ]
     if collect_status is not None:
@@ -4420,8 +4507,8 @@ def summarize_workflow(
             for failure in failures:
                 if isinstance(failure, dict):
                     name = failure.get("name", "unknown")
-                    exit_code = failure.get("exit_code", "unknown")
-                    lines.append(f"  - {name}: exit={exit_code}")
+                    collector_exit = failure.get("exit_code", "unknown")
+                    lines.append(f"  - {name}: exit={collector_exit}")
                 else:
                     lines.append(f"  - {brief_message(failure)}")
     if phase_order:
@@ -4439,6 +4526,10 @@ def summarize_workflow(
         lines.append("Model fallbacks used:")
         for record in model_fallbacks:
             lines.append(f"  - {record}")
+    if phase_failures:
+        lines.append("Failed or interrupted phases:")
+        for phase, reason in sorted(phase_failures.items()):
+            lines.append(f"  - {phase}: {brief_message(reason)}")
     if failed_total:
         lines.append("Failed tasks:")
         for row in rows:
@@ -4446,6 +4537,8 @@ def summarize_workflow(
                 continue
             message = row["message"] or "(no explicit failure message found)"
             lines.append(f"  - {row['phase']}/{row['task']}: {message}")
+    elif phase_failures:
+        lines.append("Failed tasks: individual outcomes unavailable; see phase failures above")
     else:
         lines.append("Failed tasks: none")
     if log_path is not None:
@@ -4680,22 +4773,37 @@ def apply_research_result(
     allowed: frozenset[str],
     state: Path,
     audit_destination: Path,
+    *,
+    phase: str,
+    run_id: str,
 ) -> None:
     """Accept only the web-research files an agent is contracted to own."""
     delta = result / "data/web_research"
-    changed = (
-        {
-            path.relative_to(delta).parts[0]
-            for path in delta.rglob("*")
-            if path.is_file() and path.relative_to(delta).parts
-        }
-        if delta.is_dir()
-        else set()
-    )
-    unexpected = changed - set(allowed)
-    if unexpected:
-        fail(f"{task} changed files outside its contract: {sorted(unexpected)}")
     final_web = state / "data/web_research"
+    try:
+        if delta.is_symlink() or (delta.exists() and not delta.is_dir()):
+            fail(f"{task} returned an invalid web-research directory")
+        # Exact relative names: a directory named like an allowed JSON file is
+        # not an allowed output, nor is anything nested inside it.
+        unexpected = sorted(
+            path.relative_to(delta).as_posix()
+            for path in delta.rglob("*")
+            if path.is_symlink()
+            or not path.is_file()
+            or path.relative_to(delta).as_posix() not in allowed
+        ) if delta.is_dir() else []
+        if unexpected:
+            fail(f"{task} changed files outside its contract: {unexpected}")
+        # Results are deltas: unchanged valid state need not be exported again.
+        # Validate every resulting file before copying any of the changes.
+        for name in sorted(allowed):
+            source = delta / name
+            require_json_array(source if source.is_file() else final_web / name)
+    except Exception as exc:
+        archive_validation_failure(
+            result=result, phase=phase, run_id=run_id, label=task, reason=str(exc),
+        )
+        raise
     final_web.mkdir(parents=True, exist_ok=True)
     for name in sorted(allowed):
         source = delta / name
@@ -4776,6 +4884,8 @@ def phase_weekly_research(run_id: str) -> None:
                 SHARED_WEB_RESEARCH_FILES,
                 state,
                 publish / "data/agent-runs" / run_id / "weekly-research" / task,
+                phase="weekly-research",
+                run_id=run_id,
             )
 
         # Social consumes News' updated shared files.
@@ -4898,6 +5008,8 @@ def phase_weekly_flexible(run_id: str) -> None:
             FLEXIBLE_WEB_RESEARCH_FILES,
             state,
             publish / "data/agent-runs" / run_id / "weekly-research-flexible" / "flexible",
+            phase="weekly-research-flexible",
+            run_id=run_id,
         )
 
         manifest_dir = publish / "data/agent-runs" / run_id / "weekly-research-flexible"
@@ -5819,6 +5931,7 @@ def main() -> int:
 
     lock_handle = acquire_global_lock()
     try:
+        record_phase_status(args.run_id, args.phase, "running")
         if args.phase == "report-summaries":
             phase_report_summaries(
                 args.run_id,
@@ -5834,6 +5947,10 @@ def main() -> int:
             phase_forecasts(args.run_id)
         else:
             phase_forecast_index(args.run_id)
+        record_phase_status(args.run_id, args.phase, "completed")
+    except Exception as exc:
+        record_phase_status(args.run_id, args.phase, "failed", str(exc))
+        raise
     finally:
         fcntl.flock(lock_handle.fileno(), fcntl.LOCK_UN)  # type: ignore[attr-defined]
         lock_handle.close()  # type: ignore[attr-defined]
@@ -5848,16 +5965,31 @@ if __name__ == "__main__":
         raise SystemExit(2)
 ```
 
-If you are installing from this setup file, extract only the fenced Python block:
+For an existing installation, use the checked, backed-up update in Section
+10d.2. For a first installation, extract and compile the Python block before
+replacing the installed file:
 
 ```bash
 cd /home/iru-mls/Documents/repositories/gather_Ebola_reports
+(
+set -euo pipefail
+ORCHESTRATOR_STAGE="$(mktemp)"
+trap 'rm -f "$ORCHESTRATOR_STAGE"' EXIT
 awk '
   /^Save as `\/opt\/pipeline\/orchestrate.py`:/ {seen=1; next}
   seen && /^```python$/ {inside=1; next}
   inside && /^```$/ {exit}
   inside {print}
-' SETUP_AgentOrchestration.md | sudo tee /opt/pipeline/orchestrate.py >/dev/null
+' SETUP_AgentOrchestration.md > "$ORCHESTRATOR_STAGE"
+python3 - "$ORCHESTRATOR_STAGE" <<'PY'
+from pathlib import Path
+import sys
+source = Path(sys.argv[1]).read_text()
+assert source.startswith("#!/usr/bin/env python3\n"), "orchestrator extraction failed"
+compile(source, "/opt/pipeline/orchestrate.py", "exec")
+PY
+sudo install -o root -g root -m 0755 "$ORCHESTRATOR_STAGE" /opt/pipeline/orchestrate.py
+)
 ```
 
 ```bash
@@ -5922,6 +6054,11 @@ outside the repository and is never pushed. Override the destination with
 `AGENT_WORKFLOW_LOG` if the desktop path changes. The summary includes any task
 that completed on a fallback model together with the primary-to-selected model
 switch.
+Host-side phase status is recorded under
+`/var/log/ebola-codex/<RUN_ID>-<phase>.status.json`, including errors before a
+container starts and errors during output validation or publication. Successful
+fallback attempts are not counted as failed tasks. A phase that failed before
+publishing task records is listed under `Failed or interrupted phases`.
 
 Save as `/usr/local/sbin/ebola-codex-nightly`:
 
@@ -5977,10 +6114,21 @@ COLLECT_STATUS="$RUN_STATE/collect-status.json"
 COLLECT_PID=""
 RESEARCH_PID=""
 
+# Preserve the previous attempt before the shell truncates a phase log. Archive
+# names intentionally do not end in .log, so summaries read only current logs.
+preserve_phase_log() {
+  local phase="$1"
+  local path="$LOG_ROOT/${RUN_ID}-${phase}.log"
+  if [ -f "$path" ]; then
+    cp -p -- "$path" "${path}.previous-$(date -u +%Y%m%dT%H%M%SZ)-$$"
+  fi
+}
+
 start_collection() {
   if [ -f "$RUN_STATE/collect.ok" ]; then
     return
   fi
+  preserve_phase_log collect
   /opt/pipeline/collect-data.sh "$RUN_ID" "$COLLECT_STATUS" \
     >"$LOG_ROOT/${RUN_ID}-collect.log" 2>&1 &
   COLLECT_PID=$!
@@ -5990,6 +6138,7 @@ start_tuesday_research() {
   if [ "$LOCAL_DOW" != "2" ] || [ -f "$RUN_STATE/research.ok" ]; then
     return
   fi
+  preserve_phase_log research
   /opt/pipeline/orchestrate.py weekly-research "$RUN_ID" \
     >"$LOG_ROOT/${RUN_ID}-research.log" 2>&1 &
   RESEARCH_PID=$!
@@ -6041,6 +6190,7 @@ fi
 
 DATA_CHANGED="$(jq -r '.data_changed // false' "$COLLECT_STATUS")"
 if [ "$DATA_CHANGED" = "true" ] && [ ! -f "$RUN_STATE/report-summaries.ok" ]; then
+  preserve_phase_log report-summaries
   if /opt/pipeline/orchestrate.py report-summaries "$RUN_ID" \
       >"$LOG_ROOT/${RUN_ID}-report-summaries.log" 2>&1; then
     touch "$RUN_STATE/report-summaries.ok"
@@ -6053,6 +6203,7 @@ fi
 MOBILITY_CHANGED="$(jq -r '[(.changed_paths // [])[] | select(startswith("data/raw/bdbv2026_mobility_data/"))] | length > 0' "$COLLECT_STATUS")"
 if [ "$MOBILITY_CHANGED" = "true" ] \
     && [ ! -f "$RUN_STATE/mobility-summary.ok" ]; then
+  preserve_phase_log mobility-summary
   if /opt/pipeline/orchestrate.py mobility-summary "$RUN_ID" \
       >"$LOG_ROOT/${RUN_ID}-mobility-summary.log" 2>&1; then
     touch "$RUN_STATE/mobility-summary.ok"
@@ -6070,6 +6221,7 @@ if [ "$LOCAL_DOW" = "2" ] \
   # run's summaries. It publishes only its two dedicated files. Flexible is
   # useful enrichment, but forecasts can safely continue with the most recent
   # committed flexible files when this optional web-research pass is blocked.
+  preserve_phase_log research-flexible
   if /opt/pipeline/orchestrate.py weekly-research-flexible "$RUN_ID" \
       >"$LOG_ROOT/${RUN_ID}-research-flexible.log" 2>&1; then
     touch "$RUN_STATE/research-flexible.ok"
@@ -6084,6 +6236,7 @@ if [ "$LOCAL_DOW" = "2" ] && [ ! -f "$RUN_STATE/forecasts.ok" ]; then
   # research chain, any required report summaries, and the Flexible phase have
   # completed and pushed. NoLimitsAll runs inside this required forecast phase
   # as the no-limits/online/all task.
+  preserve_phase_log forecasts
   if /opt/pipeline/orchestrate.py forecasts "$RUN_ID" \
       >"$LOG_ROOT/${RUN_ID}-forecasts.log" 2>&1; then
     touch "$RUN_STATE/forecasts.ok"
@@ -6099,7 +6252,9 @@ touch "$RUN_STATE/complete"
 # audit trees grow without limit otherwise, and both can contain transcript
 # material.
 find "$STATE_ROOT" -mindepth 1 -maxdepth 1 -type d -mtime +45 -exec rm -rf -- {} +
-find "$LOG_ROOT" -mindepth 1 -maxdepth 1 -type f -name '*.log' -mtime +45 -delete
+find "$LOG_ROOT" -mindepth 1 -maxdepth 1 -type f \
+  \( -name '*.log' -o -name '*.log.previous-*' -o -name '*.status.json' \) \
+  -mtime +45 -delete
 find /opt/pipeline/failed-runs -mindepth 1 -maxdepth 1 -type d -mtime +90 \
   -exec rm -rf -- {} + 2>/dev/null || true
 ```
@@ -6773,9 +6928,9 @@ sudo test -f "/var/lib/ebola-codex/runs/$(date -u +%F)/complete" \
 
 With this guide's UTC configuration, a same-day retry reuses that day's run ID
 and successful phase markers. For the September 26, 2026 failure, collection
-already succeeded, so the retry resumes report summaries. Phase logs for a
-retried phase are overwritten; save a copy first if you need the original error
-log. Check the new workflow summary for `Nightly exit code: 0` and the completion
+already succeeded, so the retry resumes report summaries. The updated controller
+preserves previous phase logs as `*.log.previous-<timestamp>-<pid>` before
+opening a new log. Check the new workflow summary for `Nightly exit code: 0` and the completion
 marker above. If another controller is already running, the new invocation exits
 without doing work; wait for the active run before checking completion.
 
@@ -6783,6 +6938,64 @@ On a later date the controller starts that date's run. Summary agents select all
 unscreened reports, so they also pick up the backlog from the failed dates.
 Previous dates' incomplete run markers remain historical; do not delete phase
 markers or change the system clock to replay them.
+
+### 10d.2. Install the research-contract fix and resume September 29
+
+Run these commands from the development checkout containing the changes. The
+installer extracts and validates the orchestrator and controller from this
+guide, then installs them with the News, Social, and Flexible prompts. It takes
+both pipeline locks, refuses to update a running pipeline, and backs up the five
+installed files under `/var/backups/ebola-orchestration-*`. Credentials, runtime
+configuration, Docker images, collected data, and completion markers are not
+part of this update. The helper defaults to checking only; `--install` applies it.
+
+```bash
+cd /home/iru-mls/Documents/repositories/gather_Ebola_reports
+python3 -m unittest discover -s tests -v
+python3 scripts/install_pipeline_update.py
+sudo python3 scripts/install_pipeline_update.py --install
+```
+
+Install directly from this checkout. A `git pull` of `/opt/Ebola_data_Codex`
+alone will not install changes to `/opt/pipeline/` or the controller, and cannot
+retrieve these edits until they have been committed and pushed.
+
+The following guarded command resumes the failed September 29 run **on the
+same UTC date**. It verifies the original run ID and completed collection before
+starting the controller. Do not delete `collect.ok`, the run ID, or other phase
+markers. The controller skips collection, retries News → Social, then runs the
+required report summaries, optional Flexible pass, and forecasts. Any required
+mobility summary also runs if the collection status lists changed mobility data.
+
+```bash
+sudo bash <<'EOF_RESUME'
+set -euo pipefail
+[ "$(date -u +%F)" = 2026-09-29 ] || {
+  echo "This command resumes the September 29 run only on September 29 UTC." >&2
+  exit 1
+}
+RUN_STATE=/var/lib/ebola-codex/runs/2026-09-29
+[ "$(cat "$RUN_STATE/run-id")" = 20260929T001201Z-2026-09-29 ]
+[ -f "$RUN_STATE/collect.ok" ]
+[ -s "$RUN_STATE/collect-status.json" ]
+exec /usr/local/sbin/ebola-codex-nightly
+EOF_RESUME
+```
+
+In another terminal, watch the research log and final summary:
+
+```bash
+sudo tail -F /var/log/ebola-codex/20260929T001201Z-2026-09-29-research.log
+# After the controller exits:
+sudo test -f /var/lib/ebola-codex/runs/2026-09-29/complete \
+  && echo "September 29 pipeline completed"
+tail -45 /home/iru-mls/Desktop/agent_workflow_log.txt
+```
+
+On a later UTC date, follow Section 10d.1 instead: the controller starts that
+date's schedule, which does not include weekly research/forecasts unless it is
+Tuesday. This update does not backdate forecasts or replay an old Tuesday run
+under a later date. No reboot or Docker rebuild is required for these changes.
 
 ### 10e. Daily authentication health check
 
@@ -6875,11 +7088,11 @@ sudo tail -20 /var/log/ebola-codex/auth-check.log
   1a, run Section 8b, then resume via Section 10d.1. The failure occurs inside
   the token broker before Docker starts; model fallbacks encounter the same
   host error.
-- **Nightly exits with code 1 but the summary says `0 total` / `Failed tasks:
-  none`** — inspect the failing phase's `/var/log/ebola-codex/<RUN_ID>-*.log`.
-  The summary counts published task manifests and retained failure audits; an
-  early broker failure can leave neither. Use the nightly exit code and
-  completion marker to judge whether the run succeeded.
+- **Nightly exits with code 1 but an older summary says `0 total` / `Failed tasks:
+  none`** — install Section 10d.2. The updated summary reports host-side failures
+  from phase status records, even without task manifests or retained audits. It
+  also recognizes the historical unexpected-file rejection in research logs.
+  Inspect `/var/log/ebola-codex/<RUN_ID>-*.log` for the full error.
 - **Only one or two Full jobs start** — inspect the six slot status checks,
   `auth-slot.txt`, Codex errors, and workspace rate limits. Distinct auth caches
   prevent file-level collisions but do not guarantee six server-side slots.
@@ -6897,11 +7110,14 @@ sudo tail -20 /var/log/ebola-codex/auth-check.log
 - **A slot returns 401** — rerun `/opt/pipeline/login-auth-slot.sh NN` for that
   slot. Do not replace it with a copy from another slot.
 - **A weekly research agent changes an unexpected file** — install the revised
-  prompt files and rerun the one-time shared-file consolidation. News and Social
+  orchestrator and research prompts using Section 10d.2. News and Social
   may update the same four shared files because they execute sequentially within
   the `weekly-research` phase; Flexible runs in the later
   `weekly-research-flexible` phase and may update only its two dedicated files.
-  The orchestrator fails closed on all other filenames.
+  The runtime contract lists those exact files; completion notes belong in the
+  final response, and scripts and scratch files belong under `tmp/`. The
+  orchestrator rejects other paths and invalid JSON arrays and retains the
+  rejected results under `/opt/pipeline/failed-runs/` before cleanup.
 - **Flexible summarized stale report summaries** — confirm the controller reached
   `weekly-research-flexible` *after* `report-summaries`. Check that
   `$RUN_STATE/report-summaries.ok` predates

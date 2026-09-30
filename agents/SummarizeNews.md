@@ -140,6 +140,15 @@ Apply these append-never-overwrite rules. Before adding a finding, compare it ag
 * Avoid duplicate `source_history` records for the same finding and URL.
 * Because you share the three content files and the screening log with the social-media agent, read → merge → write each file in a single pass, and always re-read the current contents immediately before writing. Prefer running the two agents sequentially.
 
+## Output boundary
+
+Create or modify only these four persistent files under `data/web_research/`:
+`screened_sources.json`, `acceptance_summary.json`, `effectiveness_summary.json`,
+and `other_findings_summary.json`. Do not create extra files or subdirectories
+there, including dated run reports such as `news_run_YYYY-MM-DD.json`, logs,
+backups, or scripts. Put all scripts and temporary files under `tmp/`.
+Give completion counts and skipped-source explanations in your final response.
+
 ## Completion output
 
 At the end of the run, report:
