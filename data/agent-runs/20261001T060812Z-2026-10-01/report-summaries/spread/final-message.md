@@ -1,0 +1,14 @@
+Updated [spread_summary.json](/work/data/spread-summaries/spread_summary.json) and [screened_reports.json](/work/data/spread-summaries/screened_reports.json). Both files passed validation.
+
+| Result | Count |
+|---|---:|
+| Reports discovered | 2 |
+| Already screened; skipped | 0 |
+| Successfully screened | 2 |
+| Could not be processed | 0 |
+| New location entries | 0 |
+| Existing entries given an additional source | 0 |
+| Existing entries with revised dates/descriptions | 30 |
+| History records appended to existing entries | 48 |
+
+No processing failures.
