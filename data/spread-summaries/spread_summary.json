@@ -16502,6 +16502,11 @@
         "source": "INSP",
         "date_report": "2026-09-29",
         "file_name": "2026-09-28_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-09-30",
+        "file_name": "2026-09-29_bundibugyo_sitrep.pdf"
       }
     ],
     "first_case_date": null,
@@ -16514,7 +16519,8 @@
     "location_level": "health_zone",
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ]
   },
   {
@@ -18736,13 +18742,19 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "INSP",
         "date_report": "2026-10-03",
         "file_name": "2026-10-01_n141_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-03",
+        "file_name": "2026-10-02_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Alimbongo",
