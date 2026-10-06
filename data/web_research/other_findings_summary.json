@@ -1628,7 +1628,9 @@
     "source": [
       "Reuters",
       "AP",
-      "The Guardian"
+      "The Guardian",
+      "TopAfrica",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -1657,6 +1659,42 @@
         "date_published": "2026-09-28",
         "date_accessed": "2026-09-29",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://www.courthousenews.com/congolese-politician-is-killed-for-defending-ebola-efforts-as-mistrust-complicates-response/",
+        "date_published": "2026-09-30",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "TopAfrica",
+        "source_type": "news_outlet",
+        "url": "https://topafrica.org/rdc-ebola-butembo-meurtre-defiance/",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/conspiracy/comments/1wszssh/drc_politician_beaten_to_death_after_radio/",
+        "date_published": "2026-09-29",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/InterstellarKinetics/comments/1wvs5zq/breaking_the_congos_ebola_outbreak_surpasses_4000/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1667,7 +1705,7 @@
     "starting_date": "2026-09-27",
     "end_date": "2026-09-27",
     "topic": "Butembo political official killed after an awareness broadcast",
-    "finding_description": "Reuters (28 September 2026, via KELO) reported the UDPS account that its Butembo official Marie-Celestin Karondwa was assaulted on 27 September after an Ebola-awareness broadcast, his belongings looted and home burned, and that he later died. Reuters said the perpetrators and motive were unclear. AP's earlier report described the assault and the party's request for an investigation. The Guardian also carried Reuters' account.",
+    "finding_description": "Reuters (28 September 2026, via KELO) reported the UDPS account that its Butembo official Marie-Celestin Karondwa was assaulted on 27 September after an Ebola-awareness broadcast, his belongings looted and home burned, and that he later died. Reuters said the perpetrators and motive were unclear. AP's earlier report described the assault and the party's request for an investigation. The Guardian also carried Reuters' account. AP (30 September 2026, via Courthouse News Service) added a granddaughter's account confirming the assault and burning of the home and reported the funeral that day. TopAfrica (1 October) corroborated the funeral and said the precise motive was still unestablished. Reddit reposts dated 29 September and 2 October repeat the underlying news accounts without independently verifying motive.",
     "direction": null,
     "confidence": "med"
   },
@@ -1780,6 +1818,172 @@
     "end_date": null,
     "topic": "visitor reports of safari cancellations",
     "finding_description": "Two English-language public Reddit threads contain separate, unverified visitor reports of cancelled Uganda safari bookings: one participant says an acquaintance's June 13 tour was cancelled; another says their operator cancelled June tours while a July booking remained uncertain. Other visitors describe expensive non-refundable bookings and possible postponement. These are historical booking anecdotes, not verified operator data or evidence of the scale of tourism losses; exact comment dates and any subsequent recovery are unavailable.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/03/actualite/sante/ebola-baisse-du-nombre-de-nouveaux-cas-assure-le-ministre-de-la-sante",
+        "date_published": "2026-10-03",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-10-02",
+    "end_date": "2026-10-02",
+    "topic": "government demands accounting for Ebola-response funds",
+    "finding_description": "Radio Okapi (3 October 2026) reported that at the 2 October press conference Health Minister Samuel Roger Kamba demanded greater transparency from organisations managing Ebola-response funds. He warned that organisations unable to justify their use of resources could lose accreditation. The article did not report an actual withdrawal of accreditation or establish specific financial wrongdoing.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP",
+      "AP",
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/un-centre-de-transit-pour-patients-ebola-detruit-par-un-incendie-en-ituri/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/world/an-ebola-treatment-center-was-burned-down-as-the-death-toll-in-congo-passes-4000-3004219",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/worldnews/comments/1wwde07/an_ebola_treatment_center_was_burned_down_as_the/",
+        "date_published": "2026-10-03",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/news/comments/1wx2bud/an_ebola_treatment_center_was_burned_down_as_the/",
+        "date_published": "2026-10-04",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/collapse/comments/1ww555w/an_ebola_treatment_center_was_burned_down_as_the/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Kigonze"
+    ],
+    "starting_date": "2026-09-29",
+    "end_date": "2026-09-29",
+    "topic": "Kigonze transit-centre fire during reported military search",
+    "finding_description": "AP (2 October 2026, via Arab News), citing a senior UN official, reported that soldiers searching for weapons burned the Kigonze displacement camp containing an Ebola transit centre. ACP (2 October) placed the fire on 29 September and reported the site abandoned. The military attribution was not independently established in these reports. Reddit discussions dated 2-4 October repeat the AP account; they supply no independent verification of responsibility.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "AP",
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/world/an-ebola-treatment-center-was-burned-down-as-the-death-toll-in-congo-passes-4000-3004219",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/news/comments/1wx2bud/an_ebola_treatment_center_was_burned_down_as_the/",
+        "date_published": "2026-10-04",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/collapse/comments/1ww555w/an_ebola_treatment_center_was_burned_down_as_the/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "new Bunia wage protest reported in early October",
+    "finding_description": "AP (2 October 2026, via Arab News) reported that unpaid response workers, including surveillance staff, gathered in Bunia to demand overdue wages and were quickly dispersed by officials. The article did not give the protest's exact date, establish that arrears were settled, or confirm a new work stoppage from this gathering. Reddit discussions dated 2 and 4 October repeat the reported wage grievance without independently verifying payment or a work stoppage.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/HotZone/comments/1u7251d/ituri_an_ebola_response_team_attacked_in_rwampara/",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Rwampara",
+      "Tsere",
+      "Toutou"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported Toutou abduction of an Ebola responder",
+    "finding_description": "An older English-language Reddit repost of local reporting describes an attack on a response team in Toutou, Rwampara health zone, on 9 June. It says a responder was briefly abducted and threatened before security personnel secured their release. This distinct incident is reported second-hand; no independent corroboration or subsequent outcome beyond release was found. The post's exact publication date is unavailable, and it is not a newly reported October event.",
     "direction": null,
     "confidence": "low"
   }

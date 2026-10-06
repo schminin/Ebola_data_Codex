@@ -1,0 +1,22 @@
+{
+  "phase": "weekly-research",
+  "run_id": "20261006T001201Z-2026-10-06",
+  "started_at_utc": "2026-10-06T00:12:02Z",
+  "source_commit": "dde5ac7b8c25a1b268c312131213f21d31727da6",
+  "repository_agent_order": [
+    "news",
+    "social"
+  ],
+  "shared_output_files": [
+    "acceptance_summary.json",
+    "effectiveness_summary.json",
+    "other_findings_summary.json",
+    "screened_sources.json"
+  ],
+  "auth_slots": {
+    "news": "01",
+    "social": "02"
+  },
+  "flexible_phase": "weekly-research-flexible",
+  "flexible_runs_after_report_summaries": true
+}

@@ -535,7 +535,9 @@
       "Al Jazeera",
       "X/Twitter",
       "PBS News (AP)",
-      "ACP"
+      "ACP",
+      "Reuters",
+      "KOACI"
     ],
     "source_history": [
       {
@@ -600,6 +602,24 @@
         "date_published": "2026-09-25",
         "date_accessed": "2026-09-29",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://www.reutersconnect.com/item/number-of-affected-areas-declines-minister-says-as-ebola-deaths-in-congo-exceed-4000/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNzEyNjAyMTAyMDI2UlAx",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "KOACI",
+        "source_type": "news_outlet",
+        "url": "https://www.koaci.com/article/2026/10/02/congo-rdc/politique/rdc-lepidemie-debola-franchit-le-cap-des-4-000-morts_201217.html",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -610,7 +630,7 @@
     "starting_date": null,
     "end_date": "2026-08-10",
     "topic": "insecurity limiting reach of surveillance and response",
-    "effectiveness_description": "Euronews (24 July 2026, AP) reported that active conflict involving Rwanda-backed M23 rebels and ISIS-affiliated forces is complicating surveillance, tracking of population movements and community access, with roughly 90 percent of cases in remote Ituri and rebel control of Goma since a year earlier further obstructing the response; it also noted the outbreak started from an already high case count because it was identified late. Al Jazeera (25 July 2026) reported restricted access due to ongoing hostilities and said the WHO Director-General had called for a ceasefire, while describing the government response as criticised for being uncoordinated and lacking urgency. WHO's global X account posted on 1 August 2026 (reporting data as at 30 July 2026) that the Bundibugyo outbreak in DR Congo is intensifying with sustained transmission, rising cases and deaths and expanding geographic spread, that it is now the largest Ebola outbreak ever reported in the country, that the week to 30 July was the highest weekly total so far with 567 cases and 296 deaths, and that insecurity, population displacement and cross-border movement continue to hamper response efforts and increase the risk of further spread. WHO added that a substantial scale-up across all response activities is needed to get ahead of the outbreak. This is the most recent official social post found restating insecurity as a live constraint on reach rather than a resolved one. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Further reporting. Associated Press copy carried by PBS News (18 July 2026) reports that health and aid workers were leaving remote communities for the relative safety of Bunia, that several humanitarian partners were temporarily relocating staff, and that treatment and care were temporarily halted at the Nyakunde centre after it was attacked - a direct contraction of response reach rather than only a slowing of it. Al Jazeera (6 August 2026) reports that the 60-70 percent of new cases arising outside traced contacts come mostly from remote localities where rebel conflict and mining-related population movement limit access, and Al Jazeera (10 August 2026) lists rebel-group threats, limited access and surveillance constraints in Ituri, protective equipment shortages and displaced populations without clean water among the live constraints.",
+    "effectiveness_description": "Euronews (24 July 2026, AP) reported that active conflict involving Rwanda-backed M23 rebels and ISIS-affiliated forces is complicating surveillance, tracking of population movements and community access, with roughly 90 percent of cases in remote Ituri and rebel control of Goma since a year earlier further obstructing the response; it also noted the outbreak started from an already high case count because it was identified late. Al Jazeera (25 July 2026) reported restricted access due to ongoing hostilities and said the WHO Director-General had called for a ceasefire, while describing the government response as criticised for being uncoordinated and lacking urgency. WHO's global X account posted on 1 August 2026 (reporting data as at 30 July 2026) that the Bundibugyo outbreak in DR Congo is intensifying with sustained transmission, rising cases and deaths and expanding geographic spread, that it is now the largest Ebola outbreak ever reported in the country, that the week to 30 July was the highest weekly total so far with 567 cases and 296 deaths, and that insecurity, population displacement and cross-border movement continue to hamper response efforts and increase the risk of further spread. WHO added that a substantial scale-up across all response activities is needed to get ahead of the outbreak. This is the most recent official social post found restating insecurity as a live constraint on reach rather than a resolved one. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Further reporting. Associated Press copy carried by PBS News (18 July 2026) reports that health and aid workers were leaving remote communities for the relative safety of Bunia, that several humanitarian partners were temporarily relocating staff, and that treatment and care were temporarily halted at the Nyakunde centre after it was attacked - a direct contraction of response reach rather than only a slowing of it. Al Jazeera (6 August 2026) reports that the 60-70 percent of new cases arising outside traced contacts come mostly from remote localities where rebel conflict and mining-related population movement limit access, and Al Jazeera (10 August 2026) lists rebel-group threats, limited access and surveillance constraints in Ituri, protective equipment shortages and displaced populations without clean water among the live constraints. Reuters' public video transcript (2 October 2026) reported response manager Steve Ahuka saying teams were anticipating and containing some hotspots but security problems still restricted access in several health zones. KOACI (2 October) also reported that insecurity and mistrust impeded isolation and contact follow-up. Neither report measured the impact of overcoming these constraints.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -1638,6 +1658,15 @@
         "date_published": "2026-09-03",
         "date_accessed": "2026-09-08",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://www.courthousenews.com/congolese-politician-is-killed-for-defending-ebola-efforts-as-mistrust-complicates-response/",
+        "date_published": "2026-09-30",
+        "date_accessed": "2026-10-06",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1647,7 +1676,7 @@
     "starting_date": "2026-08-05",
     "end_date": null,
     "topic": "strategy shift to a village-centred community response",
-    "effectiveness_description": "Xinhua (7 August 2026) reports Africa CDC calling for a village-centred community response as a priority measure, quoting Director-General Jean Kaseya saying the response will now be taken to village level rather than provincial, health-zone or district level, following a high-level crisis meeting in Kinshasa chaired by President Felix Tshisekedi with WHO and partners. Radio Okapi (6 August 2026, French) describes the same 5 August meeting and reports WHO pressing for community actors - religious leaders, traditional chiefs and youth organisations - to be integrated into awareness and prevention work, with stated priorities including protecting health workers, intensifying surveillance to reduce deaths at home that hinder case detection, improving early case identification and expanding treatment capacity. This is a declared change of operating model announced days before this record was written; no coverage, staffing or outcome data are reported, so it is too early to judge. Note that Xinhua's article does not confirm the number of villages to be covered. AP (3 September 2026) independently reported the planned village-centred approach as a response to weak community surveillance and engagement; it reported no outcome data.",
+    "effectiveness_description": "Xinhua (7 August 2026) reports Africa CDC calling for a village-centred community response as a priority measure, quoting Director-General Jean Kaseya saying the response will now be taken to village level rather than provincial, health-zone or district level, following a high-level crisis meeting in Kinshasa chaired by President Felix Tshisekedi with WHO and partners. Radio Okapi (6 August 2026, French) describes the same 5 August meeting and reports WHO pressing for community actors - religious leaders, traditional chiefs and youth organisations - to be integrated into awareness and prevention work, with stated priorities including protecting health workers, intensifying surveillance to reduce deaths at home that hinder case detection, improving early case identification and expanding treatment capacity. This is a declared change of operating model announced days before this record was written; no coverage, staffing or outcome data are reported, so it is too early to judge. Note that Xinhua's article does not confirm the number of villages to be covered. AP (3 September 2026) independently reported the planned village-centred approach as a response to weak community surveillance and engagement; it reported no outcome data. AP (30 September 2026, via Courthouse News Service) reported that the village-centred approach had been launched that month but still faced residents' denial of Ebola and distrust of authorities. Responders said this hindered cooperation in remote communities and emerging hotspots. The report supplied no measured transmission impact for the approach.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -2214,7 +2243,8 @@
     "source": [
       "Radio Okapi",
       "Actualite.cd",
-      "AP"
+      "AP",
+      "Reuters"
     ],
     "source_history": [
       {
@@ -2270,6 +2300,33 @@
         "date_published": "2026-09-23",
         "date_accessed": "2026-09-29",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://www.reutersconnect.com/item/number-of-affected-areas-declines-minister-says-as-ebola-deaths-in-congo-exceed-4000/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNzEyNjAyMTAyMDI2UlAx",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/03/actualite/sante/ebola-baisse-du-nombre-de-nouveaux-cas-assure-le-ministre-de-la-sante",
+        "date_published": "2026-10-03",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/world/an-ebola-treatment-center-was-burned-down-as-the-death-toll-in-congo-passes-4000-3004219",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2278,7 +2335,7 @@
     "starting_date": "2026-08-17",
     "end_date": "2026-09-16",
     "topic": "officially reported national downtrend requiring continued verification",
-    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention.",
+    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention. Reuters (2 October 2026) and Radio Okapi (3 October), covering the 2 October briefing, reported the health minister's renewed claim of improved control and fewer active health zones. AP (2 October, via Arab News) reported Africa CDC's caution that falling reported infections could partly reflect insecurity and difficulty securing community cooperation. These contrasting assessments leave the meaning of the reported decline uncertain and do not establish a particular intervention's effectiveness.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -2333,6 +2390,99 @@
     "topic": "community engagement credited with local improvement in Aru",
     "effectiveness_description": "Vision d'Aru News (25 September 2026) reported the Aru health-zone chief attributing a progressive decline in cases to community engagement and cooperation with local authorities. Community relays supported early alert reporting. This is an official's attribution, without a comparative effectiveness analysis. He stressed that response efforts continued and no local end-of-outbreak declaration had been made.",
     "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP",
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/un-centre-de-transit-pour-patients-ebola-detruit-par-un-incendie-en-ituri/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/world/an-ebola-treatment-center-was-burned-down-as-the-death-toll-in-congo-passes-4000-3004219",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Kigonze"
+    ],
+    "starting_date": "2026-09-29",
+    "end_date": "2026-09-29",
+    "topic": "Kigonze transit-centre capacity lost in late-September fire",
+    "effectiveness_description": "ACP and AP via Arab News (both 2 October 2026) reported the destruction of the Kigonze transit centre. Both quoted UN response coordinator Julien Harneis saying the loss removed response capacity and deprived residents of needed care. Neither reported restored services or a quantified effect on transmission.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ACP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/ebola-a-butembo-des-autorites-de-base-formees-sur-les-pratiques-de-prevention/",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo",
+      "Masuli"
+    ],
+    "starting_date": null,
+    "end_date": "2026-09-30",
+    "topic": "Masuli community-relay training with impact unmeasured",
+    "effectiveness_description": "ACP (1 October 2026) reported that training for 75 local-authority community relays in Masuli concluded on 30 September. The provincial community-engagement coordinator said the aim was to reduce hostility toward response teams and improve cooperation. The article reported no measured change attributable to the training; its separate mention of improving local outbreak indicators did not establish a causal link.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Beninipashe"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Beninipashe",
+        "source_type": "news_outlet",
+        "url": "https://beninipashe.cd/beni-autorites-et-communautes-appelees-a-renforcer-le-dialogue-contre-ebola/",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": "2026-09-30",
+    "end_date": "2026-09-30",
+    "topic": "Beni participants describe inadequate awareness outreach",
+    "effectiveness_description": "Beninipashe (1 October 2026) reported participants' criticism of inadequate Ebola awareness work during a CORACON discussion on 30 September. CORACON presented direct dialogue as a way to improve collaboration. This is a qualitative assessment of an outreach gap and a proposed response, without evidence that the event changed behaviour or transmission.",
+    "direction": "n/a",
     "confidence": "low"
   }
 ]
