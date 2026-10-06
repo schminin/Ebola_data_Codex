@@ -882,7 +882,8 @@
   },
   {
     "source": [
-      "epiforecasts (BVDOutbreakSize)"
+      "epiforecasts (BVDOutbreakSize)",
+      "Zenodo"
     ],
     "source_history": [
       {
@@ -902,6 +903,15 @@
         "date_published": null,
         "date_accessed": "2026-09-15",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Zenodo",
+        "source_type": "dataset",
+        "url": "https://zenodo.org/records/23073843",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "en"
       }
     ],
     "geography": [
@@ -912,7 +922,7 @@
     "end_date": null,
     "topic": "live Bayesian outbreak-size nowcast (epiforecasts)",
     "domain": "data-source",
-    "flexible_description": "BVDOutbreakSize is a live, continuously re-run Bayesian analysis maintained by Sam Abbott, Kath Sherratt, Samuel Brand and Sebastian Funk that estimates the current true size of the 2026 DRC Bundibugyo outbreak, including unreported infections. It offers rendered reports, CSVs, plots, posterior draws and one-week-ahead forecasts at https://epiforecasts.io/BVDOutbreakSize/stable/, automatically rebuilt as data arrive and released through GitHub. Its 4 September 2026 update (data through 1 September) notes that two previously used INSP streams are now frozen because the daily new-suspected-case series ceased on 6 August and the treatment-centre patient-movement table was dropped on 3 August; other streams continue. The source explicitly says recent estimates therefore rest on fewer streams than earlier ones. The authors say the code was drafted by a language model and reviewed and revised under human oversight; it is an external model, not an official estimate.",
+    "flexible_description": "BVDOutbreakSize is a live, continuously re-run Bayesian analysis maintained by Sam Abbott, Kath Sherratt, Samuel Brand and Sebastian Funk that estimates the current true size of the 2026 DRC Bundibugyo outbreak, including unreported infections. It offers rendered reports, CSVs, plots and posterior draws and is automatically rebuilt as data arrive. Its 4 September update (data through 1 September) notes that two previously used INSP streams were frozen because the daily new-suspected-case series ceased on 6 August and the treatment-centre patient-movement table was dropped on 3 August, so recent estimates rest on fewer streams. An October 1 Zenodo release (version results-2817; DOI 10.5281/zenodo.23073843) permanently archives input observations, posterior summaries and draws, the latent symptom-onset trajectory, one- to four-week-ahead forecast files, a one-week-back validation forecast and an offline site snapshot. The authors state that the code was drafted by a language model and reviewed and revised under human oversight; this remains an external model, not an official estimate.",
     "direction": null,
     "confidence": "high"
   },
@@ -1010,7 +1020,7 @@
     "end_date": "2027-01-31",
     "topic": "food security and market impacts of the outbreak",
     "domain": "humanitarian",
-  "flexible_description": "FEWS NET's July 2026 analysis documented the epidemic's food-security impact: Ituri was classified 77% Crisis (IPC Phase 3) and 23% Emergency (IPC Phase 4), with 1.0-1.49 million people in Phase 4; North Kivu had 1.5-2.0 million people in Phase 3 and 500,000-749,000 in Phase 4; and South Kivu had 1.5-2.0 million in Phase 3 and 250,000-499,999 in Phase 4. Between 20 May and 17 June, white-maize-flour prices rose about 20% in Beni and Bukavu, while mixed beans in Bunia fell 9% and vegetable oil in Goma fell 14%; FEWS NET judged conflict, rather than Ebola, the primary constraint on agricultural production and land access. Its August outlook (information through 25 August) says the epidemic is disrupting food supplies and cross-border livelihoods and anticipates greater market dependence as the lean season approaches; it projects Crisis outcomes to persist in eastern DRC through January 2027, while explicitly identifying conflict as the continuing main driver.",
+    "flexible_description": "FEWS NET's July 2026 analysis documented the epidemic's food-security impact: Ituri was classified 77% Crisis (IPC Phase 3) and 23% Emergency (IPC Phase 4), with 1.0-1.49 million people in Phase 4; North Kivu had 1.5-2.0 million people in Phase 3 and 500,000-749,000 in Phase 4; and South Kivu had 1.5-2.0 million in Phase 3 and 250,000-499,999 in Phase 4. Between 20 May and 17 June, white-maize-flour prices rose about 20% in Beni and Bukavu, while mixed beans in Bunia fell 9% and vegetable oil in Goma fell 14%; FEWS NET judged conflict, rather than Ebola, the primary constraint on agricultural production and land access. Its August outlook (information through 25 August) says the epidemic is disrupting food supplies and cross-border livelihoods and anticipates greater market dependence as the lean season approaches; it projects Crisis outcomes to persist in eastern DRC through January 2027, while explicitly identifying conflict as the continuing main driver.",
     "direction": null,
     "confidence": "high"
   },
@@ -3098,17 +3108,26 @@
         "date_published": null,
         "date_accessed": "2026-09-01",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/reports/drc-ituri-population-flow-monitoring-dashboard-context-ebola-virus-disease-evd-response-2",
+        "date_published": "2026-09-25",
+        "date_accessed": "2026-10-06",
+        "language": "en"
       }
     ],
     "geography": [
       "DR Congo",
       "Ituri"
     ],
-    "starting_date": "2026-08-17",
-    "end_date": "2026-08-23",
+    "starting_date": "2026-09-07",
+    "end_date": "2026-09-13",
     "topic": "weekly Ituri flow-monitoring dashboard",
     "domain": "data-source",
-    "flexible_description": "IOM DTM provides a weekly Ituri flow-monitoring dashboard for the Ebola response, offering traveller-movement trends at active Flow Monitoring Points and movement analysis linked to health zones with active transmission. For 17-23 August 2026, it recorded 60,248 travellers at seven active points and conducted 4,358 individual interviews; IOM states that the dashboard will be updated weekly and coverage expanded. This is an independent, recurring mobility-data source for downstream analysts, rather than a routine case report.",
+    "flexible_description": "IOM DTM provides a weekly Ituri flow-monitoring dashboard for the Ebola response, offering traveller-movement trends at active Flow Monitoring Points and movement analysis linked to health zones with active transmission. In the week-37 issue, covering 7-13 September 2026, seven active points recorded 65,619 travellers and 3,618 individual interviews; 92% of journeys crossed a health-zone boundary and 5.8% of travellers left Ituri Province. IOM states that the dashboard is updated weekly and that coverage will expand. This is an independent recurring mobility-data source rather than a routine case report.",
     "direction": null,
     "confidence": "high"
   },
@@ -3168,9 +3187,23 @@
     "confidence": "low"
   },
   {
-    "source": ["medRxiv"],
-    "source_history": [{"agent": "flexible", "source": "medRxiv", "source_type": "literature", "url": "https://www.medrxiv.org/content/10.64898/2026.09.05.26362336v1", "date_published": "2026-09-08", "date_accessed": "2026-09-15", "language": "en"}],
-    "geography": ["DR Congo"],
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.09.05.26362336v1",
+        "date_published": "2026-09-08",
+        "date_accessed": "2026-09-15",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "open-source nowcast validation",
@@ -3180,9 +3213,31 @@
     "confidence": "low"
   },
   {
-    "source": ["medRxiv"],
-    "source_history": [{"agent": "flexible", "source": "medRxiv", "source_type": "literature", "url": "https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v1", "date_published": "2026-08-22", "date_accessed": "2026-09-15", "language": "en"}],
-    "geography": ["DR Congo", "Ituri", "North Kivu", "Haut-Uele", "Mongbwalu", "Bunia", "Rwampara", "Katwa", "Butembo"],
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v1",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-09-15",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "North Kivu",
+      "Haut-Uele",
+      "Mongbwalu",
+      "Bunia",
+      "Rwampara",
+      "Katwa",
+      "Butembo"
+    ],
     "starting_date": "2026-08-06",
     "end_date": "2026-08-06",
     "topic": "subnational Rt heterogeneity estimates",
@@ -3192,9 +3247,23 @@
     "confidence": "low"
   },
   {
-    "source": ["United Nations Development Programme"],
-    "source_history": [{"agent": "flexible", "source": "United Nations Development Programme", "source_type": "institutional", "url": "https://www.undp.org/speeches/donor-roundtable-ebola-response", "date_published": "2026-09-01", "date_accessed": "2026-09-15", "language": "en"}],
-    "geography": ["DR Congo"],
+    "source": [
+      "United Nations Development Programme"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "United Nations Development Programme",
+        "source_type": "institutional",
+        "url": "https://www.undp.org/speeches/donor-roundtable-ebola-response",
+        "date_published": "2026-09-01",
+        "date_accessed": "2026-09-15",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "socioeconomic poverty-risk assessment",
@@ -3204,7 +3273,9 @@
     "confidence": "med"
   },
   {
-    "source": ["Emerging Infectious Diseases (via PubMed)"],
+    "source": [
+      "Emerging Infectious Diseases (via PubMed)"
+    ],
     "source_history": [
       {
         "agent": "flexible",
@@ -3216,7 +3287,9 @@
         "language": "en"
       }
     ],
-    "geography": ["Uganda"],
+    "geography": [
+      "Uganda"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "historical 2007 transmissibility, severity and underascertainment",
@@ -3253,5 +3326,273 @@
     "flexible_description": "An SSRN preprint posted 15 September 2026 by Verheyden, Mudogo and Jacquet extended its subnational Bayesian Rt analysis through INSP SitRep 118 (data to 9 September). It reports that national Rt increased from 0.83 on 26 August to 1.08 (95% credible interval 1.00-1.17) on 9 September; North Kivu's weekly median Rt was 1.79 (1.48-2.16) for 3-9 September; and Mongbwalu's estimate was 1.66 (0.90-3.00). The authors conclude that their analyses did not support the government's 10 September statement that the epidemic had passed its peak. These are model-derived estimates from a single, non-peer-reviewed preprint, not observed transmission measures.",
     "direction": "the preprint's estimates did not support a peak-passed assessment at its 9 September cutoff",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "US CDC MMWR"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "US CDC MMWR",
+        "source_type": "institutional",
+        "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7537e1.htm",
+        "date_published": "2026-09-24",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "West Africa"
+    ],
+    "starting_date": "2026-05-14",
+    "end_date": "2026-08-21",
+    "topic": "first-100-day historical outbreak comparison",
+    "domain": "historical",
+    "flexible_description": "US CDC's MMWR comparison of five Ebola outbreaks concluded that the 2026 DRC outbreak grew faster during its first 100 days after detection than any prior Ebola outbreak. At the same landmark, the 2026 outbreak had about seven times as many reported cases as the 2014 West Africa outbreak and about 16 times as many as the 2018 eastern DRC outbreak; both previous Bundibugyo-virus outbreaks remained below 50 cases during their first 100 days. CDC also notes that the 2026 outbreak had an unusually large burden already present when detected, consistent with multiple transmission chains before recognition. The comparison uses different case definitions across outbreaks (2026 confirmed only; 2018 confirmed and probable; the other comparators confirmed, probable and suspected), so it is a historical scale comparison rather than a like-for-like incidence estimate.",
+    "direction": "much faster first-100-day growth than historical comparators",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Emerging Infectious Diseases"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Emerging Infectious Diseases",
+        "source_type": "literature",
+        "url": "https://wwwnc.cdc.gov/eid/article/32/10/26-1411_article",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "DR Congo"
+    ],
+    "starting_date": "2026-05-11",
+    "end_date": "2026-07-09",
+    "topic": "Uganda 7-1-7 detection and response timeliness",
+    "domain": "institutional",
+    "flexible_description": "A peer-reviewed early-action review led by Uganda's National Public Health Emergency Operations Centre found that Uganda met all three 7-1-7 timeliness benchmarks during the cross-border outbreak: detection in 6 days, notification in less than 1 day and completion of early response actions in 2 days. Across nine response pillars, the most frequently identified bottlenecks were low initial clinical suspicion, cross-border data-sharing gaps, fragmented digital systems and delayed community engagement; strong leadership and coordination structures were the most frequently cited enablers. These are retrospective system-performance measurements, not intervention-effect estimates.",
+    "direction": "all three 7-1-7 timeliness targets met",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Multi-Hazard Research Network / SSHAP"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Multi-Hazard Research Network / SSHAP",
+        "source_type": "institutional",
+        "url": "https://www.socialscienceinaction.org/resources/key-considerations-cross-border-dynamics-between-uganda-and-drc-in-the-context-of-the-bundibugyo-ebola-outbreak/",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "Ituri",
+      "North Kivu",
+      "Bunia",
+      "Mahagi",
+      "Kasese",
+      "Mpondwe"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Uganda-DRC cross-border mobility denominators",
+    "domain": "humanitarian",
+    "flexible_description": "A September 2026 Multi-Hazard Research Network/SSHAP rapid evidence synthesis quantifies several congregation and mobility denominators in the Uganda-DRC borderlands: Mpondwe market can rise to about 20,000 people on market days; the Bunia-Mahagi corridor along Road 27 is used by approximately 2,000 people daily; Uganda has at least 65 gazetted points of entry, 35 identified as significant for the current outbreak; and each border village in Kasese District was estimated to have at least four unofficial crossing routes. The brief cautions that formal-flow and single-provider mobile-phone data miss an unknown share of informal movement, so these figures are route-specific indicators rather than a complete mobility denominator.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Multi-Hazard Research Network / SSHAP"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Multi-Hazard Research Network / SSHAP",
+        "source_type": "institutional",
+        "url": "https://www.socialscienceinaction.org/resources/key-considerations-cross-border-dynamics-between-uganda-and-drc-in-the-context-of-the-bundibugyo-ebola-outbreak/",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Uganda-DRC cross-border trade exposure",
+    "domain": "economic",
+    "flexible_description": "The September 2026 Multi-Hazard Research Network/SSHAP brief gives a pre-outbreak economic exposure baseline for the Uganda-DRC border: formal Ugandan trade to DRC was estimated at about US$478 million in 2024, with a further US$320 million attributed to informal trade. The brief identifies Mpondwe, Bundibugyo, Bunagana, Goli and the Arua-Ariwara corridor among the established trade routes. These are trade-volume baselines cited by the brief, not estimates of outbreak-attributable loss.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Multi-Hazard Research Network / SSHAP"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Multi-Hazard Research Network / SSHAP",
+        "source_type": "institutional",
+        "url": "https://www.socialscienceinaction.org/resources/key-considerations-cross-border-dynamics-between-south-sudan-and-drc-in-the-context-of-the-bundibugyo-ebola-outbreak/",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "South Sudan",
+      "Ituri",
+      "Haut-Uélé",
+      "Bunia",
+      "Morobo",
+      "Yei",
+      "Juba",
+      "Western Equatoria"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "South Sudan-DRC mobility and displacement denominators",
+    "domain": "humanitarian",
+    "flexible_description": "A September 2026 Multi-Hazard Research Network/SSHAP brief estimates that around 1,000 people per day travelled by road at the end of May from Bunia through the Kengezi Base/Morobo entry point toward Yei. It also gives cross-border population denominators of about 90,000 long-term South Sudanese refugees in Haut-Uélé and Ituri and about 15,000 Congolese refugees in South Sudan's Western Equatoria, and reports that fighting in Morobo displaced approximately 6,000 civilians toward Juba County. The brief stresses that many travellers use informal panya routes, so official-crossing observations do not represent total movement.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "INOHA / INSP"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "INOHA / INSP",
+        "source_type": "dataset",
+        "url": "https://observatoireinoha.com/surveillance?ph=mve-bundibugyo",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-05-14",
+    "end_date": "2026-09-23",
+    "topic": "INOHA-INSP downloadable surveillance dashboard",
+    "domain": "data-source",
+    "flexible_description": "The French-language INOHA-INSP epidemiological observatory provides a filterable Bundibugyo surveillance interface covering DRC from 14 May 2026 and showing data updated through 23 September at access. It offers province- and health-zone views, spatial maps, weekly new and cumulative time series, PNG map downloads and Excel exports of time-series and tabular data. The site states that its data come from consolidated surveillance reports and may be revised. Recorded as an exploitable official data interface; its raw case, death, recovery and CFR values are intentionally not reproduced here.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "MM33NA GitHub"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "MM33NA GitHub",
+        "source_type": "dataset",
+        "url": "https://github.com/MM33NA/ebola-outbreak",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "third-party daily dashboard and machine-readable timeline",
+    "domain": "data-source",
+    "flexible_description": "A public third-party GitHub repository exposes a live dashboard and machine-readable data.json timeline for the 2026 DRC/Uganda outbreak. Its documented workflow runs daily at 08:00 UTC, draws the epidemiological timeline from ECDC, adds Google Trends search-interest series, recomputes simple trajectory summaries and maintains milestone annotations; the dashboard is at https://mm33na.github.io/ebola-outbreak/. The repository documents important limitations: automated AI extraction from ECDC can fail, Google Trends requests can be rate-limited, and early timeline points were manually backfilled at irregular intervals. It is not an official surveillance source and should be independently checked before reuse.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "CAPC-AC"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CAPC-AC",
+        "source_type": "institutional",
+        "url": "https://capc-ac.net/actualites/bulletin-de-prevision-climatique-saisonniere-septembre-octobre-novembre-son-et-et-octobre-novembre-decembre-ond-2026-2/",
+        "date_published": "2026-09-01",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "eastern DR Congo",
+      "Central Africa"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "September-December 2026 seasonal climate outlook",
+    "domain": "environmental",
+    "flexible_description": "Translated from French: the Central Africa Climate Application and Prediction Centre's 1 September seasonal outlook expects normal-to-above-normal rainfall in eastern DRC during both September-November and October-December 2026. It also forecasts average 2-metre temperatures across Central Africa 0.5-1.5°C above the 1991-2020 normal, with DRC among the countries expected to experience the larger +1 to +1.5°C anomalies. The bulletin associates the outlook with strengthening strong El Niño conditions and very warm Indian Ocean and Mediterranean sea-surface temperatures; it does not quantify any effect on Ebola transmission.",
+    "direction": "normal-to-wetter and warmer seasonal conditions forecast",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Africa CDC",
+      "US Department of State (via G20 Information Centre)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Africa CDC",
+        "source_type": "institutional",
+        "url": "https://africacdc.org/news-item/g20-mobilises-us2-9-billion-for-ebola-response-as-africa-cdc-calls-for-full-transparency-and-traceability-of-every-dollar/",
+        "date_published": "2026-09-24",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "US Department of State (via G20 Information Centre)",
+        "source_type": "institutional",
+        "url": "https://www.g20.utoronto.ca/2026/260930-ebola.html",
+        "date_published": "2026-09-30",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "Africa"
+    ],
+    "starting_date": "2026-09-23",
+    "end_date": "2026-09-30",
+    "topic": "G20-plus response-financing commitments",
+    "domain": "economic",
+    "flexible_description": "Africa CDC's 24 September account of the 23 September G20-plus Ebola meeting published a funder table totalling US$2.997 billion in cash and in-kind commitments, including US$887 million from the United States, US$568 million from the EU/European Commission, US$433 million from the World Bank, US$221 million from the Pandemic Fund and US$110 million from African countries. Africa CDC explicitly distinguishes commitments from disbursements and said it would strengthen its Financial Tracking Mechanism to follow commitments, disbursements, expenditures, implementation locations and results. A 30 September US Department of State chair's statement used a narrower accounting frame, reporting more than US$470 million in new commitments and more than US$2 billion in total global pledges since May; it itemised, among others, a new US$267 million US package and US$90 million from the World Bank. The differing totals are preserved as published and appear to reflect different cutoffs or accounting scopes rather than verified cash delivered.",
+    "direction": "pledged financing increased sharply; disbursement remains unresolved",
+    "confidence": "high"
   }
 ]

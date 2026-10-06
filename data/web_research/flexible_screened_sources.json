@@ -1345,5 +1345,140 @@
     "date_published": "2026-08-03",
     "date_accessed": "2026-09-29",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "US CDC MMWR",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7537e1.htm",
+    "date_published": "2026-09-24",
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Emerging Infectious Diseases",
+    "url": "https://wwwnc.cdc.gov/eid/article/32/10/26-1411_article",
+    "date_published": null,
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://doi.org/10.64898/2026.09.08.26362489",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-10-06",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Multi-Hazard Research Network / SSHAP",
+    "url": "https://www.socialscienceinaction.org/resources/key-considerations-cross-border-dynamics-between-uganda-and-drc-in-the-context-of-the-bundibugyo-ebola-outbreak/",
+    "date_published": null,
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Multi-Hazard Research Network / SSHAP",
+    "url": "https://www.socialscienceinaction.org/resources/key-considerations-cross-border-dynamics-between-south-sudan-and-drc-in-the-context-of-the-bundibugyo-ebola-outbreak/",
+    "date_published": null,
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "INOHA / INSP",
+    "url": "https://observatoireinoha.com/surveillance?ph=mve-bundibugyo",
+    "date_published": null,
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Zenodo",
+    "url": "https://zenodo.org/records/21793452",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Zenodo",
+    "url": "https://zenodo.org/records/23073843",
+    "date_published": "2026-10-01",
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "MM33NA GitHub",
+    "url": "https://github.com/MM33NA/ebola-outbreak",
+    "date_published": null,
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "CAPC-AC",
+    "url": "https://capc-ac.net/actualites/bulletin-de-prevision-climatique-saisonniere-septembre-octobre-novembre-son-et-et-octobre-novembre-decembre-ond-2026-2/",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Africa CDC",
+    "url": "https://africacdc.org/news-item/g20-mobilises-us2-9-billion-for-ebola-response-as-africa-cdc-calls-for-full-transparency-and-traceability-of-every-dollar/",
+    "date_published": "2026-09-24",
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "US Department of State (via G20 Information Centre)",
+    "url": "https://www.g20.utoronto.ca/2026/260930-ebola.html",
+    "date_published": "2026-09-30",
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/drc-ituri-population-flow-monitoring-dashboard-context-ebola-virus-disease-evd-response-2",
+    "date_published": "2026-09-25",
+    "date_accessed": "2026-10-06",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "The Lancet Infectious Diseases",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1473309926004640",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-10-06",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "US CDC MMWR",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7535a2.htm",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-10-06",
+    "status": "skipped"
   }
 ]
