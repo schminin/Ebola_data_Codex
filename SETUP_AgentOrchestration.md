@@ -3247,6 +3247,9 @@ NO_LIMITS_SETTING = "no-limits"
 NO_LIMITS_TASK = "all"
 NO_LIMITS_MODE = "online"
 NO_LIMITS_AGENT = "NoLimitsAll.md"
+FORECAST_RECOVERY_ROOT = Path(
+    os.environ.get("FORECAST_RECOVERY_ROOT", "/var/lib/ebola-codex/forecast-recovery")
+)
 FORECAST_AGENT_PREFIXES = {
     "counts-only": "ForecastCountsOnly",
     "counts-report-summaries": "ForecastCountsReportSummaries",
@@ -3321,6 +3324,12 @@ MODEL_FALLBACK_CHAIN = parse_model_chain(
     os.environ.get(
         "CODEX_MODEL_FALLBACK_CHAIN",
         "gpt-6-astra:high,gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high",
+    )
+)
+NO_LIMITS_MODEL_CHAIN = parse_model_chain(
+    os.environ.get(
+        "CODEX_NO_LIMITS_MODEL_CHAIN",
+        "gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high",
     )
 )
 
@@ -3767,7 +3776,7 @@ def make_prompt(
 {prior_rule}- The current directory is a repository-shaped isolated workspace. Use the paths specified by this prompt exactly for current inputs and outputs.
 - {write_rule}
 - Do not create symbolic links or executable files outside `tmp/`.
-- Do not run Git commands. The host publishes validated output after the task succeeds.
+- Do not run Git commands. The host handles validated output after the task succeeds.
 {extra_contract}"""
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(source.read_text(encoding="utf-8") + contract, encoding="utf-8")
@@ -3792,6 +3801,7 @@ def run_agent(
     start_barrier: threading.Barrier | None = None,
     extra_env: dict[str, str] | None = None,
     extra_contract: str = "",
+    model_chain: tuple[tuple[str, str], ...] | None = None,
 ) -> Path:
     prompt = prompts / f"{result_key}.md"
     make_prompt(
@@ -3805,7 +3815,8 @@ def run_agent(
         extra_contract=extra_contract,
     )
     attempt_records: list[dict[str, object]] = []
-    total_attempts = len(MODEL_FALLBACK_CHAIN)
+    selected_model_chain = model_chain or MODEL_FALLBACK_CHAIN
+    total_attempts = len(selected_model_chain)
 
     def write_model_selection(result: Path) -> None:
         completed = next(
@@ -3931,7 +3942,7 @@ def run_agent(
     capacity_retry_count, capacity_retry_delay = capacity_retry_config()
 
     for attempt_number, (model, reasoning_effort) in enumerate(
-        MODEL_FALLBACK_CHAIN,
+        selected_model_chain,
         start=1,
     ):
         env = os.environ.copy()
@@ -4407,12 +4418,22 @@ def summarize_workflow(
         add_task("mobility-summary", "mobility-summary", "completed")
 
     forecasts = read_json_file(agent_root / "forecasts" / "phase-manifest.json")
+    recovery_root = FORECAST_RECOVERY_ROOT / run_id
+    forecasts_retained = False
+    if forecasts is None:
+        forecasts = read_json_file(recovery_root / "phase-manifest.json")
+        forecasts_retained = forecasts is not None
+        if forecasts_retained:
+            model_fallbacks.extend(collect_model_fallbacks(recovery_root / "tasks"))
     if forecasts is not None:
         completed_phases.add("forecasts")
         completed = forecasts.get("completed_subtasks")
         if isinstance(completed, list):
             for item in completed:
-                add_task("forecasts", forecast_label(item), "completed")
+                add_task(
+                    "forecasts", forecast_label(item), "completed",
+                    "retained locally; awaiting manual publication" if forecasts_retained else "",
+                )
         missing = forecasts.get("missing_subtasks")
         if isinstance(missing, list):
             for item in missing:
@@ -4543,6 +4564,8 @@ def summarize_workflow(
         lines.append("Failed tasks: none")
     if log_path is not None:
         lines.append(f"Summary log: {log_path}")
+    if forecasts_retained:
+        lines.append(f"Forecast results retained locally (not published): {recovery_root}")
     lines.append("=" * 72)
 
     summary = "\n".join(lines)
@@ -5410,6 +5433,17 @@ def validate_forecast_result(
     run_id: str,
 ) -> None:
     label = f"{setting}-{mode}-{task}"
+    # Retained outputs may have been inspected or edited since export. Reject
+    # links and special files before reading or copying any of their contents.
+    if result.is_symlink() or not result.is_dir():
+        fail(f"invalid forecast result directory: {result}")
+    for item in result.rglob("*"):
+        if item.is_symlink() or not (item.is_dir() or item.is_file()):
+            fail(f"forecast result contains a link or special file: {item}")
+    if not (result / "_pipeline").is_dir():
+        fail(f"forecast result has no _pipeline audit directory: {result}")
+    if (result / "_pipeline/UNREDACTED-WARNING.txt").exists():
+        fail(f"forecast result has not passed secret redaction: {result}")
 
     def validation_fail(reason: str) -> None:
         archive_validation_failure(
@@ -5427,8 +5461,8 @@ def validate_forecast_result(
         validation_fail(
             f"{setting}/{mode}/{task} did not produce both forecasts/ and reasoning/"
         )
-    csv_count = sum(1 for _ in forecast_dir.rglob("*.csv"))
-    reasoning_count = sum(1 for _ in reasoning_dir.rglob("*.md"))
+    csv_count = sum(1 for path in forecast_dir.rglob("*.csv") if path.is_file())
+    reasoning_count = sum(1 for path in reasoning_dir.rglob("*.md") if path.is_file())
     minimum_csv = 5 if task == "all" else 1
     if csv_count < minimum_csv or reasoning_count < 1:
         validation_fail(
@@ -5458,21 +5492,187 @@ def validate_forecast_result(
         )
 
 
+def forecast_recovery_task_root(
+    recovery_root: Path, setting: str, mode: str, task: str
+) -> Path:
+    return recovery_root / "tasks" / setting / mode / task
+
+
+def initialize_forecast_recovery(run_id: str, source_commit: str) -> tuple[Path, str]:
+    """Create a recovery root or resume it without changing frozen provenance."""
+    recovery_root = FORECAST_RECOVERY_ROOT / run_id
+    if recovery_root.is_symlink():
+        fail(f"invalid forecast recovery directory: {recovery_root}")
+    recovery_root.mkdir(mode=0o700, parents=True, exist_ok=True)
+    os.chmod(recovery_root, 0o700)
+    manifest = recovery_root / "phase-manifest.json"
+    if not manifest.exists():
+        tasks = recovery_root / "tasks"
+        if tasks.exists() or tasks.is_symlink():
+            fail(f"forecast recovery tasks exist without a manifest: {tasks}")
+        return recovery_root, utc_now()
+    if not manifest.is_file() or manifest.is_symlink():
+        fail(f"invalid forecast recovery manifest: {manifest}")
+    metadata = read_json_file(manifest)
+    if metadata is None or metadata.get("run_id") != run_id:
+        fail(f"invalid forecast recovery manifest: {manifest}")
+    if metadata.get("publication") in ("manually published", "automatically published"):
+        fail(f"forecast recovery run has already been published: {run_id}")
+    retained_commit = str(metadata.get("source_commit") or "")
+    if retained_commit != source_commit:
+        fail(
+            f"retained forecast source commit differs from current checkout: "
+            f"{retained_commit or 'missing'} != {source_commit}"
+        )
+    issue_time = str(metadata.get("forecast_issue_time_utc") or "")
+    if not issue_time:
+        fail(f"forecast recovery manifest has no issue time: {manifest}")
+    return recovery_root, issue_time
+
+
+def load_forecast_recovery_status(
+    recovery_root: Path,
+) -> dict[tuple[str, str, str], dict[str, object]]:
+    manifest = recovery_root / "phase-manifest.json"
+    metadata = read_json_file(manifest) if manifest.is_file() else None
+    if metadata is None:
+        return {}
+    expected = {
+        (setting, mode, task)
+        for setting in SETTINGS
+        for mode in ("offline", "online")
+        for task in FORECAST_TASKS
+    } | {(NO_LIMITS_SETTING, NO_LIMITS_MODE, NO_LIMITS_TASK)}
+    statuses: dict[tuple[str, str, str], dict[str, object]] = {}
+    # The directory rename is the task checkpoint. Reconcile disk contents in
+    # case the previous process exited before its next manifest update.
+    for key in sorted(expected):
+        result = forecast_recovery_task_root(recovery_root, *key)
+        if result.exists() or result.is_symlink():
+            validate_forecast_result(
+                result, setting=key[0], mode=key[1], task=key[2],
+                run_id=str(metadata["run_id"]),
+            )
+            statuses[key] = {
+                "status": "completed",
+                "setting": key[0],
+                "mode": key[1],
+                "task": key[2],
+                "recovered": True,
+            }
+    missing = metadata.get("missing_subtasks")
+    if isinstance(missing, list):
+        for item in missing:
+            if not isinstance(item, dict):
+                continue
+            key = (
+                str(item.get("setting") or ""),
+                str(item.get("mode") or ""),
+                str(item.get("task") or ""),
+            )
+            if key in expected and key not in statuses:
+                statuses[key] = {
+                    "status": "failed",
+                    "setting": key[0],
+                    "mode": key[1],
+                    "task": key[2],
+                    "reason": str(item.get("reason") or "not run"),
+                }
+    return statuses
+
+
+def retain_forecast_result(result: Path, destination: Path) -> Path:
+    """Atomically retain a validated task result outside the disposable workspace."""
+    if destination.exists() or destination.is_symlink():
+        fail(f"forecast recovery destination already exists: {destination}")
+    destination.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    temporary = destination.parent / f".{destination.name}.tmp-{os.getpid()}"
+    if temporary.exists() or temporary.is_symlink():
+        fail(f"forecast recovery temporary path already exists: {temporary}")
+    try:
+        shutil.copytree(result, temporary, symlinks=False)
+        for item in [temporary, *temporary.rglob("*")]:
+            if not item.is_symlink():
+                os.chmod(item, (item.stat().st_mode & 0o7777) & ~0o077)
+        temporary.rename(destination)
+    except Exception:
+        if temporary.exists() and not temporary.is_symlink():
+            shutil.rmtree(temporary)
+        raise
+    return destination
+
+
+def write_forecast_recovery_manifest(
+    recovery_root: Path,
+    *,
+    run_id: str,
+    issue_time: str,
+    source_commit: str,
+    task_status: dict[tuple[str, str, str], dict[str, object]],
+) -> None:
+    expected_tasks = [
+        (setting, mode, task)
+        for setting in SETTINGS
+        for mode in ("offline", "online")
+        for task in FORECAST_TASKS
+    ] + [(NO_LIMITS_SETTING, NO_LIMITS_MODE, NO_LIMITS_TASK)]
+    completed = [
+        {"setting": setting, "mode": mode, "task": task}
+        for setting, mode, task in expected_tasks
+        if task_status.get((setting, mode, task), {}).get("status") == "completed"
+    ]
+    missing = [
+        {
+            "setting": setting,
+            "mode": mode,
+            "task": task,
+            "reason": str(task_status.get((setting, mode, task), {}).get("reason", "not run")),
+        }
+        for setting, mode, task in expected_tasks
+        if task_status.get((setting, mode, task), {}).get("status") != "completed"
+    ]
+    payload = {
+        "phase": "forecasts",
+        "run_id": run_id,
+        "forecast_issue_time_utc": issue_time,
+        "forecast_date": issue_time.split("T", 1)[0],
+        "source_commit": source_commit,
+        "forecast_tasks": len(expected_tasks),
+        "tasks_completed": len(completed),
+        "tasks_missing": len(missing),
+        "partial": bool(missing),
+        "completed_subtasks": completed,
+        "missing_subtasks": missing,
+        "full_forecast_concurrency": len(ONLINE_AUTH_SLOTS),
+        "full_forecast_auth_slots": list(ONLINE_AUTH_SLOTS),
+        "no_limits_auth_slot": NO_LIMITS_AUTH_SLOT,
+        "no_limits_model_chain": [
+            f"{model}:{effort}" for model, effort in NO_LIMITS_MODEL_CHAIN
+        ],
+        "settings": list(SETTINGS) + [NO_LIMITS_SETTING],
+        "forecast_index": FORECAST_INDEX_REL,
+        "publication": "pending; automatic when complete, manual when partial",
+    }
+    temporary = recovery_root / f".phase-manifest.tmp-{os.getpid()}"
+    temporary.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    os.chmod(temporary, 0o600)
+    temporary.replace(recovery_root / "phase-manifest.json")
+
+
 def phase_forecasts(run_id: str) -> None:
     validate_installation(tuple(FORECAST_AGENTS.values()) + (NO_LIMITS_AGENT,))
     sync_repo()
     if not (REPO / "data/processed").is_dir():
         fail("missing data/processed")
     source_commit = git_value("rev-parse", "HEAD")
-    issue_time = utc_now()
+    recovery_root, issue_time = initialize_forecast_recovery(run_id, source_commit)
     forecast_date = issue_time.split("T", 1)[0]
     root, holder = new_workspace("ebola-forecasts.")
     try:
-        bundles, results, prompts, publish = (
+        bundles, results, prompts = (
             root / "bundles",
             root / "results",
             root / "prompts",
-            root / "publish",
         )
         task_bundles: dict[tuple[str, str, str], Path] = {}
         for setting in SETTINGS:
@@ -5502,11 +5702,15 @@ def phase_forecasts(run_id: str) -> None:
         )
         task_bundles[no_limits_key] = no_limits_bundle
 
-        full_concurrency = 6
-
-        all_results: dict[tuple[str, str, str], Path] = {}
-        task_status: dict[tuple[str, str, str], dict[str, object]] = {}
+        task_status = load_forecast_recovery_status(recovery_root)
         result_lock = threading.Lock()
+        write_forecast_recovery_manifest(
+            recovery_root,
+            run_id=run_id,
+            issue_time=issue_time,
+            source_commit=source_commit,
+            task_status=task_status,
+        )
 
         def run_one(
             setting: str,
@@ -5516,6 +5720,41 @@ def phase_forecasts(run_id: str) -> None:
             token_bundle: Path | None = None,
         ) -> Path | None:
             key = (setting, mode, task)
+            retained = forecast_recovery_task_root(recovery_root, setting, mode, task)
+            if retained.exists() or retained.is_symlink():
+                if retained.is_symlink():
+                    fail(f"invalid retained forecast result: {retained}")
+                try:
+                    validate_forecast_result(
+                        retained,
+                        setting=setting,
+                        mode=mode,
+                        task=task,
+                        run_id=run_id,
+                    )
+                except Exception as exc:
+                    fail(f"invalid retained forecast result {retained}: {exc}")
+                with result_lock:
+                    task_status[key] = {
+                        "status": "completed",
+                        "setting": setting,
+                        "mode": mode,
+                        "task": task,
+                        "recovered": True,
+                    }
+                    write_forecast_recovery_manifest(
+                        recovery_root,
+                        run_id=run_id,
+                        issue_time=issue_time,
+                        source_commit=source_commit,
+                        task_status=task_status,
+                    )
+                print(
+                    f"orchestrate.py: reusing retained forecast result: "
+                    f"{setting}/{mode}/{task}",
+                    file=sys.stderr,
+                )
+                return retained
             try:
                 agent_name = (
                     NO_LIMITS_AGENT
@@ -5542,6 +5781,11 @@ def phase_forecasts(run_id: str) -> None:
                         if mode == "offline"
                         else None
                     ),
+                    model_chain=(
+                        NO_LIMITS_MODEL_CHAIN
+                        if setting == NO_LIMITS_SETTING
+                        else None
+                    ),
                 )
                 validate_forecast_result(
                     result,
@@ -5560,6 +5804,13 @@ def phase_forecasts(run_id: str) -> None:
                         "task": task,
                         "reason": reason,
                     }
+                    write_forecast_recovery_manifest(
+                        recovery_root,
+                        run_id=run_id,
+                        issue_time=issue_time,
+                        source_commit=source_commit,
+                        task_status=task_status,
+                    )
                 print(
                     f"orchestrate.py: forecast subtask failed: "
                     f"{setting}/{mode}/{task}: {reason}",
@@ -5567,23 +5818,65 @@ def phase_forecasts(run_id: str) -> None:
                 )
                 return None
             with result_lock:
-                all_results[key] = result
+                retained = retain_forecast_result(result, retained)
                 task_status[key] = {
                     "status": "completed",
                     "setting": setting,
                     "mode": mode,
                     "task": task,
                 }
+                write_forecast_recovery_manifest(
+                    recovery_root,
+                    run_id=run_id,
+                    issue_time=issue_time,
+                    source_commit=source_commit,
+                    task_status=task_status,
+                )
             return result
+
+        def prepare_tokens(
+            token_root: Path,
+            setting: str,
+            pending: list[tuple[str, str]],
+        ) -> dict[str, Path]:
+            try:
+                return create_token_bundles(token_root, [slot for _, slot in pending])
+            except Exception as exc:
+                # Token preparation happens before task runners start, so the
+                # task-level exception handler cannot record this failure.
+                for task, slot in pending:
+                    task_status[(setting, "online", task)] = {
+                        "status": "failed",
+                        "reason": f"not started: token preparation for batch failed "
+                                  f"(task slot {slot}): {exc}",
+                    }
+                write_forecast_recovery_manifest(
+                    recovery_root, run_id=run_id, issue_time=issue_time,
+                    source_commit=source_commit, task_status=task_status,
+                )
+                raise
 
         def run_full_forecasts() -> None:
             for setting in SETTINGS:
-                # One independent browser-auth stream per Full task. Token
-                # snapshots are prepared before the barrier so all six Docker
-                # jobs start as one wave for this data setting.
-                token_bundles = create_token_bundles(root / f"tokens-{setting}", ONLINE_AUTH_SLOTS)
-                barrier = threading.Barrier(len(FORECAST_TASKS))
-                with cf.ThreadPoolExecutor(max_workers=len(FORECAST_TASKS)) as executor:
+                # One independent browser-auth stream per pending Full task.
+                # Retained tasks need no token refresh; pending jobs start as
+                # one concurrent wave for this data setting.
+                pending: list[tuple[str, str]] = []
+                for index, task in enumerate(FORECAST_TASKS):
+                    retained = forecast_recovery_task_root(
+                        recovery_root, setting, "online", task
+                    )
+                    if retained.exists() or retained.is_symlink():
+                        run_one(setting, task, "online")
+                    else:
+                        pending.append((task, ONLINE_AUTH_SLOTS[index]))
+                if not pending:
+                    continue
+                token_bundles = prepare_tokens(
+                    root / f"tokens-{setting}", setting, pending
+                )
+                barrier = threading.Barrier(len(pending))
+                with cf.ThreadPoolExecutor(max_workers=len(pending)) as executor:
                     futures = [
                         executor.submit(
                             run_one,
@@ -5591,16 +5884,23 @@ def phase_forecasts(run_id: str) -> None:
                             task,
                             "online",
                             barrier,
-                            token_bundles[ONLINE_AUTH_SLOTS[index]],
+                            token_bundles[slot],
                         )
-                        for index, task in enumerate(FORECAST_TASKS)
+                        for task, slot in pending
                     ]
                     for future in futures:
                         future.result()
 
         def run_no_limits_forecast() -> None:
-            token_bundles = create_token_bundles(
-                root / "tokens-no-limits", [NO_LIMITS_AUTH_SLOT]
+            retained = forecast_recovery_task_root(
+                recovery_root, NO_LIMITS_SETTING, NO_LIMITS_MODE, NO_LIMITS_TASK
+            )
+            if retained.exists() or retained.is_symlink():
+                run_one(NO_LIMITS_SETTING, NO_LIMITS_TASK, NO_LIMITS_MODE)
+                return
+            token_bundles = prepare_tokens(
+                root / "tokens-no-limits", NO_LIMITS_SETTING,
+                [(NO_LIMITS_TASK, NO_LIMITS_AUTH_SLOT)],
             )
             run_one(
                 NO_LIMITS_SETTING,
@@ -5619,9 +5919,15 @@ def phase_forecasts(run_id: str) -> None:
             for task in FORECAST_TASKS:
                 run_one(setting, task, "offline")
         run_no_limits_forecast()
+        assert_checkout_frozen(source_commit)
 
-        (publish / "forecasts/runs" / run_id).mkdir(parents=True, exist_ok=True)
-        (publish / "reasoning/runs" / run_id).mkdir(parents=True, exist_ok=True)
+        write_forecast_recovery_manifest(
+            recovery_root,
+            run_id=run_id,
+            issue_time=issue_time,
+            source_commit=source_commit,
+            task_status=task_status,
+        )
 
         expected_tasks = [
             (setting, mode, task)
@@ -5629,41 +5935,6 @@ def phase_forecasts(run_id: str) -> None:
             for mode in ("offline", "online")
             for task in FORECAST_TASKS
         ] + [no_limits_key]
-
-        for setting, mode, task in expected_tasks:
-            result = all_results.get((setting, mode, task))
-            if result is None:
-                continue
-            forecast_destination = (
-                publish / "forecasts/runs" / run_id / setting / mode / task
-            )
-            reasoning_destination = (
-                publish / "reasoning/runs" / run_id / setting / mode / task
-            )
-            forecast_destination.mkdir(parents=True, exist_ok=True)
-            reasoning_destination.mkdir(parents=True, exist_ok=True)
-            shutil.copytree(
-                result / "forecasts",
-                forecast_destination,
-                dirs_exist_ok=True,
-                symlinks=False,
-            )
-            shutil.copytree(
-                result / "reasoning",
-                reasoning_destination,
-                dirs_exist_ok=True,
-                symlinks=False,
-            )
-            archive_log(
-                result,
-                publish
-                / "data/agent-runs"
-                / run_id
-                / "forecasts"
-                / setting
-                / mode
-                / task,
-            )
 
         completed_subtasks = [
             {"setting": setting, "mode": mode, "task": task}
@@ -5685,54 +5956,126 @@ def phase_forecasts(run_id: str) -> None:
             if task_status.get((setting, mode, task), {}).get("status") != "completed"
         ]
 
+        print(
+            "orchestrate.py: forecasts retained locally; "
+            f"completed={len(completed_subtasks)} missing={len(missing_subtasks)}; "
+            f"manual recovery path: {recovery_root}",
+            file=sys.stderr,
+        )
+        if missing_subtasks:
+            fail(
+                f"partial forecast run retained locally with "
+                f"{len(missing_subtasks)} missing subtask(s)"
+            )
+        phase_publish_forecast_recovery(run_id, automatic=True)
+    finally:
+        holder.cleanup()
+
+
+def phase_publish_forecast_recovery(run_id: str, *, automatic: bool = False) -> None:
+    """Publish retained outputs; automatic publication requires every task."""
+    recovery_root = FORECAST_RECOVERY_ROOT / run_id
+    if recovery_root.is_symlink():
+        fail(f"invalid forecast recovery directory: {recovery_root}")
+    manifest = recovery_root / "phase-manifest.json"
+    if not manifest.is_file() or manifest.is_symlink():
+        fail(f"missing forecast recovery manifest: {manifest}")
+    metadata = read_json_file(manifest)
+    if metadata is None or metadata.get("run_id") != run_id:
+        fail(f"invalid forecast recovery manifest: {manifest}")
+    if metadata.get("publication") in ("manually published", "automatically published"):
+        fail(f"forecast recovery run has already been published: {run_id}")
+
+    root, holder = new_workspace("ebola-forecast-publish.")
+    try:
+        publish = root / "publish"
+        completed: list[dict[str, str]] = []
+        expected_tasks = [
+            (setting, mode, task)
+            for setting in SETTINGS
+            for mode in ("offline", "online")
+            for task in FORECAST_TASKS
+        ] + [(NO_LIMITS_SETTING, NO_LIMITS_MODE, NO_LIMITS_TASK)]
+        for setting, mode, task in expected_tasks:
+            result = forecast_recovery_task_root(recovery_root, setting, mode, task)
+            if not result.exists():
+                continue
+            if result.is_symlink():
+                fail(f"invalid retained forecast result: {result}")
+            validate_forecast_result(
+                result,
+                setting=setting,
+                mode=mode,
+                task=task,
+                run_id=run_id,
+            )
+            forecast_destination = publish / "forecasts/runs" / run_id / setting / mode / task
+            reasoning_destination = publish / "reasoning/runs" / run_id / setting / mode / task
+            shutil.copytree(result / "forecasts", forecast_destination, symlinks=False)
+            shutil.copytree(result / "reasoning", reasoning_destination, symlinks=False)
+            archive_log(
+                result,
+                publish / "data/agent-runs" / run_id / "forecasts" / setting / mode / task,
+            )
+            completed.append({"setting": setting, "mode": mode, "task": task})
+        if not completed:
+            fail(f"no retained forecast results to publish for {run_id}")
+
+        completed_keys = {
+            (item["setting"], item["mode"], item["task"]) for item in completed
+        }
+        retained_reasons: dict[tuple[str, str, str], str] = {}
+        recorded_missing = metadata.get("missing_subtasks")
+        if isinstance(recorded_missing, list):
+            for item in recorded_missing:
+                if not isinstance(item, dict):
+                    continue
+                key = (
+                    str(item.get("setting") or ""),
+                    str(item.get("mode") or ""),
+                    str(item.get("task") or ""),
+                )
+                retained_reasons[key] = str(item.get("reason") or "not retained")
+        missing_subtasks = [
+            {
+                "setting": setting,
+                "mode": mode,
+                "task": task,
+                "reason": retained_reasons.get(
+                    (setting, mode, task), "not retained"
+                ),
+            }
+            for setting, mode, task in expected_tasks
+            if (setting, mode, task) not in completed_keys
+        ]
+        if automatic and missing_subtasks:
+            fail("automatic forecast publication requires all tasks; results retained locally")
+        published_manifest = dict(metadata)
+        published_manifest.update(
+            {
+                "tasks_completed": len(completed),
+                "tasks_missing": len(missing_subtasks),
+                "partial": bool(missing_subtasks),
+                "completed_subtasks": completed,
+                "missing_subtasks": missing_subtasks,
+                "publication": "automatically published" if automatic else "manually published",
+                "published_at_utc": utc_now(),
+            }
+        )
         manifest_dir = publish / "data/agent-runs" / run_id / "forecasts"
         manifest_dir.mkdir(parents=True, exist_ok=True)
         (manifest_dir / "phase-manifest.json").write_text(
-            json.dumps(
-                {
-                    "phase": "forecasts",
-                    "run_id": run_id,
-                    "forecast_issue_time_utc": issue_time,
-                    "forecast_date": forecast_date,
-                    "source_commit": source_commit,
-                    "forecast_tasks": len(expected_tasks),
-                    "tasks_completed": len(completed_subtasks),
-                    "tasks_missing": len(missing_subtasks),
-                    "partial": bool(missing_subtasks),
-                    "completed_subtasks": completed_subtasks,
-                    "missing_subtasks": missing_subtasks,
-                    "full_forecast_concurrency": full_concurrency,
-                    "full_forecast_auth_slots": list(ONLINE_AUTH_SLOTS),
-                    "no_limits_auth_slot": NO_LIMITS_AUTH_SLOT,
-                    "settings": list(SETTINGS) + [NO_LIMITS_SETTING],
-                    "input_delivery": "selective-read-only-bind-mounts",
-                    "prior_discovery": "task-and-mode-specific filename in reasoning/",
-                    "prior_forecast_discovery": (
-                        f"{FORECAST_INDEX_REL}; falls back to scanning forecasts/runs/"
-                    ),
-                    "forecast_index": FORECAST_INDEX_REL,
-                },
-                indent=2,
-            )
-            + "\n",
-            encoding="utf-8",
+            json.dumps(published_manifest, indent=2) + "\n", encoding="utf-8"
         )
-
-        assert_checkout_frozen(source_commit)
         sync_repo()
         copy_fresh_tree(
             publish / "data/agent-runs" / run_id / "forecasts",
             REPO / "data/agent-runs" / run_id / "forecasts",
         )
-        copy_fresh_tree(
-            publish / "forecasts/runs" / run_id,
-            REPO / "forecasts/runs" / run_id,
-        )
-        copy_fresh_tree(
-            publish / "reasoning/runs" / run_id,
-            REPO / "reasoning/runs" / run_id,
-        )
+        copy_fresh_tree(publish / "forecasts/runs" / run_id, REPO / "forecasts/runs" / run_id)
+        copy_fresh_tree(publish / "reasoning/runs" / run_id, REPO / "reasoning/runs" / run_id)
         forecast_index_count = write_forecast_index()
+        missing = len(missing_subtasks)
         published = commit_and_push(
             [
                 f"data/agent-runs/{run_id}/forecasts",
@@ -5742,22 +6085,25 @@ def phase_forecasts(run_id: str) -> None:
             ],
             (
                 f"weekly Ebola forecasts partial: {run_id}"
-                if missing_subtasks
+                if missing
                 else f"weekly Ebola forecasts: {run_id}"
             ),
         )
+        if published:
+            recovery_manifest_temp = (
+                recovery_root / f".phase-manifest.published-{os.getpid()}"
+            )
+            recovery_manifest_temp.write_text(
+                json.dumps(published_manifest, indent=2) + "\n", encoding="utf-8"
+            )
+            os.chmod(recovery_manifest_temp, 0o600)
+            recovery_manifest_temp.replace(manifest)
         print(
-            "orchestrate.py: forecasts "
+            "orchestrate.py: retained forecasts "
             f"{'published' if published else 'had no publishable changes'}; "
-            f"completed={len(completed_subtasks)} missing={len(missing_subtasks)} "
-            f"index_entries={forecast_index_count}",
+            f"completed={len(completed)} missing={missing} index_entries={forecast_index_count}",
             file=sys.stderr,
         )
-        if missing_subtasks:
-            fail(
-                f"partial forecast run published with "
-                f"{len(missing_subtasks)} missing subtask(s)"
-            )
     finally:
         holder.cleanup()
 
@@ -5890,6 +6236,7 @@ def main() -> int:
             "weekly-research",
             "weekly-research-flexible",
             "forecasts",
+            "publish-forecast-recovery",
             "forecast-index",
             "summarize-run",
         ),
@@ -5945,6 +6292,8 @@ def main() -> int:
             phase_weekly_flexible(args.run_id)
         elif args.phase == "forecasts":
             phase_forecasts(args.run_id)
+        elif args.phase == "publish-forecast-recovery":
+            phase_publish_forecast_recovery(args.run_id)
         else:
             phase_forecast_index(args.run_id)
         record_phase_status(args.run_id, args.phase, "completed")
@@ -6012,17 +6361,38 @@ orchestrator mounts the previous NoLimitsAll reasoning file from
 into `prior_forecasts/`.
 
 The task must produce the five forecast CSVs under `forecasts/` and one
-reasoning file under `reasoning/`. The host publishes validated output under:
+reasoning file under `reasoning/`. Each validated forecast task is retained
+immediately, with root-only permissions, under:
 
 ```text
-forecasts/runs/<run_id>/no-limits/online/all/
-reasoning/runs/<run_id>/no-limits/online/all/
-data/agent-runs/<run_id>/forecasts/no-limits/online/all/
+/var/lib/ebola-codex/forecast-recovery/<run_id>/tasks/no-limits/online/all/
 ```
 
 Slot `07` is reserved for this official forecast task. A NoLimitsAll failure is
 recorded in the forecast phase manifest and causes the forecast phase to fail,
 just like any other required forecast subtask.
+
+NoLimitsAll skips Astra and begins its fallback chain with `gpt-5.6-sol:high`,
+then tries `gpt-5.6-terra:high` and `gpt-5.6-luna:high`. Set
+`CODEX_NO_LIMITS_MODEL_CHAIN` only if that explicit policy should change.
+
+After all 37 forecast tasks succeed, the phase revalidates the retained results,
+commits them, and pushes automatically. Incomplete runs remain local and require
+explicit manual publication. To publish an older completed run or an inspected
+partial run without making any new model requests, use:
+
+```bash
+RUN_ID='replace-with-the-run-id'
+sudo /opt/pipeline/orchestrate.py publish-forecast-recovery "$RUN_ID"
+```
+
+Retries reuse retained results only while the source commit is unchanged. If
+the data checkout advances, use a new run ID; the older results remain available
+for manual publication. Publishing closes that run, including a partial run;
+finish any desired retries before publishing. New `forecasts.ok` markers require
+successful publication. Markers from the previous local-only version do not
+prove publication; use the command above for those runs. Recovery directories
+are not automatically pruned and remain available after publication or a failed push.
 
 ### 7g. Nightly controller
 
@@ -6296,8 +6666,12 @@ At 00:12 UTC:
 8. NoLimitsAll runs as the official `no-limits/online/all` forecast subtask
    using slot `07`. It receives no raw, processed, report-summary, mobility, or
    web-research data mounts, can read its own previous NoLimitsAll reasoning
-   file and prior forecast outputs when they exist, and publishes under the same
-   forecast, reasoning, and audit trees as the other forecast subtasks.
+   file and prior forecast outputs when they exist, and starts with
+   `gpt-5.6-sol:high`, followed by Terra and Luna when fallback is needed.
+9. Each validated forecast result is copied immediately to
+   `/var/lib/ebola-codex/forecast-recovery/<run_id>/`. All 37 tasks must succeed
+   before automatic publication. Incomplete runs remain local; inspect them and
+   use `publish-forecast-recovery` explicitly to publish a partial run.
 
 ## 8. Test before enabling cron
 
@@ -6733,6 +7107,7 @@ CODEX_OFFLINE_MEMORY=3g
 CODEX_ONLINE_CPUS=1
 CODEX_ONLINE_MEMORY=3g
 CODEX_MODEL_FALLBACK_CHAIN=gpt-6-astra:high,gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high
+CODEX_NO_LIMITS_MODEL_CHAIN=gpt-5.6-sol:high,gpt-5.6-terra:high,gpt-5.6-luna:high
 CODEX_MODEL_CAPACITY_RETRIES=5
 CODEX_MODEL_CAPACITY_RETRY_DELAY_SECONDS=120
 EOF
@@ -6843,8 +7218,10 @@ echo "Backups: $BACKUP_DIR"
 EOF
 ```
 
-Every reported `model` and `MODEL_NAME` value must be `gpt-6-astra`, and both
-fallback chains must begin with `gpt-6-astra:high`. No service restart is
+Every reported `model` and `MODEL_NAME` value must be `gpt-6-astra`, and the
+general fallback chain (configuration and Python default) must begin with
+`gpt-6-astra:high`. NoLimits has its separate Sol → Terra → Luna chain.
+No service restart is
 required; the nightly controller reads `/etc/default/ebola-codex` at the start
 of every run.
 
