@@ -1,0 +1,1372 @@
+{
+  "contract": {
+    "run_id": "20261006T001201Z-2026-10-06",
+    "forecast_date": "2026-10-06",
+    "issue_time_utc": "2026-10-06T14:39:38Z",
+    "source_commit": "8c3a3633038b3766dc99a87a790216fa2711ecd6",
+    "data_setting": "all-data",
+    "execution_mode": "online",
+    "forecast_task": "numbers"
+  },
+  "parameters": {
+    "seed": 20261006,
+    "paths": 200000,
+    "week_days": 7,
+    "history_weeks": 4,
+    "latest_week_level_weight": 0.75,
+    "short_growth_weight": 0.5,
+    "growth_shrinkage": 0.5,
+    "growth_damping_per_week": 0.8,
+    "calibration_first_origin": "2026-08-07",
+    "calibration_origin_step_days": 7,
+    "minimum_count_for_log": 0.5,
+    "minimum_log_sd": {
+      "cases": 0.25,
+      "deaths": 0.27
+    },
+    "log_sd_floor_step": 0.08,
+    "calibration_rmse_inflation": 1.15,
+    "persistent_variance_fraction": 0.65,
+    "cross_metric_normal_correlation": 0.6,
+    "increment_rounding": "floor(x + 0.5)",
+    "quantile_method": "empirical inverse CDF: sorted[ceil(n*p)-1]",
+    "cap_deaths_at_cumulative_cases": true,
+    "additional_intervention_log_effect": 0.0,
+    "additional_mobility_log_effect": 0.0
+  },
+  "python": "3.12.14",
+  "source_sha256": "e2595ca03477153e3b4b4f31ae23b3de32dba5883cb48de02c68e15631ea975c",
+  "anchor_date": "2026-10-02",
+  "anchors": {
+    "cases": 8442,
+    "deaths": 4080
+  },
+  "horizon_dates": [
+    "2026-10-11",
+    "2026-10-18",
+    "2026-10-25",
+    "2026-11-01"
+  ],
+  "interval_days": [
+    9,
+    7,
+    7,
+    7
+  ],
+  "fitted": {
+    "cases": {
+      "weekly_latest_first": [
+        453,
+        375,
+        501,
+        591
+      ],
+      "daily_level": 61.92857142857143,
+      "short_log_growth": 0.18896609951262316,
+      "long_log_growth": -0.13837650095979534,
+      "weekly_log_growth": 0.012647399638206956
+    },
+    "deaths": {
+      "weekly_latest_first": [
+        228,
+        176,
+        239,
+        303
+      ],
+      "daily_level": 30.714285714285715,
+      "short_log_growth": 0.25886163391628897,
+      "long_log_growth": -0.14692556173924806,
+      "weekly_log_growth": 0.027984018044260227
+    }
+  },
+  "base_increments": {
+    "cases": [
+      562.0171903397245,
+      442.01981962936145,
+      445.40276549450834,
+      448.1278303721433
+    ],
+    "deaths": [
+      281.57456728466695,
+      224.4628472713329,
+      228.28092097228722,
+      231.38227992908023
+    ]
+  },
+  "calibration": {
+    "cases": [
+      {
+        "horizon": 1,
+        "n": 7,
+        "rmse": 0.17515984450758942,
+        "floor": 0.25,
+        "log_sd": 0.25,
+        "mean_log_error": -0.062438699023023986
+      },
+      {
+        "horizon": 2,
+        "n": 6,
+        "rmse": 0.23242117618769506,
+        "floor": 0.33,
+        "log_sd": 0.33,
+        "mean_log_error": -0.10360356239180878
+      },
+      {
+        "horizon": 3,
+        "n": 5,
+        "rmse": 0.1959403641174431,
+        "floor": 0.41000000000000003,
+        "log_sd": 0.41000000000000003,
+        "mean_log_error": -0.10506490191545705
+      },
+      {
+        "horizon": 4,
+        "n": 4,
+        "rmse": 0.18117694951028163,
+        "floor": 0.49,
+        "log_sd": 0.49,
+        "mean_log_error": -0.09201928128009207
+      }
+    ],
+    "deaths": [
+      {
+        "horizon": 1,
+        "n": 7,
+        "rmse": 0.19411491716303209,
+        "floor": 0.27,
+        "log_sd": 0.27,
+        "mean_log_error": -0.06413013143122058
+      },
+      {
+        "horizon": 2,
+        "n": 6,
+        "rmse": 0.25769261106174807,
+        "floor": 0.35000000000000003,
+        "log_sd": 0.35000000000000003,
+        "mean_log_error": -0.15579824277085777
+      },
+      {
+        "horizon": 3,
+        "n": 5,
+        "rmse": 0.2059915770695084,
+        "floor": 0.43000000000000005,
+        "log_sd": 0.43000000000000005,
+        "mean_log_error": -0.17768731351343164
+      },
+      {
+        "horizon": 4,
+        "n": 4,
+        "rmse": 0.2742297060258877,
+        "floor": 0.51,
+        "log_sd": 0.51,
+        "mean_log_error": -0.22949262571915457
+      }
+    ]
+  },
+  "retrospective_evaluations": [
+    {
+      "metric": "cases",
+      "origin": "2026-08-07",
+      "horizon": 1,
+      "interval_start": "2026-08-07",
+      "horizon_date": "2026-08-16",
+      "observed": 812,
+      "center": 692.1119426996798,
+      "log_error": 0.15975263071981183,
+      "prequential_sd": 0.25,
+      "wis": 74.45391415927894,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-07",
+      "horizon": 2,
+      "interval_start": "2026-08-16",
+      "horizon_date": "2026-08-23",
+      "observed": 563,
+      "center": 521.6999125064833,
+      "log_error": 0.0761870858198426,
+      "prequential_sd": 0.33,
+      "wis": 46.55596039000786,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-07",
+      "horizon": 3,
+      "interval_start": "2026-08-23",
+      "horizon_date": "2026-08-30",
+      "observed": 516,
+      "center": 510.63941641676365,
+      "log_error": 0.010443067381108864,
+      "prequential_sd": 0.41000000000000003,
+      "wis": 52.18003472207936,
+      "covered": {
+        "10": true,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-07",
+      "horizon": 4,
+      "interval_start": "2026-08-30",
+      "horizon_date": "2026-09-06",
+      "observed": 586,
+      "center": 501.9607677866119,
+      "log_error": 0.15479782475879422,
+      "prequential_sd": 0.49,
+      "wis": 73.3009565600582,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-07",
+      "horizon": 1,
+      "interval_start": "2026-08-07",
+      "horizon_date": "2026-08-16",
+      "observed": 462,
+      "center": 370.46615194234346,
+      "log_error": 0.22080280829942298,
+      "prequential_sd": 0.27,
+      "wis": 55.39040381077208,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-07",
+      "horizon": 2,
+      "interval_start": "2026-08-16",
+      "horizon_date": "2026-08-23",
+      "observed": 302,
+      "center": 288.3284175286467,
+      "log_error": 0.046326848290031794,
+      "prequential_sd": 0.35000000000000003,
+      "wis": 25.66648879639091,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-07",
+      "horizon": 3,
+      "interval_start": "2026-08-23",
+      "horizon_date": "2026-08-30",
+      "observed": 270,
+      "center": 288.45720638466736,
+      "log_error": -0.0661247845252892,
+      "prequential_sd": 0.43000000000000005,
+      "wis": 32.129058526249175,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-07",
+      "horizon": 4,
+      "interval_start": "2026-08-30",
+      "horizon_date": "2026-09-06",
+      "observed": 276,
+      "center": 288.56027905570534,
+      "log_error": -0.04450313794068698,
+      "prequential_sd": 0.51,
+      "wis": 37.56608406579609,
+      "covered": {
+        "10": true,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-14",
+      "horizon": 1,
+      "interval_start": "2026-08-14",
+      "horizon_date": "2026-08-23",
+      "observed": 741,
+      "center": 793.3333184604492,
+      "log_error": -0.06824283395399063,
+      "prequential_sd": 0.25,
+      "wis": 54.58046292685264,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-14",
+      "horizon": 2,
+      "interval_start": "2026-08-23",
+      "horizon_date": "2026-08-30",
+      "observed": 516,
+      "center": 627.6002168371233,
+      "log_error": -0.1957966008793636,
+      "prequential_sd": 0.33,
+      "wis": 77.45386041419873,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-14",
+      "horizon": 3,
+      "interval_start": "2026-08-30",
+      "horizon_date": "2026-09-06",
+      "observed": 586,
+      "center": 634.9372011325463,
+      "log_error": -0.0802063085709038,
+      "prequential_sd": 0.41000000000000003,
+      "wis": 68.90136154493102,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-14",
+      "horizon": 4,
+      "interval_start": "2026-09-06",
+      "horizon_date": "2026-09-13",
+      "observed": 572,
+      "center": 640.8687505608918,
+      "log_error": -0.11368568725992974,
+      "prequential_sd": 0.49,
+      "wis": 85.39626545867368,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-14",
+      "horizon": 1,
+      "interval_start": "2026-08-14",
+      "horizon_date": "2026-08-23",
+      "observed": 408,
+      "center": 447.74901366852237,
+      "log_error": -0.09296566367219487,
+      "prequential_sd": 0.27,
+      "wis": 35.383123789260246,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-14",
+      "horizon": 2,
+      "interval_start": "2026-08-23",
+      "horizon_date": "2026-08-30",
+      "observed": 270,
+      "center": 358.5140037601618,
+      "log_error": -0.2835457623708981,
+      "prequential_sd": 0.35000000000000003,
+      "wis": 58.32119132853777,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-14",
+      "horizon": 3,
+      "interval_start": "2026-08-30",
+      "horizon_date": "2026-09-06",
+      "observed": 276,
+      "center": 365.7191411702519,
+      "log_error": -0.2814647992504185,
+      "prequential_sd": 0.43000000000000005,
+      "wis": 61.915257093419456,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-14",
+      "horizon": 4,
+      "interval_start": "2026-09-06",
+      "horizon_date": "2026-09-13",
+      "observed": 284,
+      "center": 371.5878009256706,
+      "log_error": -0.268810939729574,
+      "prequential_sd": 0.51,
+      "wis": 65.6862767650309,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-21",
+      "horizon": 1,
+      "interval_start": "2026-08-21",
+      "horizon_date": "2026-08-30",
+      "observed": 642,
+      "center": 799.1668279987163,
+      "log_error": -0.21898141627485085,
+      "prequential_sd": 0.25,
+      "wis": 101.56679917251292,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-21",
+      "horizon": 2,
+      "interval_start": "2026-08-30",
+      "horizon_date": "2026-09-06",
+      "observed": 586,
+      "center": 624.024866373206,
+      "log_error": -0.06287042795548756,
+      "prequential_sd": 0.33,
+      "wis": 54.00413934674204,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-21",
+      "horizon": 3,
+      "interval_start": "2026-09-06",
+      "horizon_date": "2026-09-13",
+      "observed": 572,
+      "center": 625.7078102149571,
+      "log_error": -0.08974451391029992,
+      "prequential_sd": 0.41000000000000003,
+      "wis": 68.76538944106552,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-21",
+      "horizon": 4,
+      "interval_start": "2026-09-13",
+      "horizon_date": "2026-09-20",
+      "observed": 475,
+      "center": 627.0574459095761,
+      "log_error": -0.27772335267185516,
+      "prequential_sd": 0.49,
+      "wis": 110.92421591518153,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-21",
+      "horizon": 1,
+      "interval_start": "2026-08-21",
+      "horizon_date": "2026-08-30",
+      "observed": 344,
+      "center": 439.29606493399484,
+      "log_error": -0.24453193598568673,
+      "prequential_sd": 0.27,
+      "wis": 61.882626500709144,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-21",
+      "horizon": 2,
+      "interval_start": "2026-08-30",
+      "horizon_date": "2026-09-06",
+      "observed": 276,
+      "center": 344.6062995438283,
+      "log_error": -0.22200173895198053,
+      "prequential_sd": 0.35000000000000003,
+      "wis": 46.92707118592303,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-21",
+      "horizon": 3,
+      "interval_start": "2026-09-06",
+      "horizon_date": "2026-09-13",
+      "observed": 284,
+      "center": 346.6276077699706,
+      "log_error": -0.19927678906405766,
+      "prequential_sd": 0.43000000000000005,
+      "wis": 48.842340136372286,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-21",
+      "horizon": 4,
+      "interval_start": "2026-09-13",
+      "horizon_date": "2026-09-20",
+      "observed": 222,
+      "center": 348.2532222431112,
+      "log_error": -0.45025248341708035,
+      "prequential_sd": 0.51,
+      "wis": 85.59842394838664,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-28",
+      "horizon": 1,
+      "interval_start": "2026-08-28",
+      "horizon_date": "2026-09-06",
+      "observed": 741,
+      "center": 639.2009340176683,
+      "log_error": 0.1477817696159465,
+      "prequential_sd": 0.25,
+      "wis": 64.53499222885505,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-28",
+      "horizon": 2,
+      "interval_start": "2026-09-06",
+      "horizon_date": "2026-09-13",
+      "observed": 572,
+      "center": 469.12414064980834,
+      "log_error": 0.1982715657412476,
+      "prequential_sd": 0.33,
+      "wis": 64.39954576294478,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-28",
+      "horizon": 3,
+      "interval_start": "2026-09-13",
+      "horizon_date": "2026-09-20",
+      "observed": 475,
+      "center": 450.8870224311214,
+      "log_error": 0.05209800050079187,
+      "prequential_sd": 0.41000000000000003,
+      "wis": 47.123012161240226,
+      "covered": {
+        "10": false,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-08-28",
+      "horizon": 4,
+      "interval_start": "2026-09-20",
+      "horizon_date": "2026-09-27",
+      "observed": 383,
+      "center": 436.8111274895271,
+      "log_error": -0.13146590994737758,
+      "prequential_sd": 0.49,
+      "wis": 59.58670907915093,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-28",
+      "horizon": 1,
+      "interval_start": "2026-08-28",
+      "horizon_date": "2026-09-06",
+      "observed": 364,
+      "center": 336.4341375303392,
+      "log_error": 0.07875146570222989,
+      "prequential_sd": 0.27,
+      "wis": 25.7744197212457,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-28",
+      "horizon": 2,
+      "interval_start": "2026-09-06",
+      "horizon_date": "2026-09-13",
+      "observed": 284,
+      "center": 244.0743195349883,
+      "log_error": 0.15150147098744174,
+      "prequential_sd": 0.35000000000000003,
+      "wis": 28.517582685174023,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-28",
+      "horizon": 3,
+      "interval_start": "2026-09-13",
+      "horizon_date": "2026-09-20",
+      "observed": 222,
+      "center": 232.74147573397732,
+      "log_error": -0.04725090948522615,
+      "prequential_sd": 0.43000000000000005,
+      "wis": 25.42591396221465,
+      "covered": {
+        "10": true,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-08-28",
+      "horizon": 4,
+      "interval_start": "2026-09-20",
+      "horizon_date": "2026-09-27",
+      "observed": 192,
+      "center": 224.05673786396028,
+      "log_error": -0.154403941789277,
+      "prequential_sd": 0.51,
+      "wis": 32.76865082716407,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-09-04",
+      "horizon": 1,
+      "interval_start": "2026-09-04",
+      "horizon_date": "2026-09-13",
+      "observed": 736,
+      "center": 723.5069284111044,
+      "log_error": 0.01711999646116554,
+      "prequential_sd": 0.25,
+      "wis": 44.903661430432784,
+      "covered": {
+        "10": true,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-09-04",
+      "horizon": 2,
+      "interval_start": "2026-09-13",
+      "horizon_date": "2026-09-20",
+      "observed": 475,
+      "center": 573.9109625490842,
+      "log_error": -0.18915946274265363,
+      "prequential_sd": 0.33,
+      "wis": 69.33951138109005,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-09-04",
+      "horizon": 3,
+      "interval_start": "2026-09-20",
+      "horizon_date": "2026-09-27",
+      "observed": 383,
+      "center": 581.6970294064055,
+      "log_error": -0.41791475497798225,
+      "prequential_sd": 0.41000000000000003,
+      "wis": 132.49837446161203,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-09-04",
+      "horizon": 1,
+      "interval_start": "2026-09-04",
+      "horizon_date": "2026-09-13",
+      "observed": 376,
+      "center": 340.4565082510485,
+      "log_error": 0.09930175503019056,
+      "prequential_sd": 0.27,
+      "wis": 28.095221928962065,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-09-04",
+      "horizon": 2,
+      "interval_start": "2026-09-13",
+      "horizon_date": "2026-09-20",
+      "observed": 222,
+      "center": 260.56338626028185,
+      "log_error": -0.16016877509768657,
+      "prequential_sd": 0.35000000000000003,
+      "wis": 29.716993857554154,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-09-04",
+      "horizon": 3,
+      "interval_start": "2026-09-20",
+      "horizon_date": "2026-09-27",
+      "observed": 192,
+      "center": 257.704777702205,
+      "log_error": -0.29431928524216666,
+      "prequential_sd": 0.43000000000000005,
+      "wis": 44.89220960027175,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-09-11",
+      "horizon": 1,
+      "interval_start": "2026-09-11",
+      "horizon_date": "2026-09-20",
+      "observed": 620,
+      "center": 761.9823355117309,
+      "log_error": -0.20620389563567296,
+      "prequential_sd": 0.25,
+      "wis": 91.72873591343361,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-09-11",
+      "horizon": 2,
+      "interval_start": "2026-09-20",
+      "horizon_date": "2026-09-27",
+      "observed": 383,
+      "center": 599.6154442679706,
+      "log_error": -0.4482535343344381,
+      "prequential_sd": 0.33,
+      "wis": 149.35667851910856,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-09-11",
+      "horizon": 1,
+      "interval_start": "2026-09-11",
+      "horizon_date": "2026-09-20",
+      "observed": 295,
+      "center": 385.5977921084738,
+      "log_error": -0.2678194805204109,
+      "prequential_sd": 0.27,
+      "wis": 59.073839102792505,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-09-11",
+      "horizon": 2,
+      "interval_start": "2026-09-20",
+      "horizon_date": "2026-09-27",
+      "observed": 192,
+      "center": 306.24850233425013,
+      "log_error": -0.466901499482055,
+      "prequential_sd": 0.35000000000000003,
+      "wis": 78.58250222269554,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "metric": "cases",
+      "origin": "2026-09-18",
+      "horizon": 1,
+      "interval_start": "2026-09-18",
+      "horizon_date": "2026-09-27",
+      "observed": 502,
+      "center": 656.483305445144,
+      "log_error": -0.26829714409357736,
+      "prequential_sd": 0.25,
+      "wis": 101.28409785529337,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "metric": "deaths",
+      "origin": "2026-09-18",
+      "horizon": 1,
+      "interval_start": "2026-09-18",
+      "horizon_date": "2026-09-27",
+      "observed": 248,
+      "center": 316.043105798032,
+      "log_error": -0.24244986887209505,
+      "prequential_sd": 0.27,
+      "wis": 44.167339190141625,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    }
+  ],
+  "retrospective_summary": [
+    {
+      "metric": "cases",
+      "horizon": 1,
+      "n": 7,
+      "mean_wis": 76.15038052666561,
+      "coverage": {
+        "10": 0.14285714285714285,
+        "20": 0.14285714285714285,
+        "30": 0.2857142857142857,
+        "40": 0.2857142857142857,
+        "50": 0.5714285714285714,
+        "60": 0.7142857142857143,
+        "70": 0.8571428571428571,
+        "80": 1,
+        "90": 1
+      }
+    },
+    {
+      "metric": "cases",
+      "horizon": 2,
+      "n": 6,
+      "mean_wis": 76.85161596901534,
+      "coverage": {
+        "10": 0,
+        "20": 0.3333333333333333,
+        "30": 0.3333333333333333,
+        "40": 0.3333333333333333,
+        "50": 0.8333333333333334,
+        "60": 0.8333333333333334,
+        "70": 0.8333333333333334,
+        "80": 0.8333333333333334,
+        "90": 1
+      }
+    },
+    {
+      "metric": "cases",
+      "horizon": 3,
+      "n": 5,
+      "mean_wis": 73.89363446618563,
+      "coverage": {
+        "10": 0.2,
+        "20": 0.8,
+        "30": 0.8,
+        "40": 0.8,
+        "50": 0.8,
+        "60": 0.8,
+        "70": 1,
+        "80": 1,
+        "90": 1
+      }
+    },
+    {
+      "metric": "cases",
+      "horizon": 4,
+      "n": 4,
+      "mean_wis": 82.30203675326608,
+      "coverage": {
+        "10": 0,
+        "20": 0.25,
+        "30": 0.75,
+        "40": 0.75,
+        "50": 1,
+        "60": 1,
+        "70": 1,
+        "80": 1,
+        "90": 1
+      }
+    },
+    {
+      "metric": "deaths",
+      "horizon": 1,
+      "n": 7,
+      "mean_wis": 44.25242486341191,
+      "coverage": {
+        "10": 0,
+        "20": 0,
+        "30": 0.42857142857142855,
+        "40": 0.42857142857142855,
+        "50": 0.42857142857142855,
+        "60": 0.5714285714285714,
+        "70": 1,
+        "80": 1,
+        "90": 1
+      }
+    },
+    {
+      "metric": "deaths",
+      "horizon": 2,
+      "n": 6,
+      "mean_wis": 44.621971679379236,
+      "coverage": {
+        "10": 0,
+        "20": 0.16666666666666666,
+        "30": 0.16666666666666666,
+        "40": 0.5,
+        "50": 0.6666666666666666,
+        "60": 0.8333333333333334,
+        "70": 0.8333333333333334,
+        "80": 0.8333333333333334,
+        "90": 1
+      }
+    },
+    {
+      "metric": "deaths",
+      "horizon": 3,
+      "n": 5,
+      "mean_wis": 42.640955863705464,
+      "coverage": {
+        "10": 0.2,
+        "20": 0.4,
+        "30": 0.4,
+        "40": 0.6,
+        "50": 0.8,
+        "60": 1,
+        "70": 1,
+        "80": 1,
+        "90": 1
+      }
+    },
+    {
+      "metric": "deaths",
+      "horizon": 4,
+      "n": 4,
+      "mean_wis": 55.40485890159442,
+      "coverage": {
+        "10": 0.25,
+        "20": 0.25,
+        "30": 0.5,
+        "40": 0.5,
+        "50": 0.75,
+        "60": 0.75,
+        "70": 1,
+        "80": 1,
+        "90": 1
+      }
+    }
+  ],
+  "death_capped_intervals": 0,
+  "prior_comparison": [
+    {
+      "file": "prior_forecasts/numbers/2026-09-29_full.csv",
+      "metric": "cases",
+      "type": "new",
+      "target": "2026-10-04",
+      "forecast_median": 462,
+      "target_observed": false,
+      "last_available_date": "2026-10-02",
+      "last_available_cumulative": 8442,
+      "increase_since_prior_anchor": 375,
+      "prior_anchor_date": "2026-09-26"
+    },
+    {
+      "file": "prior_forecasts/numbers/2026-09-29_full.csv",
+      "metric": "cases",
+      "type": "cumulative",
+      "target": "2026-10-04",
+      "forecast_median": 8529,
+      "target_observed": false,
+      "last_available_date": "2026-10-02",
+      "last_available_cumulative": 8442,
+      "increase_since_prior_anchor": 375,
+      "prior_anchor_date": "2026-09-26"
+    },
+    {
+      "file": "prior_forecasts/numbers/2026-09-29_full.csv",
+      "metric": "deaths",
+      "type": "new",
+      "target": "2026-10-04",
+      "forecast_median": 236,
+      "target_observed": false,
+      "last_available_date": "2026-10-02",
+      "last_available_cumulative": 4080,
+      "increase_since_prior_anchor": 179,
+      "prior_anchor_date": "2026-09-26"
+    },
+    {
+      "file": "prior_forecasts/numbers/2026-09-29_full.csv",
+      "metric": "deaths",
+      "type": "cumulative",
+      "target": "2026-10-04",
+      "forecast_median": 4137,
+      "target_observed": false,
+      "last_available_date": "2026-10-02",
+      "last_available_cumulative": 4080,
+      "increase_since_prior_anchor": 179,
+      "prior_anchor_date": "2026-09-26"
+    }
+  ],
+  "checks": "PASS: all path identities and all requested CSV constraints",
+  "csv_path": "forecasts/numbers/2026-10-06_full.csv",
+  "reasoning_path": "reasoning/2026-10-06_numbers-forecast-full.md"
+}

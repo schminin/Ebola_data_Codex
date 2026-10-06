@@ -1,0 +1,37 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily.csv",
+      "target": "data/processed/DRC_numerical_data_daily.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/DRC_numerical_data_daily_metadata.json",
+      "target": "data/processed/DRC_numerical_data_daily_metadata.json"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/outdated_INSP_reports.csv",
+      "target": "data/processed/outdated_INSP_reports.csv"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/data/processed/uganda",
+      "target": "data/processed/uganda"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/reasoning/runs/20260929T001201Z-2026-09-29/counts-only/offline/spillover/2026-09-29_spread-forecast.md",
+      "target": "reasoning/2026-09-29_spread-forecast.md"
+    },
+    {
+      "source": "/opt/Ebola_data_Codex/forecasts/runs/20260929T001201Z-2026-09-29/counts-only/offline/spillover",
+      "target": "prior_forecasts"
+    }
+  ],
+  "selection": {
+    "data_setting": "counts-only",
+    "mode": "offline",
+    "task": "spillover",
+    "prior_reasoning_filename": "2026-09-29_spread-forecast.md",
+    "prior_reasoning_source": "/opt/Ebola_data_Codex/reasoning/runs/20260929T001201Z-2026-09-29/counts-only/offline/spillover/2026-09-29_spread-forecast.md",
+    "prior_forecast_source": "/opt/Ebola_data_Codex/forecasts/runs/20260929T001201Z-2026-09-29/counts-only/offline/spillover"
+  }
+}

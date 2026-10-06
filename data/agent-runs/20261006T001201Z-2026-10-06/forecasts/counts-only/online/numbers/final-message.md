@@ -1,0 +1,3 @@
+Created and validated [2026-10-06_full.csv](/work/forecasts/numbers/2026-10-06_full.csv) with all 16 required rows and quantiles. The anchor is **2026-10-02: 8,442 confirmed cases and 4,080 confirmed deaths**.
+
+Median cumulative forecasts rise from 9,003 cases and 4,368 deaths on October 11 to 10,278 cases and 5,047 deaths on November 1, with uncertainty widening across horizons. These forecast reported counts only—not under-ascertainment, spillover, or curve-shape changes; full methodology is in [2026-10-06_numbers-forecast-full.md](/work/reasoning/2026-10-06_numbers-forecast-full.md).

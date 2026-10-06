@@ -1,0 +1,3 @@
+Created the [16-row CSV](/work/forecasts/numbers/2026-10-06.csv) and [hand-calculation reasoning](/work/reasoning/2026-10-06_numbers-forecast.md).
+
+Anchor: **October 2, 2026 — 8,442 confirmed cases and 4,080 confirmed deaths**. The forecast covers Sundays October 11 through November 1, reaching cumulative medians of **10,372 cases and 5,030 deaths**. Intervals widen across horizons; these forecast reported confirmed counts only, with judgmental rather than empirically validated calibration.

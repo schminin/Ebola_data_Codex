@@ -1,0 +1,1172 @@
+{
+  "anchor_date": "2026-10-02",
+  "anchors": {
+    "cases": 8442,
+    "deaths": 4080
+  },
+  "csv_rows": [
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "cases",
+      "probability": "0.47"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "cases",
+      "probability": "0.53"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "cases",
+      "probability": "0.30"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "cases",
+      "probability": "0.07"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "cases",
+      "probability": "0.16"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "cases",
+      "probability": "0.58"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "cases",
+      "probability": "0.42"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "cases",
+      "probability": "0.18"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "cases",
+      "probability": "0.10"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "cases",
+      "probability": "0.14"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "cases",
+      "probability": "0.60"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "cases",
+      "probability": "0.40"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "cases",
+      "probability": "0.13"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "cases",
+      "probability": "0.13"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "cases",
+      "probability": "0.14"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "cases",
+      "probability": "0.61"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "cases",
+      "probability": "0.39"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "cases",
+      "probability": "0.10"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "cases",
+      "probability": "0.15"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "cases",
+      "probability": "0.14"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "deaths",
+      "probability": "0.50"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "deaths",
+      "probability": "0.50"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "deaths",
+      "probability": "0.23"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "deaths",
+      "probability": "0.07"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 9,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+1",
+      "horizon_date": "2026-10-11",
+      "metric": "deaths",
+      "probability": "0.20"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "deaths",
+      "probability": "0.60"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "deaths",
+      "probability": "0.40"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "deaths",
+      "probability": "0.14"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "deaths",
+      "probability": "0.09"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 16,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+2",
+      "horizon_date": "2026-10-18",
+      "metric": "deaths",
+      "probability": "0.17"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "deaths",
+      "probability": "0.63"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "deaths",
+      "probability": "0.37"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "deaths",
+      "probability": "0.10"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "deaths",
+      "probability": "0.11"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 23,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+3",
+      "horizon_date": "2026-10-25",
+      "metric": "deaths",
+      "probability": "0.16"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "continued_trend",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "deaths",
+      "probability": "0.63"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "any_substantial_change",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "deaths",
+      "probability": "0.37"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "plateau",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "deaths",
+      "probability": "0.08"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "peak_decline",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "deaths",
+      "probability": "0.14"
+    },
+    {
+      "anchor_date": "2026-10-02",
+      "country": "DRC",
+      "days_from_anchor": 30,
+      "event": "reacceleration",
+      "forecast_date": "2026-10-06",
+      "horizon": "+4",
+      "horizon_date": "2026-11-01",
+      "metric": "deaths",
+      "probability": "0.15"
+    }
+  ],
+  "daily_variability": {
+    "cases": {
+      "cv": 0.22496070187219652,
+      "increments": [
+        82,
+        82,
+        71,
+        86,
+        99,
+        80,
+        91,
+        87,
+        58,
+        87,
+        59,
+        71,
+        66,
+        73,
+        58,
+        61,
+        40,
+        47,
+        70,
+        56,
+        43,
+        78,
+        49,
+        55,
+        53,
+        76,
+        76,
+        66
+      ],
+      "mean": 68.57142857142857,
+      "n": 28,
+      "sd": 15.42587669980776,
+      "weekly_scale_log_sd": 0.08502715313091064
+    },
+    "deaths": {
+      "cv": 0.26194545197927593,
+      "increments": [
+        41,
+        51,
+        41,
+        43,
+        39,
+        49,
+        39,
+        38,
+        35,
+        35,
+        32,
+        28,
+        34,
+        37,
+        23,
+        33,
+        27,
+        20,
+        20,
+        34,
+        19,
+        49,
+        23,
+        30,
+        28,
+        36,
+        24,
+        38
+      ],
+      "mean": 33.785714285714285,
+      "n": 28,
+      "sd": 8.850014199014108,
+      "weekly_scale_log_sd": 0.09900607471451087
+    }
+  },
+  "fits": {
+    "cases": {
+      "empirical_growth_sd": 0.18951133847743723,
+      "g0_factor_per_week": 1.208,
+      "g0_per_week": 0.18896609951262316,
+      "initial_growth_sd": 0.13400475254913494,
+      "process_growth_sd": 0.18951133847743723,
+      "raw_probabilities": {
+        "9": {
+          "continued_trend": 0.465925,
+          "peak_decline": 0.0734875,
+          "plateau": 0.2957,
+          "reacceleration": 0.1648875
+        },
+        "16": {
+          "continued_trend": 0.5785625,
+          "peak_decline": 0.09713125,
+          "plateau": 0.179675,
+          "reacceleration": 0.14463125
+        },
+        "23": {
+          "continued_trend": 0.60280625,
+          "peak_decline": 0.1234875,
+          "plateau": 0.13155625,
+          "reacceleration": 0.14215
+        },
+        "30": {
+          "continued_trend": 0.613425,
+          "peak_decline": 0.14375625,
+          "plateau": 0.10215625,
+          "reacceleration": 0.1406625
+        }
+      },
+      "report_log_sd": 0.08502715313091064,
+      "rounded_probabilities": {
+        "9": {
+          "continued_trend": 0.47,
+          "peak_decline": 0.07,
+          "plateau": 0.3,
+          "reacceleration": 0.16
+        },
+        "16": {
+          "continued_trend": 0.58,
+          "peak_decline": 0.1,
+          "plateau": 0.18,
+          "reacceleration": 0.14
+        },
+        "23": {
+          "continued_trend": 0.6,
+          "peak_decline": 0.13,
+          "plateau": 0.13,
+          "reacceleration": 0.14
+        },
+        "30": {
+          "continued_trend": 0.61,
+          "peak_decline": 0.15,
+          "plateau": 0.1,
+          "reacceleration": 0.14
+        }
+      },
+      "sensitivity": {
+        "1.1": {
+          "16": {
+            "any_substantial_change": 0.45061875,
+            "counts": {
+              "continued_trend": 87901,
+              "peak_decline": 19076,
+              "plateau": 19671,
+              "reacceleration": 33352
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.43285,
+            "counts": {
+              "continued_trend": 90744,
+              "peak_decline": 23008,
+              "plateau": 14260,
+              "reacceleration": 31988
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.42605625,
+            "counts": {
+              "continued_trend": 91831,
+              "peak_decline": 26003,
+              "plateau": 11175,
+              "reacceleration": 30991
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.53663125,
+            "counts": {
+              "continued_trend": 74139,
+              "peak_decline": 15889,
+              "plateau": 32658,
+              "reacceleration": 37314
+            }
+          }
+        },
+        "1.15": {
+          "16": {
+            "any_substantial_change": 0.4214375,
+            "counts": {
+              "continued_trend": 92570,
+              "peak_decline": 15541,
+              "plateau": 28748,
+              "reacceleration": 23141
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.39719375,
+            "counts": {
+              "continued_trend": 96449,
+              "peak_decline": 19758,
+              "plateau": 21049,
+              "reacceleration": 22744
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.386575,
+            "counts": {
+              "continued_trend": 98148,
+              "peak_decline": 23001,
+              "plateau": 16345,
+              "reacceleration": 22506
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.534075,
+            "counts": {
+              "continued_trend": 74548,
+              "peak_decline": 11758,
+              "plateau": 47312,
+              "reacceleration": 26382
+            }
+          }
+        },
+        "1.2": {
+          "16": {
+            "any_substantial_change": 0.4064875,
+            "counts": {
+              "continued_trend": 94962,
+              "peak_decline": 12265,
+              "plateau": 37327,
+              "reacceleration": 15446
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.370325,
+            "counts": {
+              "continued_trend": 100748,
+              "peak_decline": 16443,
+              "plateau": 27228,
+              "reacceleration": 15581
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.35606875,
+            "counts": {
+              "continued_trend": 103029,
+              "peak_decline": 19872,
+              "plateau": 21318,
+              "reacceleration": 15781
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.546775,
+            "counts": {
+              "continued_trend": 72516,
+              "peak_decline": 8440,
+              "plateau": 60985,
+              "reacceleration": 18059
+            }
+          }
+        },
+        "no_future_reporting_variation": {
+          "16": {
+            "any_substantial_change": 0.399075,
+            "counts": {
+              "continued_trend": 96148,
+              "peak_decline": 14332,
+              "plateau": 29613,
+              "reacceleration": 19907
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.39181875,
+            "counts": {
+              "continued_trend": 97309,
+              "peak_decline": 19985,
+              "plateau": 21050,
+              "reacceleration": 21656
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.39161875,
+            "counts": {
+              "continued_trend": 97341,
+              "peak_decline": 23874,
+              "plateau": 16556,
+              "reacceleration": 22229
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.44599375,
+            "counts": {
+              "continued_trend": 88641,
+              "peak_decline": 5827,
+              "plateau": 50189,
+              "reacceleration": 15343
+            }
+          }
+        }
+      },
+      "weekly_log_growths": [
+        -0.03042668663070809,
+        -0.23335814472392807,
+        0.16957814342550975,
+        0.023973750897998653,
+        -0.1652099163212334,
+        -0.289680075114454,
+        0.18896609951262316
+      ],
+      "weekly_totals": [
+        634,
+        615,
+        487,
+        577,
+        591,
+        501,
+        375,
+        453
+      ]
+    },
+    "deaths": {
+      "empirical_growth_sd": 0.21552104936687771,
+      "g0_factor_per_week": 1.2954545454545454,
+      "g0_per_week": 0.25886163391628897,
+      "initial_growth_sd": 0.1523963954957599,
+      "process_growth_sd": 0.21552104936687771,
+      "raw_probabilities": {
+        "9": {
+          "continued_trend": 0.50226875,
+          "peak_decline": 0.0712,
+          "plateau": 0.22545625,
+          "reacceleration": 0.201075
+        },
+        "16": {
+          "continued_trend": 0.6053625,
+          "peak_decline": 0.08876875,
+          "plateau": 0.14003125,
+          "reacceleration": 0.1658375
+        },
+        "23": {
+          "continued_trend": 0.62788125,
+          "peak_decline": 0.1146375,
+          "plateau": 0.10154375,
+          "reacceleration": 0.1559375
+        },
+        "30": {
+          "continued_trend": 0.63443125,
+          "peak_decline": 0.135075,
+          "plateau": 0.0813625,
+          "reacceleration": 0.14913125
+        }
+      },
+      "report_log_sd": 0.12,
+      "rounded_probabilities": {
+        "9": {
+          "continued_trend": 0.5,
+          "peak_decline": 0.07,
+          "plateau": 0.23,
+          "reacceleration": 0.2
+        },
+        "16": {
+          "continued_trend": 0.6,
+          "peak_decline": 0.09,
+          "plateau": 0.14,
+          "reacceleration": 0.17
+        },
+        "23": {
+          "continued_trend": 0.63,
+          "peak_decline": 0.11,
+          "plateau": 0.1,
+          "reacceleration": 0.16
+        },
+        "30": {
+          "continued_trend": 0.63,
+          "peak_decline": 0.14,
+          "plateau": 0.08,
+          "reacceleration": 0.15
+        }
+      },
+      "sensitivity": {
+        "1.1": {
+          "16": {
+            "any_substantial_change": 0.4233,
+            "counts": {
+              "continued_trend": 92272,
+              "peak_decline": 16567,
+              "plateau": 15359,
+              "reacceleration": 35802
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.405625,
+            "counts": {
+              "continued_trend": 95100,
+              "peak_decline": 20515,
+              "plateau": 11111,
+              "reacceleration": 33274
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.398475,
+            "counts": {
+              "continued_trend": 96244,
+              "peak_decline": 23545,
+              "plateau": 8764,
+              "reacceleration": 31447
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.5073125,
+            "counts": {
+              "continued_trend": 78830,
+              "peak_decline": 14327,
+              "plateau": 24618,
+              "reacceleration": 42225
+            }
+          }
+        },
+        "1.15": {
+          "16": {
+            "any_substantial_change": 0.3946375,
+            "counts": {
+              "continued_trend": 96858,
+              "peak_decline": 14203,
+              "plateau": 22405,
+              "reacceleration": 26534
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.37211875,
+            "counts": {
+              "continued_trend": 100461,
+              "peak_decline": 18342,
+              "plateau": 16247,
+              "reacceleration": 24950
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.36556875,
+            "counts": {
+              "continued_trend": 101509,
+              "peak_decline": 21612,
+              "plateau": 13018,
+              "reacceleration": 23861
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.49773125,
+            "counts": {
+              "continued_trend": 80363,
+              "peak_decline": 11392,
+              "plateau": 36073,
+              "reacceleration": 32172
+            }
+          }
+        },
+        "1.2": {
+          "16": {
+            "any_substantial_change": 0.37555,
+            "counts": {
+              "continued_trend": 99912,
+              "peak_decline": 11891,
+              "plateau": 29064,
+              "reacceleration": 19133
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.34570625,
+            "counts": {
+              "continued_trend": 104687,
+              "peak_decline": 16041,
+              "plateau": 21101,
+              "reacceleration": 18171
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.33745625,
+            "counts": {
+              "continued_trend": 106007,
+              "peak_decline": 19431,
+              "plateau": 17029,
+              "reacceleration": 17533
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.49824375,
+            "counts": {
+              "continued_trend": 80281,
+              "peak_decline": 8827,
+              "plateau": 46863,
+              "reacceleration": 24029
+            }
+          }
+        },
+        "no_future_reporting_variation": {
+          "16": {
+            "any_substantial_change": 0.36074375,
+            "counts": {
+              "continued_trend": 102281,
+              "peak_decline": 12976,
+              "plateau": 22069,
+              "reacceleration": 22674
+            }
+          },
+          "23": {
+            "any_substantial_change": 0.36635625,
+            "counts": {
+              "continued_trend": 101383,
+              "peak_decline": 18447,
+              "plateau": 16518,
+              "reacceleration": 23652
+            }
+          },
+          "30": {
+            "any_substantial_change": 0.37028125,
+            "counts": {
+              "continued_trend": 100755,
+              "peak_decline": 22499,
+              "plateau": 13223,
+              "reacceleration": 23523
+            }
+          },
+          "9": {
+            "any_substantial_change": 0.3763,
+            "counts": {
+              "continued_trend": 99792,
+              "peak_decline": 5173,
+              "plateau": 36121,
+              "reacceleration": 18914
+            }
+          }
+        }
+      },
+      "weekly_log_growths": [
+        -0.06378973787533009,
+        -0.2659635484971379,
+        0.06062462181643484,
+        0.10793073921337186,
+        -0.23726925357785847,
+        -0.3059795568933588,
+        0.25886163391628897
+      ],
+      "weekly_totals": [
+        356,
+        334,
+        256,
+        272,
+        303,
+        239,
+        176,
+        228
+      ]
+    }
+  },
+  "forecast_date": "2026-10-06",
+  "horizons": [
+    {
+      "days_from_anchor": 9,
+      "horizon": "+1",
+      "horizon_date": "2026-10-11"
+    },
+    {
+      "days_from_anchor": 16,
+      "horizon": "+2",
+      "horizon_date": "2026-10-18"
+    },
+    {
+      "days_from_anchor": 23,
+      "horizon": "+3",
+      "horizon_date": "2026-10-25"
+    },
+    {
+      "days_from_anchor": 30,
+      "horizon": "+4",
+      "horizon_date": "2026-11-01"
+    }
+  ],
+  "input": "data/processed/DRC_numerical_data_daily.csv",
+  "input_sha256": "e2595ca03477153e3b4b4f31ae23b3de32dba5883cb48de02c68e15631ea975c",
+  "issue_time": "2026-10-06T14:39:38Z",
+  "output": "forecasts/turning_points/2026-10-06_full_v2.csv",
+  "parameters": {
+    "anchor_growth_uncertainty_divisor": 1.4142135623730951,
+    "cross_metric_lag_days": null,
+    "daily_variability_window_days": 28,
+    "growth_innovation_sd_floor_per_sqrt_week": 0.12,
+    "growth_mean_reversion_half_life_days": 28.0,
+    "history_weeks": 8,
+    "intervention_drift_per_week": 0.0,
+    "long_run_weekly_log_growth": 0.0,
+    "report_log_sd_floor": {
+      "cases": 0.08,
+      "deaths": 0.12
+    },
+    "report_noise_half_life_days": 3.5,
+    "report_pulse_factor": 1.35,
+    "report_pulse_half_life_days": 7.0,
+    "report_pulse_positive_probability": 0.5,
+    "report_pulse_probability_per_week": {
+      "cases": 0.18,
+      "deaths": 0.22
+    },
+    "seed": {
+      "cases": 20261006,
+      "deaths": 20261007
+    },
+    "sensitivity_substantial_factors": [
+      1.1,
+      1.2
+    ],
+    "simulation_paths_per_metric": 160000,
+    "substantial_factor": 1.15,
+    "sustained_endpoint_factor": 1.05,
+    "week_days": 7
+  },
+  "weekly_intervals": {
+    "cases": [
+      {
+        "end_inclusive": "2026-08-14",
+        "end_value": 4843,
+        "new_reports": 634,
+        "start_exclusive": "2026-08-07",
+        "start_value": 4209
+      },
+      {
+        "end_inclusive": "2026-08-21",
+        "end_value": 5458,
+        "new_reports": 615,
+        "start_exclusive": "2026-08-14",
+        "start_value": 4843
+      },
+      {
+        "end_inclusive": "2026-08-28",
+        "end_value": 5945,
+        "new_reports": 487,
+        "start_exclusive": "2026-08-21",
+        "start_value": 5458
+      },
+      {
+        "end_inclusive": "2026-09-04",
+        "end_value": 6522,
+        "new_reports": 577,
+        "start_exclusive": "2026-08-28",
+        "start_value": 5945
+      },
+      {
+        "end_inclusive": "2026-09-11",
+        "end_value": 7113,
+        "new_reports": 591,
+        "start_exclusive": "2026-09-04",
+        "start_value": 6522
+      },
+      {
+        "end_inclusive": "2026-09-18",
+        "end_value": 7614,
+        "new_reports": 501,
+        "start_exclusive": "2026-09-11",
+        "start_value": 7113
+      },
+      {
+        "end_inclusive": "2026-09-25",
+        "end_value": 7989,
+        "new_reports": 375,
+        "start_exclusive": "2026-09-18",
+        "start_value": 7614
+      },
+      {
+        "end_inclusive": "2026-10-02",
+        "end_value": 8442,
+        "new_reports": 453,
+        "start_exclusive": "2026-09-25",
+        "start_value": 7989
+      }
+    ],
+    "deaths": [
+      {
+        "end_inclusive": "2026-08-14",
+        "end_value": 2272,
+        "new_reports": 356,
+        "start_exclusive": "2026-08-07",
+        "start_value": 1916
+      },
+      {
+        "end_inclusive": "2026-08-21",
+        "end_value": 2606,
+        "new_reports": 334,
+        "start_exclusive": "2026-08-14",
+        "start_value": 2272
+      },
+      {
+        "end_inclusive": "2026-08-28",
+        "end_value": 2862,
+        "new_reports": 256,
+        "start_exclusive": "2026-08-21",
+        "start_value": 2606
+      },
+      {
+        "end_inclusive": "2026-09-04",
+        "end_value": 3134,
+        "new_reports": 272,
+        "start_exclusive": "2026-08-28",
+        "start_value": 2862
+      },
+      {
+        "end_inclusive": "2026-09-11",
+        "end_value": 3437,
+        "new_reports": 303,
+        "start_exclusive": "2026-09-04",
+        "start_value": 3134
+      },
+      {
+        "end_inclusive": "2026-09-18",
+        "end_value": 3676,
+        "new_reports": 239,
+        "start_exclusive": "2026-09-11",
+        "start_value": 3437
+      },
+      {
+        "end_inclusive": "2026-09-25",
+        "end_value": 3852,
+        "new_reports": 176,
+        "start_exclusive": "2026-09-18",
+        "start_value": 3676
+      },
+      {
+        "end_inclusive": "2026-10-02",
+        "end_value": 4080,
+        "new_reports": 228,
+        "start_exclusive": "2026-09-25",
+        "start_value": 3852
+      }
+    ]
+  }
+}

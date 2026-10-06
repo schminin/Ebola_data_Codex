@@ -1,0 +1,69 @@
+{
+  "bundle": {
+    "available_at": "2026-10-06T14:39:38Z",
+    "schema_version": "ebola-codex-bundle-v2"
+  },
+  "directories": [
+    "data",
+    "data/context-summaries",
+    "data/npi-summaries",
+    "data/pharma-summaries",
+    "data/processed",
+    "data/processed/uganda",
+    "data/spread-summaries",
+    "prior_forecasts",
+    "reasoning"
+  ],
+  "files": [
+    {
+      "mtime_ns": 1791297578281124281,
+      "mtime_utc": "2026-10-06T14:39:38.281124Z",
+      "path": "bundle-metadata.json",
+      "sha256": "391dd1a9321b7b1c70fb4c672b3ab0acefe25702937d4c67e8fa869d7e45fd28",
+      "size": 135
+    },
+    {
+      "mtime_ns": 1791307780098337949,
+      "mtime_utc": "2026-10-06T17:29:40.098338Z",
+      "path": "data/processed/DRC_numerical_data_daily.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1791307780098337949,
+      "mtime_utc": "2026-10-06T17:29:40.098338Z",
+      "path": "data/processed/DRC_numerical_data_daily_metadata.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1791307780099349732,
+      "mtime_utc": "2026-10-06T17:29:40.099350Z",
+      "path": "data/processed/outdated_INSP_reports.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1791307780099508165,
+      "mtime_utc": "2026-10-06T17:29:40.099508Z",
+      "path": "reasoning/2026-09-29_future-underreporting.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "mtime_ns": 1791297578281160037,
+      "mtime_utc": "2026-10-06T14:39:38.281160Z",
+      "path": "run-context.json",
+      "sha256": "1256d7615045d7c75e3a533994c4698db64e18d9d6556f5a55955fa6ac7f196c",
+      "size": 299
+    }
+  ],
+  "manifest_version": 2,
+  "scratch_paths": [
+    "tmp"
+  ],
+  "writable_paths": [
+    "forecasts",
+    "reasoning"
+  ]
+}
