@@ -1,0 +1,15 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/tmp/ebola-report-summaries.n4710hev/bundles/npi-selected-inputs/data/raw",
+      "target": "data/raw"
+    }
+  ],
+  "selection": {
+    "pending_reports": [
+      "data/raw/who_reports/2026-10-04_afro_who_reports.pdf",
+      "data/raw/INSP_reports/2026-10-06_INSP_report.pdf"
+    ]
+  }
+}
