@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "csv": "forecasts/underreporting/2026-10-13_full.csv",
+  "rows": 6,
+  "columns": 24,
+  "transformed_values_checked": 114,
+  "independent_beta_quadrature_max_absolute_error": 4.6629367034256575e-15,
+  "numerical_quadrature_subintervals": 12000
+}

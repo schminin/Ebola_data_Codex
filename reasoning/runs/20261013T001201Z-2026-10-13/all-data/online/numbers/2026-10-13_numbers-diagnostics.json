@@ -1,0 +1,1177 @@
+{
+  "forecast_date": "2026-10-13",
+  "issue_time": "2026-10-13T00:38:29Z",
+  "input": "data/processed/DRC_numerical_data_daily.csv",
+  "input_sha256": "90e42680c7b4f3f281cb7f3184b8a072154e28e555b47d994bc78a93782b9875",
+  "latest_date_by_metric": {
+    "cases": "2026-10-10",
+    "deaths": "2026-10-10"
+  },
+  "anchor_date": "2026-10-10",
+  "anchors": {
+    "cases": 8978,
+    "deaths": 4336
+  },
+  "horizon_dates": [
+    "2026-10-18",
+    "2026-10-25",
+    "2026-11-01",
+    "2026-11-08"
+  ],
+  "days_from_anchor": [
+    8,
+    15,
+    22,
+    29
+  ],
+  "interval_lengths": [
+    8,
+    7,
+    7,
+    7
+  ],
+  "parameters": {
+    "seed": 20261013,
+    "paths": 200000,
+    "week_days": 7,
+    "history_weeks": 4,
+    "latest_week_level_weight": 0.75,
+    "short_growth_weight": 0.5,
+    "growth_shrinkage": 0.5,
+    "growth_damping_per_week": 0.8,
+    "calibration_first_anchor": "2026-08-08",
+    "calibration_anchor_step_days": 7,
+    "minimum_count_for_log": 0.5,
+    "minimum_log_sd": {
+      "cases": 0.25,
+      "deaths": 0.27
+    },
+    "log_sd_floor_step": 0.08,
+    "calibration_rmse_inflation": 1.15,
+    "persistent_variance_fraction": 0.65,
+    "cross_metric_normal_correlation": 0.6,
+    "increment_rounding": "floor(x + 0.5)",
+    "quantile_method": "empirical inverse CDF: sorted[ceil(n*p)-1]",
+    "cap_deaths_at_cumulative_cases": true,
+    "additional_intervention_log_effect": 0.0,
+    "additional_mobility_log_effect": 0.0
+  },
+  "fits": {
+    "cases": {
+      "weekly_latest_first": [
+        434,
+        477,
+        395,
+        472
+      ],
+      "daily_level": 63.535714285714285,
+      "short_log_growth": -0.09447195678793638,
+      "long_log_growth": 0.02475196023970822,
+      "weekly_log_growth": -0.01742999913705704
+    },
+    "deaths": {
+      "weekly_latest_first": [
+        222,
+        213,
+        202,
+        224
+      ],
+      "daily_level": 31.392857142857142,
+      "short_log_growth": 0.04138521616285428,
+      "long_log_growth": 0.010453342409656822,
+      "weekly_log_growth": 0.012959639643127775
+    }
+  },
+  "base_interval_medians": {
+    "cases": [
+      503.0221790704671,
+      433.72102339323555,
+      429.0400090948772,
+      425.3317452355433
+    ],
+    "deaths": [
+      253.09832165550438,
+      223.89311908123761,
+      225.70622199175963,
+      227.16731334207478
+    ]
+  },
+  "log_sd": {
+    "cases": [
+      0.25,
+      0.33,
+      0.41000000000000003,
+      0.49
+    ],
+    "deaths": [
+      0.27,
+      0.35000000000000003,
+      0.43000000000000005,
+      0.51
+    ]
+  },
+  "calibration": {
+    "records": {
+      "cases": [
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+1",
+          "interval_start": "2026-08-08",
+          "interval_end": "2026-08-16",
+          "center": 617.1739189483691,
+          "observed": 727,
+          "log_error": 0.16377561498796878
+        },
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+2",
+          "interval_start": "2026-08-16",
+          "interval_end": "2026-08-23",
+          "center": 531.013788922699,
+          "observed": 563,
+          "log_error": 0.05849163939555236
+        },
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+3",
+          "interval_start": "2026-08-23",
+          "interval_end": "2026-08-30",
+          "center": 524.4577168110493,
+          "observed": 516,
+          "log_error": -0.016258042920285806
+        },
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+4",
+          "interval_start": "2026-08-30",
+          "interval_end": "2026-09-06",
+          "center": 519.2714208168284,
+          "observed": 586,
+          "log_error": 0.12089307429310671
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+1",
+          "interval_start": "2026-08-15",
+          "interval_end": "2026-08-23",
+          "center": 724.352495535635,
+          "observed": 639,
+          "log_error": -0.12537369181111443
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+2",
+          "interval_start": "2026-08-23",
+          "interval_end": "2026-08-30",
+          "center": 646.7737681578774,
+          "observed": 516,
+          "log_error": -0.22588980505677753
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+3",
+          "interval_start": "2026-08-30",
+          "interval_end": "2026-09-06",
+          "center": 656.5195612687185,
+          "observed": 586,
+          "log_error": -0.11363270001853834
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+4",
+          "interval_start": "2026-09-06",
+          "interval_end": "2026-09-13",
+          "center": 664.4222586271387,
+          "observed": 572,
+          "log_error": -0.14977888764515543
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+1",
+          "interval_start": "2026-08-22",
+          "interval_end": "2026-08-30",
+          "center": 665.7042163271365,
+          "observed": 586,
+          "log_error": -0.12752566268412044
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+2",
+          "interval_start": "2026-08-30",
+          "interval_end": "2026-09-06",
+          "center": 572.7319021029255,
+          "observed": 586,
+          "log_error": 0.022902066991572587
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+3",
+          "interval_start": "2026-09-06",
+          "interval_end": "2026-09-13",
+          "center": 565.6336950315914,
+          "observed": 572,
+          "log_error": 0.011192304612219137
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+4",
+          "interval_start": "2026-09-13",
+          "interval_end": "2026-09-20",
+          "center": 560.0187765671376,
+          "observed": 475,
+          "log_error": -0.164655508716624
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+1",
+          "interval_start": "2026-08-29",
+          "interval_end": "2026-09-06",
+          "center": 603.319534534706,
+          "observed": 645,
+          "log_error": 0.06680335240250598
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+2",
+          "interval_start": "2026-09-06",
+          "interval_end": "2026-09-13",
+          "center": 514.6279733254953,
+          "observed": 572,
+          "log_error": 0.10569473365182597
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+3",
+          "interval_start": "2026-09-13",
+          "interval_end": "2026-09-20",
+          "center": 505.0446904647715,
+          "observed": 475,
+          "log_error": -0.061332117295025926
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+4",
+          "interval_start": "2026-09-20",
+          "interval_end": "2026-09-27",
+          "center": 497.507227918818,
+          "observed": 383,
+          "log_error": -0.26157509579250027
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+1",
+          "interval_start": "2026-09-05",
+          "interval_end": "2026-09-13",
+          "center": 634.0657703947951,
+          "observed": 654,
+          "log_error": 0.030954663607417162
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+2",
+          "interval_start": "2026-09-13",
+          "interval_end": "2026-09-20",
+          "center": 555.9478857944986,
+          "observed": 475,
+          "log_error": -0.1573597552375211
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+3",
+          "interval_start": "2026-09-20",
+          "interval_end": "2026-09-27",
+          "center": 556.7913407026791,
+          "observed": 383,
+          "log_error": -0.3741555678197079
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+4",
+          "interval_start": "2026-09-27",
+          "interval_end": "2026-10-04",
+          "center": 557.4670296269842,
+          "observed": 487,
+          "log_error": -0.1351392388203245
+        },
+        {
+          "anchor_date": "2026-09-12",
+          "horizon": "+1",
+          "interval_start": "2026-09-12",
+          "interval_end": "2026-09-20",
+          "center": 680.3069531149984,
+          "observed": 533,
+          "log_error": -0.2440226737929405
+        },
+        {
+          "anchor_date": "2026-09-12",
+          "horizon": "+2",
+          "interval_start": "2026-09-20",
+          "interval_end": "2026-09-27",
+          "center": 606.0110362571105,
+          "observed": 383,
+          "log_error": -0.45886320836823535
+        },
+        {
+          "anchor_date": "2026-09-12",
+          "horizon": "+3",
+          "interval_start": "2026-09-27",
+          "interval_end": "2026-10-04",
+          "center": 614.0690304104355,
+          "observed": 487,
+          "log_error": -0.23184322612362812
+        },
+        {
+          "anchor_date": "2026-09-19",
+          "horizon": "+1",
+          "interval_start": "2026-09-19",
+          "interval_end": "2026-09-27",
+          "center": 554.3979916085624,
+          "observed": 444,
+          "log_error": -0.22205826279722876
+        },
+        {
+          "anchor_date": "2026-09-19",
+          "horizon": "+2",
+          "interval_start": "2026-09-27",
+          "interval_end": "2026-10-04",
+          "center": 460.79684543236783,
+          "observed": 487,
+          "log_error": 0.0553068595742375
+        },
+        {
+          "anchor_date": "2026-09-26",
+          "horizon": "+1",
+          "interval_start": "2026-09-26",
+          "interval_end": "2026-10-04",
+          "center": 451.2200775353161,
+          "observed": 536,
+          "log_error": 0.17217896379337258
+        }
+      ],
+      "deaths": [
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+1",
+          "interval_start": "2026-08-08",
+          "interval_end": "2026-08-16",
+          "center": 335.0124771176672,
+          "observed": 418,
+          "log_error": 0.2213136562659077
+        },
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+2",
+          "interval_start": "2026-08-16",
+          "interval_end": "2026-08-23",
+          "center": 297.24717131336354,
+          "observed": 302,
+          "log_error": 0.015862998036428187
+        },
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+3",
+          "interval_start": "2026-08-23",
+          "interval_end": "2026-08-30",
+          "center": 300.3202553654672,
+          "observed": 270,
+          "log_error": -0.10642746415068768
+        },
+        {
+          "anchor_date": "2026-08-08",
+          "horizon": "+4",
+          "interval_start": "2026-08-30",
+          "interval_end": "2026-09-06",
+          "center": 302.80167570191827,
+          "observed": 276,
+          "log_error": -0.09267718985301816
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+1",
+          "interval_start": "2026-08-15",
+          "interval_end": "2026-08-23",
+          "center": 408.1323982765382,
+          "observed": 355,
+          "log_error": -0.1394738378679485
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+2",
+          "interval_start": "2026-08-23",
+          "interval_end": "2026-08-30",
+          "center": 368.0981455281609,
+          "observed": 270,
+          "log_error": -0.30992764341727036
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+3",
+          "interval_start": "2026-08-30",
+          "interval_end": "2026-09-06",
+          "center": 376.4270882211264,
+          "observed": 276,
+          "log_error": -0.31032350598570524
+        },
+        {
+          "anchor_date": "2026-08-15",
+          "horizon": "+4",
+          "interval_start": "2026-09-06",
+          "interval_end": "2026-09-13",
+          "center": 383.2262904838242,
+          "observed": 284,
+          "log_error": -0.29965141331650197
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+1",
+          "interval_start": "2026-08-22",
+          "interval_end": "2026-08-30",
+          "center": 373.8735782431221,
+          "observed": 308,
+          "log_error": -0.1938179312093529
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+2",
+          "interval_start": "2026-08-30",
+          "interval_end": "2026-09-06",
+          "center": 324.5315050428158,
+          "observed": 276,
+          "log_error": -0.16198175367363454
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+3",
+          "interval_start": "2026-09-06",
+          "interval_end": "2026-09-13",
+          "center": 322.6197033595635,
+          "observed": 284,
+          "log_error": -0.12750000241483558
+        },
+        {
+          "anchor_date": "2026-08-22",
+          "horizon": "+4",
+          "interval_start": "2026-09-13",
+          "interval_end": "2026-09-20",
+          "center": 321.0984068623351,
+          "observed": 222,
+          "log_error": -0.3690702577108341
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+1",
+          "interval_start": "2026-08-29",
+          "interval_end": "2026-09-06",
+          "center": 310.3468505989793,
+          "observed": 315,
+          "log_error": 0.014882093918285464
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+2",
+          "interval_start": "2026-09-06",
+          "interval_end": "2026-09-13",
+          "center": 258.70250331881675,
+          "observed": 284,
+          "log_error": 0.09329547248408486
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+3",
+          "interval_start": "2026-09-13",
+          "interval_end": "2026-09-20",
+          "center": 249.61395074100693,
+          "observed": 222,
+          "log_error": -0.11723814545292625
+        },
+        {
+          "anchor_date": "2026-08-29",
+          "horizon": "+4",
+          "interval_start": "2026-09-20",
+          "interval_end": "2026-09-27",
+          "center": 242.57445003688525,
+          "observed": 192,
+          "log_error": -0.23381330169307074
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+1",
+          "interval_start": "2026-09-05",
+          "interval_end": "2026-09-13",
+          "center": 296.7907511996416,
+          "observed": 335,
+          "log_error": 0.12110318274365271
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+2",
+          "interval_start": "2026-09-13",
+          "interval_end": "2026-09-20",
+          "center": 252.02690895019597,
+          "observed": 222,
+          "log_error": -0.12685848148679682
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+3",
+          "interval_start": "2026-09-20",
+          "interval_end": "2026-09-27",
+          "center": 246.51617901308578,
+          "observed": 192,
+          "log_error": -0.24993225424260912
+        },
+        {
+          "anchor_date": "2026-09-05",
+          "horizon": "+4",
+          "interval_start": "2026-09-27",
+          "interval_end": "2026-10-04",
+          "center": 242.19482521120028,
+          "observed": 224,
+          "log_error": -0.07809641326856735
+        },
+        {
+          "anchor_date": "2026-09-12",
+          "horizon": "+1",
+          "interval_start": "2026-09-12",
+          "interval_end": "2026-09-20",
+          "center": 338.02997897702835,
+          "observed": 257,
+          "log_error": -0.27405850185292113
+        },
+        {
+          "anchor_date": "2026-09-12",
+          "horizon": "+2",
+          "interval_start": "2026-09-20",
+          "interval_end": "2026-09-27",
+          "center": 302.6259073603192,
+          "observed": 192,
+          "log_error": -0.45500204152522483
+        },
+        {
+          "anchor_date": "2026-09-12",
+          "horizon": "+3",
+          "interval_start": "2026-09-27",
+          "interval_end": "2026-10-04",
+          "center": 307.7867562407532,
+          "observed": 224,
+          "log_error": -0.3177611414659975
+        },
+        {
+          "anchor_date": "2026-09-19",
+          "horizon": "+1",
+          "interval_start": "2026-09-19",
+          "interval_end": "2026-09-27",
+          "center": 265.57186098811746,
+          "observed": 225,
+          "log_error": -0.1657850647104238
+        },
+        {
+          "anchor_date": "2026-09-19",
+          "horizon": "+2",
+          "interval_start": "2026-09-27",
+          "interval_end": "2026-10-04",
+          "center": 218.08007619688917,
+          "observed": 224,
+          "log_error": 0.02678373450808362
+        },
+        {
+          "anchor_date": "2026-09-26",
+          "horizon": "+1",
+          "interval_start": "2026-09-26",
+          "interval_end": "2026-10-04",
+          "center": 228.6951814622603,
+          "observed": 247,
+          "log_error": 0.07699830507235884
+        }
+      ]
+    },
+    "summary": {
+      "cases": [
+        {
+          "horizon": "+1",
+          "n": 8,
+          "log_rmse": 0.15918826172643036,
+          "floor_log_sd": 0.25,
+          "final_log_sd": 0.25
+        },
+        {
+          "horizon": "+2",
+          "n": 7,
+          "log_rmse": 0.2085732973528055,
+          "floor_log_sd": 0.33,
+          "final_log_sd": 0.33
+        },
+        {
+          "horizon": "+3",
+          "n": 6,
+          "log_rmse": 0.18744211604182606,
+          "floor_log_sd": 0.41000000000000003,
+          "final_log_sd": 0.41000000000000003
+        },
+        {
+          "horizon": "+4",
+          "n": 5,
+          "log_rmse": 0.1736919294352972,
+          "floor_log_sd": 0.49,
+          "final_log_sd": 0.49
+        }
+      ],
+      "deaths": [
+        {
+          "horizon": "+1",
+          "n": 8,
+          "log_rmse": 0.16933953431295615,
+          "floor_log_sd": 0.27,
+          "final_log_sd": 0.27
+        },
+        {
+          "horizon": "+2",
+          "n": 7,
+          "log_rmse": 0.22522566877358458,
+          "floor_log_sd": 0.35000000000000003,
+          "final_log_sd": 0.35000000000000003
+        },
+        {
+          "horizon": "+3",
+          "n": 6,
+          "log_rmse": 0.22400401469408102,
+          "floor_log_sd": 0.43000000000000005,
+          "final_log_sd": 0.43000000000000005
+        },
+        {
+          "horizon": "+4",
+          "n": 5,
+          "log_rmse": 0.24304756569955635,
+          "floor_log_sd": 0.51,
+          "final_log_sd": 0.51
+        }
+      ]
+    },
+    "scores": {
+      "cases": [
+        {
+          "horizon": "+1",
+          "n": 8,
+          "coverage": {
+            "10": 0.125,
+            "20": 0.125,
+            "30": 0.25,
+            "40": 0.5,
+            "50": 0.625,
+            "60": 0.75,
+            "70": 1.0,
+            "80": 1.0,
+            "90": 1.0
+          },
+          "mean_wis": 60.88815789473684
+        },
+        {
+          "horizon": "+2",
+          "n": 7,
+          "coverage": {
+            "10": 0.14285714285714285,
+            "20": 0.42857142857142855,
+            "30": 0.5714285714285714,
+            "40": 0.7142857142857143,
+            "50": 0.7142857142857143,
+            "60": 0.8571428571428571,
+            "70": 0.8571428571428571,
+            "80": 0.8571428571428571,
+            "90": 1.0
+          },
+          "mean_wis": 69.33157894736841
+        },
+        {
+          "horizon": "+3",
+          "n": 6,
+          "coverage": {
+            "10": 0.3333333333333333,
+            "20": 0.5,
+            "30": 0.6666666666666666,
+            "40": 0.6666666666666666,
+            "50": 0.8333333333333334,
+            "60": 0.8333333333333334,
+            "70": 1.0,
+            "80": 1.0,
+            "90": 1.0
+          },
+          "mean_wis": 74.4061403508772
+        },
+        {
+          "horizon": "+4",
+          "n": 5,
+          "coverage": {
+            "10": 0.0,
+            "20": 0.2,
+            "30": 0.8,
+            "40": 0.8,
+            "50": 1.0,
+            "60": 1.0,
+            "70": 1.0,
+            "80": 1.0,
+            "90": 1.0
+          },
+          "mean_wis": 81.27157894736843
+        }
+      ],
+      "deaths": [
+        {
+          "horizon": "+1",
+          "n": 8,
+          "coverage": {
+            "10": 0.125,
+            "20": 0.125,
+            "30": 0.25,
+            "40": 0.5,
+            "50": 0.625,
+            "60": 0.875,
+            "70": 1.0,
+            "80": 1.0,
+            "90": 1.0
+          },
+          "mean_wis": 34.64539473684211
+        },
+        {
+          "horizon": "+2",
+          "n": 7,
+          "coverage": {
+            "10": 0.2857142857142857,
+            "20": 0.2857142857142857,
+            "30": 0.5714285714285714,
+            "40": 0.7142857142857143,
+            "50": 0.7142857142857143,
+            "60": 0.7142857142857143,
+            "70": 0.8571428571428571,
+            "80": 0.8571428571428571,
+            "90": 1.0
+          },
+          "mean_wis": 39.11353383458647
+        },
+        {
+          "horizon": "+3",
+          "n": 6,
+          "coverage": {
+            "10": 0.0,
+            "20": 0.16666666666666666,
+            "30": 0.5,
+            "40": 0.5,
+            "50": 0.6666666666666666,
+            "60": 1.0,
+            "70": 1.0,
+            "80": 1.0,
+            "90": 1.0
+          },
+          "mean_wis": 44.71929824561403
+        },
+        {
+          "horizon": "+4",
+          "n": 5,
+          "coverage": {
+            "10": 0.0,
+            "20": 0.4,
+            "30": 0.4,
+            "40": 0.6,
+            "50": 0.8,
+            "60": 1.0,
+            "70": 1.0,
+            "80": 1.0,
+            "90": 1.0
+          },
+          "mean_wis": 50.82631578947368
+        }
+      ]
+    }
+  },
+  "death_cap_activations": 0,
+  "quantiles": {
+    "cases": {
+      "new": [
+        {
+          "lo90": 333,
+          "lo80": 365,
+          "lo70": 388,
+          "lo60": 408,
+          "lo50": 425,
+          "lo40": 441,
+          "lo30": 457,
+          "lo20": 472,
+          "lo10": 487,
+          "median": 503,
+          "hi10": 519,
+          "hi20": 536,
+          "hi30": 554,
+          "hi40": 574,
+          "hi50": 596,
+          "hi60": 621,
+          "hi70": 652,
+          "hi80": 694,
+          "hi90": 761
+        },
+        {
+          "lo90": 252,
+          "lo80": 284,
+          "lo70": 308,
+          "lo60": 329,
+          "lo50": 347,
+          "lo40": 365,
+          "lo30": 382,
+          "lo20": 399,
+          "lo10": 416,
+          "median": 434,
+          "hi10": 452,
+          "hi20": 472,
+          "hi30": 493,
+          "hi40": 516,
+          "hi50": 542,
+          "hi60": 573,
+          "hi70": 610,
+          "hi80": 662,
+          "hi90": 747
+        },
+        {
+          "lo90": 218,
+          "lo80": 253,
+          "lo70": 280,
+          "lo60": 303,
+          "lo50": 325,
+          "lo40": 346,
+          "lo30": 366,
+          "lo20": 387,
+          "lo10": 407,
+          "median": 429,
+          "hi10": 452,
+          "hi20": 476,
+          "hi30": 503,
+          "hi40": 532,
+          "hi50": 566,
+          "hi60": 606,
+          "hi70": 658,
+          "hi80": 727,
+          "hi90": 845
+        },
+        {
+          "lo90": 190,
+          "lo80": 226,
+          "lo70": 255,
+          "lo60": 281,
+          "lo50": 305,
+          "lo40": 329,
+          "lo30": 352,
+          "lo20": 376,
+          "lo10": 400,
+          "median": 426,
+          "hi10": 453,
+          "hi20": 482,
+          "hi30": 514,
+          "hi40": 550,
+          "hi50": 592,
+          "hi60": 642,
+          "hi70": 707,
+          "hi80": 799,
+          "hi90": 955
+        }
+      ],
+      "cumulative": [
+        {
+          "lo90": 9311,
+          "lo80": 9343,
+          "lo70": 9366,
+          "lo60": 9386,
+          "lo50": 9403,
+          "lo40": 9419,
+          "lo30": 9435,
+          "lo20": 9450,
+          "lo10": 9465,
+          "median": 9481,
+          "hi10": 9497,
+          "hi20": 9514,
+          "hi30": 9532,
+          "hi40": 9552,
+          "hi50": 9574,
+          "hi60": 9599,
+          "hi70": 9630,
+          "hi80": 9672,
+          "hi90": 9739
+        },
+        {
+          "lo90": 9594,
+          "lo80": 9654,
+          "lo70": 9699,
+          "lo60": 9736,
+          "lo50": 9769,
+          "lo40": 9801,
+          "lo30": 9832,
+          "lo20": 9861,
+          "lo10": 9892,
+          "median": 9922,
+          "hi10": 9953,
+          "hi20": 9986,
+          "hi30": 10022,
+          "hi40": 10060,
+          "hi50": 10104,
+          "hi60": 10155,
+          "hi70": 10217,
+          "hi80": 10299,
+          "hi90": 10432
+        },
+        {
+          "lo90": 9847,
+          "lo80": 9938,
+          "lo70": 10008,
+          "lo60": 10066,
+          "lo50": 10119,
+          "lo40": 10168,
+          "lo30": 10217,
+          "lo20": 10264,
+          "lo10": 10312,
+          "median": 10361,
+          "hi10": 10411,
+          "hi20": 10466,
+          "hi30": 10523,
+          "hi40": 10586,
+          "hi50": 10658,
+          "hi60": 10742,
+          "hi70": 10845,
+          "hi80": 10983,
+          "hi90": 11209
+        },
+        {
+          "lo90": 10073,
+          "lo80": 10202,
+          "lo70": 10298,
+          "lo60": 10379,
+          "lo50": 10453,
+          "lo40": 10524,
+          "lo30": 10593,
+          "lo20": 10662,
+          "lo10": 10731,
+          "median": 10801,
+          "hi10": 10874,
+          "hi20": 10953,
+          "hi30": 11037,
+          "hi40": 11131,
+          "hi50": 11237,
+          "hi60": 11363,
+          "hi70": 11519,
+          "hi80": 11728,
+          "hi90": 12075
+        }
+      ]
+    },
+    "deaths": {
+      "new": [
+        {
+          "lo90": 162,
+          "lo80": 179,
+          "lo70": 191,
+          "lo60": 202,
+          "lo50": 211,
+          "lo40": 220,
+          "lo30": 228,
+          "lo20": 236,
+          "lo10": 245,
+          "median": 253,
+          "hi10": 262,
+          "hi20": 271,
+          "hi30": 281,
+          "hi40": 292,
+          "hi50": 304,
+          "hi60": 318,
+          "hi70": 335,
+          "hi80": 358,
+          "hi90": 394
+        },
+        {
+          "lo90": 126,
+          "lo80": 143,
+          "lo70": 156,
+          "lo60": 167,
+          "lo50": 177,
+          "lo40": 187,
+          "lo30": 196,
+          "lo20": 205,
+          "lo10": 214,
+          "median": 224,
+          "hi10": 234,
+          "hi20": 245,
+          "hi30": 256,
+          "hi40": 269,
+          "hi50": 284,
+          "hi60": 301,
+          "hi70": 322,
+          "hi80": 352,
+          "hi90": 400
+        },
+        {
+          "lo90": 111,
+          "lo80": 130,
+          "lo70": 145,
+          "lo60": 157,
+          "lo50": 169,
+          "lo40": 180,
+          "lo30": 191,
+          "lo20": 202,
+          "lo10": 214,
+          "median": 226,
+          "hi10": 239,
+          "hi20": 252,
+          "hi30": 267,
+          "hi40": 283,
+          "hi50": 302,
+          "hi60": 325,
+          "hi70": 354,
+          "hi80": 393,
+          "hi90": 460
+        },
+        {
+          "lo90": 98,
+          "lo80": 118,
+          "lo70": 134,
+          "lo60": 148,
+          "lo50": 161,
+          "lo40": 174,
+          "lo30": 187,
+          "lo20": 200,
+          "lo10": 213,
+          "median": 227,
+          "hi10": 242,
+          "hi20": 259,
+          "hi30": 277,
+          "hi40": 297,
+          "hi50": 321,
+          "hi60": 349,
+          "hi70": 385,
+          "hi80": 436,
+          "hi90": 526
+        }
+      ],
+      "cumulative": [
+        {
+          "lo90": 4498,
+          "lo80": 4515,
+          "lo70": 4527,
+          "lo60": 4538,
+          "lo50": 4547,
+          "lo40": 4556,
+          "lo30": 4564,
+          "lo20": 4572,
+          "lo10": 4581,
+          "median": 4589,
+          "hi10": 4598,
+          "hi20": 4607,
+          "hi30": 4617,
+          "hi40": 4628,
+          "hi50": 4640,
+          "hi60": 4654,
+          "hi70": 4671,
+          "hi80": 4694,
+          "hi90": 4730
+        },
+        {
+          "lo90": 4640,
+          "lo80": 4673,
+          "lo70": 4696,
+          "lo60": 4717,
+          "lo50": 4735,
+          "lo40": 4752,
+          "lo30": 4768,
+          "lo20": 4785,
+          "lo10": 4801,
+          "median": 4818,
+          "hi10": 4835,
+          "hi20": 4853,
+          "hi30": 4872,
+          "hi40": 4893,
+          "hi50": 4917,
+          "hi60": 4946,
+          "hi70": 4980,
+          "hi80": 5026,
+          "hi90": 5100
+        },
+        {
+          "lo90": 4770,
+          "lo80": 4820,
+          "lo70": 4857,
+          "lo60": 4888,
+          "lo50": 4917,
+          "lo40": 4944,
+          "lo30": 4970,
+          "lo20": 4996,
+          "lo10": 5022,
+          "median": 5049,
+          "hi10": 5077,
+          "hi20": 5106,
+          "hi30": 5138,
+          "hi40": 5173,
+          "hi50": 5212,
+          "hi60": 5259,
+          "hi70": 5318,
+          "hi80": 5396,
+          "hi90": 5523
+        },
+        {
+          "lo90": 4889,
+          "lo80": 4958,
+          "lo70": 5009,
+          "lo60": 5054,
+          "lo50": 5094,
+          "lo40": 5133,
+          "lo30": 5171,
+          "lo20": 5209,
+          "lo10": 5246,
+          "median": 5286,
+          "hi10": 5326,
+          "hi20": 5368,
+          "hi30": 5415,
+          "hi40": 5468,
+          "hi50": 5526,
+          "hi60": 5597,
+          "hi70": 5683,
+          "hi80": 5802,
+          "hi90": 6000
+        }
+      ]
+    }
+  },
+  "validation": {
+    "passed": true,
+    "row_count": 16,
+    "header": [
+      "forecast_date",
+      "anchor_date",
+      "days_from_anchor",
+      "country",
+      "metric",
+      "type",
+      "horizon",
+      "horizon_date",
+      "lo90",
+      "lo80",
+      "lo70",
+      "lo60",
+      "lo50",
+      "lo40",
+      "lo30",
+      "lo20",
+      "lo10",
+      "median",
+      "hi10",
+      "hi20",
+      "hi30",
+      "hi40",
+      "hi50",
+      "hi60",
+      "hi70",
+      "hi80",
+      "hi90"
+    ],
+    "checks": [
+      "nonnegative ordered integer quantiles",
+      "16 unique metric/type/horizon rows",
+      "Sunday targets and 8/15/22/29 anchor leads",
+      "cumulative quantiles at least anchor and nondecreasing by horizon",
+      "+1 cumulative quantiles equal anchor plus +1 new quantiles"
+    ]
+  },
+  "output_csv": "forecasts/numbers/2026-10-13_full.csv"
+}

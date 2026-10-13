@@ -1,0 +1,3 @@
+Created the [forecast CSV](/work/forecasts/numbers/2026-10-13.csv) and [reasoning file](/work/reasoning/2026-10-13_numbers-forecast.md); all 16 rows were checked by hand.
+
+The anchor is **8,978 confirmed cases and 4,336 confirmed deaths on October 10, 2026**. Cumulative medians reach **10,873 cases and 5,250 deaths by November 8**, with widening, judgmentally calibrated intervals. These forecast reported confirmed counts only; the reasoning documents reporting uncertainty and the incomplete prior-forecast comparison.

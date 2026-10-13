@@ -1,0 +1,850 @@
+{
+  "forecast_date": "2026-10-13",
+  "issue_time": "2026-10-13T00:38:29Z",
+  "current_week_ending": "2026-10-11",
+  "cohort_start": "2026-10-05",
+  "anchor_date": "2026-10-10",
+  "anchors": {
+    "cases": 8978,
+    "deaths": 4336
+  },
+  "partial_week_increments": {
+    "cases": 375,
+    "deaths": 188
+  },
+  "observed_calendar_days": 6,
+  "illustrative_scales": {
+    "cases": 437.5,
+    "deaths": 219.33333333333334
+  },
+  "parameters": {
+    "cases": {
+      "routine_mean_days": 5.5,
+      "slow_mean_days": 24.0,
+      "slow_weight": 0.34,
+      "duration_log_sd": 0.6,
+      "slow_excess_log_sd": 0.42
+    },
+    "deaths": {
+      "routine_mean_days": 9.0,
+      "slow_mean_days": 34.0,
+      "slow_weight": 0.45999999999999996,
+      "duration_log_sd": 0.65,
+      "slow_excess_log_sd": 0.47
+    }
+  },
+  "prior_parameters": {
+    "cases": {
+      "routine_mean_days": 5.5,
+      "slow_mean_days": 23.0,
+      "slow_weight": 0.32,
+      "duration_log_sd": 0.6,
+      "slow_excess_log_sd": 0.42
+    },
+    "deaths": {
+      "routine_mean_days": 9.0,
+      "slow_mean_days": 32.0,
+      "slow_weight": 0.43,
+      "duration_log_sd": 0.65,
+      "slow_excess_log_sd": 0.47
+    }
+  },
+  "parameter_updates": {
+    "cases": {
+      "slow_mean_days_increment": 1.0,
+      "slow_weight_increment": 0.02
+    },
+    "deaths": {
+      "slow_mean_days_increment": 2.0,
+      "slow_weight_increment": 0.03
+    }
+  },
+  "rationales": {
+    "routine_mean_days": "Retain prior routine speed: sustained report throughput and strong reported-alert processing, but no linked delay data.",
+    "slow_mean_days": "Persistent access/reconciliation stream; modest increases for missing Ituri updates and geographic extension, with extra death delay for explicitly delayed community-death alerts.",
+    "slow_weight": "Modest +0.02/+0.03 judgment increments; surveillance completeness percentages are NOT converted into national confirmation probabilities.",
+    "duration_log_sd": "Retain broad prior multiplicative uncertainty because aggregate totals cannot identify reporting speed.",
+    "slow_excess_log_sd": "Retain independent uncertainty about the duration of persistent reporting disruption.",
+    "weight_loadings": "Positive congestion-speed association plus independent uncertainty; unmeasured and retained from prior.",
+    "occurrence_growth": "Flat central occurrence week, uncertain within-week slope; do not equate report-date trend with occurrence trend.",
+    "exponential_mixture": "Transparent two-stream continuous survival model; long tail has finite mean and no never-reported mass.",
+    "within_week_age": "Continuous occurrence time over the seven-day week, exponentially tilted by uncertain weekly log growth.",
+    "context_scale": "Illustration only: full-week equivalents from the observed cumulative increase over six calendar days; not cohort identification."
+  },
+  "constants": {
+    "n_scenarios": 100000,
+    "seed": 20261013,
+    "weight_congestion_logit_loading": 0.65,
+    "weight_independent_logit_sd": 0.45,
+    "occurrence_week_log_growth_mean": 0.0,
+    "occurrence_week_log_growth_sd": 0.35,
+    "median_balance_tolerance": 0.05,
+    "sensitivity_speed_factors": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "context_scale_assumption": "partial-week report throughput is quasi-stationary"
+  },
+  "metrics": {
+    "cases": {
+      "validation": {
+        "max_path_identity_error": 9.71445146547012e-17,
+        "median_identity_errors": [
+          0.02349132749051941,
+          0.032396845440159916,
+          0.034331753844330515,
+          0.03540655159446986
+        ],
+        "initially_missing_recovered_quantiles": {
+          "1": [
+            0.19478683865013624,
+            0.5103669132587964,
+            0.8511451017833171
+          ],
+          "2": [
+            0.3323568533551001,
+            0.7054437125055565,
+            0.9487991704654872
+          ],
+          "4": [
+            0.5088833814667401,
+            0.8569508655157043,
+            0.9913469846842148
+          ]
+        }
+      },
+      "central": {
+        "survival": [
+          0.6682421222406121,
+          0.3248586610364209,
+          0.19385109487221272,
+          0.13113617797901939,
+          0.09413139193129327
+        ],
+        "late": [
+          0.34338346120419116,
+          0.1310075661642082,
+          0.06271491689319333,
+          0.03700478604772611
+        ],
+        "pmf": [
+          0.3317578777593879,
+          0.34338346120419116,
+          0.1310075661642082,
+          0.06271491689319333,
+          0.03700478604772611,
+          0.09413139193129327
+        ]
+      },
+      "illustrative_counts": {
+        "initially_missing": 292.3559284802678,
+        "late": [
+          150.23026427683362,
+          57.315810196841085,
+          27.437776140772083,
+          16.189593895880176
+        ],
+        "after_four_weeks": 41.182483969940805
+      },
+      "sensitivity": {
+        "0.5": {
+          "survival": [
+            0.49655039163851655,
+            0.16249363642561604,
+            0.08168831876972067,
+            0.04487989161547716,
+            0.024989253694641212
+          ],
+          "late": [
+            0.3340567552129005,
+            0.08080531765589537,
+            0.03680842715424351,
+            0.01989063792083595
+          ],
+          "pmf": [
+            0.5034496083614834,
+            0.3340567552129005,
+            0.08080531765589537,
+            0.03680842715424351,
+            0.01989063792083595,
+            0.024989253694641212
+          ]
+        },
+        "1.0": {
+          "survival": [
+            0.6682421222406121,
+            0.3248586610364209,
+            0.19385109487221272,
+            0.13113617797901939,
+            0.09413139193129327
+          ],
+          "late": [
+            0.34338346120419116,
+            0.1310075661642082,
+            0.06271491689319333,
+            0.03700478604772611
+          ],
+          "pmf": [
+            0.3317578777593879,
+            0.34338346120419116,
+            0.1310075661642082,
+            0.06271491689319333,
+            0.03700478604772611,
+            0.09413139193129327
+          ]
+        },
+        "2.0": {
+          "survival": [
+            0.8046438171281391,
+            0.5318404273530851,
+            0.3730835651025479,
+            0.27663375697029396,
+            0.21484488539288601
+          ],
+          "late": [
+            0.27280338977505403,
+            0.1587568622505372,
+            0.09644980813225396,
+            0.06178887157740795
+          ],
+          "pmf": [
+            0.19535618287186085,
+            0.27280338977505403,
+            0.1587568622505372,
+            0.09644980813225396,
+            0.06178887157740795,
+            0.21484488539288601
+          ]
+        }
+      },
+      "prior_central": {
+        "survival": [
+          0.6605404189711985,
+          0.3112256083725201,
+          0.18027187648309184,
+          0.1191649655426453,
+          0.08403045011784442
+        ],
+        "late": [
+          0.3493148105986784,
+          0.13095373188942827,
+          0.06110691094044654,
+          0.03513451542480088
+        ],
+        "pmf": [
+          0.33945958102880147,
+          0.3493148105986784,
+          0.13095373188942827,
+          0.06110691094044654,
+          0.03513451542480088,
+          0.08403045011784442
+        ]
+      },
+      "quantiles": {
+        "unreported_this_week:0": {
+          "lo90": 0.3427882172986905,
+          "lo80": 0.4140664988914126,
+          "lo70": 0.46370714539324187,
+          "lo60": 0.5039979284282214,
+          "lo50": 0.5393682316296126,
+          "lo40": 0.5694660017995784,
+          "lo30": 0.5975668029534004,
+          "lo20": 0.6226866802334236,
+          "lo10": 0.6472460144135316,
+          "median": 0.67053579552361,
+          "hi10": 0.6936883354335306,
+          "hi20": 0.7159912721295387,
+          "hi30": 0.738063592066089,
+          "hi40": 0.7599656210106017,
+          "hi50": 0.7821390296778592,
+          "hi60": 0.8053915035156458,
+          "hi70": 0.8291876042111069,
+          "hi80": 0.856704043074322,
+          "hi90": 0.8905842955937441
+        },
+        "late_report_fraction:1": {
+          "lo90": 0.1696279575575533,
+          "lo80": 0.2064618441600192,
+          "lo70": 0.23201429215419653,
+          "lo60": 0.2517055257794271,
+          "lo50": 0.26795414727170525,
+          "lo40": 0.2816367318412768,
+          "lo30": 0.2931342492061209,
+          "lo20": 0.3030365548048119,
+          "lo10": 0.31176051039504554,
+          "median": 0.31953594323324996,
+          "hi10": 0.32633388972326915,
+          "hi20": 0.33254035156950523,
+          "hi30": 0.338393611133355,
+          "hi40": 0.34416793929860595,
+          "hi50": 0.34987766828678,
+          "hi60": 0.3557824204923948,
+          "hi70": 0.3621697226612673,
+          "hi80": 0.3696081168959735,
+          "hi90": 0.37964214231337007
+        },
+        "still_unreported_fraction:1": {
+          "lo90": 0.051436096900354875,
+          "lo80": 0.087821275326397,
+          "lo70": 0.11917735773260181,
+          "lo60": 0.14977068348168196,
+          "lo50": 0.17989838132305197,
+          "lo40": 0.20931091023490822,
+          "lo30": 0.2388625714056532,
+          "lo20": 0.2675031619300559,
+          "lo10": 0.29717514193517097,
+          "median": 0.3275085247998406,
+          "hi10": 0.35850293323207955,
+          "hi20": 0.3917712682572093,
+          "hi30": 0.4256071337256724,
+          "hi40": 0.461407945360184,
+          "hi50": 0.4997937622407981,
+          "hi60": 0.5415349333594233,
+          "hi70": 0.58739896828477,
+          "hi80": 0.6430291911334048,
+          "hi90": 0.7165172100273559
+        },
+        "late_report_fraction:2": {
+          "lo90": 0.03196876200572365,
+          "lo80": 0.04943503413525607,
+          "lo70": 0.06332164476036439,
+          "lo60": 0.07549285225011808,
+          "lo50": 0.0863056189917758,
+          "lo40": 0.09567105089602365,
+          "lo30": 0.10371071741730059,
+          "lo20": 0.11081635639169439,
+          "lo10": 0.11692053399913076,
+          "median": 0.12230921589605137,
+          "hi10": 0.12702992142885935,
+          "hi20": 0.13123720649800175,
+          "hi30": 0.135107586763933,
+          "hi40": 0.13881802502775697,
+          "hi50": 0.14253337792241988,
+          "hi60": 0.14632360110463963,
+          "hi70": 0.15019409358186137,
+          "hi80": 0.15450698249738798,
+          "hi90": 0.15998756382849555
+        },
+        "still_unreported_fraction:2": {
+          "lo90": 0.017910717491680904,
+          "lo80": 0.035595857253184295,
+          "lo70": 0.05284673115265826,
+          "lo60": 0.07052044156188059,
+          "lo50": 0.08936812477578335,
+          "lo40": 0.10820324993756833,
+          "lo30": 0.12845674715612226,
+          "lo20": 0.14937057759813213,
+          "lo10": 0.17197637487613113,
+          "median": 0.19629379095414873,
+          "hi10": 0.22163727979896752,
+          "hi20": 0.24961575883450152,
+          "hi30": 0.2799668124431017,
+          "hi40": 0.31358172777319576,
+          "hi50": 0.35078372137079916,
+          "hi60": 0.39399531856996434,
+          "hi70": 0.44275790516357444,
+          "hi80": 0.505069596797177,
+          "hi90": 0.5940016782068268
+        },
+        "late_report_fraction:3": {
+          "lo90": 0.01024145723662869,
+          "lo80": 0.0175048248533696,
+          "lo70": 0.02359989137325893,
+          "lo60": 0.029503044445822846,
+          "lo50": 0.03525241831713988,
+          "lo40": 0.04081605986399033,
+          "lo30": 0.04631196742111484,
+          "lo20": 0.051567635760415696,
+          "lo10": 0.056701550679419455,
+          "median": 0.06174143123918521,
+          "hi10": 0.06673921554609615,
+          "hi20": 0.07144492380792385,
+          "hi30": 0.0758258787443444,
+          "hi40": 0.07992926918552634,
+          "hi50": 0.08379083204469737,
+          "hi60": 0.08755305956066213,
+          "hi70": 0.09133252520472118,
+          "hi80": 0.09535406616244727,
+          "hi90": 0.10031861935600889
+        },
+        "still_unreported_fraction:3": {
+          "lo90": 0.007359548371770895,
+          "lo80": 0.017230776904264365,
+          "lo70": 0.028079986978654353,
+          "lo60": 0.039669704303138154,
+          "lo50": 0.05250885781912239,
+          "lo40": 0.06589576563704212,
+          "lo30": 0.0804482558217838,
+          "lo20": 0.09619858789402141,
+          "lo10": 0.1135260757664169,
+          "median": 0.13261745131079294,
+          "hi10": 0.1534629351327294,
+          "hi20": 0.1760702196078934,
+          "hi30": 0.20165166335124107,
+          "hi40": 0.2304668342250557,
+          "hi50": 0.263643225097809,
+          "hi60": 0.30288171591046664,
+          "hi70": 0.3500425412090259,
+          "hi80": 0.4119895699159701,
+          "hi90": 0.5036050771417248
+        },
+        "late_report_fraction:4": {
+          "lo90": 0.004199730284401545,
+          "lo80": 0.008345597602063163,
+          "lo70": 0.012074649609986205,
+          "lo60": 0.015570151379714885,
+          "lo50": 0.01907739647239914,
+          "lo40": 0.022580285145214936,
+          "lo30": 0.025977599411998113,
+          "lo20": 0.029476211350727026,
+          "lo10": 0.03291069984913725,
+          "median": 0.036568478851400014,
+          "hi10": 0.04024469678740936,
+          "hi20": 0.043996212353102394,
+          "hi30": 0.04791163720276444,
+          "hi40": 0.05168611845043293,
+          "hi50": 0.05558198333406812,
+          "hi60": 0.05937663686854381,
+          "hi70": 0.06315209474877263,
+          "hi80": 0.06721312615046285,
+          "hi90": 0.07199260177434304
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.003069035940080058,
+          "lo80": 0.008749786082798174,
+          "lo70": 0.015552028443271082,
+          "lo60": 0.02344446140313118,
+          "lo50": 0.0326216632100291,
+          "lo40": 0.042457255186664926,
+          "lo30": 0.05346439752952396,
+          "lo20": 0.06563820534794378,
+          "lo10": 0.07951679573601798,
+          "median": 0.09497417470925358,
+          "hi10": 0.1120235821558317,
+          "hi20": 0.1312720357894876,
+          "hi30": 0.1527775158492205,
+          "hi40": 0.17773815037711668,
+          "hi50": 0.20724397353388097,
+          "hi60": 0.24223161241112004,
+          "hi70": 0.2861314615292959,
+          "hi80": 0.3450451821952535,
+          "hi90": 0.435655814319076
+        }
+      }
+    },
+    "deaths": {
+      "validation": {
+        "max_path_identity_error": 9.71445146547012e-17,
+        "median_identity_errors": [
+          0.0038372183390464887,
+          0.024625160316410932,
+          0.03494020833914163,
+          0.039486491448174704
+        ],
+        "initially_missing_recovered_quantiles": {
+          "1": [
+            0.1095956138282041,
+            0.3537917371229985,
+            0.7467742534930001
+          ],
+          "2": [
+            0.2006520307309418,
+            0.5502620952961519,
+            0.8998917548245311
+          ],
+          "4": [
+            0.34207918078302607,
+            0.7457696891766825,
+            0.9766409702599173
+          ]
+        }
+      },
+      "central": {
+        "survival": [
+          0.7910490915958913,
+          0.5108080992290079,
+          0.35463503328763585,
+          0.2605646282463023,
+          0.19917898456705935
+        ],
+        "late": [
+          0.2802409923668834,
+          0.1561730659413721,
+          0.09407040504133357,
+          0.06138564367924293
+        ],
+        "pmf": [
+          0.20895090840410868,
+          0.2802409923668834,
+          0.1561730659413721,
+          0.09407040504133357,
+          0.06138564367924293,
+          0.19917898456705935
+        ]
+      },
+      "illustrative_counts": {
+        "initially_missing": 173.50343409003216,
+        "late": [
+          61.466190992469755,
+          34.25395912980761,
+          20.632775505732496,
+          13.463917846980616
+        ],
+        "after_four_weeks": 43.68659061504169
+      },
+      "sensitivity": {
+        "0.5": {
+          "survival": [
+            0.6509285954124496,
+            0.30759983076696906,
+            0.17768447708854918,
+            0.11220465796462552,
+            0.07317081869855283
+          ],
+          "late": [
+            0.34332876464548057,
+            0.1299153536784199,
+            0.06547981912392366,
+            0.03903383926607269
+          ],
+          "pmf": [
+            0.34907140458755037,
+            0.34332876464548057,
+            0.1299153536784199,
+            0.06547981912392366,
+            0.03903383926607269,
+            0.07317081869855283
+          ]
+        },
+        "1.0": {
+          "survival": [
+            0.7910490915958913,
+            0.5108080992290079,
+            0.35463503328763585,
+            0.2605646282463023,
+            0.19917898456705935
+          ],
+          "late": [
+            0.2802409923668834,
+            0.1561730659413721,
+            0.09407040504133357,
+            0.06138564367924293
+          ],
+          "pmf": [
+            0.20895090840410868,
+            0.2802409923668834,
+            0.1561730659413721,
+            0.09407040504133357,
+            0.06138564367924293,
+            0.19917898456705935
+          ]
+        },
+        "2.0": {
+          "survival": [
+            0.8844998869760051,
+            0.6975982962157776,
+            0.561320837046473,
+            0.46029536141154304,
+            0.38401067978388415
+          ],
+          "late": [
+            0.1869015907602275,
+            0.13627745916930467,
+            0.10102547563492992,
+            0.07628468162765889
+          ],
+          "pmf": [
+            0.11550011302399488,
+            0.1869015907602275,
+            0.13627745916930467,
+            0.10102547563492992,
+            0.07628468162765889,
+            0.38401067978388415
+          ]
+        }
+      },
+      "prior_central": {
+        "survival": [
+          0.7823821298191744,
+          0.4923430796070989,
+          0.3329804827820245,
+          0.23878427816162967,
+          0.1786494726205473
+        ],
+        "late": [
+          0.29003905021207554,
+          0.15936259682507437,
+          0.09419620462039485,
+          0.06013480554108236
+        ],
+        "pmf": [
+          0.21761787018082557,
+          0.29003905021207554,
+          0.15936259682507437,
+          0.09419620462039485,
+          0.06013480554108236,
+          0.1786494726205473
+        ]
+      },
+      "quantiles": {
+        "unreported_this_week:0": {
+          "lo90": 0.47337450828329747,
+          "lo80": 0.5540528546937697,
+          "lo70": 0.6057452599037193,
+          "lo60": 0.6457245990889471,
+          "lo50": 0.6784955710580057,
+          "lo40": 0.7061214100864144,
+          "lo30": 0.7305859856775944,
+          "lo20": 0.7524996042013444,
+          "lo10": 0.7729284436793246,
+          "median": 0.7913160380972568,
+          "hi10": 0.8088728623597414,
+          "hi20": 0.8257999201965244,
+          "hi30": 0.8421256229811035,
+          "hi40": 0.8575735092823631,
+          "hi50": 0.8728691631305399,
+          "hi60": 0.8882743872241882,
+          "hi70": 0.9045555266167119,
+          "hi80": 0.9219206320662993,
+          "hi90": 0.941908662209064
+        },
+        "late_report_fraction:1": {
+          "lo90": 0.10307673241895768,
+          "lo80": 0.13339873000830876,
+          "lo70": 0.15749777616142552,
+          "lo60": 0.17896833875502544,
+          "lo50": 0.19760525056836545,
+          "lo40": 0.21498544854723287,
+          "lo30": 0.23129305034067008,
+          "lo20": 0.24736178380705365,
+          "lo10": 0.26243423238939906,
+          "median": 0.27647433357817114,
+          "hi10": 0.29005592323141466,
+          "hi20": 0.302565651442432,
+          "hi30": 0.3141910843706276,
+          "hi40": 0.32511918324485695,
+          "hi50": 0.33532633466662176,
+          "hi60": 0.34502431107744647,
+          "hi70": 0.35436507733839884,
+          "hi80": 0.36438232454318065,
+          "hi90": 0.3768509950261648
+        },
+        "still_unreported_fraction:1": {
+          "lo90": 0.1202767399580609,
+          "lo80": 0.18667810035264407,
+          "lo70": 0.24048880409445242,
+          "lo60": 0.28842123095492556,
+          "lo50": 0.331261049082414,
+          "lo40": 0.370445618577675,
+          "lo30": 0.40810564159380125,
+          "lo20": 0.4441904906130387,
+          "lo10": 0.477644386914638,
+          "median": 0.5110044861800391,
+          "hi10": 0.5435444816100399,
+          "hi20": 0.5759703061823989,
+          "hi30": 0.6089723629586842,
+          "hi40": 0.6413248794926658,
+          "hi50": 0.6739938275723997,
+          "hi60": 0.7085581694772631,
+          "hi70": 0.7464197981901339,
+          "hi80": 0.7880724693459398,
+          "hi90": 0.838481147480554
+        },
+        "late_report_fraction:2": {
+          "lo90": 0.05855742270950305,
+          "lo80": 0.07780041122536098,
+          "lo70": 0.09085177888269563,
+          "lo60": 0.10093487010982025,
+          "lo50": 0.10930293394074919,
+          "lo40": 0.1161041020067894,
+          "lo30": 0.12184846063072792,
+          "lo20": 0.12689626823124112,
+          "lo10": 0.13129744569702947,
+          "median": 0.13529438181816136,
+          "hi10": 0.1389169835229587,
+          "hi20": 0.1422883973785357,
+          "hi30": 0.145585146048659,
+          "hi40": 0.1487432673660719,
+          "hi50": 0.1518927779855671,
+          "hi60": 0.15506171491924509,
+          "hi70": 0.15849891178828024,
+          "hi80": 0.16232689143711654,
+          "hi90": 0.16729229757660485
+        },
+        "still_unreported_fraction:2": {
+          "lo90": 0.04787734387967434,
+          "lo80": 0.0872170766692569,
+          "lo70": 0.12304610508629486,
+          "lo60": 0.15772229822414935,
+          "lo50": 0.19098975977454058,
+          "lo40": 0.2234548918257044,
+          "lo30": 0.2567592611227095,
+          "lo20": 0.2898107453115577,
+          "lo10": 0.32219387027901053,
+          "median": 0.35492216238451335,
+          "hi10": 0.38853595920237005,
+          "hi20": 0.42353277348894564,
+          "hi30": 0.46024605865441365,
+          "hi40": 0.49774901936512883,
+          "hi50": 0.5371134452020108,
+          "hi60": 0.5791037896713694,
+          "hi70": 0.6275820905857429,
+          "hi80": 0.682362251799424,
+          "hi90": 0.7525356473935733
+        },
+        "late_report_fraction:3": {
+          "lo90": 0.0237044600514844,
+          "lo80": 0.03669875631453967,
+          "lo70": 0.04689263945257469,
+          "lo60": 0.05492404218129784,
+          "lo50": 0.061601759140106335,
+          "lo40": 0.06737970447978142,
+          "lo30": 0.07206531660028623,
+          "lo20": 0.07620503463722082,
+          "lo10": 0.07990629698490197,
+          "median": 0.08312428917530199,
+          "hi10": 0.08603506112711336,
+          "hi20": 0.08866755161875085,
+          "hi30": 0.09118424373361071,
+          "hi40": 0.093697337803053,
+          "hi50": 0.09611641136025623,
+          "hi60": 0.09859203948316797,
+          "hi70": 0.10131142902455777,
+          "hi80": 0.1043084092827778,
+          "hi90": 0.10816461701905436
+        },
+        "still_unreported_fraction:3": {
+          "lo90": 0.022659631869446986,
+          "lo80": 0.04748637995332902,
+          "lo70": 0.07198420163997787,
+          "lo60": 0.09759088770533082,
+          "lo50": 0.12293803188653094,
+          "lo40": 0.1488180639978611,
+          "lo30": 0.17568301515908158,
+          "lo20": 0.20356619303342952,
+          "lo10": 0.23228655910229312,
+          "median": 0.2614828251864807,
+          "hi10": 0.29222746748637646,
+          "hi20": 0.32555143987271123,
+          "hi30": 0.361292077419681,
+          "hi40": 0.39841038586865785,
+          "hi50": 0.4389372187324142,
+          "hi60": 0.4837513707884552,
+          "hi70": 0.5362433961109521,
+          "hi80": 0.5984191494876618,
+          "hi90": 0.6803210955304675
+        },
+        "late_report_fraction:4": {
+          "lo90": 0.011046562362165795,
+          "lo80": 0.01914147862537509,
+          "lo70": 0.025852740426699296,
+          "lo60": 0.031724602488990276,
+          "lo50": 0.0370550570822961,
+          "lo40": 0.04186665948225485,
+          "lo30": 0.04620234693045078,
+          "lo20": 0.05013707327378203,
+          "lo10": 0.05364037444907028,
+          "median": 0.0568399606017318,
+          "hi10": 0.059619367952065475,
+          "hi20": 0.06217876589861543,
+          "hi30": 0.06454469289020114,
+          "hi40": 0.06677233596126134,
+          "hi50": 0.06902747971424777,
+          "hi60": 0.0712760620805257,
+          "hi70": 0.07362445816123768,
+          "hi80": 0.07625423184574305,
+          "hi90": 0.07954785951470393
+        },
+        "still_unreported_fraction:4": {
+          "lo90": 0.01133801479099728,
+          "lo80": 0.02759547745501984,
+          "lo70": 0.04508935869422952,
+          "lo60": 0.06405602401144089,
+          "lo50": 0.08365406802471792,
+          "lo40": 0.10473860734269827,
+          "lo30": 0.12657754206437904,
+          "lo20": 0.1496272651091928,
+          "lo10": 0.17486953666276772,
+          "median": 0.20009658147571588,
+          "hi10": 0.22775309237906663,
+          "hi20": 0.25795395639907903,
+          "hi30": 0.29163475714862824,
+          "hi40": 0.3271059496862968,
+          "hi50": 0.36676618100138275,
+          "hi60": 0.4109966113385698,
+          "hi70": 0.46433915068036286,
+          "hi80": 0.5295338322665595,
+          "hi90": 0.6192691047153439
+        }
+      }
+    }
+  },
+  "csv_validation": {
+    "rows": 18,
+    "exact_header": true,
+    "quantile_bounds_order_and_survival": true,
+    "three_decimal_fractions": true,
+    "rounded_median_identity_errors": {
+      "cases": [
+        0.02300000000000002,
+        0.03300000000000003,
+        0.03400000000000003,
+        0.035
+      ],
+      "deaths": [
+        0.0040000000000000036,
+        0.025000000000000022,
+        0.035999999999999976,
+        0.03999999999999998
+      ]
+    }
+  },
+  "input_sha256": {
+    "data/processed/DRC_numerical_data_daily.csv": "90e42680c7b4f3f281cb7f3184b8a072154e28e555b47d994bc78a93782b9875",
+    "data/processed/DRC_numerical_data_daily_metadata.json": "4e223242bb7da1b75fd6575d186248fec6f55a148dc89e84202fb224fe4f5db9",
+    "reasoning/2026-10-06_future-underreporting-full_v2.md": "f07eaf65a218136ca4b8ffad03111a9bcfb768163769e58a1af936c7bd3c6c93",
+    "prior_forecasts/future_underreporting/2026-10-06_full.csv": "5f8626d2a535b35c31f3176eb891d0fc7708e10c967356cfe7d14e8fda1b6e3c",
+    "prior_forecasts/future_underreporting/2026-10-06_full_v2.csv": "5f8626d2a535b35c31f3176eb891d0fc7708e10c967356cfe7d14e8fda1b6e3c",
+    "data/context-summaries/context_summary.json": "ad6613c57d9d6604d9cf5da0bac026c7615c52cd1add832638e2ed540078834d",
+    "data/npi-summaries/npi_summary.json": "cca9ec53da1f1387fd77ba3da08c1a23f383f1fe2f2f1e98e0cd738e8c2100b0",
+    "data/pharma-summaries/pharma_summary.json": "bfafe30c41cd9e3dc64a33cb722cbd3474a0f67dafcc5185c6d28afc488d4e28",
+    "data/spread-summaries/spread_summary.json": "0ea98963b9db75444633aa1b7c189c2d49762eec2dda3c8f6d8ae23220916473",
+    "data/web_research/acceptance_summary.json": "25bf13b38180a9d31f5978faeda3969a1cc193ed9254234991d2ce61e8bd5dea",
+    "data/web_research/effectiveness_summary.json": "568bf45197c00836c9c88567c0c47f3bbf8d99a4fefbec0c76e8b39e96794526",
+    "data/web_research/flexible_summary.json": "e023e0108becea801f5db37230cec443fc9399af518796d31fd94e5f53ab8acc",
+    "data/web_research/other_findings_summary.json": "4c79eb42904bc87c307bc17ca6215e1954eb38a1f75170c67833cb017a84c014",
+    "data/processed/README_bdbv2026_mobility_data.md": "5b7f17e5de82dffb98b1e75eba1ed0c50bfc059350fe6bd790545e9e62960d82",
+    "data/raw/bdbv2026_mobility_data/data/IDP/processed/idp__individuals__monthly.matrix.csv": "442be3a5bd3fabc658d265ff3e04f7488815ce9fb43fca0e5b6fbf2c0e357d31",
+    "data/raw/bdbv2026_mobility_data/data/IDP/processed/idp__individuals__static.matrix.csv": "809f25b3381a8ee2fb9416f5ffd2ac6d8158b9e9b365e92ad680d4967ebaaa07",
+    "data/raw/bdbv2026_mobility_data/data/IDP/processed/idp__individuals__weekly.matrix.csv": "9c08aa505f9f205e1ca3cdd913d2751a10ee52ab44ca0bf67155636dedb31c3d",
+    "data/raw/bdbv2026_mobility_data/data/cross-border-movements/processed/cross_border__poe_passengers__static.csv": "7e83eab4bd86f3ac58c890149a45a2ace738e79448fe97fa3fe6dfe544aa9b75",
+    "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__inflow_202604__static.matrix.csv": "72a0e86585af5ed113fa53791a68a67957ffe301505658f80ae7180961857661",
+    "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__inflow__static.matrix.csv": "588aef8de1360e5512e5aea9767ae20830e05e8acb64a06497ab926b3c544629",
+    "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__outflow_202604__static.matrix.csv": "070e8ae4d5baebead4238f41ee79b02af90d1c6aa7c41382eaf6b0374a3f70e3",
+    "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__outflow__static.matrix.csv": "588aef8de1360e5512e5aea9767ae20830e05e8acb64a06497ab926b3c544629",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.csv": "9b031ec6e593abe05f1cc59ca1091cad5c3b36d7179e30b6a204e37142bb903e",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.matrix.csv": "08791b93bfad2d82735a2b098c695506a8c50bbda37062bd05f280124927efa4",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.csv": "6c505228a764eec62a0817011d34c8569c4fb880a845cf53725ff3cecc6016d1",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.matrix.csv": "0777a56eeb0a29581f7088b535206b95fe5e834bbf8607cdcfb8a6dc76efa9bb",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.csv": "ae4ad69b33d8896b09f43ac6ab69723ef11d7c1ebed34df5e1a4a4b186ab8bc5",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.matrix.csv": "9d99dd1001780c07c54f9a6ea7d68a432dc6dcc1a2a2a1b939c8fbcc84bcce0b",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.csv": "360eb0b06bd13d142c1cb4fc2b7dd3efe42a6932213f08e8f3e7a3fd4910aee7",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.matrix.csv": "366362d5dbbfe7a06f1ba8a8f64861136262cdb18102c7ec2d606983d053ac54",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.csv": "c5f29515664a0b976679820371d11505f792bdaa56c6c3df68aa8de025ff00be",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.matrix.csv": "f2eb9f717c881025d0aa5ea50a0c3781b04b06b9c040c03386b3ee9777c40211",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.csv": "4728c7dc1a3e6728f6aefa981d2753ed70f7f384e801de2438007daf492d94af",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.matrix.csv": "a9a73706b5d474e0144dd9be76ac2981c44a03282c25ccbd6a8a581c3a83b4bc",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.csv": "bf796712a4cbe443d172ff5dd5e3dc86b048ad8730582f64a1543e4c87ba52b5",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.matrix.csv": "af13839fc93a48884dbf4821de077e661270bded8b39f1b51208b46bb4f51c21",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.csv": "cac6d092b9e7bbad4805e1dcb957c24c30b80f71eaafb76cbc1ae6187efa4a62",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.matrix.csv": "a926be85242db4df48d1de38e20fe4f900a07477d67a8ad5360f802da4d89e9e",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.csv": "45d9f7c53470760e5fd7e011119a0a6423535ace6d8364995f6ea469cf0d0fea",
+    "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.matrix.csv": "8463ade470beeb123d8a8a3219c596498c8ac7e324776bd4f50bbc4512fe68f0",
+    "data/raw/bdbv2026_mobility_data/data/osrm/processed/osrm__road_distance__static.matrix.csv": "429182b67d962015ca98d0a2ba5e5c428b442454ac2b456bcfdd9d7d0d9a0784",
+    "data/raw/bdbv2026_mobility_data/data/osrm/processed/osrm__travel_time__static.matrix.csv": "2bd1c4f1e172a84e558e6080b598ee2f0f22efcbe7b86fb28e82ced017b7565c"
+  },
+  "code_sha256": "e9d0e233679efe9260b9decf97c3b1dc9398b1181d89ac7715e2ad2fcfbb0644",
+  "csv_sha256": "db6afe2c5e2107392d098e0733b01fc887dc26407ab4f832c70c461e199e3038",
+  "python_version": "3.12.14 (main, Sep 19 2026, 01:05:48) [GCC 12.2.0]"
+}
