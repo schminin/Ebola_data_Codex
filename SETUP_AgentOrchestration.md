@@ -31,7 +31,7 @@ Directory layout created by this guide:
 /opt/pipeline/failed-runs      # local-only audit data from failed tasks
 /opt/pipeline/collector-venv   # deterministic collector environment
 /opt/codex-home                # one serialized host-side offline credential stream
-/opt/codex-auth/slot-01..06    # six independent online streams for Full forecasts
+/opt/codex-auth/slot-01..06    # Full forecast auth capacity; currently uses 01..04
 /opt/codex-auth/slot-07        # official NoLimitsAll forecast stream
 /opt/pip-cache/slot-01..07     # isolated online-container pip caches
 /var/lib/ebola-codex           # local run state and retry markers
@@ -268,10 +268,10 @@ rm -rf "$AUTH_BOOTSTRAP"
 
 A Python virtual environment does not isolate Codex authentication. Separate
 Docker containers isolate files and processes, but concurrent browser-authenticated
-jobs also need **distinct login caches**. Slots `01`–`06` are reserved for the
-six concurrent Full forecast agents. Slot `07` is reserved for the official
-NoLimitsAll forecast task, which runs inside the forecast phase with its own
-`no-limits` data setting.
+jobs also need **distinct login caches**. Slots `01`–`06` provide Full forecast
+capacity; the four scheduled Full tasks currently use slots `01`–`04`. Slot `07`
+is reserved for the official NoLimitsAll forecast task, which runs inside the
+forecast phase with its own `no-limits` data setting.
 
 Save as `/opt/pipeline/login-auth-slot.sh`:
 
@@ -397,8 +397,8 @@ UNIQUE_REFRESH_TOKENS="$(
 ```
 
 Each `auth.json` is used by only one serialized slot. Separate login caches avoid
-refresh-token rotation collisions between the six Full jobs, but they do not
-bypass account- or workspace-level concurrency and usage limits. A six-way live
+refresh-token rotation collisions between the four Full jobs, but they do not
+bypass account- or workspace-level concurrency and usage limits. A four-way live
 test remains mandatory.
 
 ## 4. Root-enforced offline permissions, small-state staging, and selective mounts
@@ -2793,13 +2793,13 @@ The agent can still read generic operating-system and tool files baked into the
 image, plus the minimal runtime paths permitted by Codex. The permission profile
 further restricts the task workspace and removes network access from
 model-launched commands. For Full forecast waves, the
-orchestrator creates six token bundles from six independently logged-in
-`auth.json` files, starts six online containers behind a common barrier, and
+orchestrator creates four token bundles from four independently logged-in
+`auth.json` files, starts four online containers behind a common barrier, and
 lets every container create a separate virtual environment.
 
 This layered design does not provide a mathematical guarantee against Linux
 kernel, Docker, Bubblewrap, or Codex vulnerabilities. It also does not guarantee
-that one ChatGPT account may execute six requests concurrently. Plan limits,
+that one ChatGPT account may execute four requests concurrently. Plan limits,
 workspace policy, rate limiting, laptop RAM/CPU, and short-lived access-token
 lifetime still apply.
 
@@ -2823,6 +2823,13 @@ remaining gaps.
 The forecast prompts are setting-specific: 3 repository-backed data settings × 6
 forecast tasks × 2 modes = 36 prompt files. The Step 1 evidence section of each
 forecast prompt lists only the inputs mounted for that data setting.
+
+The scheduled matrix selects only Numbers, Underreporting, LateReporting, and
+All: 3 settings × 4 tasks × 2 modes = 24 calls, plus NoLimitsAll = 25. The
+standalone TurningPoints and Spillover prompts remain installed but are not
+scheduled. The six setting-specific All calls and the NoLimitsAll call still
+produce all five forecast outputs. `FORECAST_TASKS` in the orchestrator controls
+execution, recovery, and publication requirements together.
 
 ```bash
 sudo find /opt/pipeline/agents -maxdepth 1 -type f -name 'Forecast*.md' -delete
@@ -3093,8 +3100,8 @@ The phase orchestrator implements:
 - Flexible in its own later phase, after the report summaries, so its bundle
   carries the completed shared web-research state together with the summaries
   generated from tonight's data;
-- six simultaneous Full forecast containers per data setting, using slots
-  `01`–`06` and sharing selected read-only input mounts;
+- four simultaneous Full forecast containers per data setting, using slots
+  `01`–`04` and sharing selected read-only input mounts;
 - all repository-only forecast agents sequentially after the Full waves;
 - NoLimitsAll as an official online forecast subtask with its own `no-limits`
   data setting and slot `07`;
@@ -3235,10 +3242,10 @@ RAW_REPORT_HELPER_NAMES = {
     "process.py",
 }
 SETTINGS = ("counts-only", "counts-report-summaries", "all-data")
+# Scheduled standalone tasks plus the combined forecast. Turning points and
+# spillover remain outputs of "all" and NoLimitsAll, without separate calls.
 FORECAST_TASKS = (
     "numbers",
-    "turning-points",
-    "spillover",
     "underreporting",
     "late-reporting",
     "all",
@@ -5643,8 +5650,8 @@ def write_forecast_recovery_manifest(
         "partial": bool(missing),
         "completed_subtasks": completed,
         "missing_subtasks": missing,
-        "full_forecast_concurrency": len(ONLINE_AUTH_SLOTS),
-        "full_forecast_auth_slots": list(ONLINE_AUTH_SLOTS),
+        "full_forecast_concurrency": len(ONLINE_AUTH_SLOTS[:len(FORECAST_TASKS)]),
+        "full_forecast_auth_slots": list(ONLINE_AUTH_SLOTS[:len(FORECAST_TASKS)]),
         "no_limits_auth_slot": NO_LIMITS_AUTH_SLOT,
         "no_limits_model_chain": [
             f"{model}:{effort}" for model, effort in NO_LIMITS_MODEL_CHAIN
@@ -6376,7 +6383,7 @@ NoLimitsAll skips Astra and begins its fallback chain with `gpt-5.6-sol:high`,
 then tries `gpt-5.6-terra:high` and `gpt-5.6-luna:high`. Set
 `CODEX_NO_LIMITS_MODEL_CHAIN` only if that explicit policy should change.
 
-After all 37 forecast tasks succeed, the phase revalidates the retained results,
+After all 25 forecast tasks succeed, the phase revalidates the retained results,
 commits them, and pushes automatically. Incomplete runs remain local and require
 explicit manual publication. To publish an older completed run or an inspected
 partial run without making any new model requests, use:
@@ -6654,10 +6661,10 @@ At 00:12 UTC:
    tree.
 5. After all normal summary sources are present on `main`, the forecast phase
    freezes one source commit and one issue time.
-6. For each data setting, all six Full agents start together in six containers.
+6. For each data setting, all four Full agents start together in four containers.
    They share the same read-only data mounts but have separate outputs, Codex
    homes, virtual environments, and authentication slots. The next setting
-   starts after that six-agent wave finishes.
+   starts after that four-agent wave finishes.
 7. Repository-only forecast agents run sequentially in offline containers. Each
    sees only its setting's selected data, its own non-Full prior reasoning file
    when available, and matching prior forecast outputs when available, and should
@@ -6669,7 +6676,7 @@ At 00:12 UTC:
    file and prior forecast outputs when they exist, and starts with
    `gpt-5.6-sol:high`, followed by Terra and Luna when fallback is needed.
 9. Each validated forecast result is copied immediately to
-   `/var/lib/ebola-codex/forecast-recovery/<run_id>/`. All 37 tasks must succeed
+   `/var/lib/ebola-codex/forecast-recovery/<run_id>/`. All 25 tasks must succeed
    before automatic publication. Incomplete runs remain local; inspect them and
    use `publish-forecast-recovery` explicitly to publish a partial run.
 
@@ -6996,7 +7003,7 @@ sudo jq -r '.readonly[].target' \
   | sort -u
 ```
 
-### 8f. Six-way Full forecast integration test
+### 8f. Four-way Full forecast integration test
 
 This test is required before relying on simultaneous production execution:
 
@@ -7011,7 +7018,7 @@ While it runs, inspect resource use:
 docker stats
 ```
 
-If the six containers are killed for memory pressure or the account returns
+If the four containers are killed for memory pressure or the account returns
 concurrency/rate errors, reduce per-container resources or temporarily restore
 serialized Full execution. Separate auth files prevent refresh-file races; they
 cannot override server-side limits.
@@ -7470,9 +7477,9 @@ sudo tail -20 /var/log/ebola-codex/auth-check.log
   from phase status records, even without task manifests or retained audits. It
   also recognizes the historical unexpected-file rejection in research logs.
   Inspect `/var/log/ebola-codex/<RUN_ID>-*.log` for the full error.
-- **Only one or two Full jobs start** — inspect the six slot status checks,
+- **Only one or two Full jobs start** — inspect the four active slot status checks,
   `auth-slot.txt`, Codex errors, and workspace rate limits. Distinct auth caches
-  prevent file-level collisions but do not guarantee six server-side slots.
+  prevent file-level collisions but do not guarantee four server-side slots.
 - **You see `failed-run audit retained` during model fallback** — that line is
   emitted for every failed attempt, even when the next retry or fallback model
   succeeds. Check the final workflow summary for `Failed tasks: none` and
@@ -7532,7 +7539,7 @@ sudo tail -20 /var/log/ebola-codex/auth-check.log
   dominated by outputs, transcripts, virtual environments, and pip caches. The
   report-summary selected-input view may copy only pending reports when `/tmp`
   and the checkout are on different filesystems.
-- **Docker jobs are killed** — six concurrent Full containers can require
+- **Docker jobs are killed** — four concurrent Full containers can require
   substantial memory. Reduce `CODEX_ONLINE_MEMORY` or `CODEX_OFFLINE_MEMORY`,
   install fewer libraries, or serialize the Full wave until the laptop is
   upgraded.
