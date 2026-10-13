@@ -328,7 +328,9 @@
       "Radio Okapi",
       "HumAngle",
       "X/Twitter",
-      "TopAfrica"
+      "TopAfrica",
+      "ABC News (AP)",
+      "Al Jazeera"
     ],
     "source_history": [
       {
@@ -366,6 +368,24 @@
         "date_published": "2026-10-01",
         "date_accessed": "2026-10-06",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www-cdn.abcnews.com/International/wireStory/ebola-creates-new-hot-spots-congo-responders-describe-137062715",
+        "date_published": "2026-10-07",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/10/11/ebola-spreads-in-eastern-drc-as-kenya-confirms-imported-case",
+        "date_published": "2026-10-11",
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -380,7 +400,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "mistrust blocking contact tracing and driving clandestine burials",
-    "acceptance_description": "Radio Okapi (20 July 2026), reporting on a study by the Congolese humanitarian NGO forum council CONAFOD-RDC, said false rumours circulating in Goma, refusal to take part in contact tracing and continued clandestine unsafe burials keep feeding transmission chains and are slowing the response; the network argued medical progress alone cannot defeat Ebola without genuine community engagement and urged direct funding to local structures. HumAngle (21 July 2026) reported misinformation fuelling resistance across North Kivu health zones including Katwa, Butembo, Beni and Musienene in Lubero territory, with civil society leaders reporting limited government involvement and urging community education campaigns. The IFRC's official X account (2 June 2026) independently listed reduced participation in contact tracing, alongside reluctance to seek treatment and to report symptoms, as a concrete consequence of misinformation and mistrust in DR Congo, saying that when fear spreads faster than facts outbreaks become harder to contain. TopAfrica (1 October 2026), relaying a WHO account dated 30 September, reported continued family reluctance to report ill relatives and responders having to build trust before investigating alerts. It did not quantify this reluctance or establish a change in its prevalence.",
+    "acceptance_description": "Radio Okapi (20 July 2026), reporting on a study by the Congolese humanitarian NGO forum council CONAFOD-RDC, said false rumours circulating in Goma, refusal to take part in contact tracing and continued clandestine unsafe burials keep feeding transmission chains and are slowing the response; the network argued medical progress alone cannot defeat Ebola without genuine community engagement and urged direct funding to local structures. HumAngle (21 July 2026) reported misinformation fuelling resistance across North Kivu health zones including Katwa, Butembo, Beni and Musienene in Lubero territory, with civil society leaders reporting limited government involvement and urging community education campaigns. The IFRC's official X account (2 June 2026) independently listed reduced participation in contact tracing, alongside reluctance to seek treatment and to report symptoms, as a concrete consequence of misinformation and mistrust in DR Congo, saying that when fear spreads faster than facts outbreaks become harder to contain. TopAfrica (1 October 2026), relaying a WHO account dated 30 September, reported continued family reluctance to report ill relatives and responders having to build trust before investigating alerts. It did not quantify this reluctance or establish a change in its prevalence. ABC News (AP), 7 October 2026, reported persistent denial in North Kivu and families' reluctance to report deaths, complicating surveillance. Al Jazeera (11 October 2026) reported rumour-driven noncooperation in Beni and Butembo.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -819,6 +839,15 @@
         "date_published": null,
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/nairobi/comments/1wyyf8q/ebola/",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -832,7 +861,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "'the disease is not real' denial narrative (MISINFORMATION)",
-    "acceptance_description": "MISINFORMATION - the following claims are false and are recorded because they are circulating, not because they are true. A recurring denial narrative that Ebola is not real is visible across several public social-media posts. KTN News Kenya's Facebook page (11 June 2026) shared a story headlined \"'No Ebola here': misinformation stalls DR Congo response\", saying distrust is spreading alongside the virus. An Al Jazeera English YouTube report from Bunia (2 July 2026) says some residents question whether the disease is genuine and that authorities are countering this through community volunteers, local transport workers and government billboards. An Al Jazeera Facebook video post (date not shown) reporting seven recovered patients leaving an Ebola treatment centre also states that authorities are \"battling claims the outbreak isn't real\". On the Facebook page of an international broadcaster (Arise News, 20 May 2026, post about more than 100 people quarantined in Uganda), a commenter asserted there is no virus, that it is not contagious, that people are being deliberately poisoned and that it is a population-control scheme tied to vaccines - a single conspiratorial comment on an international page rather than a local voice, and weighted accordingly. Search results also surfaced X posts relaying a TikTok video in which a woman said to be from DR Congo claimed Ebola exists only on social media; those posts could not be opened and are logged here as an unverified second-hand rumour rather than a confirmed signal. Additional social-media signal on a related but distinct sub-narrative: a prominent Congolese journalist's X account posted on 19 May 2026 (French) that the epidemic had spread to four health zones with cases in Butembo and Goma, and that the health minister publicly acknowledged the role of mystical beliefs in the spread - i.e. that part of the population attributes the deaths to witchcraft or a curse rather than to a virus. This is an official acknowledgement of the belief circulating, not an endorsement of it; the mystical explanation is false. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from 10 August 2026 reporting. Radio Okapi and Congo Quotidien (both 10 August 2026, French) carry an assessment by misinformation specialist Andre-Michel Essoungou that false information circulating in communities in North Kivu and Ituri is feeding mistrust, generating resistance to health interventions and delaying patients' care-seeking and hospitalisation; he frames restoring trust between the population and response teams as the central challenge for slowing transmission and recommends genuine dialogue with communities rather than top-down messaging, greater involvement of local and influential leaders, and verification of information by journalists and social-media users. Neither article gives incident counts or case figures. Earlier, NPR (29 May 2026) recorded three specific false claims in circulation - that Ebola is not real, that humanitarian workers are present for profit, and that aid groups are withholding medicines and vaccines that exist - with Africa CDC Director-General Jean Kaseya quoted saying people believe medicines and vaccines exist but are being withheld, while indicating this is a minority view. WHO AFRO/AIRA's public social-listening report for 16-31 May independently characterized false claims that the outbreak was invented, exaggerated, politically manipulated, or a means to attract funds as among the dominant DRC-centred narratives; it also recorded demand for transparency over figures and affected-area designations. The release aggregates multiple monitored posts and community-feedback channels, but supplies neither individual-post links nor belief prevalence. Older English-language public Reddit and LinkedIn reposts repeat the same magazine account of denial and mistrust in Ituri. These are amplification of one underlying report, not two independent community observations; their exact post dates were unavailable.",
+    "acceptance_description": "MISINFORMATION - the following claims are false and are recorded because they are circulating, not because they are true. A recurring denial narrative that Ebola is not real is visible across several public social-media posts. KTN News Kenya's Facebook page (11 June 2026) shared a story headlined \"'No Ebola here': misinformation stalls DR Congo response\", saying distrust is spreading alongside the virus. An Al Jazeera English YouTube report from Bunia (2 July 2026) says some residents question whether the disease is genuine and that authorities are countering this through community volunteers, local transport workers and government billboards. An Al Jazeera Facebook video post (date not shown) reporting seven recovered patients leaving an Ebola treatment centre also states that authorities are \"battling claims the outbreak isn't real\". On the Facebook page of an international broadcaster (Arise News, 20 May 2026, post about more than 100 people quarantined in Uganda), a commenter asserted there is no virus, that it is not contagious, that people are being deliberately poisoned and that it is a population-control scheme tied to vaccines - a single conspiratorial comment on an international page rather than a local voice, and weighted accordingly. Search results also surfaced X posts relaying a TikTok video in which a woman said to be from DR Congo claimed Ebola exists only on social media; those posts could not be opened and are logged here as an unverified second-hand rumour rather than a confirmed signal. Additional social-media signal on a related but distinct sub-narrative: a prominent Congolese journalist's X account posted on 19 May 2026 (French) that the epidemic had spread to four health zones with cases in Butembo and Goma, and that the health minister publicly acknowledged the role of mystical beliefs in the spread - i.e. that part of the population attributes the deaths to witchcraft or a curse rather than to a virus. This is an official acknowledgement of the belief circulating, not an endorsement of it; the mystical explanation is false. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from 10 August 2026 reporting. Radio Okapi and Congo Quotidien (both 10 August 2026, French) carry an assessment by misinformation specialist Andre-Michel Essoungou that false information circulating in communities in North Kivu and Ituri is feeding mistrust, generating resistance to health interventions and delaying patients' care-seeking and hospitalisation; he frames restoring trust between the population and response teams as the central challenge for slowing transmission and recommends genuine dialogue with communities rather than top-down messaging, greater involvement of local and influential leaders, and verification of information by journalists and social-media users. Neither article gives incident counts or case figures. Earlier, NPR (29 May 2026) recorded three specific false claims in circulation - that Ebola is not real, that humanitarian workers are present for profit, and that aid groups are withholding medicines and vaccines that exist - with Africa CDC Director-General Jean Kaseya quoted saying people believe medicines and vaccines exist but are being withheld, while indicating this is a minority view. WHO AFRO/AIRA's public social-listening report for 16-31 May independently characterized false claims that the outbreak was invented, exaggerated, politically manipulated, or a means to attract funds as among the dominant DRC-centred narratives; it also recorded demand for transparency over figures and affected-area designations. The release aggregates multiple monitored posts and community-feedback channels, but supplies neither individual-post links nor belief prevalence. Older English-language public Reddit and LinkedIn reposts repeat the same magazine account of denial and mistrust in Ituri. These are amplification of one underlying report, not two independent community observations; their exact post dates were unavailable. In a regional r/nairobi thread dated 6 October 2026, one English-language comment falsely denied Ebola in the DRC and substituted a poisoning explanation; other participants challenged the denial. This is a single misinformation claim in a Kenya-focused forum, not evidence that the specific claim is prevalent in affected Congolese communities. Exact comment dates, reach and momentum are unavailable.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -1154,6 +1183,15 @@
         "date_published": "2026-07-30",
         "date_accessed": "2026-08-12",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/neoliberal/comments/1wzayt9/kenya_confirms_first_case_of_ebola/",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1162,7 +1200,7 @@
     "starting_date": "2026-07-28",
     "end_date": null,
     "topic": "trust in Uganda's health ministry after the end-of-outbreak declaration",
-    "acceptance_description": "The Ugandan Ministry of Health's official X account posted on 28 July 2026 that 'Uganda is officially Ebola free', saying the last Ugandan national had been discharged and that, unlike previous outbreaks, the 2026 event arose from a fully documented importation with the source of infection identified, all confirmed cases epidemiologically linked, transmission chains reconstructed and all identified contacts placed in institutional quarantine. The replies surfaced in search extracts were mixed rather than uniformly celebratory. Supportive replies said Ebola had 'once again been defeated'. A critical reply accused Ugandan health officials of 'crying wolf' when nothing serious is happening in order to take money from taxpayers and donors, said they had done the same during COVID-19, and argued Uganda should never have been on the outbreak list at all - an unevidenced allegation about official motives, recorded because it is circulating and not because it is supported. Another reply urged that, alongside the celebration, attention go to helping businesses and affected families. Caveat: the post could not be opened directly (X returned HTTP 402 to the fetcher), so this rests on search-result extracts of the post and its replies obtained in two independent queries; reply volume, engagement and the balance between supportive and hostile replies are unknown. Signals residual distrust of the health ministry in Uganda even after a successful containment, which is relevant to compliance if a further importation occurs. Public r/Uganda threads add a supportive counter-signal: a 28 July post by a local subreddit account praised the Ministry of Health and response teams, described contact-tracing and epidemic-management performance as strong, and said life could return to normal outside border communities while those communities remained vigilant. A second r/Uganda post on 30 July framed the end-of-outbreak declaration as reassurance for tourism and confidence in Uganda's response; this was a travel-oriented account rather than a representative community sample. These are small, non-probability social signals and do not remove the mixed replies or the residual distrust noted above.",
+    "acceptance_description": "The Ugandan Ministry of Health's official X account posted on 28 July 2026 that 'Uganda is officially Ebola free', saying the last Ugandan national had been discharged and that, unlike previous outbreaks, the 2026 event arose from a fully documented importation with the source of infection identified, all confirmed cases epidemiologically linked, transmission chains reconstructed and all identified contacts placed in institutional quarantine. The replies surfaced in search extracts were mixed rather than uniformly celebratory. Supportive replies said Ebola had 'once again been defeated'. A critical reply accused Ugandan health officials of 'crying wolf' when nothing serious is happening in order to take money from taxpayers and donors, said they had done the same during COVID-19, and argued Uganda should never have been on the outbreak list at all - an unevidenced allegation about official motives, recorded because it is circulating and not because it is supported. Another reply urged that, alongside the celebration, attention go to helping businesses and affected families. Caveat: the post could not be opened directly (X returned HTTP 402 to the fetcher), so this rests on search-result extracts of the post and its replies obtained in two independent queries; reply volume, engagement and the balance between supportive and hostile replies are unknown. Signals residual distrust of the health ministry in Uganda even after a successful containment, which is relevant to compliance if a further importation occurs. Public r/Uganda threads add a supportive counter-signal: a 28 July post by a local subreddit account praised the Ministry of Health and response teams, described contact-tracing and epidemic-management performance as strong, and said life could return to normal outside border communities while those communities remained vigilant. A second r/Uganda post on 30 July framed the end-of-outbreak declaration as reassurance for tourism and confidence in Uganda's response; this was a travel-oriented account rather than a representative community sample. These are small, non-probability social signals and do not remove the mixed replies or the residual distrust noted above. An English-language r/neoliberal thread dated 6 October 2026 adds two distant comments expressing confidence in Uganda's earlier response. These are retrospective opinions from accounts of unverified residence, not new evidence of intervention effectiveness or current community compliance.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -2597,6 +2635,24 @@
         "date_published": "2026-10-02",
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/unusual_whales/comments/1x02ie6/kenya_confirms_its_first_ebola_death_as_the_ebola/",
+        "date_published": "2026-10-07",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/worldnews/comments/1wstpk1/ebola_infections_in_congo_rise_above_8000/",
+        "date_published": null,
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2605,7 +2661,7 @@
     "starting_date": "2026-10-02",
     "end_date": "2026-10-04",
     "topic": "distant blame and competing support after reported facility fire",
-    "acceptance_description": "English-language Reddit threads opened on 2-4 October 2026 show distant commenters blaming affected communities and sometimes favouring withdrawal of assistance. Other commenters defended continued support and challenged conflation of the reported Kigonze fire with community resistance, citing the article's military attribution. These are reactions across three threads about the same reporting, not independent incident evidence. Commenters' residence is unverified; no local acceptance trend or population prevalence is established.",
+    "acceptance_description": "English-language Reddit threads opened on 2-4 October 2026 show distant commenters blaming affected communities and sometimes favouring withdrawal of assistance. Other commenters defended continued support and challenged conflation of the reported Kigonze fire with community resistance, citing the article's military attribution. These are reactions across three threads about the same reporting, not independent incident evidence. Commenters' residence is unverified; no local acceptance trend or population prevalence is established. Additional English-language threads include similar blame and competing arguments for continued assistance: one opened on 7 October 2026 and another whose exact publication date was unavailable. Commenters refer to reported attacks on responders or facilities, without independently establishing those events. Exact comment dates are unavailable; these additions do not demonstrate a new local episode or changing acceptance.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -2645,6 +2701,15 @@
         "date_published": "2026-06-09",
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Kenya/comments/1tq1uyw/removed/",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2653,7 +2718,7 @@
     "starting_date": "2026-06-09",
     "end_date": "2026-06-10",
     "topic": "unsupported outbreak-for-funding allegation in Uganda discussion",
-    "acceptance_description": "MISINFORMATION / UNVERIFIED ALLEGATION: In an English-language r/Uganda travel thread dated 9 June 2026, one commenter alleged that authorities exaggerate outbreak reports to obtain WHO funds; a second reply on 10 June echoed suspicion of government and WHO financial motives. These unsupported allegations coexist with reassuring comments. Two replies in one thread do not establish independent corroboration, prevalence or actual refusal of measures. This is historical distrust, with commenters' residence unverified, not an October trend.",
+    "acceptance_description": "MISINFORMATION / UNVERIFIED ALLEGATION: In an English-language r/Uganda travel thread dated 9 June 2026, one commenter alleged that authorities exaggerate outbreak reports to obtain WHO funds; a second reply on 10 June echoed suspicion of government and WHO financial motives. These unsupported allegations coexist with reassuring comments. Two replies in one thread do not establish independent corroboration, prevalence or actual refusal of measures. This is historical distrust, with commenters' residence unverified, not an October trend. An additional historical r/Kenya thread dated 28 May 2026 contains a self-described Ugandan's similar unsupported allegation that outbreak publicity is exaggerated to obtain foreign funding. This corroborates the existence of the narrative in another thread, not its truth or prevalence; the exact comment date is unavailable.",
     "direction": "n/a",
     "confidence": "low"
   },
@@ -2684,6 +2749,291 @@
     "topic": "reported Toutou hostility toward a response team",
     "acceptance_description": "An older English-language public Reddit repost of local reporting describes a 9 June attack by residents on an Ebola response team in Toutou, Tsere grouping, Rwampara health zone. It reports a local leader condemning the attack and urging cooperation rather than hostility. This is second-hand reporting, not resident testimony or independently confirmed motive. The post's exact publication date is unavailable, and the described hostility must not be interpreted as a new October episode.",
     "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/09/ituri-12-jeunes-arretes-biakato-apres-des-incidents-visant-la-riposte-contre-ebola",
+        "date_published": "2026-10-09",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Mandima",
+      "Biakato"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "alleged threats against response teams in Biakato",
+    "acceptance_description": "Actualite.cd (9 October 2026), citing Mambasa's deputy administrator, reported that young people allegedly threatened and stoned a visiting response team in Biakato. A second source confirmed incidents and described mediation before a proposed intervention. The allegations do not quantify wider community resistance.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/08/actualite/sante/aucun-centre-de-traitement-debola-na-ferme-ses-portes-beni",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Beni treatment-centre closure rumour and public reassurance",
+    "acceptance_description": "Radio Okapi (8 October 2026) reported that Beni's response coordinator publicly denied viral social-media claims that treatment centres had stopped operating. He warned that the false reports could deepen mistrust and deter care-seeking; the article did not document an actual change in attendance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/09/actualite/sante/ebola-au-nord-kivu-leglise-anglicane-appelle-les-fideles-respecter-les",
+        "date_published": "2026-10-09",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Watalinga"
+    ],
+    "starting_date": "2026-10-08",
+    "end_date": "2026-10-08",
+    "topic": "Anglican leaders encourage cooperation in Watalinga",
+    "acceptance_description": "Radio Okapi (9 October 2026) reported that Anglican leaders at the 8 October assembly in Watalinga urged congregants to acknowledge Ebola, cooperate with health authorities and follow prevention advice. The archbishop described awareness work and warned against denial. No change in community adherence was measured.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/07/rdc-ebola-laisse-plus-de-1-900-enfants-orphelins-ou-separes-de-leurs-parents",
+        "date_published": "2026-10-07",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/08/actualite/societe/ebola-dans-lest-de-la-rdc-pres-de-2-000-enfants-devenus-orphelins",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "fear discouraging family care for outbreak-affected children",
+    "acceptance_description": "Actualite.cd (7 October 2026) and Radio Okapi (8 October 2026), both reporting UNICEF's account, said fear of infection sometimes deterred relatives from caring for children whose parents were hospitalised or had died. Neither article quantified refusal or established an acceptance trend. The reports share an institutional source.",
+    "direction": "n/a",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "The EastAfrican"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The EastAfrican",
+        "source_type": "news_outlet",
+        "url": "https://www.theeastafrican.co.ke/tea/sustainability/health/east-africa-disease-watch-queried-kenya-deals-with-ebola-scare-5626514",
+        "date_published": "2026-10-10",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Ugandan concern about transparency after a traveller transited",
+    "acceptance_description": "The EastAfrican (10 October 2026) reported some Ugandans' concern that authorities might withhold information to avoid travel bans, alongside health workers' requests for more information about the traveller's movements. This is reported suspicion, not evidence of concealment or a measured public-opinion trend.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "The EastAfrican"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The EastAfrican",
+        "source_type": "news_outlet",
+        "url": "https://www.theeastafrican.co.ke/tea/sustainability/health/east-africa-disease-watch-queried-kenya-deals-with-ebola-scare-5626514",
+        "date_published": "2026-10-10",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Democratic Republic of the Congo",
+      "Kenya"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "truck drivers seek inclusion in regional preparedness",
+    "acceptance_description": "The EastAfrican (10 October 2026) reported a drivers' association saying truckers had been inadequately involved in preparedness and wanted to participate as partners while transporting essential supplies. The article did not measure their compliance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/worldnews/comments/1wz4qwi/kenya_reports_firstever_ebola_death/",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/worldnews/comments/1wyxrz9/kenya_confirms_first_ebola_patient_came_from/",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "distant calls to exclude travellers from the DRC",
+    "acceptance_description": "Two English-language r/worldnews threads dated 6 October 2026 contain separate comments supporting blanket restrictions on people travelling from the DRC or Central Africa after news from Kenya. This is a small signal of exclusionary sentiment toward travellers from the affected region. The commenters' residence is unknown; these are distant reactions, not evidence of Ugandan or Congolese border compliance, enacted restrictions, or a population-wide trend.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Kenya/comments/1wyyhzg/ebolafrom_a_travellers_perspective/",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Kenya"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Ugandan traveller expresses caution and support for prevention",
+    "acceptance_description": "An English-language comment dated 6 October 2026 in a public r/Kenya travel thread describes a self-identified Ugandan traveller as startled by the news but still planning a trip to Kenya and encouraging vigilance and adherence to prevention advice. The comment was readable in the public search-indexed thread extract but was absent from the earlier snapshot returned by direct opening. Identity, residence and completion of the trip are unverified. This is one supportive anecdote, with no measurable change in acceptance or compliance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/nairobi/comments/1wyyf8q/ebola/",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Kenya"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unverified empty-coffin allegation in regional discussion",
+    "acceptance_description": "UNVERIFIED RUMOUR: In an English-language comment in an r/nairobi thread dated 6 October 2026, a participant alleged that a video showed Congolese residents attacking health personnel over an allegedly empty coffin and deceptive burial arrangements. No incident date, health zone or verifiable video source was supplied. This records one regional online allegation expressing distrust of responders, not an established event or proof of circulation among affected residents. The exact comment date, reach and momentum are unknown.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Kenya/comments/1tq1uyw/removed/",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Kenya"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "mixed regional acceptance of Uganda hosting patients from elsewhere",
+    "acceptance_description": "A public r/Kenya thread dated 28 May 2026 contains English-language objections to Uganda hosting Ebola patients from elsewhere alongside support for Ugandan health workers. A reply explicitly dated 31 May from a self-described Ugandan defends caring for fellow humans and rejects national rivalry as a reason to refuse assistance. These are a few historical regional comments; identities and residence are unverified. They show mixed attitudes to hosting patients, without demonstrating actual admission policy, community behaviour or October acceptance.",
+    "direction": "mixed",
     "confidence": "low"
   }
 ]

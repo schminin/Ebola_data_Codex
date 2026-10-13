@@ -1986,5 +1986,212 @@
     "finding_description": "An older English-language Reddit repost of local reporting describes an attack on a response team in Toutou, Rwampara health zone, on 9 June. It says a responder was briefly abducted and threatened before security personnel secured their release. This distinct incident is reported second-hand; no independent corroboration or subsequent outcome beyond release was found. The post's exact publication date is unavailable, and it is not a newly reported October event.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/09/ituri-12-jeunes-arretes-biakato-apres-des-incidents-visant-la-riposte-contre-ebola",
+        "date_published": "2026-10-09",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Mandima",
+      "Biakato"
+    ],
+    "starting_date": "2026-10-08",
+    "end_date": "2026-10-08",
+    "topic": "Biakato arrests after alleged attacks on response teams",
+    "finding_description": "Actualite.cd (9 October 2026) reported that 12 young people were arrested in Biakato on 8 October over alleged threats and stone-throwing against Ebola responders, citing Mambasa's deputy administrator. The article reported accusations and pending judicial accountability, not convictions.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/09/ituri-12-jeunes-arretes-biakato-apres-des-incidents-visant-la-riposte-contre-ebola",
+        "date_published": "2026-10-09",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Irumu",
+      "Mungamba"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Mungamba convictions following anti-response protests",
+    "finding_description": "Actualite.cd (9 October 2026) reported that three defendants received 30-month sentences for inciting disobedience following protests against the Ebola response in Mungamba. Two other defendants were acquitted of theft and malicious destruction for insufficient evidence. The defence intended to appeal; the article gave no exact judgment date.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/08/ebola-7-millions-deuros-supplementaires-de-la-france-pour-appuyer-la-riposte",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "France"
+    ],
+    "starting_date": "2026-10-06",
+    "end_date": "2026-10-06",
+    "topic": "additional French response funding announced in October",
+    "finding_description": "Actualite.cd (8 October 2026) reported Foreign Minister Jean-Noël Barrot's 6 October announcement of an additional EUR 7 million, bringing France's stated annual support to EUR 23 million. The article described funding to be mobilised and did not establish disbursement.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/12/actualite/sante/lonu-appelle-ne-pas-sacrifier-laide-humanitaire-au-profit-de-la-riposte",
+        "date_published": "2026-10-12",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-10-12",
+    "end_date": "2026-10-12",
+    "topic": "appeal to protect wider humanitarian funding during Ebola response",
+    "finding_description": "Radio Okapi (12 October 2026) reported UN humanitarian coordinator Damien Mama's warning that financing the Ebola response should not displace assistance for conflict-affected and hungry populations. The outlet reported a USD 1 billion gap in the wider humanitarian response plan. This was an appeal, not a confirmed diversion of funds.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/07/rdc-ebola-laisse-plus-de-1-900-enfants-orphelins-ou-separes-de-leurs-parents",
+        "date_published": "2026-10-07",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/08/actualite/societe/ebola-dans-lest-de-la-rdc-pres-de-2-000-enfants-devenus-orphelins",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu"
+    ],
+    "starting_date": null,
+    "end_date": "2026-09-28",
+    "topic": "children orphaned or separated during the outbreak",
+    "finding_description": "Actualite.cd (7 October 2026), citing UNICEF, reported more than 1,900 children orphaned or separated from parents or guardians in Ituri and North Kivu as of 28 September. It stressed that coverage was limited to supported areas and could understate the total. Radio Okapi (8 October 2026) reported the same combined categories; the figure must not be interpreted as orphanhood alone.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/07/rdc-ebola-laisse-plus-de-1-900-enfants-orphelins-ou-separes-de-leurs-parents",
+        "date_published": "2026-10-07",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/08/actualite/societe/ebola-dans-lest-de-la-rdc-pres-de-2-000-enfants-devenus-orphelins",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported UNICEF humanitarian funding gap amid child-protection needs",
+    "finding_description": "Actualite.cd (7 October 2026) and Radio Okapi (8 October 2026), both citing UNICEF, reported USD 40 million mobilised against USD 113 million required for its response in DR Congo. The articles linked the shortfall to child-protection needs but did not establish that this entire budget was exclusively for Ebola.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "The EastAfrican"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The EastAfrican",
+        "source_type": "news_outlet",
+        "url": "https://www.theeastafrican.co.ke/tea/sustainability/health/east-africa-disease-watch-queried-kenya-deals-with-ebola-scare-5626514",
+        "date_published": "2026-10-10",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Kenya",
+      "Uganda",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "transporters report no major disruption while warning about border costs",
+    "finding_description": "The EastAfrican (10 October 2026) reported transporters' concern that poorly coordinated border controls could delay cargo and increase costs. The Kenya Transporters Association said operators had not experienced significant difficulties. These are reported concerns, not measured losses or this agent's forecast.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

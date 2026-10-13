@@ -2351,5 +2351,221 @@
     "date_published": null,
     "date_accessed": "2026-10-06",
     "query_timestamp": "2026-10-06T00:22:06Z"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://www-cdn.abcnews.com/International/wireStory/ebola-creates-new-hot-spots-congo-responders-describe-137062715",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/10/11/ebola-spreads-in-eastern-drc-as-kenya-confirms-imported-case",
+    "date_published": "2026-10-11",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "RTNC",
+    "url": "https://rtnc.cd/rdc-ebola-62-nouveaux-cas-confirmes-et-30-deces-enregistres-en-24-heures/",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo News",
+    "url": "https://congotvnews.com/news/dr-congo-ebola-cross-border-risk",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The EastAfrican",
+    "url": "https://www.theeastafrican.co.ke/tea/sustainability/health/east-africa-disease-watch-queried-kenya-deals-with-ebola-scare-5626514",
+    "date_published": "2026-10-10",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/08/actualite/societe/ebola-dans-lest-de-la-rdc-pres-de-2-000-enfants-devenus-orphelins",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/12/actualite/sante/lonu-appelle-ne-pas-sacrifier-laide-humanitaire-au-profit-de-la-riposte",
+    "date_published": "2026-10-12",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/08/actualite/sante/aucun-centre-de-traitement-debola-na-ferme-ses-portes-beni",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/09/actualite/sante/ebola-au-nord-kivu-leglise-anglicane-appelle-les-fideles-respecter-les",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/09/ituri-12-jeunes-arretes-biakato-apres-des-incidents-visant-la-riposte-contre-ebola",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/08/ebola-7-millions-deuros-supplementaires-de-la-france-pour-appuyer-la-riposte",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/07/rdc-ebola-laisse-plus-de-1-900-enfants-orphelins-ou-separes-de-leurs-parents",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Majuu254/comments/1x0pke1/kenyas_first_ebola_death/",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "LinkedIn",
+    "url": "https://www.linkedin.com/posts/africacdc_special-briefing-on-ebola-outbreak-response-activity-7513574757628264448-DSux",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Newsletters/comments/1tygy1t/news_updates_from_africa_beyond_june_2026/",
+    "date_published": "2026-06-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Kenya/comments/1wyxigo/ebola_in_kenya_im_scared/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/anime_titties/comments/1x0bqrh/kenyas_first_ebola_case_ten_people_quarantined_as/",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Opportunities_Kenya/comments/1wzp7g1/who_warns_kenya_against_lockdown_following/",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/unusual_whales/comments/1x02ie6/kenya_confirms_its_first_ebola_death_as_the_ebola/",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/nairobi/comments/1wyyf8q/ebola/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/AfricaTravel/comments/1wzx1m5/travelling_to_kenya_in_october_26/",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Kenya/comments/1wyyhzg/ebolafrom_a_travellers_perspective/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Kenya/comments/1tq1uyw/removed/",
+    "date_published": "2026-05-28",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/worldnews/comments/1wz4qwi/kenya_reports_firstever_ebola_death/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/neoliberal/comments/1wzayt9/kenya_confirms_first_case_of_ebola/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/worldnews/comments/1wstpk1/ebola_infections_in_congo_rise_above_8000/",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/worldnews/comments/1wyxrz9/kenya_confirms_first_ebola_patient_came_from/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
   }
 ]
