@@ -217,6 +217,15 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "ECDC",
+        "source_type": "institutional",
+        "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-very-low-following-fourth-imported-ebola-case-europe",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -228,7 +237,7 @@
     "end_date": null,
     "topic": "ECDC threat assessment for EU/EEA",
     "domain": "institutional",
-    "flexible_description": "ECDC Threat Assessment Brief of 21 May 2026 assessed the overall risk of Bundibugyo virus for the general population in the EU/EEA as very low; the likelihood of infection for travellers and residents in affected areas who adhere to precautions as low; and the risk of secondary transmission within the EU/EEA as very low, on the expectation of prompt case identification and isolation. ECDC referenced the 2013-2016 West African outbreak as the comparative baseline, noting that only a small number of imported cases reached Europe then, and gave no quantitative travel-volume or importation-probability estimate. Recommendations covered healthcare-worker IPC training, strengthened diagnostic capacity via EU reference laboratories, traveller awareness and symptom monitoring, and exit screening in affected regions. In its Weekly Communicable Disease Threats Report for week 27 (27 June - 3 July 2026) ECDC restated that, given gaps in epidemiological information and limited follow-up of contacts, the outbreak is likely larger than currently reported; it assessed the likelihood of infection as low for EU/EEA people living in or travelling to affected areas and very low for people living in the EU/EEA, and separately assessed the risk of Bundibugyo virus transmission through substances of human origin (blood, tissues, cells) in the EU/EEA as very low. ECDC also stated that exit screening in affected countries contributes to risk reduction but cannot fully prevent exportation because absence of symptoms at departure does not exclude later onset. As of the ECDC outbreak page last updated 10 August 2026, ECDC still assesses the likelihood of infection for people living in the EU/EEA as very low while noting remaining surveillance gaps; ECDC published practical preparedness guidance on 18 June 2026 together with laboratory guidance and diagnostic protocols, communication materials for healthcare professionals, airlines and airport staff, and patient-management pathways, and continues weekly Communicable Disease Threats Reports (most recent at access: week 32, 1-7 August 2026), with the next epidemiological update scheduled for 11 August 2026.",
+    "flexible_description": "ECDC Threat Assessment Brief of 21 May 2026 assessed the overall risk of Bundibugyo virus for the general population in the EU/EEA as very low; the likelihood of infection for travellers and residents in affected areas who adhere to precautions as low; and the risk of secondary transmission within the EU/EEA as very low, on the expectation of prompt case identification and isolation. ECDC referenced the 2013-2016 West African outbreak as the comparative baseline, noting that only a small number of imported cases reached Europe then, and gave no quantitative travel-volume or importation-probability estimate. Recommendations covered healthcare-worker IPC training, strengthened diagnostic capacity via EU reference laboratories, traveller awareness and symptom monitoring, and exit screening in affected regions. In its Weekly Communicable Disease Threats Report for week 27 (27 June - 3 July 2026) ECDC restated that, given gaps in epidemiological information and limited follow-up of contacts, the outbreak is likely larger than currently reported; it assessed the likelihood of infection as low for EU/EEA people living in or travelling to affected areas and very low for people living in the EU/EEA, and separately assessed the risk of Bundibugyo virus transmission through substances of human origin (blood, tissues, cells) in the EU/EEA as very low. ECDC also stated that exit screening in affected countries contributes to risk reduction but cannot fully prevent exportation because absence of symptoms at departure does not exclude later onset. On 1 October 2026, after a fourth outbreak-linked case was imported into Europe by medical evacuation, ECDC maintained its assessment that risk to the European general population was very low; it stated that all four European importations were associated with medical or humanitarian work in affected areas and that this occupational exposure pattern did not change its general-population assessment.",
     "direction": null,
     "confidence": "high"
   },
@@ -270,7 +279,8 @@
   },
   {
     "source": [
-      "INRB-UMIE GitHub (BDBV2026-Data)"
+      "INRB-UMIE GitHub (BDBV2026-Data)",
+      "INRB-UMIE GitHub (BDBV2026-Epidemic_Dashboard)"
     ],
     "source_history": [
       {
@@ -281,6 +291,15 @@
         "date_published": null,
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "INRB-UMIE GitHub (BDBV2026-Epidemic_Dashboard)",
+        "source_type": "dataset",
+        "url": "https://github.com/INRB-UMIE/BDBV2026-Epidemic_Dashboard",
+        "date_published": null,
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -290,7 +309,7 @@
     "end_date": null,
     "topic": "INRB-UMIE open data repository and dashboard",
     "domain": "data-source",
-    "flexible_description": "Open GitHub repository BDBV2026-Data maintained by INRB/INOHA Kinshasa and INSP, with contributions from Africa CDC, WHO, Northeastern University and the University of Oxford. It aggregates: DRC health-zone shapefiles; daily case/death counts and contact-tracing metrics transcribed from INSP situation reports; processed linelist and operational response data; mobility layers (OSRM road travel times, IOM cross-border movement and internal relocations, Flowminder mobile-phone relocation estimates); and demographic layers (WorldPop population, GRID3/Healthsites.io health-facility locations, socioeconomic indices, urbanisation classification, GDP per capita). Files follow a `<dataset>__<metric>__<resolution>.{csv|matrix.csv}` naming convention with ISO 8601 date columns and origin-destination matrices. The repository rebuilds automatically via CI; the latest build shown at access was 27 July 2026 10:42:29 UTC. Code is MIT-licensed; third-party data retain original licences. A companion interactive dashboard exists at https://inrb-umie.github.io/BDBV2026-Epidemic_Dashboard/ and a sister repository at https://github.com/INRB-UMIE/Ebola_DRC_2026.",
+    "flexible_description": "Open GitHub repository BDBV2026-Data maintained by INRB/INOHA Kinshasa and INSP, with contributions from Africa CDC, WHO, Northeastern University and the University of Oxford. It aggregates DRC health-zone geometry, epidemiological series, mobility layers (including IOM and Flowminder products), demographic layers and contextual data in documented machine-readable formats and rebuilds through continuous integration. Its companion public dashboard and source repository expose four populated views: a current health-zone map, national/provincial/health-zone epidemiological trends, health-zone spatial-risk rankings, and public-health context. Dashboard rebuilds are triggered by data releases and processed-data updates. The maintainers label the epidemiological data preliminary and subject to ongoing analysis; code is MIT-licensed while third-party data retain their original licences.",
     "direction": null,
     "confidence": "high"
   },
@@ -1484,7 +1503,8 @@
   },
   {
     "source": [
-      "Preprints.org"
+      "Preprints.org",
+      "Viruses (MDPI)"
     ],
     "source_history": [
       {
@@ -3082,6 +3102,15 @@
         "date_published": "2026-08-18",
         "date_accessed": "2026-09-01",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Viruses (MDPI)",
+        "source_type": "literature",
+        "url": "https://www.mdpi.com/1999-4915/18/10/1104",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-13",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3091,9 +3120,9 @@
     "end_date": "2027-01-14",
     "topic": "six-month conditional scenario projections",
     "domain": "literature",
-    "flexible_description": "A non-peer-reviewed Preprints.org analysis posted 18 August 2026 projected conditional DRC cumulative totals six months from its 14 July data cutoff. Its rapid-containment logistic scenario was 2,624 cases (bootstrap 95% interval 2,446-2,980), a Gompertz moderate-deceleration scenario was 3,942 (3,519-4,668), and continuation of recent absolute incidence gave 10,839; the latter was explicitly not model-based. The authors present these as planning bounds, not deterministic predictions, and report that earlier Gompertz forecasts consistently under-predicted subsequent observations by 5.7-27.0%, so structural uncertainty remains substantial.",
+    "flexible_description": "The analysis first posted as a Preprints.org manuscript on 18 August 2026 was published in the peer-reviewed journal Viruses on 6 October with revised conditional six-month scenarios from a 14 July cutoff. By 14 January 2027, the published logistic saturation scenario was approximately 2,435 cumulative cases (residual-bootstrap 95% range 2,182-2,722), the Gompertz deceleration scenario approximately 3,508 (3,049-4,110), and continuation of the recent absolute increase 10,839. The authors state that these are highly uncertain planning scenarios rather than final-size predictions; the saturating models were already below the observed total at the forecast origin, and Gompertz fits underpredicted the subsequently reported total in four temporal checks.",
     "direction": null,
-    "confidence": "low"
+    "confidence": "med"
   },
   {
     "source": [
@@ -3116,6 +3145,15 @@
         "url": "https://dtm.iom.int/reports/drc-ituri-population-flow-monitoring-dashboard-context-ebola-virus-disease-evd-response-2",
         "date_published": "2026-09-25",
         "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/reports/drc-ituri-population-flow-monitoring-dashboard-context-ebola-virus-disease-evd-response-1",
+        "date_published": null,
+        "date_accessed": "2026-10-13",
         "language": "en"
       }
     ],
@@ -3560,7 +3598,8 @@
   {
     "source": [
       "Africa CDC",
-      "US Department of State (via G20 Information Centre)"
+      "US Department of State (via G20 Information Centre)",
+      "Office of the Prime Minister, DR Congo"
     ],
     "source_history": [
       {
@@ -3580,6 +3619,15 @@
         "date_published": "2026-09-30",
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Office of the Prime Minister, DR Congo",
+        "source_type": "institutional",
+        "url": "https://www.primature.gouv.cd/2026/10/08/reunion-du-g20-sur-ebola-29-milliards-usd-mobilises-judith-suminwa-appelle-a-transformer-les-engagements-en-actions-concretes/",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -3588,11 +3636,127 @@
       "Africa"
     ],
     "starting_date": "2026-09-23",
-    "end_date": "2026-09-30",
+    "end_date": "2026-10-08",
     "topic": "G20-plus response-financing commitments",
     "domain": "economic",
-    "flexible_description": "Africa CDC's 24 September account of the 23 September G20-plus Ebola meeting published a funder table totalling US$2.997 billion in cash and in-kind commitments, including US$887 million from the United States, US$568 million from the EU/European Commission, US$433 million from the World Bank, US$221 million from the Pandemic Fund and US$110 million from African countries. Africa CDC explicitly distinguishes commitments from disbursements and said it would strengthen its Financial Tracking Mechanism to follow commitments, disbursements, expenditures, implementation locations and results. A 30 September US Department of State chair's statement used a narrower accounting frame, reporting more than US$470 million in new commitments and more than US$2 billion in total global pledges since May; it itemised, among others, a new US$267 million US package and US$90 million from the World Bank. The differing totals are preserved as published and appear to reflect different cutoffs or accounting scopes rather than verified cash delivered.",
+    "flexible_description": "Africa CDC's 24 September account of the 23 September G20-plus Ebola meeting published a funder table totalling US$2.997 billion in cash and in-kind commitments, including US$887 million from the United States, US$568 million from the EU/European Commission, US$433 million from the World Bank, US$221 million from the Pandemic Fund and US$110 million from African countries. Africa CDC explicitly distinguishes commitments from disbursements and said it would strengthen its Financial Tracking Mechanism to follow commitments, disbursements, expenditures, implementation locations and results. A 30 September US Department of State chair's statement used a narrower accounting frame, reporting more than US$470 million in new commitments and more than US$2 billion in total global pledges since May. In an 8 October French-language account, the DRC Prime Minister's office said the government had already disbursed US$50 million from its own resources and reported an updated need for more than US$1.4 billion in additional financing. The differing totals are preserved as published and appear to reflect different cutoffs, accounting scopes, and the distinction between commitments and cash delivered.",
     "direction": "pledged financing increased sharply; disbursement remains unresolved",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Uganda Ministry of Water and Environment"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Uganda Ministry of Water and Environment",
+        "source_type": "institutional",
+        "url": "https://mwe.go.ug/publications/meteorological/seasonal/september-to-december-sond-2026-climate-outlook",
+        "date_published": "2026-09-10",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Rwenzori",
+      "Bundibugyo District",
+      "Kasese",
+      "Ntoroko",
+      "Kabarole",
+      "Bunyangabu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Uganda September-December 2026 seasonal rainfall outlook",
+    "domain": "environmental",
+    "flexible_description": "Uganda's Ministry of Water and Environment September-December 2026 seasonal outlook forecasts near-normal to above-normal rainfall in the Rwenzori sub-region, including Bundibugyo, Kasese, Ntoroko, Kabarole and Bunyangabu districts. It states that isolated rains were expected through mid-to-late September, followed by steadier rains peaking in late October to November and likely extending into January 2027. The national outlook also identifies the Rwenzori sub-region as susceptible to flooding during the season; it does not quantify any effect on Ebola transmission.",
+    "direction": "wetter seasonal conditions extending into January 2027",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "ACLED"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ACLED",
+        "source_type": "other",
+        "url": "https://acleddata.com/expert-comment/why-are-tensions-escalating-displacement-camp-eastern-drc",
+        "date_published": null,
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "Bunia",
+      "Kigonze",
+      "Mudzipela"
+    ],
+    "starting_date": "2026-09-23",
+    "end_date": "2026-09-23",
+    "topic": "Kigonze camp conflict-driven displacement pressure",
+    "domain": "humanitarian",
+    "flexible_description": "ACLED reports that on 23 September 2026 Congolese armed forces burned shelters at Kigonze internally displaced persons camp in Mudzipela, Bunia, after unrest linked to the detention of 24 residents. ACLED states that one displaced person was killed, others were injured, and many residents left after shelters were destroyed. The camp hosted about 20,000 internally displaced people and, at publication, its immediate area had not recorded Ebola cases; the report does not quantify how many people departed.",
+    "direction": "increased displacement pressure from a large Bunia camp",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "WHO Regional Office for Africa"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Regional Office for Africa",
+        "source_type": "institutional",
+        "url": "https://www.afro.who.int/fr/countries/democratic-republic-of-congo/news/la-rdc-et-ses-partenaires-lancent-un-plan-revise-de-180-jours-pour-intensifier-la-reponsea?form=FUNKUKTZPCK",
+        "date_published": "2026-09-04",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-09-04",
+    "end_date": null,
+    "topic": "revised 180-day multisectoral response plan",
+    "domain": "institutional",
+    "flexible_description": "Translated from French: on 4 September 2026, the DRC government, WHO, the UN system, Africa CDC and partners launched a revised 180-day multisectoral plan as the response roadmap for the following six months. WHO AFRO states that full implementation was estimated to require US$1.3 billion and that the plan integrates health response coordination with the wider humanitarian effort, with national leadership and partner coordination across affected and at-risk provinces.",
+    "direction": "expanded six-month coordination framework with a large financing requirement",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "US CDC"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "US CDC",
+        "source_type": "institutional",
+        "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+        "date_published": "2026-05-16",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "United States"
+    ],
+    "starting_date": "2026-10-09",
+    "end_date": null,
+    "topic": "US CDC response deployment footprint",
+    "domain": "institutional",
+    "flexible_description": "On its outbreak page updated 9 October 2026, the US CDC reported that about 500 CDC personnel were involved in the response, including more than 120 deployed to affected countries. This is a current coordination-capacity metric from outside the three routine situation-report series; raw outbreak counts and travel-control measures on the same page are excluded here.",
+    "direction": null,
     "confidence": "high"
   }
 ]

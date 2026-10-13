@@ -1480,5 +1480,113 @@
     "date_published": "2026-09-10",
     "date_accessed": "2026-10-06",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Viruses (MDPI)",
+    "url": "https://www.mdpi.com/1999-4915/18/10/1104",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Uganda Ministry of Water and Environment",
+    "url": "https://mwe.go.ug/publications/meteorological/seasonal/september-to-december-sond-2026-climate-outlook",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "ACLED",
+    "url": "https://acleddata.com/expert-comment/why-are-tensions-escalating-displacement-camp-eastern-drc",
+    "date_published": null,
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "INRB-UMIE GitHub (BDBV2026-Epidemic_Dashboard)",
+    "url": "https://github.com/INRB-UMIE/BDBV2026-Epidemic_Dashboard",
+    "date_published": null,
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-very-low-following-fourth-imported-ebola-case-europe",
+    "date_published": "2026-10-01",
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "US CDC",
+    "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+    "date_published": "2026-05-16",
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/drc-ituri-population-flow-monitoring-dashboard-context-ebola-virus-disease-evd-response-1",
+    "date_published": null,
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42341788/",
+    "date_published": "2026-06-24",
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42742180/",
+    "date_published": null,
+    "date_accessed": "2026-10-13",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Office of the Prime Minister, DR Congo",
+    "url": "https://www.primature.gouv.cd/2026/10/08/reunion-du-g20-sur-ebola-29-milliards-usd-mobilises-judith-suminwa-appelle-a-transformer-les-engagements-en-actions-concretes/",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Regional Office for Africa",
+    "url": "https://www.afro.who.int/fr/countries/democratic-republic-of-congo/news/la-rdc-et-ses-partenaires-lancent-un-plan-revise-de-180-jours-pour-intensifier-la-reponsea?form=FUNKUKTZPCK",
+    "date_published": "2026-09-04",
+    "date_accessed": "2026-10-13",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Uganda Media Centre",
+    "url": "https://mediacentre.go.ug/press-room/september-to-december-2026-seasonal-climate-outlook-over-uganda-9mdg",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-10-13",
+    "status": "skipped"
   }
 ]
