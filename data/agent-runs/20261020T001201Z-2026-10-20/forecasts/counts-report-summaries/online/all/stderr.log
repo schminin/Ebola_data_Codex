@@ -1,0 +1,2 @@
+2026-10-20T00:49:52.324745Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /work/reasoning/2026-10-20_all-forecast-full.md:
+Thus report-date ratios are 0.998 and 0.987; these are noisy growth proxies, not direct Rt estimates.

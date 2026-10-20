@@ -1,0 +1,40 @@
+{
+  "selected_model": "gpt-5.6-luna",
+  "selected_reasoning_effort": "high",
+  "selected_attempt": 4,
+  "attempt_count": 4,
+  "fallback_used": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-6-astra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.mx0z02hq/prompts/counts-only/online/all.md /tmp/ebola-forecasts.mx0z02hq/bundles/counts-only/online/all.attempt-01 /tmp/ebola-forecasts.mx0z02hq/results/counts-only/online/all/attempt-01 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20261020T003602Z-online-594514 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "attempt": 2,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.mx0z02hq/prompts/counts-only/online/all.md /tmp/ebola-forecasts.mx0z02hq/bundles/counts-only/online/all.attempt-02 /tmp/ebola-forecasts.mx0z02hq/results/counts-only/online/all/attempt-02 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20261020T003630Z-online-595268 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "attempt": 3,
+      "model": "gpt-5.6-terra",
+      "reasoning_effort": "high",
+      "status": "failed",
+      "capacity_retries_used": 0,
+      "reason": "command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.mx0z02hq/prompts/counts-only/online/all.md /tmp/ebola-forecasts.mx0z02hq/bundles/counts-only/online/all.attempt-03 /tmp/ebola-forecasts.mx0z02hq/results/counts-only/online/all/attempt-03 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20261020T003652Z-online-595603 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    },
+    {
+      "attempt": 4,
+      "model": "gpt-5.6-luna",
+      "reasoning_effort": "high",
+      "status": "completed",
+      "capacity_retries_used": 0
+    }
+  ]
+}

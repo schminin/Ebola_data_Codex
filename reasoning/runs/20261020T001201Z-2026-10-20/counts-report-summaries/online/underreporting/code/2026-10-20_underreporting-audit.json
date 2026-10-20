@@ -1,0 +1,497 @@
+{
+  "forecast_date": "2026-10-20",
+  "issue_time": "2026-10-20T00:35:36Z",
+  "anchor_date": "2026-10-18",
+  "anchors": {
+    "cases": 9552,
+    "deaths": 4602
+  },
+  "metric_observation_dates": {
+    "cases": "2026-10-18",
+    "deaths": "2026-10-18"
+  },
+  "parameters": {
+    "cases": {
+      "mean": 0.41,
+      "alpha": 3.69,
+      "beta": 5.3100000000000005,
+      "prior_mean": 0.42,
+      "net_evidence_update": -0.01,
+      "concentration": 9.0,
+      "basis": "Prior center; small cumulative revision for weaker follow-up, continued refusals/access gaps, and geographic heterogeneity; alert improvements attenuate it."
+    },
+    "deaths": {
+      "mean": 0.51,
+      "alpha": 4.08,
+      "beta": 3.92,
+      "prior_mean": 0.51,
+      "net_evidence_update": 0.0,
+      "concentration": 8.0,
+      "basis": "Prior center; no newer community-death share; continued burial failures but no clear worsening of pooled failure ratios. Deferrals are not permanent loss."
+    }
+  },
+  "signals": {
+    "followup_current": {
+      "seen": 25164,
+      "listed": 32744,
+      "target": 0.95,
+      "event_date": "2026-10-18",
+      "publication_date": "2026-10-19",
+      "source": "data/npi-summaries/npi_summary.json[3]"
+    },
+    "followup_prior": {
+      "seen": 15672,
+      "listed": 19346,
+      "event_date": "2026-10-10",
+      "publication_date": "2026-10-11",
+      "source": "data/npi-summaries/npi_summary.json[3]"
+    },
+    "contact_listing": {
+      "listed_per_case": 8,
+      "expected_range": [
+        40,
+        60
+      ],
+      "event_date": "2026-08-10",
+      "source": "data/context-summaries/context_summary.json[181]"
+    },
+    "community_alert_percentages": {
+      "values": [
+        40.9,
+        66.9,
+        72.2,
+        86.3,
+        40.5
+      ],
+      "event_dates": [
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15"
+      ],
+      "source": "data/context-summaries/context_summary.json[134]"
+    },
+    "community_death_share": {
+      "value": 0.67,
+      "event_end_date": "2026-10-04",
+      "availability_date": "2026-10-10",
+      "source": "data/context-summaries/context_summary.json[141]; screened_reports.json"
+    },
+    "ituri_failures_recent": {
+      "failed": [
+        32,
+        24,
+        31,
+        9,
+        21
+      ],
+      "alerts": [
+        113,
+        102,
+        99,
+        89,
+        76
+      ],
+      "event_dates": [
+        "2026-10-13",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "source": "data/npi-summaries/npi_summary.json[4]"
+    },
+    "ituri_failures_prior": {
+      "failed": [
+        32,
+        26,
+        23
+      ],
+      "alerts": [
+        99,
+        91,
+        108
+      ],
+      "event_dates": [
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10"
+      ],
+      "source": "data/npi-summaries/npi_summary.json[4]"
+    },
+    "north_kivu_burial_latest": {
+      "completed": 62,
+      "new_alerts": 55,
+      "carried": 47,
+      "deferred": 40,
+      "event_date": "2026-10-18",
+      "publication_date": "2026-10-19",
+      "source": "data/npi-summaries/npi_summary.json[148]"
+    },
+    "ituri_community_reporting": {
+      "current": [
+        10,
+        28
+      ],
+      "prior": [
+        11,
+        28
+      ],
+      "event_date": "2026-10-12",
+      "publication_date": "2026-10-13",
+      "source": "data/context-summaries/context_summary.json[252]"
+    }
+  },
+  "web_sources": [
+    {
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON606",
+      "publication_date": "2026-06-08",
+      "used": "Historical reported Bundibugyo CFRs of 30% and 50% only"
+    },
+    {
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0006161",
+      "publication_date": "2018-01-22",
+      "used": "Spatiotemporal variability of Ebola reporting; summarized historical reporting estimates 0.33\u20130.83"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/32/10/26-1175_article",
+      "publication_date": "2026-09-16",
+      "used": "Uganda 2007 reanalysis: adjusted CFR centers 31.4% and 25.1%, intervals, and 15% underascertainment; contextual sensitivity only"
+    }
+  ],
+  "sensitivity_parameters": {
+    "maturity": [
+      1.0,
+      0.95,
+      0.9
+    ],
+    "relative_report_completion": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "mean_shifts": [
+      -0.03,
+      0.03
+    ],
+    "historical_reported_cfr": [
+      0.3,
+      0.5
+    ],
+    "historical_adjusted_cfr_centers": [
+      0.314,
+      0.251
+    ],
+    "historical_adjusted_cfr_intervals": [
+      [
+        0.218,
+        0.428
+      ],
+      [
+        0.163,
+        0.346
+      ]
+    ]
+  },
+  "probabilities": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "quantile_columns": [
+    "lo90",
+    "lo80",
+    "lo70",
+    "lo60",
+    "lo50",
+    "lo40",
+    "lo30",
+    "lo20",
+    "lo10",
+    "median",
+    "hi10",
+    "hi20",
+    "hi30",
+    "hi40",
+    "hi50",
+    "hi60",
+    "hi70",
+    "hi80",
+    "hi90"
+  ],
+  "full_precision_quantiles": {
+    "cases": {
+      "reporting_rate": [
+        0.16593622090071103,
+        0.20953727096791397,
+        0.24218316788532634,
+        0.26983921227448715,
+        0.29466856025455623,
+        0.31775216299578457,
+        0.3397372330483467,
+        0.3610658581175008,
+        0.38207627637466923,
+        0.4030567491471153,
+        0.42428049028773507,
+        0.44603469942682894,
+        0.46865248129581294,
+        0.4925577900104715,
+        0.5183417326512452,
+        0.5469134903962374,
+        0.579851170753271,
+        0.6204208576418029,
+        0.6779781299188983
+      ],
+      "underreporting_rate": [
+        0.3220218700811017,
+        0.3795791423581971,
+        0.420148829246729,
+        0.4530865096037626,
+        0.48165826734875483,
+        0.5074422099895285,
+        0.5313475187041871,
+        0.5539653005731711,
+        0.5757195097122649,
+        0.5969432508528847,
+        0.6179237236253308,
+        0.6389341418824992,
+        0.6602627669516533,
+        0.6822478370042154,
+        0.7053314397454438,
+        0.7301607877255128,
+        0.7578168321146737,
+        0.790462729032086,
+        0.834063779099289
+      ],
+      "underreporting_factor": [
+        1.4749738315594678,
+        1.6118091255038776,
+        1.724580462088097,
+        1.8284427383122377,
+        1.9292291880206913,
+        2.0302186266889426,
+        2.1337772441426615,
+        2.24197803732543,
+        2.356931376509507,
+        2.481040206164619,
+        2.6172784384534418,
+        2.7695778415985606,
+        2.943451299191849,
+        3.14710682241136,
+        3.3936433501291314,
+        3.705910610881769,
+        4.129106117207533,
+        4.772420655192785,
+        6.026411801907651
+      ]
+    },
+    "deaths": {
+      "reporting_rate": [
+        0.23387844476063313,
+        0.2880193067927147,
+        0.32751204920468946,
+        0.36032709878756,
+        0.3893124106448068,
+        0.41586980382065397,
+        0.44082235549088,
+        0.464717272642892,
+        0.487958124114206,
+        0.5108731773695157,
+        0.5337572414645788,
+        0.5569033732421049,
+        0.5806342251917593,
+        0.6053426460435984,
+        0.6315572397058424,
+        0.6600684646944908,
+        0.6922164576378098,
+        0.7307130187646762,
+        0.7831133635992564
+      ],
+      "underreporting_rate": [
+        0.21688663640074357,
+        0.2692869812353238,
+        0.3077835423621902,
+        0.33993153530550924,
+        0.36844276029415757,
+        0.39465735395640156,
+        0.41936577480824067,
+        0.4430966267578951,
+        0.4662427585354212,
+        0.48912682263048435,
+        0.512041875885794,
+        0.535282727357108,
+        0.55917764450912,
+        0.584130196179346,
+        0.6106875893551932,
+        0.63967290121244,
+        0.6724879507953105,
+        0.7119806932072853,
+        0.7661215552393669
+      ],
+      "underreporting_factor": [
+        1.2769543293245744,
+        1.3685263219896822,
+        1.4446348233506354,
+        1.5149943581425978,
+        1.5833877551079385,
+        1.6519569644329621,
+        1.7222546598415578,
+        1.795643639539001,
+        1.8735108815687365,
+        1.957432968293612,
+        2.0493561856671767,
+        2.1518459908169616,
+        2.268487492850595,
+        2.4045987249203002,
+        2.5686311883654804,
+        2.775256158542701,
+        3.0533227782865997,
+        3.4719894688160347,
+        4.275725371029669
+      ]
+    }
+  },
+  "anchor_scaled_totals_delay_unadjusted": {
+    "cases": [
+      14088.950039056037,
+      23698.896049284438,
+      57564.28553182188
+    ],
+    "deaths": [
+      5876.543823551691,
+      9008.106520087202,
+      19676.888157478537
+    ]
+  },
+  "diagnostics": {
+    "crude_cfr": 0.48178391959798994,
+    "prior_crude_cfr": 0.4829583426152818,
+    "cfr_change_percentage_points": -0.11744230172918702,
+    "confirmed_increments": {
+      "cases": 574,
+      "deaths": 266
+    },
+    "recovered": 2550,
+    "unresolved_field_difference": 2400,
+    "followup": 0.7685072074273149,
+    "followup_prior": 0.8100899410730901,
+    "failure_ratio": 0.24425887265135698,
+    "failure_ratio_prior": 0.27181208053691275,
+    "community_alert_average_percent": 61.36,
+    "last_populated_suspected_fields": {
+      "national_cumulative_suspected_cases": {
+        "date": "2026-08-05",
+        "value": "282"
+      },
+      "national_cumulative_suspected_deaths": {
+        "date": "2026-07-11",
+        "value": "91"
+      }
+    },
+    "corrected_ratio_at_marginal_medians": 0.3801065881446065,
+    "cfr_sensitivity": [
+      {
+        "maturity": 1.0,
+        "relative_report_completion": 0.9,
+        "cfr": 0.3420959293301459
+      },
+      {
+        "maturity": 1.0,
+        "relative_report_completion": 1.0,
+        "cfr": 0.3801065881446065
+      },
+      {
+        "maturity": 1.0,
+        "relative_report_completion": 1.1,
+        "cfr": 0.4181172469590672
+      },
+      {
+        "maturity": 0.95,
+        "relative_report_completion": 0.9,
+        "cfr": 0.36010097824225884
+      },
+      {
+        "maturity": 0.95,
+        "relative_report_completion": 1.0,
+        "cfr": 0.40011219804695425
+      },
+      {
+        "maturity": 0.95,
+        "relative_report_completion": 1.1,
+        "cfr": 0.4401234178516497
+      },
+      {
+        "maturity": 0.9,
+        "relative_report_completion": 0.9,
+        "cfr": 0.3801065881446065
+      },
+      {
+        "maturity": 0.9,
+        "relative_report_completion": 1.0,
+        "cfr": 0.42234065349400723
+      },
+      {
+        "maturity": 0.9,
+        "relative_report_completion": 1.1,
+        "cfr": 0.464574718843408
+      }
+    ],
+    "factor_center_sensitivity": {
+      "cases": {
+        "-0.03": 2.6972228026842275,
+        "0.03": 2.2969075665529792
+      },
+      "deaths": {
+        "-0.03": 2.090940287504132,
+        "0.03": 1.8399541035025753
+      }
+    }
+  },
+  "input_sha256": {
+    "data/processed/DRC_numerical_data_daily.csv": "e45fa919eee8fc4a757e2cdb7e1c031b78c3379bbd769deaa9c310f36a78a160",
+    "prior_forecasts/underreporting/2026-10-13_full.csv": "e0baecaa037a9830311a2ad6f90add15ec05db48a539f8c80f2262fe6c5bc295",
+    "reasoning/2026-10-13_underreporting-full.md": "ac234209664f91542be5caf5eac6782add66e927a0f378b8c38cf15723d9cacf",
+    "data/processed/DRC_numerical_data_daily_metadata.json": "41d47f8e45ce67853cd5f75f767ddd588caab3633bc90d010a38718885bf2f42",
+    "data/context-summaries/context_summary.json": "c32741d03d29719017b41c731a1365100c495b7d9bfa9570176407a2a513d384",
+    "data/npi-summaries/npi_summary.json": "be9f9aca4448725d1607fd85a154c6ccd04ab8a5164acfaa9a9813459bce7b8d",
+    "data/spread-summaries/spread_summary.json": "32818fe5d1ace4656e57bc482adf8b13da2e82900652ba6667323f3493ed9a56",
+    "data/pharma-summaries/pharma_summary.json": "9430d833d0bdd965f0f50eb43caf89b43444370f03ea6a1181ed8c155c323905",
+    "data/context-summaries/screened_reports.json": "5580b2a0c88edfd2c2401c61d99d113c7c1a8ce02d8767a896d8c80d43e3253c"
+  },
+  "generator_sha256": "104f5704eb3256abef1c1782ca11650c5bb2e0b873a1a04e486b19a2df9ebec0",
+  "paths": {
+    "csv": "forecasts/underreporting/2026-10-20_full.csv",
+    "reasoning": "reasoning/2026-10-20_underreporting-full.md"
+  },
+  "generation_checks": "passed; independent validator required separately",
+  "independent_validation": {
+    "status": "PASS",
+    "rows": 6,
+    "columns": 24,
+    "numeric_values": 114,
+    "domain_order_schema_and_rounding_transforms": "PASS",
+    "independent_beta_quadrature": "PASS",
+    "maximum_cdf_error": 7.438494264988549e-15,
+    "quadrature_panels": 8192,
+    "quadrature_tolerance": 2e-08,
+    "rounding_epsilon": 1e-12,
+    "validator": "reasoning/code/2026-10-20_validate_underreporting.py"
+  }
+}

@@ -1,0 +1,3 @@
+Created the 16-row [forecast CSV](/work/forecasts/numbers/2026-10-20.csv) and [reasoning file](/work/reasoning/2026-10-20_numbers-forecast.md).
+
+The anchor is **October 18, 2026: 9,552 confirmed cases and 4,602 confirmed deaths**. Median new reported counts are **480 cases and 225 deaths** for each Sunday interval through November 15, with widening uncertainty. These forecast reported confirmed counts only; interval calibration is judgmental, and all calculations and consistency checks were completed by hand.
