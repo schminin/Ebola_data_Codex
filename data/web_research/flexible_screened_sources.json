@@ -1588,5 +1588,95 @@
     "date_published": "2026-08-31",
     "date_accessed": "2026-10-13",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "World Bank",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/10/13/world-bank-group-expands-ongoing-support-for-ebola-response-in-drc-and-the-region",
+    "date_published": "2026-10-13",
+    "date_accessed": "2026-10-20",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "FEWS NET",
+    "url": "https://fews.net/fr/southern-africa/republique-democratique-du-congo/mise-jour-des-messages-cles/septembre-2026",
+    "date_published": null,
+    "date_accessed": "2026-10-20",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "epiforecasts (BVDOutbreakSize)",
+    "url": "https://epiforecasts.io/BVDOutbreakSize/dev/paper/",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-20",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Emerging Infectious Diseases",
+    "url": "https://wwwnc.cdc.gov/eid/article/32/10/26-1175_article",
+    "date_published": "2026-09-16",
+    "date_accessed": "2026-10-20",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/operations/ituri",
+    "date_published": null,
+    "date_accessed": "2026-10-20",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "African Development Bank",
+    "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-provide-13-million-bolster-ebola-response-outbreak-democratic-republic-congo-south-sudan-and-uganda-95599",
+    "date_published": null,
+    "date_accessed": "2026-10-20",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "FEWS NET Data Explorer",
+    "url": "https://fdw.fews.net/",
+    "date_published": null,
+    "date_accessed": "2026-10-20",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News",
+    "url": "https://www.who.int/india/home/emergencies/disease-outbreak-news/item/2026-DON619",
+    "date_published": null,
+    "date_accessed": "2026-10-20",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Preprint Match (medRxiv metadata)",
+    "url": "https://preprints.epiforecasts.io/paper/10.64898/2026.09.29.26364338",
+    "date_published": null,
+    "date_accessed": "2026-10-20",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.25.26361360v1.full",
+    "date_published": null,
+    "date_accessed": "2026-10-20",
+    "status": "skipped"
   }
 ]

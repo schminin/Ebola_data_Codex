@@ -3312,7 +3312,8 @@
   },
   {
     "source": [
-      "Emerging Infectious Diseases (via PubMed)"
+      "Emerging Infectious Diseases (via PubMed)",
+      "Emerging Infectious Diseases"
     ],
     "source_history": [
       {
@@ -3323,6 +3324,15 @@
         "date_published": "2026-09-16",
         "date_accessed": "2026-09-22",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Emerging Infectious Diseases",
+        "source_type": "literature",
+        "url": "https://wwwnc.cdc.gov/eid/article/32/10/26-1175_article",
+        "date_published": "2026-09-16",
+        "date_accessed": "2026-10-20",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3332,7 +3342,7 @@
     "end_date": null,
     "topic": "historical 2007 transmissibility, severity and underascertainment",
     "domain": "historical",
-    "flexible_description": "A peer-reviewed reanalysis of the 2007 Uganda Bundibugyo virus outbreak, published in Emerging Infectious Diseases on 16 September 2026, estimated an effective reproduction number of 1.55, falling below 1 after control measures. It reported a model-derived case-fatality estimate of 31%, declining to 25%, and an underascertainment rate of 15%. These are retrospective historical estimates, not measurements from the 2026 outbreak.",
+    "flexible_description": "A peer-reviewed reanalysis of the 2007 Uganda Bundibugyo outbreak, published in Emerging Infectious Diseases on 16 September 2026, estimated an effective reproduction number of 1.55 (95% credible interval 1.02–2.36) before the response and 0.50 (0.17–1.15) afterwards. The later point estimate is below one, but its interval includes one. Model-derived case-fatality estimates were 31.4% (21.8–42.8%) and 25.1% (16.3–34.6%), respectively; estimated underascertainment was approximately 15% (2.7–31.7%). The authors caution that the evidence comes from one small historical outbreak and that estimates depend on epidemiological interval and death-ascertainment assumptions. These are retrospective model estimates, not measurements of the 2026 outbreak or raw situation-report ratios.",
     "direction": "historical effective reproduction number fell below the epidemic threshold after control measures",
     "confidence": "high"
   },
@@ -3569,7 +3579,8 @@
   },
   {
     "source": [
-      "CAPC-AC"
+      "CAPC-AC",
+      "FEWS NET"
     ],
     "source_history": [
       {
@@ -3579,6 +3590,15 @@
         "url": "https://capc-ac.net/actualites/bulletin-de-prevision-climatique-saisonniere-septembre-octobre-novembre-son-et-et-octobre-novembre-decembre-ond-2026-2/",
         "date_published": "2026-09-01",
         "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "flexible",
+        "source": "FEWS NET",
+        "source_type": "institutional",
+        "url": "https://fews.net/fr/southern-africa/republique-democratique-du-congo/mise-jour-des-messages-cles/septembre-2026",
+        "date_published": null,
+        "date_accessed": "2026-10-20",
         "language": "fr"
       }
     ],
@@ -3591,7 +3611,7 @@
     "end_date": null,
     "topic": "September-December 2026 seasonal climate outlook",
     "domain": "environmental",
-    "flexible_description": "Translated from French: the Central Africa Climate Application and Prediction Centre's 1 September seasonal outlook expects normal-to-above-normal rainfall in eastern DRC during both September-November and October-December 2026. It also forecasts average 2-metre temperatures across Central Africa 0.5-1.5°C above the 1991-2020 normal, with DRC among the countries expected to experience the larger +1 to +1.5°C anomalies. The bulletin associates the outlook with strengthening strong El Niño conditions and very warm Indian Ocean and Mediterranean sea-surface temperatures; it does not quantify any effect on Ebola transmission.",
+    "flexible_description": "Translated from French: the Central Africa Climate Application and Prediction Centre's 1 September seasonal outlook expects normal-to-above-normal rainfall in eastern DRC during both September-November and October-December 2026. It also forecasts average 2-metre temperatures across Central Africa 0.5-1.5°C above the 1991-2020 normal, with DRC among the countries expected to experience the larger +1 to +1.5°C anomalies. The bulletin associates the outlook with strengthening strong El Niño conditions and very warm Indian Ocean and Mediterranean sea-surface temperatures; it does not quantify any effect on Ebola transmission. FEWS NET's September 2026 French-language update separately forecasts above-normal rainfall across most of DRC during October–January and above-average river flows from November, with increased flooding and landslide risk in low-lying areas and river beds. It also reports generally favourable planting conditions in central and eastern DRC, despite localized rainfall deficits in the northeast. FEWS NET does not quantify an Ebola-transmission effect.",
     "direction": "normal-to-wetter and warmer seasonal conditions forecast",
     "confidence": "med"
   },
@@ -3758,5 +3778,88 @@
     "flexible_description": "On its outbreak page updated 9 October 2026, the US CDC reported that about 500 CDC personnel were involved in the response, including more than 120 deployed to affected countries. This is a current coordination-capacity metric from outside the three routine situation-report series; raw outbreak counts and travel-control measures on the same page are excluded here.",
     "direction": null,
     "confidence": "high"
+  },
+  {
+    "source": [
+      "World Bank"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "World Bank",
+        "source_type": "institutional",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/10/13/world-bank-group-expands-ongoing-support-for-ebola-response-in-drc-and-the-region",
+        "date_published": "2026-10-13",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "East Africa",
+      "Central Africa",
+      "Southern Africa"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "HEPRR regional coordination institutions and country coverage",
+    "domain": "institutional",
+    "flexible_description": "The World Bank's 13 October 2026 release identifies the East, Central and Southern Africa Health Community (ECSA-HC) and the Intergovernmental Authority on Development (IGAD) as institutions that will intensify technical support and cross-country coordination through the Health Emergency Preparedness, Response and Resilience (HEPRR) program. The regional support covers 11 countries.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "FEWS NET"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "FEWS NET",
+        "source_type": "institutional",
+        "url": "https://fews.net/fr/southern-africa/republique-democratique-du-congo/mise-jour-des-messages-cles/septembre-2026",
+        "date_published": null,
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Beni food-basket price increase entering the lean season",
+    "domain": "economic",
+    "flexible_description": "Translated from French: FEWS NET's September 2026 key-message update, citing REACH market monitoring, reports that Beni's food-basket cost was 37% above its May level, driven mainly by maize-flour and cassava-flour prices. In contrast, the median food-basket cost across all assessed markets fell 4% between July and August. FEWS NET links higher local prices to reduced food access as the lean season begins and households become more dependent on markets. The source does not attribute the Beni price increase specifically to Ebola.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "epiforecasts (BVDOutbreakSize)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "epiforecasts (BVDOutbreakSize)",
+        "source_type": "literature",
+        "url": "https://epiforecasts.io/BVDOutbreakSize/dev/paper/",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "joint outbreak-size model forecast evaluation and uncertainty",
+    "domain": "literature",
+    "flexible_description": "In the abstract of their public manuscript dated 16 October 2026, Sam Abbott and Sebastian Funk report that the BVDOutbreakSize joint model estimates an outbreak larger than the confirmed count, with the reproduction number near one at the release analysed. The joint size estimate is below each estimate obtained from an individual surveillance stream. Forecasts outperform a persistence baseline at most releases only for the symptom-onset curve; uncertainty in outbreak size remains constrained by poorly informed ascertainment and delay assumptions. This is an author-hosted development manuscript, with peer review not established. These are the authors' evaluation findings, not a new forecast or an official estimate.",
+    "direction": null,
+    "confidence": "low"
   }
 ]
