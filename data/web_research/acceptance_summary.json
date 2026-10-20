@@ -1956,6 +1956,15 @@
         "date_published": "2026-06-09",
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1u2qahn/presidential_address_on_ebola/",
+        "date_published": "2026-06-11",
+        "date_accessed": "2026-10-20",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2487,6 +2496,15 @@
         "date_published": "2026-06-09",
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/travel/comments/1u56cqv/uganda_mayjune_2026/",
+        "date_published": "2026-06-14",
+        "date_accessed": "2026-10-20",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2495,7 +2513,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "visitor travel anxiety and mixed reassurance",
-    "acceptance_description": "Two English-language public Reddit travel threads contain repeated visitor anxiety about Ebola-related travel disruption and being unable to return home or continue to another country. Some participants consider postponement, while others intend to proceed and express confidence in Uganda's response. The discussion includes a self-described former resident, but is predominantly visitor commentary rather than affected-community testimony. These are mainly older discussions; the first thread also has a reassurance comment explicitly dated 26 September 2026. Exact opening dates are unavailable. Mixed opinion is visible across the threads, but no reliable trend in local intervention acceptance or actual compliance can be inferred. Two additional historical English-language threads, dated 9 and 13 June 2026, likewise show visitors weighing cancellation against reassurance. A traveller reports completing a Uganda safari and encourages others to proceed, while another remains uncertain. These add older anecdotes, not evidence of October conditions.",
+    "acceptance_description": "Two English-language public Reddit travel threads contain repeated visitor anxiety about Ebola-related travel disruption and being unable to return home or continue to another country. Some participants consider postponement, while others intend to proceed and express confidence in Uganda's response. The discussion includes a self-described former resident, but is predominantly visitor commentary rather than affected-community testimony. These are mainly older discussions; the first thread also has a reassurance comment explicitly dated 26 September 2026. Exact opening dates are unavailable. Mixed opinion is visible across the threads, but no reliable trend in local intervention acceptance or actual compliance can be inferred. Two additional historical English-language threads, dated 9 and 13 June 2026, likewise show visitors weighing cancellation against reassurance. A traveller reports completing a Uganda safari and encourages others to proceed, while another remains uncertain. These add older anecdotes, not evidence of October conditions. A 14 June 2026 r/travel post repeats the same traveller's account also posted to r/safaris: the visitor reported proceeding with the trip despite disruption and finding the required travel checks manageable. This is a cross-post of an existing account, not independent corroboration or evidence of current conditions.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -2592,6 +2610,15 @@
         "date_published": "2026-10-03",
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1tfjlht/lets_kick_ebola_out_of_uganda/",
+        "date_published": "2026-05-17",
+        "date_accessed": "2026-10-20",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2600,7 +2627,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "public solidarity appeal without uptake evidence",
-    "acceptance_description": "An English-language r/Uganda video-sharing post dated 3 October 2026 expressed hope that collective action could stop Ebola. Only its public title and caption were readable; no audience comments were displayed and the video's contents were not assessed. This is one supportive expression on a Uganda-focused forum, with the poster's residence unverified. It does not establish willingness to accept a particular intervention or any change in community acceptance.",
+    "acceptance_description": "An English-language r/Uganda video-sharing post dated 3 October 2026 expressed hope that collective action could stop Ebola. Only its public title and caption were readable; no audience comments were displayed and the video's contents were not assessed. This is one supportive expression on a Uganda-focused forum, with the poster's residence unverified. It does not establish willingness to accept a particular intervention or any change in community acceptance. An earlier English-language r/Uganda post dated 17 May 2026 likewise expressed hope in collective action against Ebola. Its caption was publicly readable but the video did not load and no substantive audience response was visible. This historical expression does not establish an October change or independent intervention uptake.",
     "direction": "n/a",
     "confidence": "low"
   },
@@ -2874,7 +2901,8 @@
   },
   {
     "source": [
-      "The EastAfrican"
+      "The EastAfrican",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -2885,6 +2913,15 @@
         "date_published": "2026-10-10",
         "date_accessed": "2026-10-13",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1x8icf6/kenya_confirms_four_new_ebola_cases_bringing/",
+        "date_published": "2026-10-17",
+        "date_accessed": "2026-10-20",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2893,7 +2930,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "Ugandan concern about transparency after a traveller transited",
-    "acceptance_description": "The EastAfrican (10 October 2026) reported some Ugandans' concern that authorities might withhold information to avoid travel bans, alongside health workers' requests for more information about the traveller's movements. This is reported suspicion, not evidence of concealment or a measured public-opinion trend.",
+    "acceptance_description": "The EastAfrican (10 October 2026) reported some Ugandans' concern that authorities might withhold information to avoid travel bans, alongside health workers' requests for more information about the traveller's movements. This is reported suspicion, not evidence of concealment or a measured public-opinion trend. In a public English-language Reddit thread opened on 17 October 2026, a comment dated 18 October expressed suspicion that Ugandan authorities would acknowledge cases only if concealment became impossible; another comment dated 19 October expressed disbelief about official reassurance. These comments were readable in the search-indexed thread but absent from the older snapshot returned by direct opening. They add a few unverified online expressions of distrust, not evidence that authorities concealed cases. Commenters' residence is unknown, so they cannot be counted as Ugandan community testimony; reach, intensity beyond this thread and change over time are unmeasured.",
     "direction": "n/a",
     "confidence": "low"
   },
@@ -3035,5 +3072,138 @@
     "acceptance_description": "A public r/Kenya thread dated 28 May 2026 contains English-language objections to Uganda hosting Ebola patients from elsewhere alongside support for Ugandan health workers. A reply explicitly dated 31 May from a self-described Ugandan defends caring for fellow humans and rejects national rivalry as a reason to refuse assistance. These are a few historical regional comments; identities and residence are unverified. They show mixed attitudes to hosting patients, without demonstrating actual admission policy, community behaviour or October acceptance.",
     "direction": "mixed",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Forum des As"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Forum des As",
+        "source_type": "news_outlet",
+        "url": "https://www.forumdesas.cd/ituri-les-autorites-sanitaires-appellent-la-population-de-tchomia-au-respect-strict-des-mesures-de",
+        "date_published": "2026-10-15",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Tchomia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Tchomia low care uptake and perceived complacency in October",
+    "acceptance_description": "Forum des As (15 October 2026), reporting the Tchomia health-zone chief's remarks at an 11 October awareness meeting, described low use of health facilities during September and his concern that residents were behaving as though the outbreak had already been defeated. The article concerned both Ebola and mpox; it did not establish the causes of the reported community deaths or quantify Ebola-specific care avoidance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/science-sante-environnement/ebola-les-jeunes-de-kisangani-interdits-de-sattaquer-aux-agents-de-la-riposte/",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani"
+    ],
+    "starting_date": "2026-10-16",
+    "end_date": "2026-10-16",
+    "topic": "Kisangani youth council condemns attacks and seeks cooperation",
+    "acceptance_description": "ACP (16 October 2026) reported that a Tshopo provincial youth-council representative condemned attacks by some young people on Ebola-response teams at a Kisangani discussion that day and urged youth involvement in awareness work. The report recorded an appeal and attendance, including students, but did not identify individual attacks or demonstrate improved cooperation.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Africanews"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Africanews",
+        "source_type": "news_outlet",
+        "url": "https://www.africanews.com/2026/10/19/dr-congo-ebola-outbreak-deepens-mental-health-crisis-amid-stigma-and-conflict/",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "stigma isolating survivors and bereaved families in Bunia",
+    "acceptance_description": "Africanews (19 October 2026) reported health workers' accounts that stigma affects Ebola patients, survivors and medical staff. In Bunia, a bereaved woman described neighbours avoiding her family and feeling socially isolated. The reporting described experiences of fear and stigma without measuring their prevalence, change over time or effect on care-seeking.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/humanitarian/comments/1x7j40m/africa_cdc_says_over_700_million_in_ebola/",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "direction": "n/a",
+    "confidence": "low",
+    "topic": "distant debate over response-funding transparency",
+    "acceptance_description": "An English-language public r/humanitarian thread dated 16 October 2026 showed mixed reactions to reporting about Ebola-response finances. Several commenters challenged an inference of missing money, describing incomplete reporting or differences between pledges and disbursement; one self-described humanitarian-sector participant voiced distrust of the Congolese health ministry. These are unverified opinions about institutional accountability, not established corruption. The commenters' identities, roles and residence are unverified; this is distant discussion in one thread, with no measured local acceptance, care-seeking effect, reach or temporal trend."
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1vbba3f/congos_ebola_epidemic_started_at_least_4_months/",
+        "date_published": "2026-07-31",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mongbwalu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "direction": "n/a",
+    "confidence": "low",
+    "topic": "historical fear-related avoidance of neighbourhoods by taxi drivers",
+    "acceptance_description": "An English-language public Reddit post dated 31 July 2026, relaying Science reporting about retrospective community interviews in Mongbwalu, described taxi drivers refusing to enter some parts of town amid fear before the outbreak declaration in May. This is a secondary social-media relay of a historical behavioural account, not direct resident testimony or evidence of October travel behaviour. The post did not identify the neighbourhoods, precise observation dates, frequency or subsequent change; those details remain unknown."
   }
 ]

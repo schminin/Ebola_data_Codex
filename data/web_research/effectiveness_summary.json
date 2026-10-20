@@ -2294,7 +2294,8 @@
       "AP",
       "Reuters",
       "RTNC",
-      "Congo News"
+      "Congo News",
+      "DW"
     ],
     "source_history": [
       {
@@ -2395,15 +2396,33 @@
         "date_published": "2026-10-09",
         "date_accessed": "2026-10-13",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/node/288827",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "DW",
+        "source_type": "news_outlet",
+        "url": "https://amp.dw.com/en/ebola-kenya-cases-rise-to-8-spreads-to-8th-congo-province/a-79694614",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-20",
+        "language": "en"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": "2026-08-17",
-    "end_date": "2026-09-16",
+    "end_date": "2026-10-16",
     "topic": "officially reported national downtrend requiring continued verification",
-    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention. Reuters (2 October 2026) and Radio Okapi (3 October), covering the 2 October briefing, reported the health minister's renewed claim of improved control and fewer active health zones. AP (2 October, via Arab News) reported Africa CDC's caution that falling reported infections could partly reflect insecurity and difficulty securing community cooperation. These contrasting assessments leave the meaning of the reported decline uncertain and do not establish a particular intervention's effectiveness. RTNC (9 October 2026) reported that some health zones had passed 42 days without new notifications, without attributing this to a particular intervention. Congo News (9 October 2026), relaying Republica reporting, described falling infections in Ituri and North Kivu alongside officials' warnings that insecurity, community resistance and surveillance gaps could obscure ongoing transmission. Neither report established a causal intervention effect.",
+    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention. Reuters (2 October 2026) and Radio Okapi (3 October), covering the 2 October briefing, reported the health minister's renewed claim of improved control and fewer active health zones. AP (2 October, via Arab News) reported Africa CDC's caution that falling reported infections could partly reflect insecurity and difficulty securing community cooperation. These contrasting assessments leave the meaning of the reported decline uncertain and do not establish a particular intervention's effectiveness. RTNC (9 October 2026) reported that some health zones had passed 42 days without new notifications, without attributing this to a particular intervention. Congo News (9 October 2026), relaying Republica reporting, described falling infections in Ituri and North Kivu alongside officials' warnings that insecurity, community resistance and surveillance gaps could obscure ongoing transmission. Neither report established a causal intervention effect. Radio Okapi (6 October 2026) reported a World Bank health official's 5 October assessment of promising but incomplete containment, with continued efforts needed. DW (19 October, with AP and Reuters) reported the WHO regional director's 16 October assessment that some local outbreaks were declining while the outbreak's geographic reach continued to expand. These are qualified assessments and do not establish the effect of a specific intervention.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -2582,7 +2601,8 @@
   },
   {
     "source": [
-      "The EastAfrican"
+      "The EastAfrican",
+      "Reuters"
     ],
     "source_history": [
       {
@@ -2592,6 +2612,15 @@
         "url": "https://www.theeastafrican.co.ke/tea/sustainability/health/east-africa-disease-watch-queried-kenya-deals-with-ebola-scare-5626514",
         "date_published": "2026-10-10",
         "date_accessed": "2026-10-13",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://www.marketscreener.com/news/kenya-confirms-four-new-ebola-cases-bringing-total-number-to-seven-ce785cdade81f026",
+        "date_published": "2026-10-17",
+        "date_accessed": "2026-10-20",
         "language": "en"
       }
     ],
@@ -2605,6 +2634,42 @@
     "topic": "regional screening gap exposed by travel through Uganda",
     "effectiveness_description": "The EastAfrican (10 October 2026) reported that the infected traveller's passage through Uganda to Kenya exposed limitations in routine border screening despite heightened surveillance. The report does not quantify the overall proportion of infections missed.",
     "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/15/actualite/sante/aucun-nouveau-cas-debola-depuis-21-jours-tchomia-4-personnes-gueries",
+        "date_published": "2026-10-15",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/journal-journal-francais/journal-soir-859",
+        "date_published": "2026-10-15",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Tchomia"
+    ],
+    "starting_date": "2026-09-24",
+    "end_date": "2026-10-15",
+    "topic": "reported local interruption of confirmations in Tchomia",
+    "effectiveness_description": "Radio Okapi (15 October 2026) reported the Tchomia health-zone chief's announcement of a sustained interval without newly confirmed Ebola cases from 24 September through 15 October, attributing the improvement to combined government and partner efforts. Authorities nevertheless urged continued vigilance. This was a reported local outcome, without an evaluation of any particular intervention or proof that undetected transmission had ended.",
+    "direction": "partially_working",
     "confidence": "low"
   }
 ]

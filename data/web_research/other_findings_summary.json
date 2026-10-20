@@ -1823,7 +1823,8 @@
   },
   {
     "source": [
-      "Radio Okapi"
+      "Radio Okapi",
+      "Actualite.cd"
     ],
     "source_history": [
       {
@@ -1834,6 +1835,15 @@
         "date_published": "2026-10-03",
         "date_accessed": "2026-10-06",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/02/ebola-en-rdc-roger-kamba-annonce-des-mesures-coercitives-contre-les-partenaires-qui-ne",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1842,7 +1852,7 @@
     "starting_date": "2026-10-02",
     "end_date": "2026-10-02",
     "topic": "government demands accounting for Ebola-response funds",
-    "finding_description": "Radio Okapi (3 October 2026) reported that at the 2 October press conference Health Minister Samuel Roger Kamba demanded greater transparency from organisations managing Ebola-response funds. He warned that organisations unable to justify their use of resources could lose accreditation. The article did not report an actual withdrawal of accreditation or establish specific financial wrongdoing.",
+    "finding_description": "Radio Okapi (3 October 2026) reported that at the 2 October press conference Health Minister Samuel Roger Kamba demanded greater transparency from organisations managing Ebola-response funds. He warned that organisations unable to justify their use of resources could lose accreditation. The article did not report an actual withdrawal of accreditation or establish specific financial wrongdoing. Actualite.cd (2 October 2026), covering the same press conference, additionally reported that accreditation would depend on disclosure of funding sources, amounts and intended activities, with possible immigration-authority intervention for non-compliance. It reported the minister's warning that unclear partner financing complicated discussions over international budget support, without establishing that such support had actually been withheld.",
     "direction": null,
     "confidence": "low"
   },
@@ -2191,6 +2201,165 @@
     "end_date": null,
     "topic": "transporters report no major disruption while warning about border costs",
     "finding_description": "The EastAfrican (10 October 2026) reported transporters' concern that poorly coordinated border controls could delay cargo and increase costs. The Kenya Transporters Association said operators had not experienced significant difficulties. These are reported concerns, not measured losses or this agent's forecast.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP",
+      "Radio Okapi",
+      "ABC News (AP)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/nation/ebola-retrait-de-la-riposte-de-72-beneficiaires-de-700-millions-usd-introuvables/",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://fr.allafrica.com/stories/202610160428.html",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/amp/International/wireStory/millions-dollars-unaccounted-ebola-response-officials-137386655",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-10-15",
+    "end_date": null,
+    "topic": "October accreditation restrictions on response organisations",
+    "finding_description": "ACP (16 October 2026, with a 15 October dateline) and Radio Okapi (16 October, via allAfrica and citing ACP) reported Health Minister Roger Kamba saying only 25 of 97 response organisations had supplied the required financial documentation and were eligible for accreditation; field operations required accreditation. ABC News (AP, 19 October) subsequently reported that authorities had restricted operations and accredited only 25 of nearly 100 previously authorised organisations. These are reported restrictions, distinct from the earlier warning; the articles did not measure resulting service disruption or establish financial wrongdoing.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Okapi",
+      "ABC News (AP)",
+      "Le Point",
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/journal-journal-francais/journal-soir-859",
+        "date_published": "2026-10-15",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://fr.allafrica.com/stories/202610160428.html",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/amp/International/wireStory/millions-dollars-unaccounted-ebola-response-officials-137386655",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Le Point",
+        "source_type": "news_outlet",
+        "url": "https://lepoint.cd/fonds-ebola-apres-africa-cdc-lacaj-saisit-ligf-sur-les-50-millions-de-letat/",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/humanitarian/comments/1x7j40m/africa_cdc_says_over_700_million_in_ebola/",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unreconciled donor funding and incomplete financial reporting",
+    "finding_description": "ABC News (AP, 19 October 2026) reported Africa CDC's concern that more than USD 700 million in Ebola-response aid lacked an accounting, with financial reporting supplied by only a minority of implementing organisations. Radio Okapi (15 October bulletin and 16 October article via allAfrica) also reported the demand for accounts. Le Point (19 October) stressed that the agency described a transparency deficit rather than established disappearance of funds. The reporting said donor funds went directly to implementing partners rather than the Congolese treasury; an investigation was proposed, not a completed audit. A public English-language r/humanitarian post dated 16 October 2026 relayed Reuters reporting of the same call for financial transparency. It documents social-media circulation of the reporting, not an independent audit or proof of missing money.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Le Point"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Le Point",
+        "source_type": "news_outlet",
+        "url": "https://lepoint.cd/fonds-ebola-apres-africa-cdc-lacaj-saisit-ligf-sur-les-50-millions-de-letat/",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-10-17",
+    "end_date": null,
+    "topic": "civil-society request to audit the national response allocation",
+    "finding_description": "Le Point (19 October 2026) reported that the Association congolaise pour l'accès à la justice requested, in a statement dated 17 October, an Inspectorate General of Finance audit of the government's USD 50 million Ebola-response allocation to the health ministry. The association distinguished this national allocation from donor funds managed directly by partners and requested that findings be forwarded to judicial authorities. The article reported a request and allegations of opacity, not an audit result or proven misuse.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Ouragan"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Ouragan",
+        "source_type": "news_outlet",
+        "url": "https://www.ouragan.cd/2026/10/ebola-la-banque-mondiale-decaisse-encore-80-millions-usd",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-20",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "additional World Bank response financing announced in October",
+    "finding_description": "Ouragan (16 October 2026), citing a statement it consulted on 14 October, reported an additional USD 80 million for DR Congo and USD 13 million for preparedness and cross-border coordination in neighbouring countries. It reported total World Bank commitments of USD 426.6 million, comprising new and existing grants and concessional loans. Although its headline described disbursement, the article's body described commitments and additional financing announcements; it did not independently verify receipt or expenditure.",
     "direction": null,
     "confidence": "low"
   }
