@@ -1,0 +1,17 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/tmp/ebola-report-summaries.5p96qqu1/bundles/spread-selected-inputs/data/raw",
+      "target": "data/raw"
+    }
+  ],
+  "selection": {
+    "pending_reports": [
+      "data/raw/INSP_reports/2026-10-21_INSP_report.pdf",
+      "data/raw/INSP_reports/2026-10-22_INSP_report.pdf",
+      "data/raw/INSP_reports/2026-10-23_INSP_report.pdf",
+      "data/raw/INSP_reports/2026-10-24_INSP_report.pdf"
+    ]
+  }
+}
