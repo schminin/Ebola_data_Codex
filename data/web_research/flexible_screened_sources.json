@@ -1678,5 +1678,140 @@
     "date_published": null,
     "date_accessed": "2026-10-20",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "WHO Ebola Outbreak Analytics CoP",
+    "url": "https://who-collaboratory.github.io/ebola-resources/risk-of-spread/",
+    "date_published": "2026-10-21",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "WHO Ebola Outbreak Analytics CoP",
+    "url": "https://who-collaboratory.github.io/ebola-resources/outbreak-size/",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Epistorm",
+    "url": "https://epistorm.github.io/EBV2026/report9_transmission.html",
+    "date_published": "2026-10-10",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Virological.org (INRB/partners)",
+    "url": "https://virological.org/t/reproduction-number-of-the-2026-bundibugyo-virus-disease-outbreak-over-time-phylodynamic-estimates-from-genomes-collected-up-to-5-october-2026/1051",
+    "date_published": "2026-10-23",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Weekly Epidemiological Record",
+    "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-41",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "NICD",
+    "url": "https://www.nicd.ac.za/bundibugyo-virus-disease-updates/",
+    "date_published": null,
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Atlas Outbreak Intelligence",
+    "url": "https://outbreak.loew-beer.at/",
+    "date_published": null,
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-22",
+    "date_published": "2026-10-22",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "UNICEF",
+    "url": "https://www.unicef.org/press-releases/more-1900-children-orphaned-or-separated-their-families-ebola-eastern-dr-congo",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "International Journal of Infectious Diseases (via PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42849565/",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-27",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "UK Health Security Agency / GOV.UK",
+    "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-39-week-ending-27-september-2026",
+    "date_published": "2026-10-22",
+    "date_accessed": "2026-10-27",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "UNICEF",
+    "url": "https://www.unicef.org/press-releases/dr-congo-ebola-child-deaths-pass-300-warns-outbreak-also-threatens-essential",
+    "date_published": "2026-08-05",
+    "date_accessed": "2026-10-27",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Emerging Infectious Diseases",
+    "url": "https://doi.org/10.3201/eid3210.261411",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-10-27",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "World Journal of Surgery (via PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42872587/",
+    "date_published": "2026-10-14",
+    "date_accessed": "2026-10-27",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "UNHCR",
+    "url": "https://www.unhcr.org/nordic-and-baltic/news/stories/armed-violence-ebola-spreading-and-refugees-returning-home-norway-s-unearmarked",
+    "date_published": "2026-09-30",
+    "date_accessed": "2026-10-27",
+    "status": "skipped"
   }
 ]

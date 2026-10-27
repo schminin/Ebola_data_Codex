@@ -3861,5 +3861,273 @@
     "flexible_description": "In the abstract of their public manuscript dated 16 October 2026, Sam Abbott and Sebastian Funk report that the BVDOutbreakSize joint model estimates an outbreak larger than the confirmed count, with the reproduction number near one at the release analysed. The joint size estimate is below each estimate obtained from an individual surveillance stream. Forecasts outperform a persistence baseline at most releases only for the symptom-onset curve; uncertainty in outbreak size remains constrained by poorly informed ascertainment and delay assumptions. This is an author-hosted development manuscript, with peer review not established. These are the authors' evaluation findings, not a new forecast or an official estimate.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "WHO Ebola Outbreak Analytics CoP"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Ebola Outbreak Analytics CoP",
+        "source_type": "dataset",
+        "url": "https://who-collaboratory.github.io/ebola-resources/risk-of-spread/",
+        "date_published": "2026-10-21",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "South Sudan",
+      "Kenya",
+      "Rwanda",
+      "Tanzania"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "multi-model risk-of-spread synthesis",
+    "domain": "data-source",
+    "flexible_description": "WHO's Ebola Outbreak Analytics Community of Practice risk-of-spread page was refreshed on 21 October 2026 with an analysis cutoff of 10 October. It aggregates 16 public analyses, including 11 risk-of-spread analyses, links to individual model outputs, and reports that country rankings generally agree for the highest-risk destinations but diverge lower in the ranking; relative rankings are more stable than absolute probabilities. The page is a beta evidence-synthesis resource and states no regular update cadence.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "WHO Ebola Outbreak Analytics CoP",
+      "Epistorm"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Ebola Outbreak Analytics CoP",
+        "source_type": "dataset",
+        "url": "https://who-collaboratory.github.io/ebola-resources/risk-of-spread/",
+        "date_published": "2026-10-21",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Epistorm",
+        "source_type": "literature",
+        "url": "https://epistorm.github.io/EBV2026/report9_transmission.html",
+        "date_published": "2026-10-10",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "South Sudan",
+      "Kenya",
+      "Central African Republic",
+      "Kasese",
+      "Pakuba",
+      "Arua",
+      "Juba",
+      "Rumbek"
+    ],
+    "starting_date": "2026-10-07",
+    "end_date": null,
+    "topic": "conditional international export-risk ranking",
+    "domain": "literature",
+    "flexible_description": "The WHO synthesis page reports Epistorm's 7 October 2026 two-week analysis as a conditional ranking, not an absolute probability of export. Given that an export occurs, Uganda carried 98.0% of relative risk outside DRC; with Uganda removed, South Sudan carried 53.5%, Kenya 12.0% and the Central African Republic 6.9%. At city level, 99.0% of the relative risk across neighbouring countries was concentrated in Kasese (58.4%), Pakuba (28.6%), Arua (10.8%), Juba (0.9%) and Rumbek (0.15%); no uncertainty intervals were reported.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "WHO Ebola Outbreak Analytics CoP"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Ebola Outbreak Analytics CoP",
+        "source_type": "dataset",
+        "url": "https://who-collaboratory.github.io/ebola-resources/outbreak-size/",
+        "date_published": "2026-10-16",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-10-10",
+    "end_date": null,
+    "topic": "multi-model outbreak-size evidence synthesis",
+    "domain": "data-source",
+    "flexible_description": "WHO's outbreak-size synthesis page, refreshed 16 October 2026 with a 10 October cutoff, combines ten public analyses and reports moderate confidence that under-detection persists at a roughly stable level. Its highlighted Abbott joint-model result estimates 14,028–29,258 cumulative infections at 90% credible coverage against 8,978 confirmed cases at that cutoff, or approximately 1.6–3.3 times the confirmed series. The page identifies its contents as a beta synthesis of model outputs rather than an official estimate.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Epistorm"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Epistorm",
+        "source_type": "literature",
+        "url": "https://epistorm.github.io/EBV2026/report9_transmission.html",
+        "date_published": "2026-10-10",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-10-10",
+    "end_date": "2026-11-30",
+    "topic": "local transmission scenario projections",
+    "domain": "literature",
+    "flexible_description": "Epistorm's 10 October local-transmission report gives a reference-scenario projection of 10,465 reported cases (95% interval 9,433–11,835) and 15,225 symptomatic cases (12,151–19,694) in DRC by 31 October; by 30 November it projects 12,259 reported cases (10,446–15,059). The report says effective reproduction was close to the epidemic threshold in August and October and that the available data could not yet distinguish a plateau from a decline. These are conditional model outputs, not official estimates.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Virological.org (INRB/partners)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Virological.org (INRB/partners)",
+        "source_type": "literature",
+        "url": "https://virological.org/t/reproduction-number-of-the-2026-bundibugyo-virus-disease-outbreak-over-time-phylodynamic-estimates-from-genomes-collected-up-to-5-october-2026/1051",
+        "date_published": "2026-10-23",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri"
+    ],
+    "starting_date": "2026-03-01",
+    "end_date": "2026-10-05",
+    "topic": "phylodynamic reproduction-number estimates through 5 October",
+    "domain": "literature",
+    "flexible_description": "An INRB/partner analysis posted in October 2026 reports population-level reproduction-number estimates for the virus population sampled mainly in Ituri. It estimates R=1.94 (95% HPD 1.57–2.31) before the 15 May declaration, R=1.27 (1.00–1.56) from 15 May–15 June, and R=0.86 (0.73–0.99) from 15 June–27 September. The authors call the results preliminary, note that the late estimate's interval reaches or exceeds 1 in several analyses, and caution that the estimates do not represent the whole outbreak because Nord-Kivu is sparsely represented.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "NICD"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "NICD",
+        "source_type": "institutional",
+        "url": "https://www.nicd.ac.za/bundibugyo-virus-disease-updates/",
+        "date_published": null,
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "Kenya",
+      "Nigeria",
+      "France"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "weekday-reviewed multi-country BVD update",
+    "domain": "data-source",
+    "flexible_description": "The South African National Institute for Communicable Diseases maintains a living Bundibugyo virus disease update page that was last updated on 26 October 2026 and is reviewed every weekday. It provides country-level status panels for DRC, Uganda, France, Kenya and Nigeria and identifies the national health authorities supplying the underlying updates. It is a public monitoring source for cross-border status and data recency; raw counts are intentionally not reproduced here.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Atlas Outbreak Intelligence"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Atlas Outbreak Intelligence",
+        "source_type": "dataset",
+        "url": "https://outbreak.loew-beer.at/",
+        "date_published": null,
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-10-06",
+    "end_date": null,
+    "topic": "independent short-horizon surveillance dashboard",
+    "domain": "data-source",
+    "flexible_description": "Atlas Outbreak Intelligence is an independent secondary-surveillance dashboard updated 26 October 2026 that recomputes from cited WHO, ECDC, INSP/INRB-UMIE and Pathoplexus inputs. It exposes public epidemiology, data-quality and modelling views and states that its short-horizon bands are for situational awareness rather than operational targets. For its 6 October snapshot it displayed Rt 1.18 (1.08–1.29) and a conditional four-week band of about 591–919 confirmed cases per week by early November if that Rt interval persisted; the page warns that later data are incomplete and reporting or access changes can move observed counts independently of transmission.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "UNICEF"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "UNICEF",
+        "source_type": "institutional",
+        "url": "https://www.unicef.org/press-releases/more-1900-children-orphaned-or-separated-their-families-ebola-eastern-dr-congo",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "North Kivu",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": "2026-09-28",
+    "topic": "child family separation and caregiving disruption",
+    "domain": "humanitarian",
+    "flexible_description": "UNICEF reported on 6 October 2026 that more than 1,900 children had lost or been separated from one or both parents or caregivers in eastern DRC since the outbreak declaration; 1,581 were identified in Ituri and 322 in North Kivu by 28 September. UNICEF cautioned that the actual total is likely higher because the figures cover only locations where it collaborates with the Provincial Division of Social Affairs. It also identified 214 street-connected children in Bunia needing protection. This is a quantified child-caregiving disruption signal relevant to population vulnerability and service demand.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "International Journal of Infectious Diseases (via PubMed)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "International Journal of Infectious Diseases (via PubMed)",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42849565/",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "Mongbwalu"
+    ],
+    "starting_date": "2026-04-19",
+    "end_date": "2026-07-27",
+    "topic": "early growth rate and transmission-onset estimate",
+    "domain": "literature",
+    "flexible_description": "A peer-reviewed International Journal of Infectious Diseases article published online 8 October 2026 estimated early confirmed-case growth at 0.1261 per day (95% CI 0.0885–0.1636), corresponding to a 5.50-day doubling time (4.24–7.83), approximately three times faster than the 15–18-day doubling times reported for earlier BDBV outbreaks. Its Bayesian back-calculation placed transmission onset on 19 April 2026 (95% highest-density interval 9–27 April), 16 days before the WHO alert and 25 days before laboratory confirmation. The authors interpret the rise in confirmed CFR from 12.1% to 44.3% as more consistent with progressive reclassification than with increasing virulence.",
+    "direction": null,
+    "confidence": "high"
   }
 ]
