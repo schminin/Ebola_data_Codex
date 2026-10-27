@@ -157,7 +157,8 @@
   {
     "source": [
       "Al Jazeera",
-      "STAT News"
+      "STAT News",
+      "AP"
     ],
     "source_history": [
       {
@@ -177,6 +178,15 @@
         "date_published": "2026-07-22",
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/23d7b1bfdae22c7a17cac49cc7b5826e",
+        "date_published": "2026-10-13",
+        "date_accessed": "2026-10-27",
+        "language": "en"
       }
     ],
     "geography": [
@@ -185,7 +195,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "gap between reported and estimated true burden",
-    "finding_description": "Two outlets report that officially confirmed figures substantially understate the outbreak, but give different multipliers. Al Jazeera (25 July 2026) reported the WHO Director-General warning that actual cases could be more than double the government figures. STAT News (22 July 2026, AP) reported WHO estimating the true scale at two to four times official figures. Recorded as a stated reported-versus-true-burden gap; the specific multiplier is not resolved here.",
+    "finding_description": "Two outlets report that officially confirmed figures substantially understate the outbreak, but give different multipliers. Al Jazeera (25 July 2026) reported the WHO Director-General warning that actual cases could be more than double the government figures. STAT News (22 July 2026, AP) reported WHO estimating the true scale at two to four times official figures. Recorded as a stated reported-versus-true-burden gap; the specific multiplier is not resolved here. AP (13 October 2026) reported officials’ estimate that confirmed cases represented only a third of the total burden. This is an attributed estimate, not independently measured ascertainment or a forecast.",
     "direction": null,
     "confidence": "med"
   },
@@ -736,7 +746,10 @@
   {
     "source": [
       "Al Jazeera",
-      "Xinhua"
+      "Xinhua",
+      "AP",
+      "Monitor",
+      "El País"
     ],
     "source_history": [
       {
@@ -756,6 +769,42 @@
         "date_published": "2026-07-28",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/c1329a2cad0a18dda4dff2e3adadb6ca",
+        "date_published": "2026-10-21",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/aad964dbbbca2f39e00739108ef7fc0a",
+        "date_published": "2026-10-22",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Monitor",
+        "source_type": "news_outlet",
+        "url": "https://www.monitor.co.ug/uganda/news/national/uganda-urges-calm-confirms-no-active-ebola-cases-in-country-5639738",
+        "date_published": "2026-10-20",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-10-21/el-brote-de-ebola-se-expande-a-africa-occidental-tras-la-confirmacion-del-primer-caso-en-nigeria.html",
+        "date_published": "2026-10-21",
+        "date_accessed": "2026-10-27",
+        "language": "es"
       }
     ],
     "geography": [
@@ -764,7 +813,7 @@
     "starting_date": "2026-06-16",
     "end_date": "2026-07-28",
     "topic": "discrepancy over the basis of Uganda's end-of-outbreak declaration",
-    "finding_description": "Two outlets reporting Uganda's 28 July 2026 declaration give incompatible accounts of the 42-day rule. Al Jazeera (28 July) says the mandatory 42-day monitoring period was completed, counted from 16 June 2026, when the last patient who contracted the virus locally was discharged, and quotes Health Minister Chris Baryomunsi saying no new cases were detected in that interval. Xinhua (28 July) says the last patient was discharged on 16 July after testing negative and that, although WHO normally requires 42 days after the last discharge, Uganda's health ministry justified an early declaration on the basis that the outbreak was fully characterised epidemiologically and transmission had been interrupted. Previously screened reporting from Matooke Republic (16 July) said a 42-day countdown from the 16 July discharge would end around 27 August 2026. The three accounts cannot all be right about the countdown start date, and the choice of start date determines whether the declaration was on time or early. Flagged, not resolved.",
+    "finding_description": "Two outlets reporting Uganda's 28 July 2026 declaration give incompatible accounts of the 42-day rule. Al Jazeera (28 July) says the mandatory 42-day monitoring period was completed, counted from 16 June 2026, when the last patient who contracted the virus locally was discharged, and quotes Health Minister Chris Baryomunsi saying no new cases were detected in that interval. Xinhua (28 July) says the last patient was discharged on 16 July after testing negative and that, although WHO normally requires 42 days after the last discharge, Uganda's health ministry justified an early declaration on the basis that the outbreak was fully characterised epidemiologically and transmission had been interrupted. Previously screened reporting from Matooke Republic (16 July) said a 42-day countdown from the 16 July discharge would end around 27 August 2026. The three accounts cannot all be right about the countdown start date, and the choice of start date determines whether the declaration was on time or early. Flagged, not resolved. Declaration months also conflict: AP (21 October 2026) says July; AP (22 October) says June; Monitor (20 October) and El País (21 October) say August. Unresolved.",
     "direction": null,
     "confidence": "med"
   },
@@ -2208,7 +2257,8 @@
     "source": [
       "ACP",
       "Radio Okapi",
-      "ABC News (AP)"
+      "ABC News (AP)",
+      "AP"
     ],
     "source_history": [
       {
@@ -2237,6 +2287,15 @@
         "date_published": "2026-10-19",
         "date_accessed": "2026-10-20",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/a04629f6c853477a3e3cf170f32a2b6c",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-27",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2254,7 +2313,8 @@
       "Radio Okapi",
       "ABC News (AP)",
       "Le Point",
-      "Reddit"
+      "Reddit",
+      "AP"
     ],
     "source_history": [
       {
@@ -2300,6 +2360,15 @@
         "url": "https://www.reddit.com/r/humanitarian/comments/1x7j40m/africa_cdc_says_over_700_million_in_ebola/",
         "date_published": "2026-10-16",
         "date_accessed": "2026-10-20",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/a04629f6c853477a3e3cf170f32a2b6c",
+        "date_published": "2026-10-19",
+        "date_accessed": "2026-10-27",
         "language": "en"
       }
     ],
@@ -2362,5 +2431,243 @@
     "finding_description": "Ouragan (16 October 2026), citing a statement it consulted on 14 October, reported an additional USD 80 million for DR Congo and USD 13 million for preparedness and cross-border coordination in neighbouring countries. It reported total World Bank commitments of USD 426.6 million, comprising new and existing grants and concessional loans. Although its headline described disbursement, the article's body described commitments and additional financing announcements; it did not independently verify receipt or expenditure.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "AP",
+      "El País"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/c1329a2cad0a18dda4dff2e3adadb6ca",
+        "date_published": "2026-10-21",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-10-21/el-brote-de-ebola-se-expande-a-africa-occidental-tras-la-confirmacion-del-primer-caso-en-nigeria.html",
+        "date_published": "2026-10-21",
+        "date_accessed": "2026-10-27",
+        "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/sociedad/2026-10-26/un-caso-sospechoso-de-ebola-llega-a-suiza-desde-nigeria.html",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-10-27",
+        "language": "es"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "Kenya",
+      "Nigeria"
+    ],
+    "starting_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "topic": "African health ministers invited to October Ebola crisis meeting",
+    "finding_description": "AP (21 October 2026) and El País (21 and 26 October) reported Africa CDC’s planned 28 October virtual meeting of African health ministers for outbreak coordination; no decisions were reported.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "AP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/25/ebola-dans-la-tshopo-un-infirmier-pris-pour-cible-et-tue-sur-fond-de-rumeur-bafwasende",
+        "date_published": "2026-10-25",
+        "date_accessed": "2026-10-27",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/b739277681b530aef772cf66be7e41f0",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Bafwasende"
+    ],
+    "starting_date": "2026-10-24",
+    "end_date": "2026-10-24",
+    "topic": "fatal attack on Ebola responders in Bafwasende on 24 October",
+    "finding_description": "Actualite.cd (25 October 2026) and AP (26 October) reported a responder killed and another seriously injured in Bafwasende on 24 October. Their circumstances differ: Actualite.cd cited a local health official saying they were returning from fields; AP cited WHO describing an Ebola-alert response. AP said local authorities had not commented. These accounts are not reconciled.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/25/ebola-dans-la-tshopo-un-infirmier-pris-pour-cible-et-tue-sur-fond-de-rumeur-bafwasende",
+        "date_published": "2026-10-25",
+        "date_accessed": "2026-10-27",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Bafwasende"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported arson at a Bafwasende community responder’s home",
+    "finding_description": "Actualite.cd (25 October 2026), citing Marcel Likilo, reported arson at a community responder’s home. The date, perpetrators and service effects were unestablished.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/25/ebola-dans-la-tshopo-un-infirmier-pris-pour-cible-et-tue-sur-fond-de-rumeur-bafwasende",
+        "date_published": "2026-10-25",
+        "date_accessed": "2026-10-27",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Bafwasende"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported assault on a nurse’s child near Bafwasende",
+    "finding_description": "Actualite.cd (25 October 2026), citing Marcel Likilo, reported an assault on a nurse’s child. The exact date and perpetrators were unestablished.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/24/ebola-en-ituri-les-prestataires-de-rwampara-et-kasenyi-menacent-de-suspendre-leurs",
+        "date_published": "2026-10-24",
+        "date_accessed": "2026-10-27",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Rwampara"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "October Rwampara pay ultimatum and payroll-audit request",
+    "finding_description": "Actualite.cd (24 October 2026) reported that Rwampara response workers threatened to stop work within 48 hours over unpaid allowances and communications expenses. They alleged fictitious payroll entries and requested a joint verification commission. Authorities had not publicly responded; the report did not establish fraud or that the threatened stoppage occurred.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/10/24/ebola-en-ituri-les-prestataires-de-rwampara-et-kasenyi-menacent-de-suspendre-leurs",
+        "date_published": "2026-10-24",
+        "date_accessed": "2026-10-27",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Tchomia",
+      "Kasenyi"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Kasenyi workers allege unequal payment and threaten stoppage",
+    "finding_description": "Actualite.cd (24 October 2026) reported that Congolese workers at Kasenyi’s Ebola treatment centre threatened a stoppage within 48 hours over unpaid allowances. Their memorandum alleged that Ugandan colleagues at the same centre were paid regularly. The article reported no public official response or independently verified comparison of payments.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "AP",
+      "El País"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "AP",
+        "source_type": "news_outlet",
+        "url": "https://apnews.com/article/6390efb6d55bb43a40695425ef2317fb",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-10-27",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/sociedad/2026-10-26/un-caso-sospechoso-de-ebola-llega-a-suiza-desde-nigeria.html",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-10-27",
+        "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "El País",
+        "source_type": "news_outlet",
+        "url": "https://elpais.com/planeta-futuro/2026-10-21/el-brote-de-ebola-se-expande-a-africa-occidental-tras-la-confirmacion-del-primer-caso-en-nigeria.html",
+        "date_published": "2026-10-21",
+        "date_accessed": "2026-10-27",
+        "language": "es"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unreconciled DRC cumulative figures in 26 October news coverage",
+    "finding_description": "El País (26 October 2026) repeated its 21 October DR Congo figures, below AP’s 26 October health-ministry-attributed case/death totals. No shared data cutoff was given. This unresolved reporting-date mismatch does not establish disagreement about the same surveillance period; raw tallies are omitted.",
+    "direction": null,
+    "confidence": "med"
   }
 ]
