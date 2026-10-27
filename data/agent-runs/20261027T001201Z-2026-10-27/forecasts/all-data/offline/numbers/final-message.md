@@ -1,0 +1,3 @@
+Created [forecast CSV](/work/forecasts/numbers/2026-10-27.csv) and [supporting reasoning](/work/reasoning/2026-10-27_numbers-forecast.md).
+
+Anchor: **9,964 confirmed cases and 4,841 confirmed deaths on October 24, 2026**. The 16-row CSV covers November 1, 8, 15 and 22, with medians and central 10%–90% intervals. Median cumulative counts reach **11,984 cases and 5,907 deaths** by November 22; uncertainty is broad and judgmental. These forecasts concern reported confirmed counts only.

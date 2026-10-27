@@ -1,0 +1,3 @@
+Created [forecast CSV](/work/forecasts/numbers/2026-10-27.csv) and [reasoning file](/work/reasoning/2026-10-27_numbers-forecast.md).
+
+Anchor: **9,964 confirmed cases and 4,841 confirmed deaths on 24 October 2026**. The 16-row forecast covers Sundays 1–22 November, with median additions of 570 cases and 300 deaths over the first eight-day bridge, then 500 cases and 260 deaths weekly. Intervals widen with lead time; these forecast reported confirmed counts only, with arithmetic and coherence checked by hand.
