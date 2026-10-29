@@ -1,0 +1,14 @@
+{
+  "phase": "report-summaries",
+  "run_id": "20261029T205537Z-2026-10-29",
+  "started_at_utc": "2026-10-29T21:03:30Z",
+  "source_commit": "1fe0357b20a5dc4be495b89ba3d2f8c59c95d662",
+  "tasks_completed": 4,
+  "tasks_skipped_no_pending_reports": [],
+  "pending_reports_per_task": {
+    "npi": 1,
+    "pharma": 1,
+    "spread": 1,
+    "context": 1
+  }
+}
