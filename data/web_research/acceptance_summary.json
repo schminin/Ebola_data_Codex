@@ -2541,6 +2541,42 @@
         "date_published": "2026-10-21",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Rwanda/comments/1xaz8cm/has_anyone_traveled_back_to_us_recently_past_3/",
+        "date_published": "2026-10-20",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Rwanda/comments/1xgxbtl/traveler_psa/",
+        "date_published": "2026-10-27",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/safaris/comments/1wg56lr/are_any_other_green_card_holders_impacted_by_the/",
+        "date_published": "2026-09-14",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/LuxurySafari/comments/1wg53am/are_any_other_green_card_holders_impacted_by_the/",
+        "date_published": "2026-09-14",
+        "date_accessed": "2026-11-03",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2549,7 +2585,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "visitor travel anxiety and mixed reassurance",
-    "acceptance_description": "Two English-language public Reddit travel threads contain repeated visitor anxiety about Ebola-related travel disruption and being unable to return home or continue to another country. Some participants consider postponement, while others intend to proceed and express confidence in Uganda's response. The discussion includes a self-described former resident, but is predominantly visitor commentary rather than affected-community testimony. These are mainly older discussions; the first thread also has a reassurance comment explicitly dated 26 September 2026. Exact opening dates are unavailable. Mixed opinion is visible across the threads, but no reliable trend in local intervention acceptance or actual compliance can be inferred. Two additional historical English-language threads, dated 9 and 13 June 2026, likewise show visitors weighing cancellation against reassurance. A traveller reports completing a Uganda safari and encourages others to proceed, while another remains uncertain. These add older anecdotes, not evidence of October conditions. A 14 June 2026 r/travel post repeats the same traveller's account also posted to r/safaris: the visitor reported proceeding with the trip despite disruption and finding the required travel checks manageable. This is a cross-post of an existing account, not independent corroboration or evidence of current conditions. A newer English-language r/safaris thread dated 21 October 2026 includes a participant planning imminent travel to Uganda and Tanzania who expresses more concern about possible return-travel restrictions than about the disease itself. Another participant describes having continued a regional itinerary including Uganda and reports reassurance. The wider thread contains anxiety and reassurance focused mainly on Kenya and Tanzania. These are unverified traveller experiences and intentions, not affected-community observations, verified travel rules or evidence of changed intervention acceptance; exact dates of the Uganda-related comments were unavailable.",
+    "acceptance_description": "Two English-language public Reddit travel threads contain repeated visitor anxiety about Ebola-related travel disruption and being unable to return home or continue to another country. Some participants consider postponement, while others intend to proceed and express confidence in Uganda's response. The discussion includes a self-described former resident, but is predominantly visitor commentary rather than affected-community testimony. These are mainly older discussions; the first thread also has a reassurance comment explicitly dated 26 September 2026. Exact opening dates are unavailable. Mixed opinion is visible across the threads, but no reliable trend in local intervention acceptance or actual compliance can be inferred. Two additional historical English-language threads, dated 9 and 13 June 2026, likewise show visitors weighing cancellation against reassurance. A traveller reports completing a Uganda safari and encourages others to proceed, while another remains uncertain. These add older anecdotes, not evidence of October conditions. A 14 June 2026 r/travel post repeats the same traveller's account also posted to r/safaris: the visitor reported proceeding with the trip despite disruption and finding the required travel checks manageable. This is a cross-post of an existing account, not independent corroboration or evidence of current conditions. A newer English-language r/safaris thread dated 21 October 2026 includes a participant planning imminent travel to Uganda and Tanzania who expresses more concern about possible return-travel restrictions than about the disease itself. Another participant describes having continued a regional itinerary including Uganda and reports reassurance. The wider thread contains anxiety and reassurance focused mainly on Kenya and Tanzania. These are unverified traveller experiences and intentions, not affected-community observations, verified travel rules or evidence of changed intervention acceptance; exact dates of the Uganda-related comments were unavailable. Additional English-language r/Rwanda threads dated 20 and 27 October 2026 show uncertainty and frustration over Uganda-linked return-travel requirements alongside reports of manageable checks. In the 27 October thread, a participant disputes the age and accuracy of a circulated disruption video; its current applicability is unverified. Two 14 September safari posts repeat the same author’s concern about changing a planned Uganda visit; they are cross-posts, not independent accounts. These additions do not verify travel rules, compliance rates or a trend in resident acceptance.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -3055,6 +3091,15 @@
         "date_published": "2026-10-14",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xgwrxm/ebola_cases_in_dr_congo_surpass_10000_in/",
+        "date_published": "2026-10-27",
+        "date_accessed": "2026-11-03",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3063,7 +3108,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "distant calls to exclude travellers from the DRC",
-    "acceptance_description": "Two English-language r/worldnews threads dated 6 October 2026 contain separate comments supporting blanket restrictions on people travelling from the DRC or Central Africa after news from Kenya. This is a small signal of exclusionary sentiment toward travellers from the affected region. The commenters' residence is unknown; these are distant reactions, not evidence of Ugandan or Congolese border compliance, enacted restrictions, or a population-wide trend.",
+    "acceptance_description": "Two English-language r/worldnews threads dated 6 October 2026 contain separate comments supporting blanket restrictions on people travelling from the DRC or Central Africa after news from Kenya. This is a small signal of exclusionary sentiment toward travellers from the affected region. The commenters' residence is unknown; these are distant reactions, not evidence of Ugandan or Congolese border compliance, enacted restrictions, or a population-wide trend. A comment in an English-language r/ContagionCuriosity thread dated 27 October 2026 calls for continent-wide border closure. This extends the exclusionary sentiment in the retrieved discussion but provides no evidence of local support, actual border behaviour or an adopted measure.",
     "direction": "n/a",
     "confidence": "low"
   },
@@ -3239,6 +3284,15 @@
         "date_published": "2026-10-16",
         "date_accessed": "2026-10-20",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xgwrxm/ebola_cases_in_dr_congo_surpass_10000_in/",
+        "date_published": "2026-10-27",
+        "date_accessed": "2026-11-03",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3249,7 +3303,7 @@
     "direction": "n/a",
     "confidence": "low",
     "topic": "distant debate over response-funding transparency",
-    "acceptance_description": "An English-language public r/humanitarian thread dated 16 October 2026 showed mixed reactions to reporting about Ebola-response finances. Several commenters challenged an inference of missing money, describing incomplete reporting or differences between pledges and disbursement; one self-described humanitarian-sector participant voiced distrust of the Congolese health ministry. These are unverified opinions about institutional accountability, not established corruption. The commenters' identities, roles and residence are unverified; this is distant discussion in one thread, with no measured local acceptance, care-seeking effect, reach or temporal trend."
+    "acceptance_description": "An English-language public r/humanitarian thread dated 16 October 2026 showed mixed reactions to reporting about Ebola-response finances. Several commenters challenged an inference of missing money, describing incomplete reporting or differences between pledges and disbursement; one self-described humanitarian-sector participant voiced distrust of the Congolese health ministry. These are unverified opinions about institutional accountability, not established corruption. The commenters' identities, roles and residence are unverified; this is distant discussion in one thread, with no measured local acceptance, care-seeking effect, reach or temporal trend. In an English-language r/ContagionCuriosity thread dated 27 October 2026, another distant commenter questions whether response money reaches frontline workers and voices concern about unpaid staff. This is further unverified distrust of financial accountability, not evidence of diversion; local effects and changes in prevalence remain unmeasured."
   },
   {
     "source": [
@@ -3280,7 +3334,8 @@
   },
   {
     "source": [
-      "Forum des As"
+      "Forum des As",
+      "Actualite.cd"
     ],
     "source_history": [
       {
@@ -3290,6 +3345,15 @@
         "url": "https://www.forumdesas.cd/tshopo-18-cas-debola-dont-7-deces-bafwasende-la-societe-civile-denonce-la-resistance-communautaire",
         "date_published": "2026-10-21",
         "date_accessed": "2026-10-27",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/11/02/ebola-en-rdc-la-riposte-evaluee-de-nouvelles-decisions-prises-revue-intra-action",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-03",
         "language": "fr"
       }
     ],
@@ -3301,13 +3365,14 @@
     "starting_date": null,
     "end_date": null,
     "topic": "Bafwasende refusal of care in October",
-    "acceptance_description": "Forum des As (21 October 2026), citing territorial civil-society coordinator Désiré Alieni Shabani speaking on 20 October, reported that some ill residents were refusing care and remaining in the community. Civil society sought religious and community leaders’ help to encourage cooperation. The article did not measure the prevalence of refusal or a change over time.",
+    "acceptance_description": "Forum des As (21 October 2026), citing territorial civil-society coordinator Désiré Alieni Shabani speaking on 20 October, reported that some ill residents were refusing care and remaining in the community. Civil society sought religious and community leaders’ help to encourage cooperation. The article did not measure the prevalence of refusal or a change over time. Actualite.cd (2 November 2026) quoted the incident manager linking continuing transmission in Bafwasende to community resistance; no quantified acceptance measure was supplied.",
     "direction": "falling_acceptance",
     "confidence": "low"
   },
   {
     "source": [
-      "Actualite.cd"
+      "Actualite.cd",
+      "Bunia Actualité"
     ],
     "source_history": [
       {
@@ -3317,6 +3382,15 @@
         "url": "https://actualite.cd/2026/10/25/ebola-dans-la-tshopo-un-infirmier-pris-pour-cible-et-tue-sur-fond-de-rumeur-bafwasende",
         "date_published": "2026-10-25",
         "date_accessed": "2026-10-27",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
         "language": "fr"
       }
     ],
@@ -3334,7 +3408,8 @@
   },
   {
     "source": [
-      "Actualite.cd"
+      "Actualite.cd",
+      "Bunia Actualité"
     ],
     "source_history": [
       {
@@ -3344,6 +3419,15 @@
         "url": "https://actualite.cd/2026/10/25/ebola-dans-la-tshopo-un-infirmier-pris-pour-cible-et-tue-sur-fond-de-rumeur-bafwasende",
         "date_published": "2026-10-25",
         "date_accessed": "2026-10-27",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
         "language": "fr"
       }
     ],
@@ -3491,6 +3575,323 @@
     "end_date": null,
     "topic": "Uganda-facing criticism of politicised Ebola communication",
     "acceptance_description": "In an English-language r/Uganda thread dated 22 October 2026, a community participant strongly criticises a health professional's social-media messaging, argues against allowing tourism and national-reputation concerns to shape outbreak communication, and says professional credibility should not be used to amplify misinformation. A reply similarly rejects ungrounded accusatory claims; another participant with planned Uganda travel expresses worry about complacency and restrictions. These are a few views in one Uganda-facing discussion; residence and professional roles are unverified. They show support for responsible, transparent communication alongside anxiety, without observed intervention refusal, measured intensity across the population, or a temporal trend.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Butembo",
+      "Lubero"
+    ],
+    "starting_date": "2026-10-29",
+    "end_date": "2026-10-29",
+    "topic": "poor prevention compliance observed in Beni, Butembo and Lubero in late October",
+    "acceptance_description": "Radio Okapi (30 October 2026), reporting observations on 29 October, described continued disregard of passenger limits and distancing in Beni, Butembo and Lubero. The report did not measure compliance rates or establish a trend.",
+    "direction": "n/a",
+    "confidence": "low",
+    "source": [
+      "Radio Okapi",
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/30/actualite/sante/ebola-au-nord-kivu-les-mesures-de-prevention-encore-peu-respectees-beni",
+        "date_published": "2026-10-30",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/radiookapi/status/2116072569136886123",
+        "date_published": "2026-10-30",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Bunia mayor reports relaxation of preventive behaviour in late October",
+    "acceptance_description": "Bunia Actualité (31 October 2026) reported the mayor's 30 October warning that preventive behaviour had relaxed and that non-compliance could attract sanctions. The article gave neither an infringement count nor evidence that penalties had been applied.",
+    "direction": "falling_acceptance",
+    "confidence": "low",
+    "source": [
+      "Bunia Actualité"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-a-bunia-face-au-relachement-des-mesures-sanitaires-le-maire-menace-de-sanctions/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Rwampara",
+      "Mwanga"
+    ],
+    "starting_date": "2026-10-26",
+    "end_date": "2026-10-26",
+    "topic": "alleged hostility toward a burial team in Mwanga on 26 October",
+    "acceptance_description": "Bunia Actualité (29 October 2026), relaying Bunia News testimony, reported an alleged attempted assault on a burial-team member in Mwanga on 26 October. The team reportedly left quickly for safety. Circumstances remained unverified; this does not measure community-wide acceptance.",
+    "direction": "n/a",
+    "confidence": "low",
+    "source": [
+      "Bunia Actualité"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ituri-une-equipe-de-riposte-contre-ebola-menacee-lors-dune-inhumation/",
+        "date_published": "2026-10-29",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Bankoko"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported non-compliance with safe burial in Bankoko",
+    "acceptance_description": "Radio Okapi (29 October 2026) relayed community leaders' account of a funeral in Bankoko without recommended precautions. Associated deaths and the alleged transmission sequence remained unconfirmed by health authorities; the report supplies no prevalence estimate.",
+    "direction": "n/a",
+    "confidence": "low",
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/29/actualite/sante/crainte-dune-resurgence-debola-apres-26-deces-signales-en-trois-semaines",
+        "date_published": "2026-10-29",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Bafwasende"
+    ],
+    "starting_date": "2026-10-31",
+    "end_date": "2026-10-31",
+    "topic": "renewed attack on an unopened Bafwasende treatment centre",
+    "acceptance_description": "Bunia Actualité and Actualite.cd (31 October 2026) reported an attack on an unopened Ebola treatment centre that day. Both described continuing hostility toward the response, but neither established the attackers' identities or motives.",
+    "direction": "n/a",
+    "confidence": "med",
+    "source": [
+      "Bunia Actualité",
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/31/tshopo-le-cte-de-bafwasende-incendie-avant-son-inauguration",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Nia-Nia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "local civil-society account of improved prevention adherence in Nia-Nia",
+    "acceptance_description": "Bunia Actualité (1 November 2026) quoted a local civil-society coordinator describing adherence to prevention guidance in Nia-Nia and crediting it with improvement. This was a local assessment without a measured acceptance trend.",
+    "direction": "n/a",
+    "confidence": "low",
+    "source": [
+      "Bunia Actualité"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-inquietude-a-nia-nia-apres-les-violences-a-bafwasende/",
+        "date_published": "2026-11-01",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/UNICEFDRC/status/2115670019954598132",
+        "date_published": "2026-10-29",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported daily prevention habit at a Beni school",
+    "acceptance_description": "UNICEF DRC’s French-language X post of 29 October 2026 relays a school representative’s statement that handwashing has become a daily habit, following school support. This is a specific positive behavioural account carried by an implementing institution, not an independent survey. It does not establish uptake across Beni, the timing or size of the change, or a transmission effect; it can coexist with reports of poor compliance elsewhere in the area.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/ONUinfo/status/2115103729485848725",
+        "date_published": "2026-10-27",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported community willingness to join a Bunia trial in late October",
+    "acceptance_description": "ONU Info’s French-language X post of 27 October 2026 states that residents were already presenting to participate in a trial in Bunia. This is an institutional report of early willingness, not direct testimony from participants. It gives no participation denominator, refusal rate, independent corroboration or evidence of a population-wide change in acceptance. Only the willingness signal is retained.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/WFPDRC/status/2115119841883689190",
+        "date_published": "2026-10-27",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "survivor encouragement of prompt care in a WFP DRC post",
+    "acceptance_description": "WFP DRC’s English-language X post of 27 October 2026 relays a survivor’s encouragement to seek care promptly and describes a return to work. This is an institutional presentation of one local voice supporting care-seeking. The post does not establish the location below country level, audience response, changed care uptake, or a temporal trend.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xgwrxm/ebola_cases_in_dr_congo_surpass_10000_in/",
+        "date_published": "2026-10-27",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "distant speculation about concealed infections in Uganda",
+    "acceptance_description": "An English-language r/ContagionCuriosity thread dated 27 October 2026 contains a single commenter’s speculation that Uganda has more infections than are being acknowledged. This is an unverified concealment allegation, logged as a rumour rather than epidemiological evidence or proof of misconduct. The commenter’s location is unknown; no independent echo, local circulation, reach, momentum or care-seeking effect was established.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/remeddrc/status/2113638371239055758",
+        "date_published": "2026-10-23",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "South Kivu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "women and youth associations participating in South Kivu outreach",
+    "acceptance_description": "REMED RDC’s French-language X post of 23 October 2026 reports that women’s and youth associations are engaging alongside the organisation in outreach, counter-rumour communication and prevention promotion. This is an implementing organisation’s report of organised community participation, older than the preferred seven-day window. It identifies no specific rumour, participation denominator, independent assessment or measured change in wider acceptance.",
     "direction": "n/a",
     "confidence": "low"
   }

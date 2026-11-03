@@ -1539,7 +1539,8 @@
   {
     "source": [
       "Le Monde",
-      "AP"
+      "AP",
+      "Actualite.cd"
     ],
     "source_history": [
       {
@@ -1559,6 +1560,15 @@
         "date_published": "2026-09-23",
         "date_accessed": "2026-09-29",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/31/rdc-ebola-des-millions-promis-des-agents-impayes-et-des-listes-de-paie-gonflees-enquete",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1571,7 +1581,7 @@
     "starting_date": "2026-07-01",
     "end_date": null,
     "topic": "reported responder-payroll irregularities",
-    "finding_description": "Le Monde (27 August 2026) reported that sporadic strikes by Ebola-response workers had occurred since early July in several towns over unpaid salaries, and that the health minister acknowledged fraudulent entries in an early-August government payroll. The article reported that the discrepancy left frontline workers unpaid despite allocated response funds and that workers and a provincial legislator warned it could further compromise the response. It did not independently establish the scale of the alleged fraud.",
+    "finding_description": "Le Monde (27 August 2026) reported that sporadic strikes by Ebola-response workers had occurred since early July in several towns over unpaid salaries, and that the health minister acknowledged fraudulent entries in an early-August government payroll. The article reported that the discrepancy left frontline workers unpaid despite allocated response funds and that workers and a provincial legislator warned it could further compromise the response. It did not independently establish the scale of the alleged fraud. Actualite.cd (31 October 2026) reported the minister's 1 October claim that approximately one-fifth of listed staff were fictitious. Its investigation could not independently verify that proportion; administrative inquiries remained unfinished.",
     "direction": null,
     "confidence": "low"
   },
@@ -2314,7 +2324,8 @@
       "ABC News (AP)",
       "Le Point",
       "Reddit",
-      "AP"
+      "AP",
+      "Actualite.cd"
     ],
     "source_history": [
       {
@@ -2370,6 +2381,15 @@
         "date_published": "2026-10-19",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/31/rdc-ebola-des-millions-promis-des-agents-impayes-et-des-listes-de-paie-gonflees-enquete",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -2378,7 +2398,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "unreconciled donor funding and incomplete financial reporting",
-    "finding_description": "ABC News (AP, 19 October 2026) reported Africa CDC's concern that more than USD 700 million in Ebola-response aid lacked an accounting, with financial reporting supplied by only a minority of implementing organisations. Radio Okapi (15 October bulletin and 16 October article via allAfrica) also reported the demand for accounts. Le Point (19 October) stressed that the agency described a transparency deficit rather than established disappearance of funds. The reporting said donor funds went directly to implementing partners rather than the Congolese treasury; an investigation was proposed, not a completed audit. A public English-language r/humanitarian post dated 16 October 2026 relayed Reuters reporting of the same call for financial transparency. It documents social-media circulation of the reporting, not an independent audit or proof of missing money.",
+    "finding_description": "ABC News (AP, 19 October 2026) reported Africa CDC's concern that more than USD 700 million in Ebola-response aid lacked an accounting, with financial reporting supplied by only a minority of implementing organisations. Radio Okapi (15 October bulletin and 16 October article via allAfrica) also reported the demand for accounts. Le Point (19 October) stressed that the agency described a transparency deficit rather than established disappearance of funds. The reporting said donor funds went directly to implementing partners rather than the Congolese treasury; an investigation was proposed, not a completed audit. A public English-language r/humanitarian post dated 16 October 2026 relayed Reuters reporting of the same call for financial transparency. It documents social-media circulation of the reporting, not an independent audit or proof of missing money. Actualite.cd (31 October 2026) found no end-to-end financial accounting and stressed that pledges, receipts and unspent balances cover different scopes and cannot be subtracted to establish missing money.",
     "direction": null,
     "confidence": "med"
   },
@@ -2482,7 +2502,10 @@
   {
     "source": [
       "Actualite.cd",
-      "AP"
+      "AP",
+      "Bunia Actualité",
+      "X/Twitter",
+      "Reddit"
     ],
     "source_history": [
       {
@@ -2502,6 +2525,42 @@
         "date_published": "2026-10-26",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/ONUinfo/status/2114960289074401786",
+        "date_published": "2026-10-27",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/julienmh/status/2114330244152709439",
+        "date_published": "2026-10-25",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xg4nz7/ebola_un_officials_condemn_killing_of_nurse_in_dr/",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-11-03",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2512,13 +2571,14 @@
     "starting_date": "2026-10-24",
     "end_date": "2026-10-24",
     "topic": "fatal attack on Ebola responders in Bafwasende on 24 October",
-    "finding_description": "Actualite.cd (25 October 2026) and AP (26 October) reported a responder killed and another seriously injured in Bafwasende on 24 October. Their circumstances differ: Actualite.cd cited a local health official saying they were returning from fields; AP cited WHO describing an Ebola-alert response. AP said local authorities had not commented. These accounts are not reconciled.",
+    "finding_description": "Actualite.cd (25 October 2026) and AP (26 October) reported a responder killed and another seriously injured in Bafwasende on 24 October. Their circumstances differ: Actualite.cd cited a local health official saying they were returning from fields; AP cited WHO describing an Ebola-alert response. AP said local authorities had not commented. These accounts are not reconciled. Public X posts by the UN humanitarian coordinator on 25 October and ONU Info on 27 October also condemn the killing; ONU Info calls for an investigation. A 26 October Reddit thread repeats public reporting. These sources do not resolve the differing accounts of the circumstances.",
     "direction": null,
     "confidence": "med"
   },
   {
     "source": [
-      "Actualite.cd"
+      "Actualite.cd",
+      "Bunia Actualité"
     ],
     "source_history": [
       {
@@ -2528,6 +2588,15 @@
         "url": "https://actualite.cd/2026/10/25/ebola-dans-la-tshopo-un-infirmier-pris-pour-cible-et-tue-sur-fond-de-rumeur-bafwasende",
         "date_published": "2026-10-25",
         "date_accessed": "2026-10-27",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
         "language": "fr"
       }
     ],
@@ -2545,7 +2614,8 @@
   },
   {
     "source": [
-      "Actualite.cd"
+      "Actualite.cd",
+      "Bunia Actualité"
     ],
     "source_history": [
       {
@@ -2555,6 +2625,15 @@
         "url": "https://actualite.cd/2026/10/25/ebola-dans-la-tshopo-un-infirmier-pris-pour-cible-et-tue-sur-fond-de-rumeur-bafwasende",
         "date_published": "2026-10-25",
         "date_accessed": "2026-10-27",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
         "language": "fr"
       }
     ],
@@ -2669,5 +2748,321 @@
     "finding_description": "El País (26 October 2026) repeated its 21 October DR Congo figures, below AP’s 26 October health-ministry-attributed case/death totals. No shared data cutoff was given. This unresolved reporting-date mismatch does not establish disagreement about the same surveillance period; raw tallies are omitted.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "geography": [
+      "Uganda",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "returning Ugandans face personal quarantine costs",
+    "finding_description": "Al Jazeera (25 October 2026) reported that returning Ugandans must pay quarantine costs themselves; no amount or measured livelihood impact was given.",
+    "direction": null,
+    "confidence": "low",
+    "source": [
+      "Al Jazeera"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/10/25/uganda-orders-21-day-ebola-quarantine-for-citizens-returning-from-dr-congo",
+        "date_published": "2026-10-25",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Bankoko"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unresolved reporting-window difference for unconfirmed Bankoko deaths",
+    "finding_description": "Bunia Actualité and Kivu Morning Post (29 October 2026) placed a local councillor's reported deaths over two weeks; Radio Okapi that day described nearly three weeks, with information advanced as of 28 October. The outlets reported the same tally, omitted here, but health authorities had not confirmed it or established Ebola as the cause of all deaths. The reporting-window discrepancy remains unresolved.",
+    "direction": null,
+    "confidence": "med",
+    "source": [
+      "Bunia Actualité",
+      "Kivu Morning Post",
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-a-bunia-des-deces-inquietent-a-bankoko-des-investigations-lancees/",
+        "date_published": "2026-10-29",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Kivu Morning Post",
+        "source_type": "news_outlet",
+        "url": "https://kivumorningpost.com/2026/10/29/bunia-un-elu-alerte-sur-26-deces-lies-a-ebola-en-deux-semaines-a-bankoko/",
+        "date_published": "2026-10-29",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/10/29/actualite/sante/crainte-dune-resurgence-debola-apres-26-deces-signales-en-trois-semaines",
+        "date_published": "2026-10-29",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Bafwasende"
+    ],
+    "starting_date": "2026-10-31",
+    "end_date": "2026-10-31",
+    "topic": "arson attack at unopened Bafwasende treatment centre on 31 October",
+    "finding_description": "Bunia Actualité (31 October 2026) reported attempted arson at an unopened treatment centre around 04:00, with damage unconfirmed. Actualite.cd that day reported part of the building burned around 05:00, citing the health-zone chief. Attackers remained unidentified. Both place the event on 31 October; timing and damage accounts remain unreconciled.",
+    "direction": null,
+    "confidence": "med",
+    "source": [
+      "Bunia Actualité",
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/31/tshopo-le-cte-de-bafwasende-incendie-avant-son-inauguration",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Rwampara",
+      "Mwanga"
+    ],
+    "starting_date": "2026-10-26",
+    "end_date": "2026-10-26",
+    "topic": "alleged attempted assault on a Mwanga burial responder",
+    "finding_description": "Bunia Actualité (29 October 2026), citing Bunia News testimony, reported an alleged attempted assault during a burial in Mwanga on 26 October. The team reportedly withdrew for safety. The article said the circumstances remained to be established and reported no information about arrests or an investigation.",
+    "direction": null,
+    "confidence": "low",
+    "source": [
+      "Bunia Actualité"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ituri-une-equipe-de-riposte-contre-ebola-menacee-lors-dune-inhumation/",
+        "date_published": "2026-10-29",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani"
+    ],
+    "starting_date": "2026-10-28",
+    "end_date": "2026-10-30",
+    "topic": "Kisangani review adopts changes to response governance",
+    "finding_description": "Actualite.cd (2 November 2026) reported a response review held in Kisangani on 28–30 October that adopted changes, including greater rural-authority involvement. Implementation was not established. OMS RDC’s French-language X thread of 30 October also publicises the review as ongoing. It does not report the later decisions, their implementation or community feedback.",
+    "direction": null,
+    "confidence": "low",
+    "source": [
+      "Actualite.cd",
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/11/02/ebola-en-rdc-la-riposte-evaluee-de-nouvelles-decisions-prises-revue-intra-action",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://teapawt.net/OMSRDCONGO/status/2116037532466974955",
+        "date_published": "2026-10-30",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unreconciled late-September donor-pledge figures in journalistic investigation",
+    "finding_description": "Actualite.cd (31 October 2026) identified differing late-September donor figures: Germany's allocation was USD 127 million in the Africa CDC account versus USD 30.7 million in the US State Department account. Coverage or counting dates could differ; the article did not reconcile them or establish missing funds.",
+    "direction": null,
+    "confidence": "low",
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/31/rdc-ebola-impayes-personnel-fictif-et-fonds-peu-tracables-les-donnees-dune-riposte",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Bas-Uele"
+    ],
+    "starting_date": "2026-09-25",
+    "end_date": "2026-09-25",
+    "topic": "Ituri health-administration transfer amid unfinished investigation",
+    "finding_description": "Actualite.cd (31 October 2026) reported that Ituri's health-division chief transferred on 25 September amid allegations under investigation. He took the equivalent Bas-Uele post; no public investigation conclusion or known prosecution established wrongdoing.",
+    "direction": null,
+    "confidence": "low",
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/31/rdc-ebola-impayes-personnel-fictif-et-fonds-peu-tracables-les-donnees-dune-riposte",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": "2026-09-21",
+    "end_date": "2026-09-21",
+    "topic": "Beni wage protest at response offices on 21 September",
+    "finding_description": "Actualite.cd (31 October 2026) reported barricades and a fire outside response offices during Beni's 21 September wage protest; police extinguished the fire.",
+    "direction": null,
+    "confidence": "low",
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/10/31/rdc-ebola-des-millions-promis-des-agents-impayes-et-des-listes-de-paie-gonflees-enquete",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "fr"
+      }
+    ]
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Rwanda/comments/1xaz8cm/has_anyone_traveled_back_to_us_recently_past_3/",
+        "date_published": "2026-10-20",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1u41ym1/who_pays_if_your_flight_is_rerouted_due_to_ebola/",
+        "date_published": null,
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "travellers report uneven personal costs from Uganda-linked rerouting",
+    "finding_description": "An English-language r/Rwanda thread dated 20 October 2026 and an older r/Uganda thread with June-dated comments contain unverified traveller reports of extra flight costs and disrupted bookings associated with Uganda-linked return-travel requirements. Other participants report airline-funded rerouting without extra cost. These anecdotes document uneven personal financial burdens and administrative frustration, not verified airline policies or an estimate of tourism losses. Travel dates and costs are not consistently established; the older discussion is not evidence of November conditions.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ImmigrationCanada/comments/1xctrb1/ebola_travel_restriction_exemptions/",
+        "date_published": "2026-10-22",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Uganda-linked student reports prolonged uncertainty over return travel",
+    "finding_description": "A public English-language r/ImmigrationCanada post dated 22 October 2026 describes a Uganda-linked student’s interrupted study-related travel and frustration with unanswered exemption requests since late August. The writer seeks assurance about being allowed to return and reports willingness to meet conditions. This single self-report describes educational and administrative disruption; it does not verify the applicable travel rules, institutional decisions or any eventual resolution.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

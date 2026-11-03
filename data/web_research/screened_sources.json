@@ -3071,5 +3071,349 @@
     "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xd978x/us_to_tighten_ebola_screening_with_new_air/",
     "date_published": "2026-10-23",
     "date_accessed": "2026-10-27"
+  },
+  {
+    "agent": "news",
+    "source": "Al Jazeera",
+    "source_type": "news_outlet",
+    "url": "https://www.aljazeera.com/news/2026/10/27/ebola-cases-in-dr-congo-surpass-10000-in-fastest-growing-outbreak",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Al Jazeera",
+    "source_type": "news_outlet",
+    "url": "https://www.aljazeera.com/news/2026/10/25/uganda-orders-21-day-ebola-quarantine-for-citizens-returning-from-dr-congo",
+    "date_published": "2026-10-25",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/ebola-a-bunia-des-deces-inquietent-a-bankoko-des-investigations-lancees/",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Kivu Morning Post",
+    "source_type": "news_outlet",
+    "url": "https://kivumorningpost.com/2026/10/29/bunia-un-elu-alerte-sur-26-deces-lies-a-ebola-en-deux-semaines-a-bankoko/",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Cadena SER",
+    "source_type": "news_outlet",
+    "url": "https://cadenaser.com/andalucia/2026/10/27/un-equipo-sanitario-de-malaga-colabora-en-la-deteccion-y-aislamiento-de-casos-de-ebola-en-el-congo-ser-malaga/",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Radio Okapi",
+    "source_type": "news_outlet",
+    "url": "https://www.radiookapi.net/2026/10/30/actualite/sante/ebola-au-nord-kivu-les-mesures-de-prevention-encore-peu-respectees-beni",
+    "date_published": "2026-10-30",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Actualite.cd",
+    "source_type": "news_outlet",
+    "url": "https://actualite.cd/2026/11/02/ebola-en-rdc-la-riposte-evaluee-de-nouvelles-decisions-prises-revue-intra-action",
+    "date_published": "2026-11-02",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/ebola-inquietude-a-nia-nia-apres-les-violences-a-bafwasende/",
+    "date_published": "2026-11-01",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/ituri-ebola-na-pas-arrete-aimee-malosi-dans-son-combat-pour-sauver-des-vies/",
+    "date_published": "2026-11-01",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/ebola-un-centre-de-traitement-attaque-a-bafwasende-une-semaine-apres-le-meurtre-dun-infirmier/",
+    "date_published": "2026-10-31",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/ebola-a-bunia-face-au-relachement-des-mesures-sanitaires-le-maire-menace-de-sanctions/",
+    "date_published": "2026-10-31",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/ebola-en-ituri-les-medias-reclament-leur-place-dans-la-riposte/",
+    "date_published": "2026-10-30",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/tchomia-4-mois-darrieres-les-prestataires-du-cte-suspendent-les-activites/",
+    "date_published": "2026-10-30",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Bunia Actualité",
+    "source_type": "news_outlet",
+    "url": "https://buniaactualite.cd/ituri-une-equipe-de-riposte-contre-ebola-menacee-lors-dune-inhumation/",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Radio Okapi",
+    "source_type": "news_outlet",
+    "url": "https://www.radiookapi.net/2026/10/29/actualite/sante/crainte-dune-resurgence-debola-apres-26-deces-signales-en-trois-semaines",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Radio Okapi",
+    "source_type": "news_outlet",
+    "url": "https://www.radiookapi.net/2026/10/28/actualite/sante/ebola-en-rdc-plus-de-10-000-cas-recenses-lituri-concentre-plus-de-70-des",
+    "date_published": "2026-10-28",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Actualite.cd",
+    "source_type": "news_outlet",
+    "url": "https://actualite.cd/2026/10/31/tshopo-le-cte-de-bafwasende-incendie-avant-son-inauguration",
+    "date_published": "2026-10-31",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Actualite.cd",
+    "source_type": "news_outlet",
+    "url": "https://actualite.cd/2026/10/31/rdc-ebola-impayes-personnel-fictif-et-fonds-peu-tracables-les-donnees-dune-riposte",
+    "date_published": "2026-10-31",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "news",
+    "source": "Actualite.cd",
+    "source_type": "news_outlet",
+    "url": "https://actualite.cd/2026/10/31/rdc-ebola-des-millions-promis-des-agents-impayes-et-des-listes-de-paie-gonflees-enquete",
+    "date_published": "2026-10-31",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Rwanda/comments/1xaz8cm/has_anyone_traveled_back_to_us_recently_past_3/",
+    "date_published": "2026-10-20",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1u41ym1/who_pays_if_your_flight_is_rerouted_due_to_ebola/",
+    "date_published": null,
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/safaris/comments/1wg56lr/are_any_other_green_card_holders_impacted_by_the/",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ImmigrationCanada/comments/1xctrb1/ebola_travel_restriction_exemptions/",
+    "date_published": "2026-10-22",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/LuxurySafari/comments/1wg53am/are_any_other_green_card_holders_impacted_by_the/",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Rwanda/comments/1xgxbtl/traveler_psa/",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xgwrxm/ebola_cases_in_dr_congo_surpass_10000_in/",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/PrepperIntel/comments/1xh1vzs/ebola_cases_in_dr_congo_surpass_10000_in/",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/canadaexpressentry/comments/1v4y84i/permanent_resident_visa_and_ebola_situation/",
+    "date_published": null,
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xg4nz7/ebola_un_officials_condemn_killing_of_nurse_in_dr/",
+    "date_published": "2026-10-26",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/ONUinfo/status/2115103729485848725",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/ONUinfo/status/2114960289074401786",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/WFPDRC/status/2115119841883689190",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/UNOCHA_DRC/status/2115803467134517310",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/OMSRDCONGO/status/2116037532466974955",
+    "date_published": "2026-10-30",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/FAORDCongo/status/2114998781917950235",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/julienmh/status/2114330244152709439",
+    "date_published": "2026-10-25",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/remeddrc/status/2116444075842740360",
+    "date_published": "2026-10-31",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/remeddrc/status/2115358055546413504",
+    "date_published": "2026-10-28",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/remeddrc/status/2113638371239055758",
+    "date_published": "2026-10-23",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/UNICEFDRC/status/2115670019954598132",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/mediacongo/status/2116285263785975981",
+    "date_published": "2026-10-30",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/radiookapi/status/2116072569136886123",
+    "date_published": "2026-10-30",
+    "date_accessed": "2026-11-03"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://teapawt.net/radiookapi/status/2115897458895274304",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-03"
   }
 ]
