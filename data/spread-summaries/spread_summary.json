@@ -20735,7 +20735,8 @@
     "country": "DRC",
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -20822,6 +20823,11 @@
         "source": "INSP",
         "date_report": "2026-10-28",
         "file_name": "2026-10-27_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-27",
+        "file_name": "2026-10-27_bundibugyo_sitrep.pdf"
       }
     ],
     "status": "active",
@@ -22104,7 +22110,8 @@
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -22116,6 +22123,11 @@
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-10-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Kenya",
@@ -22126,7 +22138,7 @@
     "last_confirmed_case_date": "2026-10-19",
     "status": "active",
     "spread_pathway": "Imported from DRC by a traveller who went from Buta (Bas-Uélé) to Kisangani (Tshopo), then Beni (North Kivu), crossed by road into Uganda, and flew from Entebbe to Nairobi, Kenya, on 3 October 2026. WHO SitRep 23 subsequently reports local secondary transmission linked to the imported index case among four family members and four hospital staff.",
-    "spread_description": "Newly affected country: WHO identifies Kenya as the fourth country affected in the current outbreak and reports its first confirmed case in a Kenyan resident of DRC. Preliminary investigations place symptom onset in Kisangani on 20 September 2026; the patient travelled to Beni on 1 October, Kampala on 2 October, and Nairobi by air from Entebbe on 3 October. Samples collected in Kenya on 3 October were laboratory-confirmed on 5 October 2026, when the patient also died. This imported case supports active status; the report does not establish local transmission in Kenya. The explicit first-confirmation date is used instead of the earlier onset abroad or arrival date. Although the report is labelled data as of 4 October, its narrative explicitly includes confirmation on 5 October; its publication date is not reliably stated. WHO Weekly External Situation Report 23 (data as of 19 October 2026) establishes local secondary transmission in Kenya: eight additional confirmed cases (four family members and four hospital staff) are epidemiologically linked to the imported index case. Figure 7 shows the most recent confirmed case reported on 19 October 2026; this is a case-report date, not an individual onset or laboratory-confirmation date. Kenya remains active."
+    "spread_description": "Newly affected country: WHO identifies Kenya as the fourth country affected in the current outbreak and reports its first confirmed case in a Kenyan resident of DRC. Preliminary investigations place symptom onset in Kisangani on 20 September 2026; the patient travelled to Beni on 1 October, Kampala on 2 October, and Nairobi by air from Entebbe on 3 October. Samples collected in Kenya on 3 October were laboratory-confirmed on 5 October 2026, when the patient also died. This imported case supports active status; the report does not establish local transmission in Kenya. The explicit first-confirmation date is used instead of the earlier onset abroad or arrival date. Although the report is labelled data as of 4 October, its narrative explicitly includes confirmation on 5 October; its publication date is not reliably stated. WHO Weekly External Situation Report 23 (data as of 19 October 2026) establishes local secondary transmission in Kenya: eight additional confirmed cases (four family members and four hospital staff) are epidemiologically linked to the imported index case. Figure 7 shows the most recent confirmed case reported on 19 October 2026; this is a case-report date, not an individual onset or laboratory-confirmation date. Kenya remains active. Africa CDC SitRep 153 (published 26 October 2026) locates the imported outbreak in Nairobi, confirms the first confirmation on 5 October and adds that it was declared on 6 October 2026. Secondary transmission remains restricted to contacts of the index case. No new confirmed case was reported in the preceding 24 hours; no more recent individual case date is supplied. Nairobi is retained here as the named affected location because the report does not specify a province or health-zone designation."
   },
   {
     "source": [
@@ -22185,7 +22197,8 @@
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -22207,6 +22220,11 @@
         "source": "INSP",
         "date_report": "2026-10-29",
         "file_name": "2026-10-28_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Nord Ubangi",
@@ -22222,7 +22240,8 @@
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -22239,6 +22258,11 @@
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-10-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Wapinda",
@@ -22253,13 +22277,24 @@
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-10-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-11-01",
+        "file_name": "2026-11-01_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Nigeria",
@@ -22269,18 +22304,29 @@
     "first_case_date": "2026-10-20",
     "last_confirmed_case_date": "2026-10-20",
     "status": "active",
-    "spread_pathway": "The patient reportedly travelled from Uganda to Nigeria on 3 October 2026 and developed symptoms on 7 October. The complete itinerary and place of infection remain under investigation; the report does not establish acquisition in Uganda or a transport mode.",
-    "spread_description": "Newly affected country, with a confirmed case in the Federal Capital Territory, Abuja. WHO SitRep 23 reports that Nigeria announced its confirmed case on 20 October 2026, the date of laboratory confirmation. The patient reportedly travelled from Uganda to Nigeria on 3 October, developed symptoms on 7 October and sought care on 11 October. The explicit confirmation date is preferred to onset for first_case_date. The location is active; the infection origin and onward local transmission are not established. Although labelled data as of 19 October, the report explicitly includes the 20 October confirmation; its publication date is not reliably stated."
+    "spread_pathway": "Imported case in an Abuja resident who travelled to Uganda on 19 September 2026, returned to Nigeria on 3 October, developed symptoms on 7 October and was confirmed on 20 October. The complete travel route, transport mode on return and place of infection remain unestablished. The confirmed patient was subsequently medically evacuated from Nigeria to Switzerland by air ambulance on 26 October 2026; her accompanying spouse is described as a contact, not a confirmed case.",
+    "spread_description": "Newly affected country, with a confirmed case in the Federal Capital Territory, Abuja. WHO SitRep 23 reports that Nigeria announced its confirmed case on 20 October 2026, the date of laboratory confirmation. The patient reportedly travelled from Uganda to Nigeria on 3 October, developed symptoms on 7 October and sought care on 11 October. The explicit confirmation date is preferred to onset for first_case_date. The location is active; the infection origin and onward local transmission are not established. Although labelled data as of 19 October, the report explicitly includes the 20 October confirmation; its publication date is not reliably stated. Africa CDC SitRep 153 (published 26 October 2026) explicitly classifies the Abuja index case as imported and states that the outbreak was confirmed and declared on 20 October. No further confirmed case had been reported as of 26 October. The confirmed index patient and her spouse, described as a contact rather than a confirmed case, were medically evacuated from Nigeria to Switzerland by air ambulance on 26 October 2026. The source of infection remains under investigation. Africa CDC SitRep 159 (published 1 November 2026) adds that the Abuja resident travelled to Uganda on 19 September and returned on 3 October 2026, before symptom onset on 7 October and confirmation on 20 October. No additional confirmed case is reported in its Nigeria update. The travel route and place of infection remain unresolved, so travel to Uganda does not establish acquisition there."
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-10-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-11-01",
+        "file_name": "2026-11-01_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Federal Capital Territory (Abuja)",
@@ -22290,8 +22336,8 @@
     "first_case_date": "2026-10-20",
     "last_confirmed_case_date": "2026-10-20",
     "status": "active",
-    "spread_pathway": "The patient reportedly travelled from Uganda to Nigeria on 3 October 2026 and developed symptoms on 7 October. The complete itinerary and place of infection remain under investigation; the report does not establish acquisition in Uganda or a transport mode.",
-    "spread_description": "Affected first-level territory in Nigeria, represented at province level; the report locates the case in the Federal Capital Territory, Abuja. WHO SitRep 23 reports that Nigeria announced its confirmed case on 20 October 2026, the date of laboratory confirmation. The patient reportedly travelled from Uganda to Nigeria on 3 October, developed symptoms on 7 October and sought care on 11 October. The explicit confirmation date is preferred to onset for first_case_date. The location is active; the infection origin and onward local transmission are not established. Although labelled data as of 19 October, the report explicitly includes the 20 October confirmation; its publication date is not reliably stated."
+    "spread_pathway": "Imported case in an Abuja resident who travelled to Uganda on 19 September 2026, returned to Nigeria on 3 October, developed symptoms on 7 October and was confirmed on 20 October. The complete travel route, transport mode on return and place of infection remain unestablished. The confirmed patient was subsequently medically evacuated from Nigeria to Switzerland by air ambulance on 26 October 2026; her accompanying spouse is described as a contact, not a confirmed case.",
+    "spread_description": "Affected first-level territory in Nigeria, represented at province level; the report locates the case in the Federal Capital Territory, Abuja. WHO SitRep 23 reports that Nigeria announced its confirmed case on 20 October 2026, the date of laboratory confirmation. The patient reportedly travelled from Uganda to Nigeria on 3 October, developed symptoms on 7 October and sought care on 11 October. The explicit confirmation date is preferred to onset for first_case_date. The location is active; the infection origin and onward local transmission are not established. Although labelled data as of 19 October, the report explicitly includes the 20 October confirmation; its publication date is not reliably stated. Africa CDC SitRep 153 (published 26 October 2026) explicitly classifies the Abuja index case as imported and states that the outbreak was confirmed and declared on 20 October. No further confirmed case had been reported as of 26 October. The confirmed index patient and her spouse, described as a contact rather than a confirmed case, were medically evacuated from Nigeria to Switzerland by air ambulance on 26 October 2026. The source of infection remains under investigation. Africa CDC SitRep 159 (published 1 November 2026) adds that the Abuja resident travelled to Uganda on 19 September and returned on 3 October 2026, before symptom onset on 7 October and confirmation on 20 October. No additional confirmed case is reported in its Nigeria update. The travel route and place of infection remain unresolved, so travel to Uganda does not establish acquisition there."
   },
   {
     "source": [
@@ -22334,5 +22380,26 @@
     "status": null,
     "spread_pathway": null,
     "spread_description": "Affected health zone in Nord Ubangi Province, DRC. Yakoma first appears in this extraction in INSP SitRep No. 167 (data for 28 October 2026; published 29 October), whose Table 2 explicitly assigns three cumulative confirmed Ebola cases to the zone. This establishes case presence, but the report states that no health zone became newly affected during the preceding 24 hours. It gives no explicit first-case, index-onset or latest-case date, introduction pathway, or imported versus locally acquired classification. The cumulative cases alone do not establish active, silent or ended status; dates and status remain null."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Switzerland",
+    "location_level": "country",
+    "country": "Switzerland",
+    "province": null,
+    "first_case_date": "2026-10-26",
+    "last_confirmed_case_date": null,
+    "status": "active",
+    "spread_pathway": "Medical evacuation by air ambulance from Abuja, Nigeria, to Switzerland on 26 October 2026 of the index patient confirmed in Nigeria on 20 October. Her spouse accompanied her as a contact; no confirmed infection in the spouse is stated.",
+    "spread_description": "New country-level entry: Africa CDC SitRep 153 explicitly reports the arrival in Switzerland of Nigeria's confirmed index patient by medical evacuation on 26 October 2026. This is the stated date of introduction of a confirmed case, used for first_case_date, rather than a Swiss laboratory-confirmation date. The recent imported confirmed case supports active status. No date of a new confirmation in Switzerland, secondary transmission there, or confirmed infection in the accompanying spouse is stated; last_confirmed_case_date remains null."
   }
 ]

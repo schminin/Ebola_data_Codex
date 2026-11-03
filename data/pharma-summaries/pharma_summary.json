@@ -6417,7 +6417,8 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -6474,6 +6475,11 @@
         "source": "INSP",
         "date_report": "2026-10-23",
         "file_name": "2026-10-22_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Haut-Uele Province",
@@ -6659,7 +6665,8 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -6691,6 +6698,11 @@
         "source": "INSP",
         "date_report": "2026-10-31",
         "file_name": "2026-10-30_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-11-01",
+        "file_name": "2026-11-01_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Ituri Province",
@@ -6748,7 +6760,8 @@
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -6760,6 +6773,11 @@
         "source": "INSP",
         "date_report": "2026-10-30",
         "file_name": "2026-10-29_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-27",
+        "file_name": "2026-10-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Bas-Uele Province",
@@ -6928,35 +6946,52 @@
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-10-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-27",
+        "file_name": "2026-10-27_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national",
     "starting_date": null,
     "end_date": null,
-    "pharma_description": "WHO reported, with data as of 19 October 2026, that eight patients with confirmed Bundibugyo virus disease in Kenya were receiving treatment at two designated facilities. All were reportedly stable. The treatments, facility names and treatment start dates were not specified."
+    "pharma_description": "WHO reported, with data as of 19 October 2026, that eight patients with confirmed Bundibugyo virus disease in Kenya were receiving treatment at two designated facilities. All were reportedly stable. The treatments, facility names and treatment start dates were not specified. Africa CDC reported on 26 October 2026 that seven patients in Kenya were receiving treatment and supportive care at the designated treatment centre and were clinically stable. The treatment products and care start dates were not specified in this report. Africa CDC reported on 27 October 2026 that 211 beds were available nationally in Kenya for care of Bundibugyo virus disease patients; seven patients remained admitted and clinically stable."
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "AfroWHO",
         "date_report": null,
         "file_name": "2026-10-19_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Federal Capital Territory",
     "starting_date": null,
     "end_date": null,
-    "pharma_description": "WHO reported that a woman with Bundibugyo virus disease in Abuja, Federal Capital Territory, Nigeria, was receiving treatment following confirmation announced on 20 October 2026. The treatment, facility and treatment start date were not specified."
+    "pharma_description": "WHO reported that a woman with Bundibugyo virus disease in Abuja, Federal Capital Territory, Nigeria, was receiving treatment following confirmation announced on 20 October 2026. The treatment, facility and treatment start date were not specified. Africa CDC reported that the patient was medically evacuated to Switzerland on 26 October 2026 and that no patients remained admitted at the designated treatment centre in Nigeria. The report did not specify subsequent treatment in Switzerland or a treatment completion date."
   },
   {
     "source": [
@@ -7485,5 +7520,69 @@
     "starting_date": null,
     "end_date": null,
     "pharma_description": "INSP reported for 31 October 2026 (published 1 November) reduced use of vaccination services in Tshopo Province, where activation of the immunization-programme continuity plan remained pending. The report did not specify vaccine products, target populations, affected facilities, recipient counts or the dates of the decline."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-26",
+        "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Africa CDC reported on 26 October 2026 that earlier reports had identified shortages of critical pharmaceutical supplies for the Bundibugyo virus disease response in Kenya. The medicines, quantities, affected facilities and shortage dates were not specified, and the report did not state whether the shortages had been resolved."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-27",
+        "file_name": "2026-10-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Africa CDC reported on 27 October 2026 that remdesivir was being used for case management of Bundibugyo virus disease patients in Kenya. The number of recipients, treatment facilities and treatment start date were not specified; status: ongoing."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-10-27",
+        "file_name": "2026-10-27_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Africa CDC reported on 27 October 2026 that MBP134 monoclonal-antibody treatment was being used for case management of Bundibugyo virus disease patients in Kenya. The number of recipients, treatment facilities and treatment start date were not specified; status: ongoing."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-11-01",
+        "file_name": "2026-11-01_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Federal Capital Territory",
+    "starting_date": "2026-10-10",
+    "end_date": null,
+    "pharma_description": "Africa CDC reported on 1 November 2026 that the woman subsequently confirmed as Nigeria’s Bundibugyo virus disease index case had received outpatient treatment for malaria in Abuja on 10 October 2026. The medicine and facility were not specified."
   }
 ]
