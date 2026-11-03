@@ -1,0 +1,3 @@
+Created [forecast CSV](/work/forecasts/numbers/2026-11-03.csv) and [reasoning](/work/reasoning/2026-11-03_numbers-forecast.md); all 16 rows were manually checked.
+
+The anchor is **October 31: 10,467 confirmed cases and 5,103 confirmed deaths**. Median new counts through November 8 are **576 cases and 312 deaths**, followed by weekly medians of **504 and 273**. These forecast reported confirmed counts only, with widening intervals reflecting reporting and response uncertainty.

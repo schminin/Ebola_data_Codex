@@ -1,0 +1,1144 @@
+{
+  "parameters": {
+    "forecast_date": "2026-11-03",
+    "issue_time": "2026-11-03T00:50:55Z",
+    "seed": 20261103,
+    "n_paths": 250000,
+    "calibration_paths": 20000,
+    "validation_paths": 40000,
+    "fit_weeks": 4,
+    "fit_weights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "latest_week_log_level_weight": 0.75,
+    "slope_retention": 0.3,
+    "weekly_trend_damping": 0.8,
+    "level_log_sd": 0.13,
+    "slope_log_sd_per_week": 0.1,
+    "process_log_sd_per_sqrt_week": 0.12,
+    "daily_gamma_shape": 12.0,
+    "cross_metric_correlation": 0.65,
+    "extra_intervention_log_effect_per_week": 0.0,
+    "scale_candidates": [
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "calibration_origins": [
+      "2026-08-01",
+      "2026-08-08",
+      "2026-08-15",
+      "2026-08-22"
+    ],
+    "validation_origins": [
+      "2026-09-26",
+      "2026-10-03",
+      "2026-10-10",
+      "2026-10-17"
+    ],
+    "quantile_method": "inverted_cdf",
+    "negative_training_increment_policy": "reject_origin",
+    "missing_endpoint_policy": "omit_target_or_reject_fit_without_imputation",
+    "death_cumulative_cap": true
+  },
+  "python": "3.12.14",
+  "numpy": "2.5.4",
+  "source_sha256": {
+    "data/processed/DRC_numerical_data_daily.csv": "e71733d001111b98ab1ef998062a31b4fbb14a2b4726f3e7b1e795f40bf75f49",
+    "data/processed/DRC_numerical_data_daily_metadata.json": "90b8adae79aadab481dd3fbb95c0318d615edc6f0b7dbcc156b55ef6be3e88b6",
+    "data/context-summaries/context_summary.json": "8dde19380b15e59ba8c6a772b0bde4ef35d18e70a771f6dd125ba82d58f28f84",
+    "data/spread-summaries/spread_summary.json": "d806394994f6cf491baf0e49a08a62d6b9337508ab760ea5d5352f8c5220b3eb",
+    "data/npi-summaries/npi_summary.json": "ec9eaa6dd69917b9032b1b77d6542e9545f578338760dbfa976c5978fb6f7511",
+    "data/pharma-summaries/pharma_summary.json": "90abccdf76ba95b3d576c8fdbee467b47694a35259c1a3ed3de33feb4e62fb3a",
+    "reasoning/2026-10-27_numbers-forecast-full.md": "42bd57d5bfd690060a2dc747d7ee8813659c3210442959669dd629f6e264fc86",
+    "prior_forecasts/numbers/2026-10-27_full.csv": "2a9824b3d9f6e806839fe96d599f32917b8601eb466315921cd1b8acbed78207"
+  },
+  "fit": {
+    "dates": [
+      "2026-10-03",
+      "2026-10-10",
+      "2026-10-17",
+      "2026-10-24",
+      "2026-10-31"
+    ],
+    "values": [
+      [
+        8544.0,
+        4114.0
+      ],
+      [
+        8978.0,
+        4336.0
+      ],
+      [
+        9455.0,
+        4561.0
+      ],
+      [
+        9964.0,
+        4841.0
+      ],
+      [
+        10467.0,
+        5103.0
+      ]
+    ],
+    "weekly": [
+      [
+        434.0,
+        222.0
+      ],
+      [
+        477.0,
+        225.0
+      ],
+      [
+        509.0,
+        280.0
+      ],
+      [
+        503.0,
+        262.0
+      ]
+    ],
+    "wls_level": [
+      512.2957462318193,
+      271.7397334167358
+    ],
+    "level": [
+      505.30800259328737,
+      264.4017070476341
+    ],
+    "raw_slope": [
+      0.04012386304214688,
+      0.06358224468909969
+    ],
+    "growth": [
+      0.012037158912644064,
+      0.019074673406729907
+    ],
+    "log_level": [
+      6.225168149483531,
+      5.577469564263929
+    ]
+  },
+  "anchor_date": "2026-10-31",
+  "anchor": [
+    10467,
+    5103
+  ],
+  "endpoints": [
+    8,
+    15,
+    22,
+    29
+  ],
+  "calibration": {
+    "0.75": {
+      "n": 64,
+      "mean_normalized_wis": 0.09485070249390408,
+      "coverage": {
+        "10": 0.078125,
+        "20": 0.171875,
+        "30": 0.390625,
+        "40": 0.40625,
+        "50": 0.46875,
+        "60": 0.578125,
+        "70": 0.734375,
+        "80": 0.875,
+        "90": 1.0
+      }
+    },
+    "1.0": {
+      "n": 64,
+      "mean_normalized_wis": 0.1009352363594586,
+      "coverage": {
+        "10": 0.109375,
+        "20": 0.296875,
+        "30": 0.40625,
+        "40": 0.5,
+        "50": 0.625,
+        "60": 0.796875,
+        "70": 0.96875,
+        "80": 1.0,
+        "90": 1.0
+      }
+    },
+    "1.25": {
+      "n": 64,
+      "mean_normalized_wis": 0.11061642380953848,
+      "coverage": {
+        "10": 0.140625,
+        "20": 0.390625,
+        "30": 0.421875,
+        "40": 0.625,
+        "50": 0.796875,
+        "60": 0.9375,
+        "70": 1.0,
+        "80": 1.0,
+        "90": 1.0
+      }
+    },
+    "1.5": {
+      "n": 64,
+      "mean_normalized_wis": 0.1226653790118501,
+      "coverage": {
+        "10": 0.15625,
+        "20": 0.40625,
+        "30": 0.546875,
+        "40": 0.734375,
+        "50": 0.875,
+        "60": 1.0,
+        "70": 1.0,
+        "80": 1.0,
+        "90": 1.0
+      }
+    },
+    "2.0": {
+      "n": 64,
+      "mean_normalized_wis": 0.15040856687684898,
+      "coverage": {
+        "10": 0.3125,
+        "20": 0.484375,
+        "30": 0.6875,
+        "40": 0.9375,
+        "50": 1.0,
+        "60": 1.0,
+        "70": 1.0,
+        "80": 1.0,
+        "90": 1.0
+      }
+    }
+  },
+  "selected_scale": 0.75,
+  "validation": {
+    "n": 40,
+    "mean_normalized_wis": 0.11659897909256375,
+    "coverage": {
+      "10": 0.075,
+      "20": 0.075,
+      "30": 0.175,
+      "40": 0.225,
+      "50": 0.325,
+      "60": 0.475,
+      "70": 0.625,
+      "80": 0.825,
+      "90": 1.0
+    }
+  },
+  "validation_by_metric": {
+    "cases": {
+      "n": 20,
+      "mean_normalized_wis": 0.11014679978664661,
+      "coverage": {
+        "10": 0.15,
+        "20": 0.15,
+        "30": 0.25,
+        "40": 0.3,
+        "50": 0.3,
+        "60": 0.45,
+        "70": 0.6,
+        "80": 0.85,
+        "90": 1.0
+      }
+    },
+    "deaths": {
+      "n": 20,
+      "mean_normalized_wis": 0.12305115839848098,
+      "coverage": {
+        "10": 0.0,
+        "20": 0.0,
+        "30": 0.1,
+        "40": 0.15,
+        "50": 0.35,
+        "60": 0.5,
+        "70": 0.65,
+        "80": 0.8,
+        "90": 1.0
+      }
+    }
+  },
+  "validation_by_type": {
+    "new": {
+      "n": 20,
+      "mean_normalized_wis": 0.133208645902319,
+      "coverage": {
+        "10": 0.05,
+        "20": 0.05,
+        "30": 0.15,
+        "40": 0.25,
+        "50": 0.35,
+        "60": 0.5,
+        "70": 0.6,
+        "80": 0.85,
+        "90": 1.0
+      }
+    },
+    "cumulative": {
+      "n": 20,
+      "mean_normalized_wis": 0.09998931228280852,
+      "coverage": {
+        "10": 0.1,
+        "20": 0.1,
+        "30": 0.2,
+        "40": 0.2,
+        "50": 0.3,
+        "60": 0.45,
+        "70": 0.65,
+        "80": 0.8,
+        "90": 1.0
+      }
+    }
+  },
+  "validation_records": [
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-04",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 1,
+      "observed": 536,
+      "median": 441,
+      "normalized_wis": 0.13835609593604264,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-04",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 8603,
+      "median": 8508,
+      "normalized_wis": 0.13835609593604264,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-04",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 1,
+      "observed": 247,
+      "median": 226,
+      "normalized_wis": 0.059389656070870246,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-04",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 4148,
+      "median": 4127,
+      "normalized_wis": 0.059389656070870246,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-11",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 2,
+      "observed": 463,
+      "median": 371,
+      "normalized_wis": 0.1466622251832112,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-11",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 2,
+      "observed": 9066,
+      "median": 8882,
+      "normalized_wis": 0.14391738840772816,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-11",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 2,
+      "observed": 233,
+      "median": 190,
+      "normalized_wis": 0.13004168837936425,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-11",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 2,
+      "observed": 4381,
+      "median": 4318,
+      "normalized_wis": 0.08939378148341151,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-18",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 3,
+      "observed": 486,
+      "median": 361,
+      "normalized_wis": 0.2049700199866756,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-18",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 3,
+      "observed": 9552,
+      "median": 9244,
+      "normalized_wis": 0.16531887832354192,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-18",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 3,
+      "observed": 221,
+      "median": 186,
+      "normalized_wis": 0.1061490359562272,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-18",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 3,
+      "observed": 4602,
+      "median": 4506,
+      "normalized_wis": 0.09284310009948363,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 4,
+      "observed": 508,
+      "median": 352,
+      "normalized_wis": 0.25904063957361756,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 4,
+      "observed": 10060,
+      "median": 9599,
+      "normalized_wis": 0.1897585517700843,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 4,
+      "observed": 285,
+      "median": 182,
+      "normalized_wis": 0.36016154247003646,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-09-26",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 4,
+      "observed": 4887,
+      "median": 4689,
+      "normalized_wis": 0.15227399327954574,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-11",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 1,
+      "observed": 522,
+      "median": 529,
+      "normalized_wis": 0.036301445437493106,
+      "covered": {
+        "10": true,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-11",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 9066,
+      "median": 9073,
+      "normalized_wis": 0.036301445437493106,
+      "covered": {
+        "10": true,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-11",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 1,
+      "observed": 267,
+      "median": 237,
+      "normalized_wis": 0.07614899925871016,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-11",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 4381,
+      "median": 4351,
+      "normalized_wis": 0.07614899925871016,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-18",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 2,
+      "observed": 486,
+      "median": 458,
+      "normalized_wis": 0.05504799735187024,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-18",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 2,
+      "observed": 9552,
+      "median": 9533,
+      "normalized_wis": 0.03803155687962043,
+      "covered": {
+        "10": true,
+        "20": true,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-18",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 2,
+      "observed": 221,
+      "median": 203,
+      "normalized_wis": 0.06399802322708179,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-18",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 2,
+      "observed": 4602,
+      "median": 4555,
+      "normalized_wis": 0.06525492134091096,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 3,
+      "observed": 508,
+      "median": 454,
+      "normalized_wis": 0.0795762992386627,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 3,
+      "observed": 10060,
+      "median": 9990,
+      "normalized_wis": 0.04630014143420299,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 3,
+      "observed": 285,
+      "median": 200,
+      "normalized_wis": 0.27281937237459847,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-03",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 3,
+      "observed": 4887,
+      "median": 4756,
+      "normalized_wis": 0.12275198238875039,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-18",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 1,
+      "observed": 574,
+      "median": 498,
+      "normalized_wis": 0.0952355687606112,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-18",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 9552,
+      "median": 9476,
+      "normalized_wis": 0.0952355687606112,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-18",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 1,
+      "observed": 266,
+      "median": 253,
+      "normalized_wis": 0.04534732100521574,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-18",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 4602,
+      "median": 4589,
+      "normalized_wis": 0.04534732100521574,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": true,
+        "40": true,
+        "50": true,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 2,
+      "observed": 508,
+      "median": 435,
+      "normalized_wis": 0.1028013582342954,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 2,
+      "observed": 10060,
+      "median": 9913,
+      "normalized_wis": 0.09735144312393888,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 2,
+      "observed": 285,
+      "median": 222,
+      "normalized_wis": 0.18314366998577528,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-10",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 2,
+      "observed": 4887,
+      "median": 4812,
+      "normalized_wis": 0.09682946103998738,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-17",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "new",
+      "horizon": 1,
+      "observed": 605,
+      "median": 546,
+      "normalized_wis": 0.06718663797859431,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-17",
+      "target": "2026-10-25",
+      "metric": "cases",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 10060,
+      "median": 10001,
+      "normalized_wis": 0.06718663797859431,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": true,
+        "70": true,
+        "80": true,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-17",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "new",
+      "horizon": 1,
+      "observed": 326,
+      "median": 259,
+      "normalized_wis": 0.1817953216374269,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    },
+    {
+      "origin": "2026-10-17",
+      "target": "2026-10-25",
+      "metric": "deaths",
+      "type": "cumulative",
+      "horizon": 1,
+      "observed": 4887,
+      "median": 4820,
+      "normalized_wis": 0.1817953216374269,
+      "covered": {
+        "10": false,
+        "20": false,
+        "30": false,
+        "40": false,
+        "50": false,
+        "60": false,
+        "70": false,
+        "80": false,
+        "90": true
+      }
+    }
+  ],
+  "capped_path_days": 0,
+  "paths_sha256": "6e3299c6211bcfc0aa667228a9fd128934c3f7d0fab1bf74517817b2a8076a15",
+  "output": "forecasts/numbers/2026-11-03_full.csv",
+  "structural_validation": "passed"
+}

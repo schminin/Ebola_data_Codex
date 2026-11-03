@@ -1,0 +1,3 @@
+Created the 16-row forecast CSV: [2026-11-03_full.csv](/work/forecasts/numbers/2026-11-03_full.csv). The anchor is **2026-10-31: 10,467 confirmed cases and 5,103 confirmed deaths**.
+
+The forecast projects reported-count medians by 2026-11-29 of **12,647 cumulative cases** and **6,319 cumulative deaths**, with uncertainty widening coherently across horizons. Reproducible methodology, sources, prior comparison, and validation are documented in [the reasoning file](/work/reasoning/2026-11-03_numbers-forecast-full.md); all checks passed.

@@ -1,0 +1,1687 @@
+{
+  "central_arithmetic": {
+    "case_reporting_at_death_prior_median": 0.49970919067215364,
+    "case_to_death_reporting_ratio_k": 0.78079561042524,
+    "maturity": 0.9516575905225948,
+    "recent_14_day_share": 0.09668481895481036
+  },
+  "component_count": 135,
+  "components": [
+    {
+      "cap": 1.0,
+      "k": 0.430632103664511,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5066260043111894,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5960305933072817,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.4253956006270821,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5004654125024495,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.588782838238176,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.4201590975896531,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.49430482069370957,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5815350831690701,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.42533313737017436,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5003919263178522,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5886963839033555,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.41479766803840873,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.48799725651577497,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5741144194303235,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.4042621987066431,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.47560258671369776,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5595324549572915,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.4203673084460121,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.49454977464236716,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5818232642851379,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.4048660101900842,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.476312953164805,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5603681801938882,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.38936471193415634,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.45807613168724276,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5389130961026386,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.25,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5167585243974132,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6079512051734274,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7152367119687381,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5104747207524984,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6005584950029393,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7065394058858111,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5041909171075837,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5931657848324514,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.697842099802884,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5103997648442092,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6004703115814227,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7064356606840267,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.49775720164609044,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.010000000000000002,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5855967078189299,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.03,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6889373033163881,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.010000000000000002,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.48511463844797176,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5707231040564373,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6714389459487499,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5044407701352145,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5934597295708406,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6981879171421654,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.48583921222810106,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.571575543797766,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.672441816232666,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.4672376543209875,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.5496913580246913,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6466957153231662,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.3,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6890113658632177,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8106016068979031,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.01875,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9536489492916507,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6806329610033314,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8007446600039193,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0375,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9420525411810816,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.672254556143445,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7908877131099353,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.01875,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9304561330705122,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6805330197922791,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8006270821085636,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0375,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.941914214245369,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.663676268861454,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.025,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.78079561042524,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.075,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9185830710885178,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.025,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.646819517930629,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7609641387419165,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0375,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8952519279316664,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6725876935136195,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7912796394277876,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.01875,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9309172228562207,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6477856163041349,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7621007250636881,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0375,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8965890883102213,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0125,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.6229835390946502,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7329218106995885,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.01875,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8622609537642218,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.00625,
+      "true_cfr": 0.4,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.861264207329022,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 0.9869213102864742,
+      "k": 1.0132520086223789,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 0.838883113743503,
+      "k": 1.1920611866145634,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8507912012541642,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 0.9990700406245413,
+      "k": 1.000930825004899,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 0.8492095345308599,
+      "k": 1.177565676476352,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8403181951793062,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9886096413874191,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 0.8597933546420873,
+      "k": 1.1630701663381402,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8506662747403487,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 0.9992167613080086,
+      "k": 1.0007838526357045,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 0.8493342471118074,
+      "k": 1.177392767806711,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8295953360768175,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.010000000000000002,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9759945130315499,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.03,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 0.8709065354884049,
+      "k": 1.148228838860647,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.010000000000000002,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8085243974132862,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9512051734273955,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 0.8936032138442522,
+      "k": 1.119064909914583,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8407346168920242,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9890995492847343,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 0.8593674930037892,
+      "k": 1.1636465285702757,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8097320203801684,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.95262590632961,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.015,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 0.8922705065569555,
+      "k": 1.1207363603877765,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.005000000000000001,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.7787294238683127,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9161522633744855,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 0.9277933745087029,
+      "k": 1.0778261922052772,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.5,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9473906280619242,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 0.8972011911695219,
+      "k": 1.114577209484617,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 0.7626210124940936,
+      "k": 1.3112673052760198,
+      "maturity": 0.9879860513996369,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9358703213795806,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 0.9082454914768554,
+      "k": 1.1010239075053891,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 0.7720086677553272,
+      "k": 1.295322244123987,
+      "maturity": 0.9759721027992739,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9243500146972369,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 0.919565085178703,
+      "k": 1.0874706055261611,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 0.7816303224018974,
+      "k": 1.2793771829719542,
+      "maturity": 0.9639581541989108,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 7
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9357329022143837,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 0.9083788739163715,
+      "k": 1.100862237899275,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 0.7721220428289157,
+      "k": 1.2951320445873824,
+      "maturity": 0.9758287952612974,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9125548696844994,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 0.9314508400945505,
+      "k": 1.0735939643347052,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.0075,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 0.7917332140803679,
+      "k": 1.263051722746712,
+      "maturity": 0.9516575905225948,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0025000000000000005,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8893768371546149,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 0.9557253624002696,
+      "k": 1.0463256907701353,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 0.8123665580402292,
+      "k": 1.2309714009060415,
+      "maturity": 0.9274863857838922,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 14
+    },
+    {
+      "cap": 1.0,
+      "k": 0.9248080785812267,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 0.9191096181858708,
+      "k": 1.0880095042132079,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 0.78124317545799,
+      "k": 1.2800111814273034,
+      "maturity": 0.9644358459921658,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.25,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8907052224181855,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 0.9543000070127865,
+      "k": 1.0478884969625712,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.00375,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 0.8111550059608684,
+      "k": 1.2328099964265544,
+      "maturity": 0.9288716919843317,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0012500000000000002,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.5,
+      "window_days": 21
+    },
+    {
+      "cap": 1.0,
+      "k": 0.8566023662551441,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 0.85,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 0.992292379153693,
+      "k": 1.0077674897119342,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.0,
+      "prior_weight": 0.001875,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    },
+    {
+      "cap": 0.843448522280639,
+      "k": 1.185608811425805,
+      "maturity": 0.8933075379764975,
+      "notification_ratio": 1.1764705882352942,
+      "prior_weight": 0.0006250000000000001,
+      "true_cfr": 0.55,
+      "unrealized_share": 0.75,
+      "window_days": 21
+    }
+  ],
+  "conditional_corrected_totals": {
+    "cases": {
+      "hi90": 61012.24950941675,
+      "lo90": 12844.48326099851,
+      "median": 22224.05762680483
+    },
+    "deaths": {
+      "hi90": 21308.30171912441,
+      "lo90": 5629.437822078336,
+      "median": 8001.524810351202
+    }
+  },
+  "csv_path": "forecasts/underreporting/2026-11-03_full.csv",
+  "evidence": {
+    "anchor_date": "2026-10-31",
+    "case_value_date": "2026-10-31",
+    "cases": 10467,
+    "death_value_date": "2026-10-31",
+    "deaths": 5103,
+    "isolation_stock": 980,
+    "observed_cfr": 0.48753224419604474,
+    "recency": {
+      "7": {
+        "base_cases": 9964,
+        "base_date": "2026-10-24",
+        "boundary": "2026-10-24",
+        "increment": 503,
+        "share": 0.04805579440145218
+      },
+      "14": {
+        "base_cases": 9455,
+        "base_date": "2026-10-17",
+        "boundary": "2026-10-17",
+        "increment": 1012,
+        "share": 0.09668481895481036
+      },
+      "21": {
+        "base_cases": 8978,
+        "base_date": "2026-10-10",
+        "boundary": "2026-10-10",
+        "increment": 1489,
+        "share": 0.14225661603133657
+      }
+    },
+    "recoveries": 2824
+  },
+  "excluded_prior_mass": 0.007399296253290721,
+  "feasible_prior_mass": 0.9926007037467093,
+  "forecast_date": "2026-11-03",
+  "input_path": "data/processed/DRC_numerical_data_daily.csv",
+  "input_sha256": "e71733d001111b98ab1ef998062a31b4fbb14a2b4726f3e7b1e795f40bf75f49",
+  "issue_time": "2026-11-03T00:50:55+00:00",
+  "output_suffix": "",
+  "parameters": {
+    "bisection_iterations": 80,
+    "cohort_assumption": "approximately stable cumulative capture across contributing cohorts",
+    "death_reporting_logit_sd": 1.05,
+    "death_reporting_prior_median": 0.64,
+    "feasibility_rule": "condition on case reporting rate <= 1; do not clip",
+    "input_independence": true,
+    "new_qualitative_evidence_logit_shift": 0.0,
+    "older_outcomes_realized": true,
+    "recency_window_days": [
+      {
+        "value": 7,
+        "weight": 0.25
+      },
+      {
+        "value": 14,
+        "weight": 0.5
+      },
+      {
+        "value": 21,
+        "weight": 0.25
+      }
+    ],
+    "recent_case_proxy": "last nonmissing cumulative cases at or before each boundary; no interpolation",
+    "recent_outcome_unrealized_share": [
+      {
+        "value": 0.25,
+        "weight": 0.25
+      },
+      {
+        "value": 0.5,
+        "weight": 0.5
+      },
+      {
+        "value": 0.75,
+        "weight": 0.25
+      }
+    ],
+    "relative_notification_fraction": [
+      {
+        "value": 0.85,
+        "weight": 0.2
+      },
+      {
+        "value": 1.0,
+        "weight": 0.6
+      },
+      {
+        "value": 1.1764705882352942,
+        "weight": 0.2
+      }
+    ],
+    "true_cfr_scenarios": [
+      {
+        "value": 0.25,
+        "weight": 0.05
+      },
+      {
+        "value": 0.3,
+        "weight": 0.2
+      },
+      {
+        "value": 0.4,
+        "weight": 0.5
+      },
+      {
+        "value": 0.5,
+        "weight": 0.2
+      },
+      {
+        "value": 0.55,
+        "weight": 0.05
+      }
+    ]
+  },
+  "prior_comparison": {
+    "all_114_numeric_cells_and_labels_reconstructed_exactly": true,
+    "cfr_change_percentage_points": 0.16831875922711514,
+    "current_minus_prior_cases": 503,
+    "current_minus_prior_deaths": 262,
+    "prior_anchor_date": "2026-10-24",
+    "prior_cases": 9964,
+    "prior_csv": "prior_forecasts/underreporting/2026-10-27_full.csv",
+    "prior_deaths": 4841,
+    "prior_observed_cfr": 0.4858490566037736
+  },
+  "sensitivities": {
+    "death_prior_median_0.50": {
+      "case_median_factor": 2.681291997436482,
+      "death_median_factor": 2.003566007210361,
+      "feasible_prior_mass": 0.9972950518360466
+    },
+    "death_prior_median_0.80": {
+      "case_median_factor": 1.711270044600191,
+      "death_median_factor": 1.2569418238660892,
+      "feasible_prior_mass": 0.9787119992571613
+    },
+    "equal_notification_fractions": {
+      "case_median_factor": 2.1078805316890734,
+      "death_median_factor": 1.5636298225748497,
+      "feasible_prior_mass": 0.9984752367087363
+    },
+    "fixed_true_cfr_0.30": {
+      "case_median_factor": 2.69411728121131,
+      "death_median_factor": 1.5624999999999998,
+      "feasible_prior_mass": 1.0
+    },
+    "fixed_true_cfr_0.328_historical_meta_analysis": {
+      "case_median_factor": 2.46413165964449,
+      "death_median_factor": 1.5624999999999998,
+      "feasible_prior_mass": 1.0
+    },
+    "fixed_true_cfr_0.50": {
+      "case_median_factor": 1.6327624746185136,
+      "death_median_factor": 1.5780381979504776,
+      "feasible_prior_mass": 0.9792962173957719
+    },
+    "main": {
+      "case_median_factor": 2.123249988230136,
+      "death_median_factor": 1.56800407806216,
+      "feasible_prior_mass": 0.9926007037467093
+    },
+    "mature_outcomes_and_equal_notifications": {
+      "case_median_factor": 2.0086739446277324,
+      "death_median_factor": 1.5656890823036644,
+      "feasible_prior_mass": 0.9957040061456791
+    },
+    "wider_relative_notification_uncertainty": {
+      "case_median_factor": 2.1791747349064274,
+      "death_median_factor": 1.5830035488595218,
+      "feasible_prior_mass": 0.9727921115835115
+    }
+  },
+  "unrounded_quantiles": {
+    "cases": {
+      "reporting_rate": {
+        "hi10": 0.4974542064468589,
+        "hi20": 0.5243973122927679,
+        "hi30": 0.5522810578632098,
+        "hi40": 0.5823029909311292,
+        "hi50": 0.6146004563008076,
+        "hi60": 0.6496869683749931,
+        "hi70": 0.6896081441260815,
+        "hi80": 0.7377486107913263,
+        "hi90": 0.8149023816148686,
+        "lo10": 0.4451262372558067,
+        "lo20": 0.4193370464763191,
+        "lo30": 0.3929544151351094,
+        "lo40": 0.3655409239454287,
+        "lo50": 0.33642466543508653,
+        "lo60": 0.304692584196935,
+        "lo70": 0.26899486534452755,
+        "lo80": 0.2268095686634632,
+        "lo90": 0.1715557135519893,
+        "median": 0.4709761005738018
+      },
+      "underreporting_factor": {
+        "hi10": 2.246553710616965,
+        "hi20": 2.384716562495444,
+        "hi30": 2.544824441420693,
+        "hi40": 2.735671807158011,
+        "hi50": 2.9724336612083246,
+        "hi60": 3.2819965167043907,
+        "hi70": 3.717543079192995,
+        "hi80": 4.408985061312761,
+        "hi90": 5.829010175734858,
+        "lo10": 2.0102352880733476,
+        "lo20": 1.9069510399048462,
+        "lo30": 1.8106722759404907,
+        "lo40": 1.7173190170309,
+        "lo50": 1.627073312016163,
+        "lo60": 1.5392027986973715,
+        "lo70": 1.450098883717895,
+        "lo80": 1.355475273518139,
+        "lo90": 1.227140848476021,
+        "median": 2.123249988230136
+      },
+      "underreporting_rate": {
+        "hi10": 0.5548737627441933,
+        "hi20": 0.5806629535236809,
+        "hi30": 0.6070455848648906,
+        "hi40": 0.6344590760545713,
+        "hi50": 0.6635753345649135,
+        "hi60": 0.695307415803065,
+        "hi70": 0.7310051346554725,
+        "hi80": 0.7731904313365368,
+        "hi90": 0.8284442864480107,
+        "lo10": 0.5025457935531411,
+        "lo20": 0.47560268770723213,
+        "lo30": 0.4477189421367902,
+        "lo40": 0.41769700906887075,
+        "lo50": 0.3853995436991924,
+        "lo60": 0.35031303162500693,
+        "lo70": 0.3103918558739185,
+        "lo80": 0.26225138920867375,
+        "lo90": 0.1850976183851314,
+        "median": 0.5290238994261982
+      }
+    },
+    "deaths": {
+      "reporting_rate": {
+        "hi10": 0.667415622183301,
+        "hi20": 0.6962132440837219,
+        "hi30": 0.7243914277674934,
+        "hi40": 0.7522042823295081,
+        "hi50": 0.7799760389649093,
+        "hi60": 0.8081946099326647,
+        "hi70": 0.8374229083470752,
+        "hi80": 0.869032029639339,
+        "hi90": 0.9064848322840202,
+        "lo10": 0.6069672505150459,
+        "lo20": 0.5747597641259008,
+        "lo30": 0.5407658845604439,
+        "lo40": 0.504507066417613,
+        "lo50": 0.4653122210674362,
+        "lo60": 0.4221628879479392,
+        "lo70": 0.37334304805983964,
+        "lo80": 0.3154624190051979,
+        "lo90": 0.2394841253547676,
+        "median": 0.6377534433685046
+      },
+      "underreporting_factor": {
+        "hi10": 1.6475353475025938,
+        "hi20": 1.7398573498282504,
+        "hi30": 1.8492290814773567,
+        "hi40": 1.982132791718393,
+        "hi50": 2.149094639521779,
+        "hi60": 2.36875393017332,
+        "hi70": 2.6785017297006677,
+        "hi80": 3.1699496984568643,
+        "hi90": 4.175642116230533,
+        "lo10": 1.4983167411166127,
+        "lo20": 1.436341535438741,
+        "lo30": 1.3804691243819744,
+        "lo40": 1.3294260927405135,
+        "lo50": 1.2820906669480259,
+        "lo60": 1.2373257476727242,
+        "lo70": 1.1941397709955455,
+        "lo80": 1.1507055734355551,
+        "lo90": 1.1031624185926583,
+        "median": 1.56800407806216
+      },
+      "underreporting_rate": {
+        "hi10": 0.39303274948495415,
+        "hi20": 0.4252402358740992,
+        "hi30": 0.45923411543955606,
+        "hi40": 0.495492933582387,
+        "hi50": 0.5346877789325638,
+        "hi60": 0.5778371120520608,
+        "hi70": 0.6266569519401604,
+        "hi80": 0.6845375809948021,
+        "hi90": 0.7605158746452324,
+        "lo10": 0.33258437781669903,
+        "lo20": 0.30378675591627813,
+        "lo30": 0.27560857223250657,
+        "lo40": 0.2477957176704919,
+        "lo50": 0.2200239610350907,
+        "lo60": 0.19180539006733532,
+        "lo70": 0.16257709165292478,
+        "lo80": 0.130967970360661,
+        "lo90": 0.09351516771597979,
+        "median": 0.3622465566314954
+      }
+    }
+  },
+  "validation_checks": [
+    "six rows",
+    "exact header",
+    "every formatted cell reproduced from model",
+    "labels and dates",
+    "support and quantile ordering",
+    "rounded complements and reciprocals with reversed bounds"
+  ]
+}

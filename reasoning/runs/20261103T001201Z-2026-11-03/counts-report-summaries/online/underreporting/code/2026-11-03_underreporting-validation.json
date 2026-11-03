@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "rows": 6,
+  "columns": 24,
+  "numeric_entries": 114,
+  "domains": "PASS",
+  "ordering": "PASS",
+  "all_quantile_transforms_within_rounding": "PASS",
+  "exact_header": "PASS",
+  "anchors_and_input_hashes": "PASS",
+  "independent_beta_integration_max_probability_error": 2.1094237467877974e-15
+}
