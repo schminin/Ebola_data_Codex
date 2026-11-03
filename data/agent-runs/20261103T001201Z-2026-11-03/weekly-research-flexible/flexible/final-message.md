@@ -1,0 +1,17 @@
+Saved **5 new findings** and **11 screening records** to [flexible_summary.json](/work/data/web_research/flexible_summary.json) and [flexible_screened_sources.json](/work/data/web_research/flexible_screened_sources.json). New material covers published forecasts, reusable datasets, and financing composition; all existing records remain unchanged.
+
+- **literature — Epistorm, 2026-10-31:** Published weekly onset-based forecasts for 7, 14 and 21 November, preserving prediction intervals, reporting-backfill qualifications and assumptions. [Source](https://epistorm.github.io/EBV2026/forecast.html)
+- **data-source — InsightNet, undated; accessed 2026-11-03:** Weekly forecasting repository with target data, reporting-delay datasets, model trajectories and archived earlier estimates. [Source](https://github.com/InsightNet-US/BDBV-Modeling-Hub)
+- **data-source / economic — CERC HealthCheck, data updated 2026-10-23:** Public financing CSV and allocation breakdowns. Its summary assigns 47% of reported flows to UN pooled funds and 1.6% to Congolese organisations; accounting limitations are preserved. Two distinct findings saved. [Source](https://sante.cerc.cd/index.php/en/financements/fonds/riposte-ebola-2026)
+- **data-source — FEWS NET, publication day unstated:** Downloadable DRC food-security classifications and projections covering June 2026–January 2027. [Source](https://fews.net/democratic-republic-congo-acute-food-insecurity-classification-june-2026-january-2027)
+
+Handoffs and exclusions:
+
+- **Numeric, spread, NPI and context pipelines:** [WHO DON622](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622), 23 October, and [ECDC’s update](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-30), 30 October. Metadata showed predominantly owned topics; no finding saved.
+- **Effectiveness pipeline:** [medRxiv modelling paper](https://www.medrxiv.org/content/10.64898/2026.09.29.26364338v1), 5 October. Intervention-effectiveness focus; no finding saved.
+- **Scope exclusions:** The [earlier reproduction-number analysis](https://virological.org/t/reproduction-number-of-the-2026-bundibugyo-virus-disease-outbreak-over-time-phylodynamic-estimates-from-genomes-collected-up-to-6-september-2026/1047) was superseded by an already-screened analysis. The [linked hub dashboard](https://insightnet-us.github.io/BDBV-Modeling-Hub-Dashboard/) identified its outputs as synthetic demonstration data.
+- **Safety exclusions:** [PMC13431629](https://pmc.ncbi.nlm.nih.gov/articles/PMC13431629/) and [PubMed 34467242](https://pubmed.ncbi.nlm.nih.gov/34467242/) were conservatively excluded after metadata review: `"operational methods content"`. No methods were extracted.
+
+**Completion audit:** 19 shortlisted candidate URLs; 8 already screened; 7 skipped—5 scope, 2 safety; 4 successfully processed; 0 unresolved processing failures. Added 5 findings: literature **1**, data-source **3**, economic **1**. Existing findings corroborated **0**, revised **0**, additional histories appended to existing findings **0**. Both JSON arrays validated.
+
+**Data gaps:** “no new signal found” for environmental/seasonal updates, quantified displacement and historical analogs in this bounded search. Financing reconciliation remains unresolved; the linked synthetic dashboard supplied no usable forecast evidence.

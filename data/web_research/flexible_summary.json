@@ -4129,5 +4129,135 @@
     "flexible_description": "A peer-reviewed International Journal of Infectious Diseases article published online 8 October 2026 estimated early confirmed-case growth at 0.1261 per day (95% CI 0.0885–0.1636), corresponding to a 5.50-day doubling time (4.24–7.83), approximately three times faster than the 15–18-day doubling times reported for earlier BDBV outbreaks. Its Bayesian back-calculation placed transmission onset on 19 April 2026 (95% highest-density interval 9–27 April), 16 days before the WHO alert and 25 days before laboratory confirmation. The authors interpret the rise in confirmed CFR from 12.1% to 44.3% as more consistent with progressive reclassification than with increasing virulence.",
     "direction": null,
     "confidence": "high"
+  },
+  {
+    "source": [
+      "Epistorm"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Epistorm",
+        "source_type": "literature",
+        "url": "https://epistorm.github.io/EBV2026/forecast.html",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-11-07",
+    "end_date": "2026-11-21",
+    "topic": "weekly onset-based forecast: 31 October 2026 round",
+    "domain": "literature",
+    "flexible_description": "Epistorm's 31 October 2026 forecast round reports median weekly laboratory-confirmed cases in DRC of 442 for the week ending 7 November (90% prediction interval 246–744), 440 for 14 November (227–758), and 438 for 21 November (210–849). The target is the eventual confirmed total by symptom-onset week, including later reporting, rather than notifications during that week. The page provides 100 trajectories and 50% and 90% intervals, with a CSV download and weekly submissions to InsightNet. The national forecast assumes unchanged reporting practice and scenario-specific isolation levels over its horizon. These are externally published model outputs; peer review is not established.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "InsightNet BDBV Modeling Hub"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "InsightNet BDBV Modeling Hub",
+        "source_type": "dataset",
+        "url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub",
+        "date_published": null,
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "InsightNet weekly BDBV modelling hub and auxiliary data",
+    "domain": "data-source",
+    "flexible_description": "The InsightNet BDBV Modeling Hub repository describes weekly nowcasts and forecasts of confirmed cases by symptom-onset week for DRC. Its location catalogue covers the country, 26 provinces and 519 health zones; this does not establish submissions for every location. It provides target data, province-level reporting-delay data, location-code mappings and model trajectories. Target data and accepted submission dates change weekly. Public files are also mirrored in the bdbv-modeling-hub S3 bucket. The earlier cumulative-size round ended with reference date 12 October 2026; its outputs remain archived. Target and auxiliary data use CC BY 4.0; model-output licences depend on contributing teams.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "CERC HealthCheck"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CERC HealthCheck",
+        "source_type": "dataset",
+        "url": "https://sante.cerc.cd/index.php/en/financements/fonds/riposte-ebola-2026",
+        "date_published": null,
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "HealthCheck Ebola financing portal and public CSV",
+    "domain": "data-source",
+    "flexible_description": "CERC HealthCheck provides an Ebola-response financing portal with downloadable public CSV data, donor and recipient breakdowns, and transaction listings sourced to OCHA FTS and USAspending. The displayed public-flow update is dated 23 October 2026; no regular update cadence is stated. The portal warns that figures from different sources and dates are not exact accounts and that its separately quoted Africa CDC disbursement figures are not independently verified by CERC.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "CERC HealthCheck"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CERC HealthCheck",
+        "source_type": "dataset",
+        "url": "https://sante.cerc.cd/index.php/en/financements/fonds/riposte-ebola-2026",
+        "date_published": null,
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "composition of publicly reported Ebola response financing",
+    "domain": "economic",
+    "flexible_description": "CERC HealthCheck's public-flow summary updated 23 October 2026 reports USD 406.2 million across 348 financing flows, with 47% through UN pooled funds and 1.6% (USD 6.6 million) assigned to Congolese organisations. It says four onward flows are counted only once. These are the portal's OCHA FTS/USAspending-based reporting totals, not independently reconciled expenditure or facility receipts; the page cautions that source dates and accounting scopes differ.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "FEWS NET"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "FEWS NET",
+        "source_type": "dataset",
+        "url": "https://fews.net/democratic-republic-congo-acute-food-insecurity-classification-june-2026-january-2027",
+        "date_published": null,
+        "date_accessed": "2026-11-03",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "FEWS NET DRC geospatial food-security classifications",
+    "domain": "data-source",
+    "flexible_description": "FEWS NET provides a downloadable DRC acute-food-insecurity classification release covering June 2026–January 2027. The landing page lists shapefile, GeoJSON, KML and PNG products for the June assessment and near-term June–September and medium-term October–January projections. These are published food-security classifications and projections, not Ebola forecasts. No exact publication day or fixed update cadence is stated; the page also links July, August and September releases.",
+    "direction": null,
+    "confidence": "high"
   }
 ]

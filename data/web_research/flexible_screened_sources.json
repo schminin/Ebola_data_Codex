@@ -1813,5 +1813,104 @@
     "date_published": "2026-09-30",
     "date_accessed": "2026-10-27",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Epistorm",
+    "url": "https://epistorm.github.io/EBV2026/forecast.html",
+    "date_published": "2026-10-31",
+    "date_accessed": "2026-11-03",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "InsightNet BDBV Modeling Hub",
+    "url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub",
+    "date_published": null,
+    "date_accessed": "2026-11-03",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "CERC HealthCheck",
+    "url": "https://sante.cerc.cd/index.php/en/financements/fonds/riposte-ebola-2026",
+    "date_published": null,
+    "date_accessed": "2026-11-03",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "FEWS NET",
+    "url": "https://fews.net/democratic-republic-congo-acute-food-insecurity-classification-june-2026-january-2027",
+    "date_published": null,
+    "date_accessed": "2026-11-03",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622",
+    "date_published": "2026-10-23",
+    "date_accessed": "2026-11-03",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-30",
+    "date_published": "2026-10-30",
+    "date_accessed": "2026-11-03",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.09.29.26364338v1",
+    "date_published": "2026-10-05",
+    "date_accessed": "2026-11-03",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Virological",
+    "url": "https://virological.org/t/reproduction-number-of-the-2026-bundibugyo-virus-disease-outbreak-over-time-phylodynamic-estimates-from-genomes-collected-up-to-6-september-2026/1047",
+    "date_published": null,
+    "date_accessed": "2026-11-03",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13431629/",
+    "date_published": null,
+    "date_accessed": "2026-11-03",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34467242/",
+    "date_published": null,
+    "date_accessed": "2026-11-03",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "InsightNet BDBV Modeling Hub dashboard",
+    "url": "https://insightnet-us.github.io/BDBV-Modeling-Hub-Dashboard/",
+    "date_published": null,
+    "date_accessed": "2026-11-03",
+    "status": "skipped"
   }
 ]
