@@ -16,7 +16,11 @@
       "AP",
       "El País",
       "Radio Okapi",
-      "Actualite.cd"
+      "Actualite.cd",
+      "Congo Quotidien",
+      "Bunia Actualité",
+      "Opinion Info",
+      "Provinces 26 RDC"
     ],
     "source_history": [
       {
@@ -306,6 +310,42 @@
         "date_published": "2026-11-02",
         "date_accessed": "2026-11-03",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/11/07/riposte-ebola-kisangani-ajustements/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-en-rdc-10-467-cas-et-5-103-morts/",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Opinion Info",
+        "source_type": "news_outlet",
+        "url": "https://www.opinion-info.cd/societe/2026/11/03/rdc-legere-baisse-des-cas-debola-de-cholera-et-de-rougeole-la-44e-semaine",
+        "date_published": "2026-11-03",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Provinces 26 RDC",
+        "source_type": "news_outlet",
+        "url": "https://provinces26rdc.com/ebola-plus-de-10-500-cas-confirmes-une-epidemie-qui-inquiete-au-dela-des-frontieres/",
+        "date_published": "2026-11-05",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -317,7 +357,7 @@
     "starting_date": null,
     "end_date": "2026-08-10",
     "topic": "contact tracing coverage",
-    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures. El País (10 August 2026) reports contact follow-up at 75 percent nationally and 59 percent in Ituri, both below the 95 percent target it cites, and says MSF reported that nine in ten patients admitted to its Bunia treatment centre were not previously on contact lists. The article does not state an as-of date for these three indicators, and its measures are not directly reconciled with the other coverage metrics above. AP (3 September 2026) reported that 81% of listed contacts were followed but only 19% of contacts expected from recently confirmed cases had been traced, explicitly illustrating the same denominator problem rather than resolving it. Radio Okapi (27 September 2026), citing the health ministry, reported contact follow-up of 78.3% as of 22 September. The article did not establish completeness of contact identification or demonstrate a transmission effect. ABC News (AP), 7 October 2026, reported Africa CDC's assessment that only 23% of expected contacts had been traced and more than 70% of new cases were outside known contacts. Al Jazeera (2026-10-11) reported below-target follow-up of listed contacts. AP (22 October 2026), citing Africa CDC, reported that only 20% of confirmed cases were among known contacts. The article did not specify the indicator’s data cutoff. Al Jazeera (27 October 2026) reported roughly 80% of new cases outside monitored chains; the data cutoff was unspecified. Actualite.cd (2 November 2026) reported the incident manager acknowledging the need to improve contact follow-up and promising additional resources; attainment was not demonstrated.",
+    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures. El País (10 August 2026) reports contact follow-up at 75 percent nationally and 59 percent in Ituri, both below the 95 percent target it cites, and says MSF reported that nine in ten patients admitted to its Bunia treatment centre were not previously on contact lists. The article does not state an as-of date for these three indicators, and its measures are not directly reconciled with the other coverage metrics above. AP (3 September 2026) reported that 81% of listed contacts were followed but only 19% of contacts expected from recently confirmed cases had been traced, explicitly illustrating the same denominator problem rather than resolving it. Radio Okapi (27 September 2026), citing the health ministry, reported contact follow-up of 78.3% as of 22 September. The article did not establish completeness of contact identification or demonstrate a transmission effect. ABC News (AP), 7 October 2026, reported Africa CDC's assessment that only 23% of expected contacts had been traced and more than 70% of new cases were outside known contacts. Al Jazeera (2026-10-11) reported below-target follow-up of listed contacts. AP (22 October 2026), citing Africa CDC, reported that only 20% of confirmed cases were among known contacts. The article did not specify the indicator’s data cutoff. Al Jazeera (27 October 2026) reported roughly 80% of new cases outside monitored chains; the data cutoff was unspecified. Actualite.cd (2 November 2026) reported the incident manager acknowledging the need to improve contact follow-up and promising additional resources; attainment was not demonstrated. Bunia Actualité (2 November 2026) reported contact-follow-up coverage of 86.6% for 31 October, below the response's stated 95% target; Opinion Info (3 November) reported the same coverage percentage. Provinces 26 RDC (5 November), carrying B-One reporting, separately quoted Beni youth-council spokesperson Joël Kambunga criticising shortcomings in local contact follow-up, without quantifying them.",
     "direction": "not_working",
     "confidence": "high"
   },
@@ -1123,7 +1163,9 @@
       "Actualite.cd",
       "ABC News (AP)",
       "Congo News",
-      "AP"
+      "AP",
+      "Bunia Actualité",
+      "Congo Inter"
     ],
     "source_history": [
       {
@@ -1215,6 +1257,24 @@
         "date_published": "2026-10-22",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-en-rdc-10-467-cas-et-5-103-morts/",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Inter",
+        "source_type": "news_outlet",
+        "url": "https://congointer.info/2026/11/02/ebola-en-rdc-10-467-cas-confirmes-et-5-103-deces-recenses-au-31-octobre/amp/",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1224,7 +1284,7 @@
     "starting_date": null,
     "end_date": "2026-09-13",
     "topic": "share of deaths occurring outside treatment centres",
-    "effectiveness_description": "Al Jazeera (30 July 2026) reports that 63 percent of confirmed deaths over the preceding two weeks occurred outside treatment centres, and that unsafe handling of bodies by residents is contributing to transmission - an indication that isolation and treatment capacity is not reaching most fatal cases. Africanews (25 July 2026) similarly reports that most deaths had occurred in communities rather than treatment centres. Neither outlet gives a comparable earlier baseline, so the trend over time cannot be assessed from these reports. Zone-level datapoint from social media: a Congolese press-review account on X reported on 29 July 2026 (French), citing Radio Okapi, that around 100 people had died of Ebola outside care structures in one week in Mambasa, Ituri, describing it as a signal of persistent difficulties of access to care and of surveillance. This is the largest single-zone community-death figure retrieved in this run and it names a health zone - Mambasa - that does not feature among the zones usually cited as the epicentre (Bunia, Rwampara, Mongbwalu, Nizi), so it flags a possible under-watched hotspot. The figure is second-hand in the post and no denominator, confirmation status or date range beyond \"one week\" is given. Early-August figures point the same way and are somewhat higher. Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya saying 67 percent of deaths in the preceding week occurred in communities rather than in health facilities. Radio Okapi (7 August 2026, French), reporting Ituri provincial response data as at 6 August, says that of 47 deaths recorded in 24 hours, 35 occurred in the community and 12 in treatment centres - about 74 percent outside treatment centres, though this is a single 24-hour snapshot for one province rather than a comparable multi-week average. Actualite.cd (12 September 2026, French), reporting an official daily report for 10 September, again found that a majority of reported deaths that day occurred in the community; it also said some bodies in Ituri could not be sampled because teams and supplies were insufficient. Radio Okapi (14 September, reporting a health official contacted the prior day) separately reported several community deaths each day in Bule, Fataki health zone, alongside difficulties securing bodies and arranging safe burials. These later reports reinforce a persistent reach problem but provide no comparable denominator, so they do not establish a province-wide trend. ABC News (AP), 7 October 2026, reported Africa CDC's assessment that at least 60% of deaths occurred outside treatment centres. Congo News (9 October 2026), relaying Republica reporting, likewise described most deaths occurring outside facilities. These accounts do not establish a comparable time trend. AP (22 October 2026), citing Africa CDC, reported that about 60% of deaths occurred outside treatment centres, without specifying the indicator’s data cutoff.",
+    "effectiveness_description": "Al Jazeera (30 July 2026) reports that 63 percent of confirmed deaths over the preceding two weeks occurred outside treatment centres, and that unsafe handling of bodies by residents is contributing to transmission - an indication that isolation and treatment capacity is not reaching most fatal cases. Africanews (25 July 2026) similarly reports that most deaths had occurred in communities rather than treatment centres. Neither outlet gives a comparable earlier baseline, so the trend over time cannot be assessed from these reports. Zone-level datapoint from social media: a Congolese press-review account on X reported on 29 July 2026 (French), citing Radio Okapi, that around 100 people had died of Ebola outside care structures in one week in Mambasa, Ituri, describing it as a signal of persistent difficulties of access to care and of surveillance. This is the largest single-zone community-death figure retrieved in this run and it names a health zone - Mambasa - that does not feature among the zones usually cited as the epicentre (Bunia, Rwampara, Mongbwalu, Nizi), so it flags a possible under-watched hotspot. The figure is second-hand in the post and no denominator, confirmation status or date range beyond \"one week\" is given. Early-August figures point the same way and are somewhat higher. Health Policy Watch (7 August 2026) reports Africa CDC Director-General Jean Kaseya saying 67 percent of deaths in the preceding week occurred in communities rather than in health facilities. Radio Okapi (7 August 2026, French), reporting Ituri provincial response data as at 6 August, says that of 47 deaths recorded in 24 hours, 35 occurred in the community and 12 in treatment centres - about 74 percent outside treatment centres, though this is a single 24-hour snapshot for one province rather than a comparable multi-week average. Actualite.cd (12 September 2026, French), reporting an official daily report for 10 September, again found that a majority of reported deaths that day occurred in the community; it also said some bodies in Ituri could not be sampled because teams and supplies were insufficient. Radio Okapi (14 September, reporting a health official contacted the prior day) separately reported several community deaths each day in Bule, Fataki health zone, alongside difficulties securing bodies and arranging safe burials. These later reports reinforce a persistent reach problem but provide no comparable denominator, so they do not establish a province-wide trend. ABC News (AP), 7 October 2026, reported Africa CDC's assessment that at least 60% of deaths occurred outside treatment centres. Congo News (9 October 2026), relaying Republica reporting, likewise described most deaths occurring outside facilities. These accounts do not establish a comparable time trend. AP (22 October 2026), citing Africa CDC, reported that about 60% of deaths occurred outside treatment centres, without specifying the indicator’s data cutoff. Bunia Actualité and Congo Inter (both 2 November 2026) reported that most deaths notified for 31 October occurred outside treatment centres. This daily snapshot does not establish a comparable time trend.",
     "direction": "not_working",
     "confidence": "high"
   },
@@ -2362,7 +2422,10 @@
       "Reuters",
       "RTNC",
       "Congo News",
-      "DW"
+      "DW",
+      "Congo Quotidien",
+      "Posture d'Afrique",
+      "Opinion Info"
     ],
     "source_history": [
       {
@@ -2490,6 +2553,33 @@
         "date_published": "2026-11-02",
         "date_accessed": "2026-11-03",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/11/07/riposte-ebola-kisangani-ajustements/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Posture d'Afrique",
+        "source_type": "news_outlet",
+        "url": "https://posturedafrique.com/2026/09/ebola-la-riposte-se-poursuit-face-a-une-baisse-des-cas-et-des-deces/",
+        "date_published": "2026-09-17",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Opinion Info",
+        "source_type": "news_outlet",
+        "url": "https://www.opinion-info.cd/societe/2026/11/03/rdc-legere-baisse-des-cas-debola-de-cholera-et-de-rougeole-la-44e-semaine",
+        "date_published": "2026-11-03",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -2498,7 +2588,7 @@
     "starting_date": "2026-08-17",
     "end_date": "2026-10-16",
     "topic": "officially reported national downtrend requiring continued verification",
-    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention. Reuters (2 October 2026) and Radio Okapi (3 October), covering the 2 October briefing, reported the health minister's renewed claim of improved control and fewer active health zones. AP (2 October, via Arab News) reported Africa CDC's caution that falling reported infections could partly reflect insecurity and difficulty securing community cooperation. These contrasting assessments leave the meaning of the reported decline uncertain and do not establish a particular intervention's effectiveness. RTNC (9 October 2026) reported that some health zones had passed 42 days without new notifications, without attributing this to a particular intervention. Congo News (9 October 2026), relaying Republica reporting, described falling infections in Ituri and North Kivu alongside officials' warnings that insecurity, community resistance and surveillance gaps could obscure ongoing transmission. Neither report established a causal intervention effect. Radio Okapi (6 October 2026) reported a World Bank health official's 5 October assessment of promising but incomplete containment, with continued efforts needed. DW (19 October, with AP and Reuters) reported the WHO regional director's 16 October assessment that some local outbreaks were declining while the outbreak's geographic reach continued to expand. These are qualified assessments and do not establish the effect of a specific intervention. Actualite.cd (2 November 2026) reported renewed incident-manager claims of overall improvement alongside continuing local transmission. This remained an official assessment, without a causal evaluation of particular interventions.",
+    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention. Reuters (2 October 2026) and Radio Okapi (3 October), covering the 2 October briefing, reported the health minister's renewed claim of improved control and fewer active health zones. AP (2 October, via Arab News) reported Africa CDC's caution that falling reported infections could partly reflect insecurity and difficulty securing community cooperation. These contrasting assessments leave the meaning of the reported decline uncertain and do not establish a particular intervention's effectiveness. RTNC (9 October 2026) reported that some health zones had passed 42 days without new notifications, without attributing this to a particular intervention. Congo News (9 October 2026), relaying Republica reporting, described falling infections in Ituri and North Kivu alongside officials' warnings that insecurity, community resistance and surveillance gaps could obscure ongoing transmission. Neither report established a causal intervention effect. Radio Okapi (6 October 2026) reported a World Bank health official's 5 October assessment of promising but incomplete containment, with continued efforts needed. DW (19 October, with AP and Reuters) reported the WHO regional director's 16 October assessment that some local outbreaks were declining while the outbreak's geographic reach continued to expand. These are qualified assessments and do not establish the effect of a specific intervention. Actualite.cd (2 November 2026) reported renewed incident-manager claims of overall improvement alongside continuing local transmission. This remained an official assessment, without a causal evaluation of particular interventions. Opinion Info (3 November 2026) reported officials describing a week-on-week decline in notifications and deaths for 25–31 October. It did not establish the effectiveness of a particular intervention. Congo Quotidien (7 November), explicitly sourcing Actualite.cd, repeated the Kisangani review's qualified assessment; it is not an independent evaluation. Posture d'Afrique's article, displayed as 17 September 2026 despite a newer search date, likewise reported a qualified official assessment from the 16 September meeting.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -2956,7 +3046,8 @@
     "confidence": "med",
     "source": [
       "Actualite.cd",
-      "Bunia Actualité"
+      "Bunia Actualité",
+      "FluTrackers"
     ],
     "source_history": [
       {
@@ -2976,6 +3067,15 @@
         "date_published": "2026-11-01",
         "date_accessed": "2026-11-03",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "FluTrackers",
+        "source_type": "social_media",
+        "url": "https://flutrackers.com/threads/discussion-ebola-outbreaks-2026-drc-uganda.1035020/page-9",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-10",
+        "language": "en"
       }
     ]
   },
@@ -3054,7 +3154,8 @@
     "direction": "partially_working",
     "confidence": "low",
     "source": [
-      "Actualite.cd"
+      "Actualite.cd",
+      "Congo Quotidien"
     ],
     "source_history": [
       {
@@ -3064,6 +3165,15 @@
         "url": "https://actualite.cd/2026/11/02/ebola-en-rdc-la-riposte-evaluee-de-nouvelles-decisions-prises-revue-intra-action",
         "date_published": "2026-11-02",
         "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/11/07/riposte-ebola-kisangani-ajustements/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
         "language": "fr"
       }
     ]
@@ -3080,7 +3190,8 @@
     "direction": "too_early",
     "confidence": "low",
     "source": [
-      "Actualite.cd"
+      "Actualite.cd",
+      "Congo Quotidien"
     ],
     "source_history": [
       {
@@ -3090,6 +3201,15 @@
         "url": "https://actualite.cd/2026/11/02/ebola-en-rdc-la-riposte-evaluee-de-nouvelles-decisions-prises-revue-intra-action",
         "date_published": "2026-11-02",
         "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/11/07/riposte-ebola-kisangani-ajustements/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
         "language": "fr"
       }
     ]
@@ -3202,5 +3322,179 @@
         "language": "fr"
       }
     ]
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "MediaCongo (via CongoJournal)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/08/ebola-en-rdc-le-meilleur-remede-cest-la-paix-le-dg-de-loms-alerte-sur-les-consequences",
+        "date_published": "2026-11-08",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo (via CongoJournal)",
+        "source_type": "news_outlet",
+        "url": "https://congojournal.com/articles/11543/ebola-loms-sinquiete-des-attaques-armees-contre-les-structures-sanitaires-dans-les-zones-touchees-par-lepidemie",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Mabalako"
+    ],
+    "starting_date": "2026-11-06",
+    "end_date": null,
+    "topic": "November violence interrupts response work and contact follow-up",
+    "effectiveness_description": "Actualite.cd (8 November 2026) and MediaCongo via CongoJournal (9 November), both reporting the WHO director-general's account, said violence displaced residents including monitored contacts and caused response teams to suspend planned activities on 6 November. These outlets relay the same underlying account; neither established when activities resumed.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi",
+      "Scoop Afrique",
+      "Provinces 26 RDC"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/11/03/actualite/sante/les-centres-de-traitement-debola-satures-des-eleves-parmi-les-malades",
+        "date_published": "2026-11-03",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Scoop Afrique",
+        "source_type": "news_outlet",
+        "url": "https://www.scoop-afrique.com/articles/ebola-en-rdc-saturation-a-beni-deces-communautaires-a-bunia",
+        "date_published": "2026-11-04",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Provinces 26 RDC",
+        "source_type": "news_outlet",
+        "url": "https://provinces26rdc.com/ebola-plus-de-10-500-cas-confirmes-une-epidemie-qui-inquiete-au-dela-des-frontieres/",
+        "date_published": "2026-11-05",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Beni treatment centres exceed capacity in early November",
+    "effectiveness_description": "Radio Okapi (3 November 2026), quoting response officials speaking on 2 November, reported that Beni's treatment centres had exceeded their capacity while receiving patients from neighbouring health zones. Scoop Afrique (4 November) and Provinces 26 RDC (5 November, with B-One) also reported overcrowding and planned expansion. The articles did not establish that additional capacity was already available.",
+    "direction": "partially_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/07/beni-un-autre-infirmier-emporte-par-ebola",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Lwemba"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported unmet care needs at a Lwemba health facility",
+    "effectiveness_description": "Actualite.cd (7 November 2026), citing several local sources, reported that sick people at a Lwemba health facility had not yet received care when those sources reported the situation. It did not establish their confirmation status or the precise observation date. This records a reported gap in access, without inferring an intervention effect from individual deaths.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "Scoop Afrique"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/03/ebola-en-ituri-malgre-la-baisse-des-contaminations-des-deces-communautaires-signales",
+        "date_published": "2026-11-03",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Scoop Afrique",
+        "source_type": "news_outlet",
+        "url": "https://www.scoop-afrique.com/articles/ebola-en-rdc-saturation-a-beni-deces-communautaires-a-bunia",
+        "date_published": "2026-11-04",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Bunia community deaths persist during treatment-centre consolidation",
+    "effectiveness_description": "Actualite.cd (3 November 2026), quoting the response care lead's 2 November explanation, reported continuing community deaths and transmission in Bunia despite lower patient numbers and closure of Elikya treatment centre. The official described consolidation and staff redeployment, not the end of transmission. Scoop Afrique (4 November) repeated the warning. Neither established that closure caused the deaths.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Uganda Broadcasting Corporation"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Uganda Broadcasting Corporation",
+        "source_type": "news_outlet",
+        "url": "https://ubc.go.ug/2026/10/26/uganda-remains-ebola-free-as-health-ministry-strengthens-preparedness-and-regional-cooperation",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Ugandan follow-up of contacts linked to the Kenyan traveller",
+    "effectiveness_description": "Uganda Broadcasting Corporation (26 October 2026), reporting the health minister's 25 October statement, said all contacts linked to the recent Kenyan traveller had completed monitoring without developing symptoms. The article separately said investigation of the Nigerian traveller's case remained ongoing. The reported follow-up outcome does not establish overall border-screening effectiveness.",
+    "direction": "working",
+    "confidence": "low"
   }
 ]

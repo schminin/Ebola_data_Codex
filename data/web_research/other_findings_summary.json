@@ -749,7 +749,9 @@
       "Xinhua",
       "AP",
       "Monitor",
-      "El País"
+      "El País",
+      "Uganda Broadcasting Corporation",
+      "Provinces 26 RDC"
     ],
     "source_history": [
       {
@@ -805,6 +807,24 @@
         "date_published": "2026-10-21",
         "date_accessed": "2026-10-27",
         "language": "es"
+      },
+      {
+        "agent": "news",
+        "source": "Uganda Broadcasting Corporation",
+        "source_type": "news_outlet",
+        "url": "https://ubc.go.ug/2026/10/26/uganda-remains-ebola-free-as-health-ministry-strengthens-preparedness-and-regional-cooperation",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Provinces 26 RDC",
+        "source_type": "news_outlet",
+        "url": "https://provinces26rdc.com/ebola-plus-de-10-500-cas-confirmes-une-epidemie-qui-inquiete-au-dela-des-frontieres/",
+        "date_published": "2026-11-05",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -813,7 +833,7 @@
     "starting_date": "2026-06-16",
     "end_date": "2026-07-28",
     "topic": "discrepancy over the basis of Uganda's end-of-outbreak declaration",
-    "finding_description": "Two outlets reporting Uganda's 28 July 2026 declaration give incompatible accounts of the 42-day rule. Al Jazeera (28 July) says the mandatory 42-day monitoring period was completed, counted from 16 June 2026, when the last patient who contracted the virus locally was discharged, and quotes Health Minister Chris Baryomunsi saying no new cases were detected in that interval. Xinhua (28 July) says the last patient was discharged on 16 July after testing negative and that, although WHO normally requires 42 days after the last discharge, Uganda's health ministry justified an early declaration on the basis that the outbreak was fully characterised epidemiologically and transmission had been interrupted. Previously screened reporting from Matooke Republic (16 July) said a 42-day countdown from the 16 July discharge would end around 27 August 2026. The three accounts cannot all be right about the countdown start date, and the choice of start date determines whether the declaration was on time or early. Flagged, not resolved. Declaration months also conflict: AP (21 October 2026) says July; AP (22 October) says June; Monitor (20 October) and El País (21 October) say August. Unresolved.",
+    "finding_description": "Two outlets reporting Uganda's 28 July 2026 declaration give incompatible accounts of the 42-day rule. Al Jazeera (28 July) says the mandatory 42-day monitoring period was completed, counted from 16 June 2026, when the last patient who contracted the virus locally was discharged, and quotes Health Minister Chris Baryomunsi saying no new cases were detected in that interval. Xinhua (28 July) says the last patient was discharged on 16 July after testing negative and that, although WHO normally requires 42 days after the last discharge, Uganda's health ministry justified an early declaration on the basis that the outbreak was fully characterised epidemiologically and transmission had been interrupted. Previously screened reporting from Matooke Republic (16 July) said a 42-day countdown from the 16 July discharge would end around 27 August 2026. The three accounts cannot all be right about the countdown start date, and the choice of start date determines whether the declaration was on time or early. Flagged, not resolved. Declaration months also conflict: AP (21 October 2026) says July; AP (22 October) says June; Monitor (20 October) and El País (21 October) say August. Unresolved. Uganda Broadcasting Corporation (26 October 2026), reporting the minister's 25 October statement, gives the declaration date as 28 July. Provinces 26 RDC (5 November 2026) instead gives 27 August without reconciling the difference. The conflicting declaration dates remain unresolved.",
     "direction": null,
     "confidence": "med"
   },
@@ -1868,6 +1888,15 @@
         "date_published": null,
         "date_accessed": "2026-09-29",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/LuxurySafari/comments/1tok6kt/moving_august_uganda_trip_to_2027/",
+        "date_published": null,
+        "date_accessed": "2026-11-10",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1876,7 +1905,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "visitor reports of safari cancellations",
-    "finding_description": "Two English-language public Reddit threads contain separate, unverified visitor reports of cancelled Uganda safari bookings: one participant says an acquaintance's June 13 tour was cancelled; another says their operator cancelled June tours while a July booking remained uncertain. Other visitors describe expensive non-refundable bookings and possible postponement. These are historical booking anecdotes, not verified operator data or evidence of the scale of tourism losses; exact comment dates and any subsequent recovery are unavailable.",
+    "finding_description": "Two English-language public Reddit threads contain separate, unverified visitor reports of cancelled Uganda safari bookings: one participant says an acquaintance's June 13 tour was cancelled; another says their operator cancelled June tours while a July booking remained uncertain. Other visitors describe expensive non-refundable bookings and possible postponement. These are historical booking anecdotes, not verified operator data or evidence of the scale of tourism losses; exact comment dates and any subsequent recovery are unavailable. An additional older r/LuxurySafari discussion includes a visitor's stated decision to replace the Uganda portion with additional time in Kenya. This is an unverified planned itinerary change, not evidence of a completed cancellation or operator bankruptcy; exact comment dates are unavailable.",
     "direction": null,
     "confidence": "low"
   },
@@ -2837,7 +2866,8 @@
     "confidence": "med",
     "source": [
       "Bunia Actualité",
-      "Actualite.cd"
+      "Actualite.cd",
+      "FluTrackers"
     ],
     "source_history": [
       {
@@ -2857,6 +2887,15 @@
         "date_published": "2026-10-31",
         "date_accessed": "2026-11-03",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "FluTrackers",
+        "source_type": "social_media",
+        "url": "https://flutrackers.com/threads/discussion-ebola-outbreaks-2026-drc-uganda.1035020/page-9",
+        "date_published": "2026-10-31",
+        "date_accessed": "2026-11-10",
+        "language": "en"
       }
     ]
   },
@@ -2902,7 +2941,8 @@
     "confidence": "low",
     "source": [
       "Actualite.cd",
-      "X/Twitter"
+      "X/Twitter",
+      "Congo Quotidien"
     ],
     "source_history": [
       {
@@ -2921,6 +2961,15 @@
         "url": "https://teapawt.net/OMSRDCONGO/status/2116037532466974955",
         "date_published": "2026-10-30",
         "date_accessed": "2026-11-03",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/11/07/riposte-ebola-kisangani-ajustements/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
         "language": "fr"
       }
     ]
@@ -3062,6 +3111,416 @@
     "end_date": null,
     "topic": "Uganda-linked student reports prolonged uncertainty over return travel",
     "finding_description": "A public English-language r/ImmigrationCanada post dated 22 October 2026 describes a Uganda-linked student’s interrupted study-related travel and frustration with unanswered exemption requests since late August. The writer seeks assurance about being allowed to return and reports willingness to meet conditions. This single self-report describes educational and administrative disruption; it does not verify the applicable travel rules, institutional decisions or any eventual resolution.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "MediaCongo (via CongoJournal)",
+      "FluTrackers"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/07/rdc-des-tirs-darmes-entendus-lors-dune-tentative-dincendie-dun-centre-de-traitement",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/08/ebola-en-rdc-le-meilleur-remede-cest-la-paix-le-dg-de-loms-alerte-sur-les-consequences",
+        "date_published": "2026-11-08",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo (via CongoJournal)",
+        "source_type": "news_outlet",
+        "url": "https://congojournal.com/articles/11543/ebola-loms-sinquiete-des-attaques-armees-contre-les-structures-sanitaires-dans-les-zones-touchees-par-lepidemie",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/11/09/ebola-en-rdc-une-grenade-decouverte-devant-le-bureau-de-la-zone-de-sante-de-beni",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "FluTrackers",
+        "source_type": "social_media",
+        "url": "https://flutrackers.com/threads/discussion-ebola-outbreaks-2026-drc-uganda.1035020/page-9",
+        "date_published": null,
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": "2026-11-06",
+    "end_date": "2026-11-07",
+    "topic": "November attempted arson at a Beni Ebola treatment centre",
+    "finding_description": "Actualite.cd (7 November 2026), citing police, reported that security forces thwarted an attempted arson attack at an MSF-supported Ebola treatment centre overnight on 6–7 November. The assailants were not identified. Actualite.cd (8 November) and MediaCongo via CongoJournal (9 November), relaying the WHO account, date the thwarted attack to 6 November. Actualite.cd's 9 November account places it after the preceding night's Cantine attack. The slight timing difference is retained.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "MediaCongo (via CongoJournal)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/08/ebola-en-rdc-le-meilleur-remede-cest-la-paix-le-dg-de-loms-alerte-sur-les-consequences",
+        "date_published": "2026-11-08",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo (via CongoJournal)",
+        "source_type": "news_outlet",
+        "url": "https://congojournal.com/articles/11543/ebola-loms-sinquiete-des-attaques-armees-contre-les-structures-sanitaires-dans-les-zones-touchees-par-lepidemie",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Mabalako"
+    ],
+    "starting_date": "2026-11-05",
+    "end_date": "2026-11-06",
+    "topic": "Mabalako health facilities burned during November attacks",
+    "finding_description": "Actualite.cd (8 November 2026) and MediaCongo via CongoJournal (9 November), relaying the WHO director-general's account, reported that armed-group attacks burned three health facilities in Mabalako on 5–6 November and killed patients. The reporting did not establish that those deaths were caused by Ebola. Both outlets rely on the same underlying account.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/11/09/ebola-en-rdc-une-grenade-decouverte-devant-le-bureau-de-la-zone-de-sante-de-beni",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "grenade discovered at Beni health-zone office",
+    "finding_description": "Actualite.cd (9 November 2026), citing health authorities, reported a grenade found outside the Beni health-zone office during the preceding weekend. Its origin and intended target were unclear; the article did not establish a connection to the other attacks.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/06/ebola-lassemblee-provinciale-de-la-tshopo-suspend-ses-activites-pendant-21-jours",
+        "date_published": "2026-11-06",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani"
+    ],
+    "starting_date": "2026-11-06",
+    "end_date": null,
+    "topic": "interruption of ordinary Tshopo provincial legislative business",
+    "finding_description": "Actualite.cd (6 November 2026) reported that Ebola-related concerns interrupted the Tshopo provincial assembly's ordinary business from 6 November. Special investigative commissions and the economic and financial commission could continue their existing work, with a minimum administrative service maintained. This records the reported effect on governance, rather than the prevention measures themselves.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Congo Quotidien"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/11/07/bunia-proteger-equipes-enterrement-securise-ebola/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Mbunya",
+      "Mbiyo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Mbiyo cemetery violence prompts local protection assurances",
+    "finding_description": "Congo Quotidien (7 November 2026), citing Actualite.cd, reported three episodes of violence affecting burial volunteers at Mbiyo cemetery. During a 2 November visit, Mbunya's mayor promised protection and possible legal action against intimidation. The incident dates and whether those promises were implemented were not established.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Bunia Actualité",
+      "ITURI.CD"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-a-bunia-une-creche-ouverte-pour-proteger-les-enfants-contacts/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ITURI.CD",
+        "source_type": "news_outlet",
+        "url": "https://ituri.cd/ebola-en-ituri-save-the-children-inaugure-un-centre-special-pour-proteger-les-enfants-a-risque-a-bunia/",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Rwankole"
+    ],
+    "starting_date": "2026-11-06",
+    "end_date": null,
+    "topic": "temporary child-protection accommodation opens at Rwankole",
+    "finding_description": "Bunia Actualité and ITURI.CD (both 7 November 2026) reported that Save the Children opened temporary accommodation at Rwankole on 6 November for unaccompanied or separated children affected by Ebola-related family disruption. Bunia Actualité described psychosocial support and family reunification as priorities. The reports did not establish resulting improvements in child welfare.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "BiFinances",
+      "AFREEQUE"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "BiFinances",
+        "source_type": "news_outlet",
+        "url": "https://bifinances.com/en/actualites/dr-congo-imf-staff-agreement-771-million-december-2026",
+        "date_published": "2026-11-07",
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AFREEQUE",
+        "source_type": "news_outlet",
+        "url": "https://afreeque.com/en/news/imf-forecasts-771-million-for-drc-including-240-million-for-ebola",
+        "date_published": "2026-11-04",
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-11-04",
+    "end_date": null,
+    "topic": "proposed IMF financing for the Ebola response pending approval",
+    "finding_description": "AFREEQUE (4 November 2026, based on Beto) and BiFinances (7 November) reported the finance minister's announcement of a preliminary IMF staff agreement that could provide about US$771 million, including about US$240 million for the 2026 Ebola response plan. They said disbursement required approval, with Board consideration expected in December. This is announced prospective financing, not confirmed funds received.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Scoop Afrique",
+      "Bunia Actualité",
+      "Congo Inter",
+      "Opinion Info"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Scoop Afrique",
+        "source_type": "news_outlet",
+        "url": "https://www.scoop-afrique.com/articles/ebola-en-rdc-saturation-a-beni-deces-communautaires-a-bunia",
+        "date_published": "2026-11-04",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Bunia Actualité",
+        "source_type": "news_outlet",
+        "url": "https://buniaactualite.cd/ebola-en-rdc-10-467-cas-et-5-103-morts/",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Inter",
+        "source_type": "news_outlet",
+        "url": "https://congointer.info/2026/11/02/ebola-en-rdc-10-467-cas-confirmes-et-5-103-deces-recenses-au-31-octobre/amp/",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Opinion Info",
+        "source_type": "news_outlet",
+        "url": "https://www.opinion-info.cd/societe/2026/11/03/rdc-legere-baisse-des-cas-debola-de-cholera-et-de-rougeole-la-44e-semaine",
+        "date_published": "2026-11-03",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Democratic Republic of the Congo",
+      "Kenya"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unreconciled early-November tally scopes and cutoff dates",
+    "finding_description": "Scoop Afrique (4 November 2026) juxtaposed INSP-attributed DRC totals with Africa CDC-attributed totals showing higher deaths despite slightly fewer cases; the latter included deaths in Kenya and Uganda, and cutoff dates were unspecified. Bunia Actualité and Congo Inter (2 November) and Opinion Info (3 November) agreed on the DRC-only figures dated 31 October. Scope and timing differences remain unreconciled, so this is not established disagreement over the same population and period. Raw tallies are omitted.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Scoop Afrique",
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Scoop Afrique",
+        "source_type": "news_outlet",
+        "url": "https://www.scoop-afrique.com/articles/ebola-en-rdc-saturation-a-beni-deces-communautaires-a-bunia",
+        "date_published": "2026-11-04",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/11/03/actualite/sante/les-centres-de-traitement-debola-satures-des-eleves-parmi-les-malades",
+        "date_published": "2026-11-03",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unresolved case-status classification of the Beni patient census",
+    "finding_description": "Scoop Afrique (4 November 2026) explicitly flagged uncertainty over whether Beni's reported patient census included suspected cases. Radio Okapi (3 November) referred to both confirmed and suspected patients before later describing the census as confirmed cases. The classification is unresolved; the raw tally is omitted.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "FluTrackers"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "FluTrackers",
+        "source_type": "social_media",
+        "url": "https://flutrackers.com/threads/discussion-ebola-outbreaks-2026-drc-uganda.1035020/page-9",
+        "date_published": null,
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Oicha",
+      "Tshopo",
+      "Bafwasende"
+    ],
+    "starting_date": "2026-11-04",
+    "end_date": "2026-11-05",
+    "topic": "reported assaults on two awareness journalists on 4–5 November",
+    "finding_description": "FluTrackers publicly reposts JED-attributed reporting of an Oicha journalist assaulted on 4 November and a Bafwasende journalist attacked inside a radio station on 5 November. The English translation of French reporting records a discrete press-safety episode, without independent verification.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "FluTrackers"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "FluTrackers",
+        "source_type": "social_media",
+        "url": "https://flutrackers.com/threads/discussion-ebola-outbreaks-2026-drc-uganda.1035020/page-9",
+        "date_published": "2026-10-28",
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani",
+      "Mangobo",
+      "Bondeko"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported vandalism of Bondeko health centre",
+    "finding_description": "The 28 October FluTrackers translation of ACP reporting describes vandalism and theft at Bondeko health centre. Staff requested protection and help reopening. The incident's exact date is unspecified; the forum provides secondary circulation, not independent confirmation.",
     "direction": null,
     "confidence": "low"
   }
