@@ -1106,7 +1106,8 @@
       "WHO Director-General media briefing",
       "WHO AFRO statement",
       "UNHCR",
-      "Infectious Medicine (abstract via Europe PMC)"
+      "Infectious Medicine (abstract via Europe PMC)",
+      "WHO"
     ],
     "source_history": [
       {
@@ -1144,6 +1145,15 @@
         "date_published": "2026-06-25",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "institutional",
+        "url": "https://www.who.int/fr/news/item/05-06-2026-africa-cdc-and-who-launch-joint-continental-ebola-response-plan",
+        "date_published": "2026-06-05",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -3091,7 +3101,8 @@
   },
   {
     "source": [
-      "Preprints.org"
+      "Preprints.org",
+      "Viruses (via PubMed)"
     ],
     "source_history": [
       {
@@ -3110,6 +3121,15 @@
         "url": "https://www.mdpi.com/1999-4915/18/10/1104",
         "date_published": "2026-10-06",
         "date_accessed": "2026-10-13",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Viruses (via PubMed)",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42944023/",
+        "date_published": "2026-10-06",
+        "date_accessed": "2026-11-10",
         "language": "en"
       }
     ],
@@ -3648,6 +3668,15 @@
         "date_published": "2026-10-08",
         "date_accessed": "2026-10-13",
         "language": "fr"
+      },
+      {
+        "agent": "flexible",
+        "source": "Africa CDC",
+        "source_type": "institutional",
+        "url": "https://africacdc.org/news-item/africa-cdc-soutient-le-gouvernement-de-la-republique-democratique-du-congo-dans-le-renforcement-de-la-transparence-et-de-la-redevabilite-du-financement-de-la-riposte-a-ebola/",
+        "date_published": "2026-10-04",
+        "date_accessed": "2026-11-10",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -3659,7 +3688,7 @@
     "end_date": "2026-10-08",
     "topic": "G20-plus response-financing commitments",
     "domain": "economic",
-    "flexible_description": "Africa CDC's 24 September account of the 23 September G20-plus Ebola meeting published a funder table totalling US$2.997 billion in cash and in-kind commitments, including US$887 million from the United States, US$568 million from the EU/European Commission, US$433 million from the World Bank, US$221 million from the Pandemic Fund and US$110 million from African countries. Africa CDC explicitly distinguishes commitments from disbursements and said it would strengthen its Financial Tracking Mechanism to follow commitments, disbursements, expenditures, implementation locations and results. A 30 September US Department of State chair's statement used a narrower accounting frame, reporting more than US$470 million in new commitments and more than US$2 billion in total global pledges since May. In an 8 October French-language account, the DRC Prime Minister's office said the government had already disbursed US$50 million from its own resources and reported an updated need for more than US$1.4 billion in additional financing. The differing totals are preserved as published and appear to reflect different cutoffs, accounting scopes, and the distinction between commitments and cash delivered.",
+    "flexible_description": "Africa CDC's 24 September account of the 23 September G20-plus Ebola meeting published a funder table totalling US$2.997 billion in cash and in-kind commitments, including US$887 million from the United States, US$568 million from the EU/European Commission, US$433 million from the World Bank, US$221 million from the Pandemic Fund and US$110 million from African countries. Africa CDC explicitly distinguishes commitments from disbursements and said it would strengthen its Financial Tracking Mechanism to follow commitments, disbursements, expenditures, implementation locations and results. A 30 September US Department of State chair's statement used a narrower accounting frame, reporting more than US$470 million in new commitments and more than US$2 billion in total global pledges since May. In an 8 October French-language account, the DRC Prime Minister's office said the government had already disbursed US$50 million from its own resources and reported an updated need for more than US$1.4 billion in additional financing. The differing totals are preserved as published and appear to reflect different cutoffs, accounting scopes, and the distinction between commitments and cash delivered. A separate Africa CDC statement dated 4 October 2026 (translated from French) supports national accountability mechanisms, including administrative measures where appropriate for organisations that do not meet applicable transparency and reporting requirements. It calls for complete reporting of funds received, expenditure, implementation areas and results, and says the Financial Tracking Mechanism will consolidate these data to identify gaps and reduce duplication; it does not establish that such measures have been imposed.",
     "direction": "pledged financing increased sharply; disbursement remains unresolved",
     "confidence": "high"
   },
@@ -4257,6 +4286,87 @@
     "topic": "FEWS NET DRC geospatial food-security classifications",
     "domain": "data-source",
     "flexible_description": "FEWS NET provides a downloadable DRC acute-food-insecurity classification release covering June 2026–January 2027. The landing page lists shapefile, GeoJSON, KML and PNG products for the June assessment and near-term June–September and medium-term October–January projections. These are published food-security classifications and projections, not Ebola forecasts. No exact publication day or fixed update cadence is stated; the page also links July, August and September releases.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "FEWS NET"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "FEWS NET",
+        "source_type": "institutional",
+        "url": "https://fews.net/southern-africa/seasonal-monitor/october-2026",
+        "date_published": "2026-10-26",
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Northeastern DR Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "observed northeastern DRC rainfall and soil-moisture deficits",
+    "domain": "environmental",
+    "flexible_description": "FEWS NET reported on 26 October 2026 that September rainfall in northeastern DRC was 25–100 mm below average, following several consecutive months of below-average rainfall. It also reported below-average soil moisture in northeastern and central DRC, while noting that absolute soil moisture was likely sufficient for crop development given the normally high rainfall. This is observed seasonal context; the source does not quantify an effect on Ebola transmission.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "FEWS NET"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "FEWS NET",
+        "source_type": "dataset",
+        "url": "https://fews.net/uganda-acute-food-insecurity-classification-august-2026-january-2027",
+        "date_published": null,
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "FEWS NET Uganda geospatial food-security classifications",
+    "domain": "data-source",
+    "flexible_description": "FEWS NET provides a public Uganda acute-food-insecurity classification release for August 2026–January 2027. Its landing page lists shapefile and GeoJSON downloads and PNG/KML projections for August–September and October–January, and identifies a separate September 2026 release. These are food-security classifications and projections, not Ebola forecasts. No exact publication day or fixed update cadence is stated.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "IPC"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IPC",
+        "source_type": "institutional",
+        "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165441/?iso3=UGA",
+        "date_published": "2026-09-07",
+        "date_accessed": "2026-11-10",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Karamoja",
+      "Uganda refugee settlements"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Uganda food-insecurity burden and projection comparability",
+    "domain": "humanitarian",
+    "flexible_description": "The IPC landing page dated 7 September 2026 reports that two August analyses covered 60 areas, including refugee-hosting districts and settlements. For July 2026–January 2027, with August–October used for Karamoja, about 3.6 million people (17% of the analysed population) faced IPC Phase 3 or above; over 642,000 were in refugee settlements. The published February–June 2027 projection is 4.4 million people (21%), with November 2026–February 2027 used for Karamoja. IPC cautions that comparison with the prior-year projection reflects expanded geographic coverage as well as changing conditions. These are food-security estimates, not Ebola outcomes.",
     "direction": null,
     "confidence": "high"
   }

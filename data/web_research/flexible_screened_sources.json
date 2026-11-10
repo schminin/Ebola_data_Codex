@@ -1912,5 +1912,149 @@
     "date_published": null,
     "date_accessed": "2026-11-03",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "FEWS NET",
+    "source_type": "institutional",
+    "url": "https://fews.net/southern-africa/seasonal-monitor/october-2026",
+    "date_published": "2026-10-26",
+    "date_accessed": "2026-11-10",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source": "Africa CDC",
+    "source_type": "institutional",
+    "url": "https://africacdc.org/news-item/africa-cdc-soutient-le-gouvernement-de-la-republique-democratique-du-congo-dans-le-renforcement-de-la-transparence-et-de-la-redevabilite-du-financement-de-la-riposte-a-ebola/",
+    "date_published": "2026-10-04",
+    "date_accessed": "2026-11-10",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source": "The Lancet Infectious Diseases (via PubMed)",
+    "source_type": "literature",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42349474/",
+    "date_published": "2026-06-25",
+    "date_accessed": "2026-11-10",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source": "FEWS NET",
+    "source_type": "dataset",
+    "url": "https://fews.net/uganda-acute-food-insecurity-classification-august-2026-january-2027",
+    "date_published": null,
+    "date_accessed": "2026-11-10",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source": "IPC",
+    "source_type": "institutional",
+    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165441/?iso3=UGA",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-11-10",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source": "Viruses (via PubMed)",
+    "source_type": "literature",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42944023/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-11-10",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source": "WHO",
+    "source_type": "institutional",
+    "url": "https://www.who.int/fr/news/item/05-06-2026-africa-cdc-and-who-launch-joint-continental-ebola-response-plan",
+    "date_published": "2026-06-05",
+    "date_accessed": "2026-11-10",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source": "WHO",
+    "source_type": "institutional",
+    "url": "https://www.who.int/fr/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
+    "date_published": "2026-11-04",
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "WHO Disease Outbreak News",
+    "source_type": "institutional",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625",
+    "date_published": "2026-11-06",
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "Associated Press",
+    "source_type": "other",
+    "url": "https://apnews.com/article/8bec4479473d61048250615db96eae55",
+    "date_published": "2026-10-29",
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "JoVE Visualize",
+    "source_type": "literature",
+    "url": "https://visualize.jove.com/42934242-early-insights-into-predicted-efficacy-of-ebola-monoclonal-antibodies-for-the-2026-bundibugyo-virus-disease-outbreak",
+    "date_published": "2026-10-27",
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "Frontiers in Public Health",
+    "source_type": "literature",
+    "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1997544/abstract",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "US CDC",
+    "source_type": "institutional",
+    "url": "https://www.cdc.gov/port-health/media/pdfs/2026/10/Title-42-Order-October-11.pdf",
+    "date_published": null,
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "Virological.org (INRB/partners)",
+    "source_type": "literature",
+    "url": "https://virological.org/t/genomic-characterization-of-the-2026-bundibugyo-virus-disease-outbreak-in-the-democratic-republic-of-the-congo/1052",
+    "date_published": "2026-11-05",
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "IOM DTM",
+    "source_type": "institutional",
+    "url": "https://dtm.iom.int/dtm-insights/may-2026-edition/data-update-durable-solutions-democratic-republic-congo",
+    "date_published": null,
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source": "PubMed",
+    "source_type": "literature",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21987748/",
+    "date_published": null,
+    "date_accessed": "2026-11-10",
+    "status": "skipped"
   }
 ]
