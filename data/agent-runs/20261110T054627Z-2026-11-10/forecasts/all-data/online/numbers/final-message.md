@@ -1,0 +1,3 @@
+Saved the [forecast CSV](/work/forecasts/numbers/2026-11-10_full.csv) and [reasoning with reproducible code references](/work/reasoning/2026-11-10_numbers-forecast-full.md).
+
+Anchor: **7 November 2026 — 10,920 confirmed cases and 5,323 confirmed deaths**. The forecast covers Sundays **15 November through 6 December**, with medians and central 10%–90% intervals. All 16 rows passed validation; intervals remain conservative given limited calibration evidence. These forecasts concern reported confirmed counts only.

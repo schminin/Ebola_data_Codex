@@ -1,0 +1,1 @@
+2026-11-10T06:43:01.518689Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid patch: multiple operations target /work/reasoning/code/generate_all_forecast.py

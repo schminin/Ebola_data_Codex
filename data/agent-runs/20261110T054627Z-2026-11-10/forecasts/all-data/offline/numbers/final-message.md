@@ -1,0 +1,3 @@
+Written: [CSV](/work/forecasts/numbers/2026-11-10.csv) and [reasoning](/work/reasoning/2026-11-10_numbers-forecast.md).
+
+Anchor: **10,920 confirmed cases and 5,323 confirmed deaths on November 7, 2026**. The 16-row forecast covers November 15, 22, 29 and December 6, with medians and central 10%–90% intervals, checked by hand. It forecasts reported confirmed counts only; uncertainty remains broad, and empirical interval calibration is unverified.

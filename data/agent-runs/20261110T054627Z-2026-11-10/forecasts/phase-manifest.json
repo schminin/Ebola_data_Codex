@@ -1,0 +1,163 @@
+{
+  "phase": "forecasts",
+  "run_id": "20261110T054627Z-2026-11-10",
+  "forecast_issue_time_utc": "2026-11-10T06:09:12Z",
+  "forecast_date": "2026-11-10",
+  "source_commit": "1ccb1e61db6a183185416726cb8b0f43ef1c4d65",
+  "forecast_tasks": 25,
+  "tasks_completed": 24,
+  "tasks_missing": 1,
+  "partial": true,
+  "completed_subtasks": [
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-only",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "offline",
+      "task": "all"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "numbers"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "underreporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "late-reporting"
+    },
+    {
+      "setting": "all-data",
+      "mode": "online",
+      "task": "all"
+    },
+    {
+      "setting": "no-limits",
+      "mode": "online",
+      "task": "all"
+    }
+  ],
+  "missing_subtasks": [
+    {
+      "setting": "counts-report-summaries",
+      "mode": "online",
+      "task": "all",
+      "reason": "all model attempts failed for counts-report-summaries/online/all: gpt-6-astra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.me_ofqks/prompts/counts-report-summaries/online/all.md /tmp/ebola-forecasts.me_ofqks/bundles/counts-report-summaries/online/all.attempt-01 /tmp/ebola-forecasts.me_ofqks/results/counts-report-summaries/online/all/attempt-01 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20261110T062358Z-online-79010 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology; gpt-5.6-sol/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.me_ofqks/prompts/counts-report-summaries/online/all.md /tmp/ebola-forecasts.me_ofqks/bundles/counts-report-summaries/online/all.attempt-02 /tmp/ebola-forecasts.me_ofqks/results/counts-report-summaries/online/all/attempt-02 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20261110T062536Z-online-80001 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology; gpt-5.6-terra/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.me_ofqks/prompts/counts-report-summaries/online/all.md /tmp/ebola-forecasts.me_ofqks/bundles/counts-report-summaries/online/all.attempt-03 /tmp/ebola-forecasts.me_ofqks/results/counts-report-summaries/online/all/attempt-03 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20261110T062613Z-online-80478 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology; gpt-5.6-luna/high: command failed (1): /opt/pipeline/run-online.sh /tmp/ebola-forecasts.me_ofqks/prompts/counts-report-summaries/online/all.md /tmp/ebola-forecasts.me_ofqks/bundles/counts-report-summaries/online/all.attempt-04 /tmp/ebola-forecasts.me_ofqks/results/counts-report-summaries/online/all/attempt-04 forecasts,reasoning failed-run audit retained at /opt/pipeline/failed-runs/20261110T062654Z-online-80808 This content was flagged for possible biological risk. If this seems wrong, try rephrasing your request. We are continuously refining our work in detecting biological risk, and you can read more about our approach in our blog post: https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+    }
+  ],
+  "full_forecast_concurrency": 4,
+  "full_forecast_auth_slots": [
+    "01",
+    "02",
+    "03",
+    "04"
+  ],
+  "no_limits_auth_slot": "07",
+  "no_limits_model_chain": [
+    "gpt-5.6-sol:high",
+    "gpt-5.6-terra:high",
+    "gpt-5.6-luna:high"
+  ],
+  "settings": [
+    "counts-only",
+    "counts-report-summaries",
+    "all-data",
+    "no-limits"
+  ],
+  "forecast_index": "forecasts/index.jsonl",
+  "publication": "manually published",
+  "published_at_utc": "2026-11-10T11:33:09Z"
+}

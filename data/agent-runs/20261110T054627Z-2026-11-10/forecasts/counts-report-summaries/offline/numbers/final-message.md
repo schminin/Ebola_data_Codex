@@ -1,0 +1,3 @@
+Created the [CSV](/work/forecasts/numbers/2026-11-10.csv) and [supporting reasoning](/work/reasoning/2026-11-10_numbers-forecast.md), with all 16 rows manually checked.
+
+The anchor is **7 November 2026: 10,920 confirmed cases and 5,323 confirmed deaths**. Median cumulative reported counts reach **12,850 cases and 6,263 deaths by 6 December**, with widening uncertainty. These forecasts cover reported confirmed counts only; interval calibration is judgmental because exact prior-horizon observations remain unavailable.

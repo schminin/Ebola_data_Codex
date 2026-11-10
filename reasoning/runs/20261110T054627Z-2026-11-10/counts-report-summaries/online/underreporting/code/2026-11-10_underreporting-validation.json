@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "rows": 6,
+  "columns": 24,
+  "numeric_values_checked": 114,
+  "max_independent_beta_cdf_error": 2.1094237467877974e-14,
+  "checks": [
+    "exact header",
+    "country/date/anchor",
+    "six unique rows",
+    "all domains",
+    "all quantile orderings",
+    "all formatted quantiles",
+    "all median/bound transforms within rounding",
+    "independent beta integration",
+    "input hashes"
+  ]
+}
