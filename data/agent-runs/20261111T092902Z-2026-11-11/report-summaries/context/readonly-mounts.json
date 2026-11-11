@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "readonly": [
+    {
+      "source": "/tmp/ebola-report-summaries.uqmk66r2/bundles/context-selected-inputs/data/raw",
+      "target": "data/raw"
+    }
+  ],
+  "selection": {
+    "pending_reports": [
+      "data/raw/africacdc_reports/2026-11-03_bundibugyo_sitrep.pdf",
+      "data/raw/africacdc_reports/2026-11-04_bundibugyo_sitrep.pdf",
+      "data/raw/who_reports/2026-11-07_afro_who_reports.pdf",
+      "data/raw/INSP_reports/2026-11-08_INSP_report.pdf",
+      "data/raw/INSP_reports/2026-11-09_INSP_report.pdf"
+    ]
+  }
+}
