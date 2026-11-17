@@ -1036,12 +1036,12 @@
       "Mongbwalu"
     ],
     "starting_date": "2026-05-20",
-    "end_date": "2027-01-31",
+    "end_date": null,
     "topic": "food security and market impacts of the outbreak",
     "domain": "humanitarian",
     "flexible_description": "FEWS NET's July 2026 analysis documented the epidemic's food-security impact: Ituri was classified 77% Crisis (IPC Phase 3) and 23% Emergency (IPC Phase 4), with 1.0-1.49 million people in Phase 4; North Kivu had 1.5-2.0 million people in Phase 3 and 500,000-749,000 in Phase 4; and South Kivu had 1.5-2.0 million in Phase 3 and 250,000-499,999 in Phase 4. Between 20 May and 17 June, white-maize-flour prices rose about 20% in Beni and Bukavu, while mixed beans in Bunia fell 9% and vegetable oil in Goma fell 14%; FEWS NET judged conflict, rather than Ebola, the primary constraint on agricultural production and land access. Its August outlook (information through 25 August) says the epidemic is disrupting food supplies and cross-border livelihoods and anticipates greater market dependence as the lean season approaches; it projects Crisis outcomes to persist in eastern DRC through January 2027, while explicitly identifying conflict as the continuing main driver.",
     "direction": null,
-    "confidence": "high"
+    "confidence": "med"
   },
   {
     "source": [
@@ -4368,6 +4368,127 @@
     "domain": "humanitarian",
     "flexible_description": "The IPC landing page dated 7 September 2026 reports that two August analyses covered 60 areas, including refugee-hosting districts and settlements. For July 2026–January 2027, with August–October used for Karamoja, about 3.6 million people (17% of the analysed population) faced IPC Phase 3 or above; over 642,000 were in refugee settlements. The published February–June 2027 projection is 4.4 million people (21%), with November 2026–February 2027 used for Karamoja. IPC cautions that comparison with the prior-year projection reflects expanded geographic coverage as well as changing conditions. These are food-security estimates, not Ebola outcomes.",
     "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "CDC Center for Forecasting and Outbreak Analytics"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "CDC Center for Forecasting and Outbreak Analytics",
+        "source_type": "institutional",
+        "url": "https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/eboladrc2026-scenarioassessment.html",
+        "date_published": "2026-11-02",
+        "date_accessed": "2026-11-17",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri",
+      "North Kivu",
+      "Haut-Uele",
+      "Uganda",
+      "South Sudan"
+    ],
+    "starting_date": "2026-11-02",
+    "end_date": null,
+    "topic": "qualitative scenario assessment through January 2027",
+    "domain": "institutional",
+    "flexible_description": "CDC's 2 November 2026 Center for Forecasting and Outbreak Analytics assessment places the most likely course through January 2027 in Scenario C: a very large, sustained outbreak with high-intensity transmission in multiple DRC areas and greater potential for exportation, while noting that several indicators are also consistent with Scenario B. CDC reports moderate confidence and identifies major uncertainty in the growth rate, the proportion of infections detected or isolated, and the extent and timeliness of contact tracing; the assessment is intended as a qualitative scenario judgment, not a numeric forecast.",
+    "direction": "sustained high-intensity transmission most likely",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "WHO Member State briefing"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Member State briefing",
+        "source_type": "institutional",
+        "url": "https://apps.who.int/gb/mspi/pdf_files/2026/11/Item1_11-11.pdf",
+        "date_published": "2026-11-11",
+        "date_accessed": "2026-11-17",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Greater Bunia",
+      "Central Ituri",
+      "Haut-Uele",
+      "North Kivu"
+    ],
+    "starting_date": "2026-10-19",
+    "end_date": "2026-11-08",
+    "topic": "WHO/Imperial/INRB Rt, ascertainment and two-week projections",
+    "domain": "institutional",
+    "flexible_description": "A WHO Member State briefing dated 11 November 2026, drawing on the WHO Collaborating Centre at Imperial College London, INRB and WHO, reports model-based estimates using data through 8 November: national Rt 1.25 (1.09–1.42) with an estimated 46% (45–48%) of infections detected; Greater Bunia Rt 1.15 (0.90–1.43), Central Ituri 0.86 (0.44–1.31), Haut-Uele/Nia Nia 1.06 (0.75–1.34), and North Kivu 1.43 (1.21–1.65). The same briefing projects 1,880 new cases nationally over the next two weeks (1,480–2,370), including 331 in Greater Bunia (191–525) and 1,030 in North Kivu (756–1,380); its chart shows national Rt rising from about 0.85 around 21 September to about 1.25 by 19 October. These are model outputs, not situation-report counts.",
+    "direction": "Rt above 1 nationally and in major regions except Central Ituri",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "IOM Displacement Tracking Matrix"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM Displacement Tracking Matrix",
+        "source_type": "dataset",
+        "url": "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/DRC_NDO_2026_ENGLISH%202.pdf?iframe=true",
+        "date_published": null,
+        "date_accessed": "2026-11-17",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Eastern DR Congo",
+      "Ituri",
+      "North Kivu",
+      "South Kivu",
+      "Tanganyika"
+    ],
+    "starting_date": "2026-05-27",
+    "end_date": "2026-07-10",
+    "topic": "Eastern DRC displacement burden in affected health zones",
+    "domain": "humanitarian",
+    "flexible_description": "IOM's July 2026 national displacement overview reports 3,542,915 internally displaced people across Ituri, North Kivu, South Kivu and Tanganyika, including 1,011,568 in Ituri and 1,166,859 in North Kivu. It states that 1,331,246 IDPs and 1,403,655 returnees lived in health zones affected by Ebola in the assessed cycle, and that 256,679 people—54% of residents of sites or collective centres under the CCCM mechanism—were in health zones where transmission had been confirmed. The report notes that the site-population figures use the same June–July 2026 reference period and do not reflect later updates.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "IOM"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM",
+        "source_type": "institutional",
+        "url": "https://iom.int/news/71-ebola-cases-detected-drc-routes-funding-gap-risks-outbreak-remaining-out-control-iom-warns",
+        "date_published": "2026-11-10",
+        "date_accessed": "2026-11-17",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda",
+      "Kenya",
+      "South Sudan",
+      "Nigeria"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "IOM multi-country response financing shortfall",
+    "domain": "economic",
+    "flexible_description": "IOM reported on 10 November 2026 that its multi-country Ebola preparedness and response plan requested USD 110 million through March 2027, of which USD 50.2 million had been received, leaving a regional shortfall of USD 59.8 million; IOM said nearly half of the gap was concentrated in the DRC. The agency described the shortfall as threatening continuity of surveillance and preparedness across affected and at-risk countries. This is a financing-status update from IOM, distinct from the broader WHO/Africa CDC continental-plan totals recorded elsewhere.",
+    "direction": "funding shortfall",
     "confidence": "high"
   }
 ]

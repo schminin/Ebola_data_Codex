@@ -2056,5 +2056,59 @@
     "date_published": null,
     "date_accessed": "2026-11-10",
     "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "CDC Center for Forecasting and Outbreak Analytics",
+    "url": "https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/eboladrc2026-scenarioassessment.html",
+    "date_published": "2026-11-02",
+    "date_accessed": "2026-11-17",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Member State briefing",
+    "url": "https://apps.who.int/gb/mspi/pdf_files/2026/11/Item1_11-11.pdf",
+    "date_published": "2026-11-11",
+    "date_accessed": "2026-11-17",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/DRC_NDO_2026_ENGLISH%202.pdf?iframe=true",
+    "date_published": null,
+    "date_accessed": "2026-11-17",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IOM",
+    "url": "https://iom.int/news/71-ebola-cases-detected-drc-routes-funding-gap-risks-outbreak-remaining-out-control-iom-warns",
+    "date_published": "2026-11-10",
+    "date_accessed": "2026-11-17",
+    "status": "processed"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Health Emergencies EPI-WIN webinar",
+    "url": "https://www.who.int/news-room/events/detail/2026/11/12/default-calendar/who-health-emergencies-epi-win-webinar-update-on-the-current-ebola-bundibugyo-virus-disease-outbreak",
+    "date_published": "2026-11-12",
+    "date_accessed": "2026-11-17",
+    "status": "skipped"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "IOM Displacement Tracking Matrix",
+    "url": "https://dtm.iom.int/reports/rdc-ituri-suivi-des-flux-de-population-dans-le-cadre-de-la-riposte-la-maladie-virus-ebola-0",
+    "date_published": null,
+    "date_accessed": "2026-11-17",
+    "status": "skipped"
   }
 ]
