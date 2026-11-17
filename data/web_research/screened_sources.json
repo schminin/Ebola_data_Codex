@@ -3751,5 +3751,173 @@
     "url": "https://flutrackers.com/threads/discussion-ebola-outbreaks-2026-drc-uganda.1035020/page-9",
     "date_published": null,
     "date_accessed": "2026-11-10"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/11/ebola-cases-in-dr-congo-pass-11000-with-5387-deaths",
+    "date_published": "2026-11-11",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Reuters",
+    "url": "https://theprint.in/world/congo-ebola-outbreak-still-out-of-control-after-six-months-msf-says/3096646/",
+    "date_published": "2026-11-12",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "BBC News",
+    "url": "https://www.kbc.co.ke/msf-millions-of-ebola-dollars-missing-while-virus-spreads-in-drc/",
+    "date_published": "2026-11-13",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/11/10/actualite/sante/ebola-au-nord-kivu-loms-alerte-sur-les-consequences-des-attaques-contre",
+    "date_published": "2026-11-10",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/11/13/actualite/sante/ebola-en-ituri-les-prestataires-de-controle-et-prevention-en-greve-sur",
+    "date_published": "2026-11-13",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Bloomberg",
+    "url": "https://www.moneyweb.co.za/news/africa/ebola-response-in-congo-struggles-despite-nearly-1bn-in-funding-msf-says/",
+    "date_published": "2026-11-12",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Bunia Actualité",
+    "url": "https://buniaactualite.cd/ebola-a-butembo-la-greve-des-prestataires-perturbe-plusieurs-centres-de-traitement/",
+    "date_published": "2026-11-13",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "RTVH",
+    "url": "https://rtvh.net/butembo-ebola-les-prestataires-de-la-riposte-allegent-leur-greve-pour-quatre-jours/",
+    "date_published": "2026-11-14",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/11/13/butembo-la-greve-des-prestataires-de-soins-dans-les-cte-alarme-la-societe-civile/",
+    "date_published": "2026-11-13",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/doctorswithoutborders/comments/1xxy33t/democratic_republic_of_congo_persistent_gaps/",
+    "date_published": "2026-11-16",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/PrepperIntel/comments/1xun0s1/ebola_in_dr_congo_millions_of_dollars_going/",
+    "date_published": "2026-11-12",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1xrnajp/uganda_backpack_traveling/",
+    "date_published": "2026-11-09",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "U-Report",
+    "url": "https://drc.ureport.in/opinion/15720/",
+    "date_published": "2026-08-23",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xb4z92/nigeria_confirms_ebola_case_in_patient_who/",
+    "date_published": "2026-10-20",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/safaris/comments/1vaecxa/end_of_ebola_in/",
+    "date_published": "2026-07-30",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1tq2pwn/uganda_bans_mass_gatherings_to_curb_ebola_spread/",
+    "date_published": "2026-05-28",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://fr.reddit.com/r/Virology/comments/1tkz93o/who_raises_ebola_risk_level_to_very_high_as/",
+    "date_published": null,
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/InterstellarKinetics/comments/1xc1k7n/breaking_nigeria_confirms_its_first_ebola_case_in/",
+    "date_published": "2026-10-21",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xttpxr/kenyas_ebola_outbreak_last_patient_discharged_as/",
+    "date_published": "2026-11-12",
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/africaintel/14541",
+    "date_published": null,
+    "date_accessed": "2026-11-17"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Uganda/comments/1u4ya17/try_being_honest/",
+    "date_published": "2026-06-13",
+    "date_accessed": "2026-11-17"
   }
 ]

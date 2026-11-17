@@ -158,7 +158,8 @@
     "source": [
       "Al Jazeera",
       "STAT News",
-      "AP"
+      "AP",
+      "Reuters"
     ],
     "source_history": [
       {
@@ -187,6 +188,15 @@
         "date_published": "2026-10-13",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://theprint.in/world/congo-ebola-outbreak-still-out-of-control-after-six-months-msf-says/3096646/",
+        "date_published": "2026-11-12",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -195,7 +205,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "gap between reported and estimated true burden",
-    "finding_description": "Two outlets report that officially confirmed figures substantially understate the outbreak, but give different multipliers. Al Jazeera (25 July 2026) reported the WHO Director-General warning that actual cases could be more than double the government figures. STAT News (22 July 2026, AP) reported WHO estimating the true scale at two to four times official figures. Recorded as a stated reported-versus-true-burden gap; the specific multiplier is not resolved here. AP (13 October 2026) reported officials’ estimate that confirmed cases represented only a third of the total burden. This is an attributed estimate, not independently measured ascertainment or a forecast.",
+    "finding_description": "Two outlets report that officially confirmed figures substantially understate the outbreak, but give different multipliers. Al Jazeera (25 July 2026) reported the WHO Director-General warning that actual cases could be more than double the government figures. STAT News (22 July 2026, AP) reported WHO estimating the true scale at two to four times official figures. Recorded as a stated reported-versus-true-burden gap; the specific multiplier is not resolved here. AP (13 October 2026) reported officials’ estimate that confirmed cases represented only a third of the total burden. This is an attributed estimate, not independently measured ascertainment or a forecast. Reuters (12 November 2026) reported Neil Ferguson estimating that roughly half of infections were detected throughout the outbreak. The article does not reconcile earlier estimates; this is attributed modelling, not measured ascertainment.",
     "direction": null,
     "confidence": "med"
   },
@@ -2354,7 +2364,9 @@
       "Le Point",
       "Reddit",
       "AP",
-      "Actualite.cd"
+      "Actualite.cd",
+      "BBC News",
+      "Bloomberg"
     ],
     "source_history": [
       {
@@ -2419,6 +2431,24 @@
         "date_published": "2026-10-31",
         "date_accessed": "2026-11-03",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "BBC News",
+        "source_type": "news_outlet",
+        "url": "https://www.kbc.co.ke/msf-millions-of-ebola-dollars-missing-while-virus-spreads-in-drc/",
+        "date_published": "2026-11-13",
+        "date_accessed": "2026-11-17",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Bloomberg",
+        "source_type": "news_outlet",
+        "url": "https://www.moneyweb.co.za/news/africa/ebola-response-in-congo-struggles-despite-nearly-1bn-in-funding-msf-says/",
+        "date_published": "2026-11-12",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2427,7 +2457,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "unreconciled donor funding and incomplete financial reporting",
-    "finding_description": "ABC News (AP, 19 October 2026) reported Africa CDC's concern that more than USD 700 million in Ebola-response aid lacked an accounting, with financial reporting supplied by only a minority of implementing organisations. Radio Okapi (15 October bulletin and 16 October article via allAfrica) also reported the demand for accounts. Le Point (19 October) stressed that the agency described a transparency deficit rather than established disappearance of funds. The reporting said donor funds went directly to implementing partners rather than the Congolese treasury; an investigation was proposed, not a completed audit. A public English-language r/humanitarian post dated 16 October 2026 relayed Reuters reporting of the same call for financial transparency. It documents social-media circulation of the reporting, not an independent audit or proof of missing money. Actualite.cd (31 October 2026) found no end-to-end financial accounting and stressed that pledges, receipts and unspent balances cover different scopes and cannot be subtracted to establish missing money.",
+    "finding_description": "ABC News (AP, 19 October 2026) reported Africa CDC's concern that more than USD 700 million in Ebola-response aid lacked an accounting, with financial reporting supplied by only a minority of implementing organisations. Radio Okapi (15 October bulletin and 16 October article via allAfrica) also reported the demand for accounts. Le Point (19 October) stressed that the agency described a transparency deficit rather than established disappearance of funds. The reporting said donor funds went directly to implementing partners rather than the Congolese treasury; an investigation was proposed, not a completed audit. A public English-language r/humanitarian post dated 16 October 2026 relayed Reuters reporting of the same call for financial transparency. It documents social-media circulation of the reporting, not an independent audit or proof of missing money. Actualite.cd (31 October 2026) found no end-to-end financial accounting and stressed that pledges, receipts and unspent balances cover different scopes and cannot be subtracted to establish missing money. BBC News (13 November 2026, carried by KBC) reported MSF renewing demands for oversight because assistance was not reaching frontline recipients. It reiterated Africa CDC’s distinction between incomplete accounting and proven embezzlement. Bloomberg (12 November, via Moneyweb) likewise stressed that the agency had not established missing or misappropriated funds.",
     "direction": null,
     "confidence": "med"
   },
@@ -3118,7 +3148,8 @@
     "source": [
       "Actualite.cd",
       "MediaCongo (via CongoJournal)",
-      "FluTrackers"
+      "FluTrackers",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -3165,6 +3196,15 @@
         "date_published": null,
         "date_accessed": "2026-11-10",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/11/10/actualite/sante/ebola-au-nord-kivu-loms-alerte-sur-les-consequences-des-attaques-contre",
+        "date_published": "2026-11-10",
+        "date_accessed": "2026-11-17",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -3182,7 +3222,8 @@
   {
     "source": [
       "Actualite.cd",
-      "MediaCongo (via CongoJournal)"
+      "MediaCongo (via CongoJournal)",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -3201,6 +3242,15 @@
         "url": "https://congojournal.com/articles/11543/ebola-loms-sinquiete-des-attaques-armees-contre-les-structures-sanitaires-dans-les-zones-touchees-par-lepidemie",
         "date_published": "2026-11-09",
         "date_accessed": "2026-11-10",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/11/10/actualite/sante/ebola-au-nord-kivu-loms-alerte-sur-les-consequences-des-attaques-contre",
+        "date_published": "2026-11-10",
+        "date_accessed": "2026-11-17",
         "language": "fr"
       }
     ],
@@ -3521,6 +3571,57 @@
     "end_date": null,
     "topic": "reported vandalism of Bondeko health centre",
     "finding_description": "The 28 October FluTrackers translation of ACP reporting describes vandalism and theft at Bondeko health centre. Staff requested protection and help reopening. The incident's exact date is unspecified; the forum provides secondary circulation, not independent confirmation.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "RTVH"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "RTVH",
+        "source_type": "news_outlet",
+        "url": "https://rtvh.net/butembo-ebola-les-prestataires-de-la-riposte-allegent-leur-greve-pour-quatre-jours/",
+        "date_published": "2026-11-14",
+        "date_accessed": "2026-11-17",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Kinshasa"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "November parliamentary announcement of direct responder payments",
+    "finding_description": "RTVH (14 November 2026) reported that Health Minister Roger Kamba, responding to parliamentary questioning, announced direct government payment of response workers and digitisation of personnel lists. He attributed payment problems to multiple paying agencies and unidentified beneficiaries rather than insufficient funding. The article did not establish implementation or resolution of wage arrears.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1xrnajp/uganda_backpack_traveling/",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-17",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "tourism-facing account reports increasing Uganda safari bookings",
+    "finding_description": "In an English-language public r/Uganda thread dated 9 November 2026, a tourism-facing commenter reports taking increasing bookings for 2027 safaris while describing travel advisories as an ongoing obstacle. This is one unverified business anecdote, with no booking totals, baseline or independently verified operator identity. It does not establish sector-wide recovery or actual travel-rule effects.",
     "direction": null,
     "confidence": "low"
   }

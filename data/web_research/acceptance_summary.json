@@ -875,6 +875,15 @@
         "date_published": "2026-10-06",
         "date_accessed": "2026-10-13",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1xrnajp/uganda_backpack_traveling/",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -888,7 +897,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "'the disease is not real' denial narrative (MISINFORMATION)",
-    "acceptance_description": "MISINFORMATION - the following claims are false and are recorded because they are circulating, not because they are true. A recurring denial narrative that Ebola is not real is visible across several public social-media posts. KTN News Kenya's Facebook page (11 June 2026) shared a story headlined \"'No Ebola here': misinformation stalls DR Congo response\", saying distrust is spreading alongside the virus. An Al Jazeera English YouTube report from Bunia (2 July 2026) says some residents question whether the disease is genuine and that authorities are countering this through community volunteers, local transport workers and government billboards. An Al Jazeera Facebook video post (date not shown) reporting seven recovered patients leaving an Ebola treatment centre also states that authorities are \"battling claims the outbreak isn't real\". On the Facebook page of an international broadcaster (Arise News, 20 May 2026, post about more than 100 people quarantined in Uganda), a commenter asserted there is no virus, that it is not contagious, that people are being deliberately poisoned and that it is a population-control scheme tied to vaccines - a single conspiratorial comment on an international page rather than a local voice, and weighted accordingly. Search results also surfaced X posts relaying a TikTok video in which a woman said to be from DR Congo claimed Ebola exists only on social media; those posts could not be opened and are logged here as an unverified second-hand rumour rather than a confirmed signal. Additional social-media signal on a related but distinct sub-narrative: a prominent Congolese journalist's X account posted on 19 May 2026 (French) that the epidemic had spread to four health zones with cases in Butembo and Goma, and that the health minister publicly acknowledged the role of mystical beliefs in the spread - i.e. that part of the population attributes the deaths to witchcraft or a curse rather than to a virus. This is an official acknowledgement of the belief circulating, not an endorsement of it; the mystical explanation is false. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from 10 August 2026 reporting. Radio Okapi and Congo Quotidien (both 10 August 2026, French) carry an assessment by misinformation specialist Andre-Michel Essoungou that false information circulating in communities in North Kivu and Ituri is feeding mistrust, generating resistance to health interventions and delaying patients' care-seeking and hospitalisation; he frames restoring trust between the population and response teams as the central challenge for slowing transmission and recommends genuine dialogue with communities rather than top-down messaging, greater involvement of local and influential leaders, and verification of information by journalists and social-media users. Neither article gives incident counts or case figures. Earlier, NPR (29 May 2026) recorded three specific false claims in circulation - that Ebola is not real, that humanitarian workers are present for profit, and that aid groups are withholding medicines and vaccines that exist - with Africa CDC Director-General Jean Kaseya quoted saying people believe medicines and vaccines exist but are being withheld, while indicating this is a minority view. WHO AFRO/AIRA's public social-listening report for 16-31 May independently characterized false claims that the outbreak was invented, exaggerated, politically manipulated, or a means to attract funds as among the dominant DRC-centred narratives; it also recorded demand for transparency over figures and affected-area designations. The release aggregates multiple monitored posts and community-feedback channels, but supplies neither individual-post links nor belief prevalence. Older English-language public Reddit and LinkedIn reposts repeat the same magazine account of denial and mistrust in Ituri. These are amplification of one underlying report, not two independent community observations; their exact post dates were unavailable. In a regional r/nairobi thread dated 6 October 2026, one English-language comment falsely denied Ebola in the DRC and substituted a poisoning explanation; other participants challenged the denial. This is a single misinformation claim in a Kenya-focused forum, not evidence that the specific claim is prevalent in affected Congolese communities. Exact comment dates, reach and momentum are unavailable.",
+    "acceptance_description": "MISINFORMATION - the following claims are false and are recorded because they are circulating, not because they are true. A recurring denial narrative that Ebola is not real is visible across several public social-media posts. KTN News Kenya's Facebook page (11 June 2026) shared a story headlined \"'No Ebola here': misinformation stalls DR Congo response\", saying distrust is spreading alongside the virus. An Al Jazeera English YouTube report from Bunia (2 July 2026) says some residents question whether the disease is genuine and that authorities are countering this through community volunteers, local transport workers and government billboards. An Al Jazeera Facebook video post (date not shown) reporting seven recovered patients leaving an Ebola treatment centre also states that authorities are \"battling claims the outbreak isn't real\". On the Facebook page of an international broadcaster (Arise News, 20 May 2026, post about more than 100 people quarantined in Uganda), a commenter asserted there is no virus, that it is not contagious, that people are being deliberately poisoned and that it is a population-control scheme tied to vaccines - a single conspiratorial comment on an international page rather than a local voice, and weighted accordingly. Search results also surfaced X posts relaying a TikTok video in which a woman said to be from DR Congo claimed Ebola exists only on social media; those posts could not be opened and are logged here as an unverified second-hand rumour rather than a confirmed signal. Additional social-media signal on a related but distinct sub-narrative: a prominent Congolese journalist's X account posted on 19 May 2026 (French) that the epidemic had spread to four health zones with cases in Butembo and Goma, and that the health minister publicly acknowledged the role of mystical beliefs in the spread - i.e. that part of the population attributes the deaths to witchcraft or a curse rather than to a virus. This is an official acknowledgement of the belief circulating, not an endorsement of it; the mystical explanation is false. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from 10 August 2026 reporting. Radio Okapi and Congo Quotidien (both 10 August 2026, French) carry an assessment by misinformation specialist Andre-Michel Essoungou that false information circulating in communities in North Kivu and Ituri is feeding mistrust, generating resistance to health interventions and delaying patients' care-seeking and hospitalisation; he frames restoring trust between the population and response teams as the central challenge for slowing transmission and recommends genuine dialogue with communities rather than top-down messaging, greater involvement of local and influential leaders, and verification of information by journalists and social-media users. Neither article gives incident counts or case figures. Earlier, NPR (29 May 2026) recorded three specific false claims in circulation - that Ebola is not real, that humanitarian workers are present for profit, and that aid groups are withholding medicines and vaccines that exist - with Africa CDC Director-General Jean Kaseya quoted saying people believe medicines and vaccines exist but are being withheld, while indicating this is a minority view. WHO AFRO/AIRA's public social-listening report for 16-31 May independently characterized false claims that the outbreak was invented, exaggerated, politically manipulated, or a means to attract funds as among the dominant DRC-centred narratives; it also recorded demand for transparency over figures and affected-area designations. The release aggregates multiple monitored posts and community-feedback channels, but supplies neither individual-post links nor belief prevalence. Older English-language public Reddit and LinkedIn reposts repeat the same magazine account of denial and mistrust in Ituri. These are amplification of one underlying report, not two independent community observations; their exact post dates were unavailable. In a regional r/nairobi thread dated 6 October 2026, one English-language comment falsely denied Ebola in the DRC and substituted a poisoning explanation; other participants challenged the denial. This is a single misinformation claim in a Kenya-focused forum, not evidence that the specific claim is prevalent in affected Congolese communities. Exact comment dates, reach and momentum are unavailable. In a public English-language r/Uganda travel thread dated 9 November 2026, one reply falsely denies that Ebola is real. This isolated misinformation comment has an unverified author location and no independently established reach, momentum or effect on care-seeking. Its exact comment date was unavailable. Confidence in this particular observation as a population-level signal is low; it does not establish increasing denial.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -1219,6 +1228,15 @@
         "date_published": "2026-10-06",
         "date_accessed": "2026-10-13",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/safaris/comments/1vaecxa/end_of_ebola_in/",
+        "date_published": "2026-07-30",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1227,7 +1245,7 @@
     "starting_date": "2026-07-28",
     "end_date": null,
     "topic": "trust in Uganda's health ministry after the end-of-outbreak declaration",
-    "acceptance_description": "The Ugandan Ministry of Health's official X account posted on 28 July 2026 that 'Uganda is officially Ebola free', saying the last Ugandan national had been discharged and that, unlike previous outbreaks, the 2026 event arose from a fully documented importation with the source of infection identified, all confirmed cases epidemiologically linked, transmission chains reconstructed and all identified contacts placed in institutional quarantine. The replies surfaced in search extracts were mixed rather than uniformly celebratory. Supportive replies said Ebola had 'once again been defeated'. A critical reply accused Ugandan health officials of 'crying wolf' when nothing serious is happening in order to take money from taxpayers and donors, said they had done the same during COVID-19, and argued Uganda should never have been on the outbreak list at all - an unevidenced allegation about official motives, recorded because it is circulating and not because it is supported. Another reply urged that, alongside the celebration, attention go to helping businesses and affected families. Caveat: the post could not be opened directly (X returned HTTP 402 to the fetcher), so this rests on search-result extracts of the post and its replies obtained in two independent queries; reply volume, engagement and the balance between supportive and hostile replies are unknown. Signals residual distrust of the health ministry in Uganda even after a successful containment, which is relevant to compliance if a further importation occurs. Public r/Uganda threads add a supportive counter-signal: a 28 July post by a local subreddit account praised the Ministry of Health and response teams, described contact-tracing and epidemic-management performance as strong, and said life could return to normal outside border communities while those communities remained vigilant. A second r/Uganda post on 30 July framed the end-of-outbreak declaration as reassurance for tourism and confidence in Uganda's response; this was a travel-oriented account rather than a representative community sample. These are small, non-probability social signals and do not remove the mixed replies or the residual distrust noted above. An English-language r/neoliberal thread dated 6 October 2026 adds two distant comments expressing confidence in Uganda's earlier response. These are retrospective opinions from accounts of unverified residence, not new evidence of intervention effectiveness or current community compliance.",
+    "acceptance_description": "The Ugandan Ministry of Health's official X account posted on 28 July 2026 that 'Uganda is officially Ebola free', saying the last Ugandan national had been discharged and that, unlike previous outbreaks, the 2026 event arose from a fully documented importation with the source of infection identified, all confirmed cases epidemiologically linked, transmission chains reconstructed and all identified contacts placed in institutional quarantine. The replies surfaced in search extracts were mixed rather than uniformly celebratory. Supportive replies said Ebola had 'once again been defeated'. A critical reply accused Ugandan health officials of 'crying wolf' when nothing serious is happening in order to take money from taxpayers and donors, said they had done the same during COVID-19, and argued Uganda should never have been on the outbreak list at all - an unevidenced allegation about official motives, recorded because it is circulating and not because it is supported. Another reply urged that, alongside the celebration, attention go to helping businesses and affected families. Caveat: the post could not be opened directly (X returned HTTP 402 to the fetcher), so this rests on search-result extracts of the post and its replies obtained in two independent queries; reply volume, engagement and the balance between supportive and hostile replies are unknown. Signals residual distrust of the health ministry in Uganda even after a successful containment, which is relevant to compliance if a further importation occurs. Public r/Uganda threads add a supportive counter-signal: a 28 July post by a local subreddit account praised the Ministry of Health and response teams, described contact-tracing and epidemic-management performance as strong, and said life could return to normal outside border communities while those communities remained vigilant. A second r/Uganda post on 30 July framed the end-of-outbreak declaration as reassurance for tourism and confidence in Uganda's response; this was a travel-oriented account rather than a representative community sample. These are small, non-probability social signals and do not remove the mixed replies or the residual distrust noted above. An English-language r/neoliberal thread dated 6 October 2026 adds two distant comments expressing confidence in Uganda's earlier response. These are retrospective opinions from accounts of unverified residence, not new evidence of intervention effectiveness or current community compliance. A public English-language r/safaris post dated 30 July 2026 cross-posts the already recorded tourism-oriented r/Uganda reassurance. This is duplicate amplification of the same account, not independent corroboration or a November observation.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -1992,6 +2010,15 @@
         "date_published": "2026-06-11",
         "date_accessed": "2026-10-20",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1xrnajp/uganda_backpack_traveling/",
+        "date_published": "2026-11-09",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2000,7 +2027,7 @@
     "starting_date": "2026-06-04",
     "end_date": null,
     "topic": "local risk minimisation and confidence in Uganda response",
-    "acceptance_description": "A public r/Uganda thread dated 4 June 2026 contains a small, mixed local sentiment signal. A self-described Ugandan poster and one commenter described most daily life as continuing normally and characterised international coverage as overstating Uganda-wide risk; the poster expressed confidence in the Ministry of Health's response and encouraged following official updates. A separate participant reported that people were angry at ministry case announcements because Uganda was being conflated with the DRC outbreak, but personally argued that transparent reporting would strengthen long-term trust. This is a handful of self-reported views, not a survey or evidence of intervention uptake; it indicates confidence and risk minimisation alongside some resentment of official communication and stigma from outside Uganda. Additional older English-language r/Uganda discussions provide similar anecdotal views: a 20 May 2026 thread includes participants expressing little fear and no intention to change travel plans; an undated travel thread includes a self-described hospital worker expressing confidence in precautions and a visitor reporting normal daily activity. Account roles and residence are unverified. These earlier conversations corroborate the existence of reassuring and risk-minimising views, not a September trend or measured intervention uptake.",
+    "acceptance_description": "A public r/Uganda thread dated 4 June 2026 contains a small, mixed local sentiment signal. A self-described Ugandan poster and one commenter described most daily life as continuing normally and characterised international coverage as overstating Uganda-wide risk; the poster expressed confidence in the Ministry of Health's response and encouraged following official updates. A separate participant reported that people were angry at ministry case announcements because Uganda was being conflated with the DRC outbreak, but personally argued that transparent reporting would strengthen long-term trust. This is a handful of self-reported views, not a survey or evidence of intervention uptake; it indicates confidence and risk minimisation alongside some resentment of official communication and stigma from outside Uganda. Additional older English-language r/Uganda discussions provide similar anecdotal views: a 20 May 2026 thread includes participants expressing little fear and no intention to change travel plans; an undated travel thread includes a self-described hospital worker expressing confidence in precautions and a visitor reporting normal daily activity. Account roles and residence are unverified. These earlier conversations corroborate the existence of reassuring and risk-minimising views, not a September trend or measured intervention uptake. A newer English-language r/Uganda thread dated 9 November 2026 contains reassurance from a tourism-facing participant and a self-described expatriate staying in Uganda, alongside criticism of external travel advisories and a brief cautionary reply. Several comments portray everyday conditions as normal, but roles and residence are unverified. This small travel-focused discussion supports the continued presence of reassuring views; it does not establish changed local acceptance, compliance or intervention effectiveness. Exact reply dates and population prevalence are unavailable.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -2818,15 +2845,24 @@
         "date_published": "2026-05-28",
         "date_accessed": "2026-10-13",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1tq2pwn/uganda_bans_mass_gatherings_to_curb_ebola_spread/",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
       "Uganda"
     ],
-    "starting_date": "2026-06-09",
+    "starting_date": "2026-05-28",
     "end_date": "2026-06-10",
     "topic": "unsupported outbreak-for-funding allegation in Uganda discussion",
-    "acceptance_description": "MISINFORMATION / UNVERIFIED ALLEGATION: In an English-language r/Uganda travel thread dated 9 June 2026, one commenter alleged that authorities exaggerate outbreak reports to obtain WHO funds; a second reply on 10 June echoed suspicion of government and WHO financial motives. These unsupported allegations coexist with reassuring comments. Two replies in one thread do not establish independent corroboration, prevalence or actual refusal of measures. This is historical distrust, with commenters' residence unverified, not an October trend. An additional historical r/Kenya thread dated 28 May 2026 contains a self-described Ugandan's similar unsupported allegation that outbreak publicity is exaggerated to obtain foreign funding. This corroborates the existence of the narrative in another thread, not its truth or prevalence; the exact comment date is unavailable.",
+    "acceptance_description": "MISINFORMATION / UNVERIFIED ALLEGATION: In an English-language r/Uganda travel thread dated 9 June 2026, one commenter alleged that authorities exaggerate outbreak reports to obtain WHO funds; a second reply on 10 June echoed suspicion of government and WHO financial motives. These unsupported allegations coexist with reassuring comments. Two replies in one thread do not establish independent corroboration, prevalence or actual refusal of measures. This is historical distrust, with commenters' residence unverified, not an October trend. An additional historical r/Kenya thread dated 28 May 2026 contains a self-described Ugandan's similar unsupported allegation that outbreak publicity is exaggerated to obtain foreign funding. This corroborates the existence of the narrative in another thread, not its truth or prevalence; the exact comment date is unavailable. An additional public English-language r/Uganda thread dated 28 May 2026 contains two replies alleging that official outbreak publicity serves a pursuit of foreign aid. These are unsupported allegations, not evidence that the outbreak was fabricated. The replies echo each other within one thread; residence and wider prevalence are unknown. They add historical circulation of the narrative, not a November trend.",
     "direction": "n/a",
     "confidence": "low"
   },
@@ -3030,6 +3066,15 @@
         "date_published": "2026-10-23",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/ContagionCuriosity/comments/1xb4z92/nigeria_confirms_ebola_case_in_patient_who/",
+        "date_published": "2026-10-20",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3038,7 +3083,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "Ugandan concern about transparency after a traveller transited",
-    "acceptance_description": "The EastAfrican (10 October 2026) reported some Ugandans' concern that authorities might withhold information to avoid travel bans, alongside health workers' requests for more information about the traveller's movements. This is reported suspicion, not evidence of concealment or a measured public-opinion trend. In a public English-language Reddit thread opened on 17 October 2026, a comment dated 18 October expressed suspicion that Ugandan authorities would acknowledge cases only if concealment became impossible; another comment dated 19 October expressed disbelief about official reassurance. These comments were readable in the search-indexed thread but absent from the older snapshot returned by direct opening. They add a few unverified online expressions of distrust, not evidence that authorities concealed cases. Commenters' residence is unknown, so they cannot be counted as Ugandan community testimony; reach, intensity beyond this thread and change over time are unmeasured. Additional English-language Reddit discussions dated 20 October (r/worldnews) and 23 October 2026 (r/Rwanda and r/ContagionCuriosity) contain further suspicion about official Ugandan reassurance. In the Rwanda discussion, a brief sceptical reply is counterposed to another participant's confidence in Uganda's official status. In the screening discussion, a call to include Uganda is accompanied by an unsupported allegation of official obfuscation. These are online opinions from accounts of unverified residence, not evidence of concealed cases. Similar distrust appears in several threads, but account independence, prevalence, strength beyond the language of the comments, and change over time are unestablished; exact dates of individual comments were unavailable.",
+    "acceptance_description": "The EastAfrican (10 October 2026) reported some Ugandans' concern that authorities might withhold information to avoid travel bans, alongside health workers' requests for more information about the traveller's movements. This is reported suspicion, not evidence of concealment or a measured public-opinion trend. In a public English-language Reddit thread opened on 17 October 2026, a comment dated 18 October expressed suspicion that Ugandan authorities would acknowledge cases only if concealment became impossible; another comment dated 19 October expressed disbelief about official reassurance. These comments were readable in the search-indexed thread but absent from the older snapshot returned by direct opening. They add a few unverified online expressions of distrust, not evidence that authorities concealed cases. Commenters' residence is unknown, so they cannot be counted as Ugandan community testimony; reach, intensity beyond this thread and change over time are unmeasured. Additional English-language Reddit discussions dated 20 October (r/worldnews) and 23 October 2026 (r/Rwanda and r/ContagionCuriosity) contain further suspicion about official Ugandan reassurance. In the Rwanda discussion, a brief sceptical reply is counterposed to another participant's confidence in Uganda's official status. In the screening discussion, a call to include Uganda is accompanied by an unsupported allegation of official obfuscation. These are online opinions from accounts of unverified residence, not evidence of concealed cases. Similar distrust appears in several threads, but account independence, prevalence, strength beyond the language of the comments, and change over time are unestablished; exact dates of individual comments were unavailable. A public English-language r/ContagionCuriosity thread dated 20 October 2026 adds a commenter demanding greater transparency from Ugandan authorities and expressing concern about official communication. The account's residence and exact comment date are unavailable. This is another distant expression of suspicion, not evidence of concealed infections or independent ground-level corroboration.",
     "direction": "n/a",
     "confidence": "low"
   },
@@ -3109,6 +3154,15 @@
         "date_published": "2026-10-27",
         "date_accessed": "2026-11-03",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://fr.reddit.com/r/Virology/comments/1tkz93o/who_raises_ebola_risk_level_to_very_high_as/",
+        "date_published": null,
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3117,7 +3171,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "distant calls to exclude travellers from the DRC",
-    "acceptance_description": "Two English-language r/worldnews threads dated 6 October 2026 contain separate comments supporting blanket restrictions on people travelling from the DRC or Central Africa after news from Kenya. This is a small signal of exclusionary sentiment toward travellers from the affected region. The commenters' residence is unknown; these are distant reactions, not evidence of Ugandan or Congolese border compliance, enacted restrictions, or a population-wide trend. A comment in an English-language r/ContagionCuriosity thread dated 27 October 2026 calls for continent-wide border closure. This extends the exclusionary sentiment in the retrieved discussion but provides no evidence of local support, actual border behaviour or an adopted measure.",
+    "acceptance_description": "Two English-language r/worldnews threads dated 6 October 2026 contain separate comments supporting blanket restrictions on people travelling from the DRC or Central Africa after news from Kenya. This is a small signal of exclusionary sentiment toward travellers from the affected region. The commenters' residence is unknown; these are distant reactions, not evidence of Ugandan or Congolese border compliance, enacted restrictions, or a population-wide trend. A comment in an English-language r/ContagionCuriosity thread dated 27 October 2026 calls for continent-wide border closure. This extends the exclusionary sentiment in the retrieved discussion but provides no evidence of local support, actual border behaviour or an adopted measure. An older public r/Virology thread, with English-language comments but no exact post or comment date available, contains calls to restrict arrivals from the affected region and a contrary traveller report that border questioning occurred. These are distant opinions and an unverified travel anecdote, not evidence of current policy or Congolese or Ugandan community compliance. Technical biological discussion was excluded.",
     "direction": "n/a",
     "confidence": "low"
   },
@@ -3302,6 +3356,15 @@
         "date_published": "2026-10-27",
         "date_accessed": "2026-11-03",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/PrepperIntel/comments/1xun0s1/ebola_in_dr_congo_millions_of_dollars_going/",
+        "date_published": "2026-11-12",
+        "date_accessed": "2026-11-17",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3312,7 +3375,7 @@
     "direction": "n/a",
     "confidence": "low",
     "topic": "distant debate over response-funding transparency",
-    "acceptance_description": "An English-language public r/humanitarian thread dated 16 October 2026 showed mixed reactions to reporting about Ebola-response finances. Several commenters challenged an inference of missing money, describing incomplete reporting or differences between pledges and disbursement; one self-described humanitarian-sector participant voiced distrust of the Congolese health ministry. These are unverified opinions about institutional accountability, not established corruption. The commenters' identities, roles and residence are unverified; this is distant discussion in one thread, with no measured local acceptance, care-seeking effect, reach or temporal trend. In an English-language r/ContagionCuriosity thread dated 27 October 2026, another distant commenter questions whether response money reaches frontline workers and voices concern about unpaid staff. This is further unverified distrust of financial accountability, not evidence of diversion; local effects and changes in prevalence remain unmeasured."
+    "acceptance_description": "An English-language public r/humanitarian thread dated 16 October 2026 showed mixed reactions to reporting about Ebola-response finances. Several commenters challenged an inference of missing money, describing incomplete reporting or differences between pledges and disbursement; one self-described humanitarian-sector participant voiced distrust of the Congolese health ministry. These are unverified opinions about institutional accountability, not established corruption. The commenters' identities, roles and residence are unverified; this is distant discussion in one thread, with no measured local acceptance, care-seeking effect, reach or temporal trend. In an English-language r/ContagionCuriosity thread dated 27 October 2026, another distant commenter questions whether response money reaches frontline workers and voices concern about unpaid staff. This is further unverified distrust of financial accountability, not evidence of diversion; local effects and changes in prevalence remain unmeasured. In an English-language r/PrepperIntel thread dated 12 November 2026, a commenter emphatically blames Congolese leadership and alleges theft of response funds. This is an unverified allegation, not established diversion; the shared article itself distinguishes incomplete financial reporting from proven embezzlement. The account's residence, exact comment date and impact on affected communities are unknown. The thread adds recent distant distrust, without demonstrating a change in its prevalence."
   },
   {
     "source": [
@@ -4134,5 +4197,105 @@
     "acceptance_description": "MISINFORMATION / UNVERIFIED ALLEGATION: In an older public English-language Uganda travel discussion, one self-described visitor dismisses Ebola publicity as political propaganda on the basis of their own visit. A separate participant seeks reassurance and the thread starter offers it. This is one unsupported denial-related comment, not evidence of fabrication, local prevalence or changed compliance. Exact post and comment dates are unavailable; it is not a November trend.",
     "direction": "n/a",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "U-Report"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "U-Report",
+        "source_type": "social_media",
+        "url": "https://drc.ureport.in/opinion/15720/",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-11-17",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "U-Report survey: perceived safety of seeking care",
+    "acceptance_description": "The French U-Report poll dated 23 August 2026 reports 10,181 answers: 5,857 felt safe seeking facility care, 2,774 had doubts, 914 felt unsafe and 636 were unsure. A separate reasons question included fear of infection or isolation. These national aggregates have no verified zone breakdown, representative sampling or trend.",
+    "direction": "mixed",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "U-Report"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "U-Report",
+        "source_type": "social_media",
+        "url": "https://drc.ureport.in/opinion/15720/",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-11-17",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "U-Report survey: hypothetical vaccination willingness",
+    "acceptance_description": "In the French U-Report poll dated 23 August 2026, 8,791 of 13,027 respondents would accept hypothetical Ebola vaccination, 1,922 would not and 2,314 were unsure. This measures stated willingness, not actual uptake or trial consent; geographic representativeness and temporal change are unestablished.",
+    "direction": "mixed",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "U-Report"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "U-Report",
+        "source_type": "social_media",
+        "url": "https://drc.ureport.in/opinion/15720/",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-11-17",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "U-Report survey: willingness to accept a trained burial team",
+    "acceptance_description": "The French U-Report poll dated 23 August 2026 records 7,832 burial-acceptance responses: 5,237 yes, 1,404 maybe, 860 no and 331 unsure. These are hypothetical intentions, not observed burials. No representative zone-level estimate or change over time is established.",
+    "direction": "mixed",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "U-Report"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "U-Report",
+        "source_type": "social_media",
+        "url": "https://drc.ureport.in/opinion/15720/",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-11-17",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "U-Report survey: willingness to cooperate with contact follow-up",
+    "acceptance_description": "In the French U-Report poll dated 23 August 2026, 7,071 respondents answered about accepting contact follow-up: 5,189 yes, 846 maybe, 691 no and 345 unsure. These are stated intentions, not measured cooperation; representativeness and temporal direction remain unknown.",
+    "direction": "mixed",
+    "confidence": "med"
   }
 ]
