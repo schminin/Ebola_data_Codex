@@ -1,0 +1,3 @@
+Created the [forecast CSV](/work/forecasts/numbers/2026-11-17_full.csv) and [reasoning document](/work/reasoning/2026-11-17_numbers-forecast-full.md).
+
+The anchor is **14 November 2026: 11,376 confirmed cases and 5,568 confirmed deaths**. The forecast covers Sundays **22 November–13 December**, with median cumulative totals reaching **13,260 cases and 6,591 deaths** at the final horizon. All 16 rows passed validation; intervals remain conservative given reporting uncertainty and limited calibration data. These forecasts concern reported confirmed counts only.

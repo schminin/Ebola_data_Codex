@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "csv": "forecasts/underreporting/2026-11-17_full.csv",
+  "rows": 6,
+  "header_exact": true,
+  "domains": true,
+  "ordering": true,
+  "transforms_all_bounds": true,
+  "formatted_cells_recomputed": 114
+}
