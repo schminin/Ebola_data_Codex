@@ -6,34 +6,34 @@
     "local_dir": "data/raw/DRC_numerical_data_github_csvs",
     "files": {
       "insp_sitrep__national_cumulative_confirmed_cases__daily.csv": {
-        "sha": "3df23a2c6e874348bcc73d81f232f92a36e85e6f",
+        "sha": "cc42d19444bb2aef60b55265ae1e28802532bce6",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "column": "national_cumulative_confirmed_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-11-16",
-        "latest_value": 11504
+        "latest_date": "2026-11-19",
+        "latest_value": 11723
       },
       "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv": {
-        "sha": "ff717cbfe34f96fe8da11612f6663f1102a8d29a",
+        "sha": "44e96644df422d10abcdb726fc1f43dfcebc138a",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "column": "national_cumulative_confirmed_deaths",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-11-16",
-        "latest_value": 5630
+        "latest_date": "2026-11-19",
+        "latest_value": 5752
       },
       "insp_sitrep__national_cumulative_recovered_cases__daily.csv": {
-        "sha": "2bc064a53a58d5a32f1fa00306a6a7dfccfe8463",
+        "sha": "7975301269b1af7ce2594696c761824d756823ed",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "column": "national_cumulative_recovered_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-11-16",
-        "latest_value": 3142
+        "latest_date": "2026-11-19",
+        "latest_value": 3215
       },
       "insp_sitrep__national_cumulative_suspected_cases__daily.csv": {
         "sha": "79ff379febdf2e0d2928bce06f9befbaed4e81b6",
@@ -56,14 +56,14 @@
         "latest_value": 91
       },
       "insp_sitrep__national_suspected_cases_in_isolation__daily.csv": {
-        "sha": "6c5afa516ea373e626608ed6ef744320d76e4d57",
+        "sha": "2220297bf05a198f5104ae18c9c31b93d3340ff9",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "column": "national_suspected_cases_in_isolation",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-11-16",
-        "latest_value": 1743
+        "latest_date": "2026-11-19",
+        "latest_value": 2079
       },
       "insp_sitrep__national_suspected_cases_under_investigation__daily.csv": {
         "sha": "fdd79476434c245a5adfd78e659f170e309c08c7",
@@ -95,7 +95,7 @@
   "insp_fallback": {
     "needed": true,
     "nom": "DRC",
-    "date": "2026-11-16",
+    "date": "2026-11-19",
     "values": {},
     "missing_columns": [
       "national_cumulative_suspected_cases",
@@ -108,10 +108,10 @@
       "national_cumulative_recovered_cases",
       "national_suspected_cases_in_isolation"
     ],
-    "post_url": "https://insp.cd/sitrep-n186-mve-bdbv-16-11-2026/",
-    "pdf_url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N186_16-11-2026_VF-1.pdf",
-    "filename": "2026-11-16_INSP_report.pdf",
-    "report_number": "186",
+    "post_url": "https://insp.cd/sitrep-n189-mve-bdbv-19-11-2026/",
+    "pdf_url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N189_19-11-2026_corrige_VF.pdf",
+    "filename": "2026-11-19_INSP_report.pdf",
+    "report_number": "189",
     "downloaded_report": false
   },
   "insp_gap_fallbacks": [
