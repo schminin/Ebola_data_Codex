@@ -280,7 +280,9 @@
   {
     "source": [
       "INRB-UMIE GitHub (BDBV2026-Data)",
-      "INRB-UMIE GitHub (BDBV2026-Epidemic_Dashboard)"
+      "INRB-UMIE GitHub (BDBV2026-Epidemic_Dashboard)",
+      "Epidemiological / INRB-UMIE",
+      "WHO Collaboratory"
     ],
     "source_history": [
       {
@@ -299,6 +301,24 @@
         "url": "https://github.com/INRB-UMIE/BDBV2026-Epidemic_Dashboard",
         "date_published": null,
         "date_accessed": "2026-10-13",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Epidemiological / INRB-UMIE",
+        "source_type": "dataset",
+        "url": "https://www.epidemiological.org/t/bundibugyo-ebola-outbreak-2026-real-time-decision-support-with-open-source-data-collation-and-an-interactive-dashboard/14",
+        "date_published": "2026-06-12",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO Collaboratory",
+        "source_type": "dataset",
+        "url": "https://who-collaboratory.github.io/ebola-resources/tools/",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
         "language": "en"
       }
     ],
@@ -4187,7 +4207,8 @@
   },
   {
     "source": [
-      "InsightNet BDBV Modeling Hub"
+      "InsightNet BDBV Modeling Hub",
+      "Chromantis"
     ],
     "source_history": [
       {
@@ -4197,6 +4218,15 @@
         "url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub",
         "date_published": null,
         "date_accessed": "2026-11-03",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Chromantis",
+        "source_type": "dataset",
+        "url": "https://accidda.github.io/chromantis/challenges/ebola/",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
         "language": "en"
       }
     ],
@@ -4490,5 +4520,228 @@
     "flexible_description": "IOM reported on 10 November 2026 that its multi-country Ebola preparedness and response plan requested USD 110 million through March 2027, of which USD 50.2 million had been received, leaving a regional shortfall of USD 59.8 million; IOM said nearly half of the gap was concentrated in the DRC. The agency described the shortfall as threatening continuity of surveillance and preparedness across affected and at-risk countries. This is a financing-status update from IOM, distinct from the broader WHO/Africa CDC continental-plan totals recorded elsewhere.",
     "direction": "funding shortfall",
     "confidence": "high"
+  },
+  {
+    "source": [
+      "DERF"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "DERF",
+        "source_type": "institutional",
+        "url": "https://cisu.dk/media/awqdderv/26-021-ro_decision-_not_to_activate_derf.pdf",
+        "date_published": "2026-11-04",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda"
+    ],
+    "starting_date": "2026-11-04",
+    "end_date": null,
+    "topic": "DERF funding-window activation decision",
+    "domain": "economic",
+    "flexible_description": "In its decision dated 4 November 2026, DERF declined to activate funding for an Ebola-related alert concerning DRC and Uganda. It stated that the outbreak fell outside its three-month rapid-onset eligibility window and that the available information did not establish a distinct new spike in a protracted crisis. This is a decision about one emergency-financing mechanism, not an assessment of overall response funding.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "European Commission DG ECHO"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "European Commission DG ECHO",
+        "source_type": "institutional",
+        "url": "https://ec.europa.eu/echo/files/funding/hip2026/echo_cod_bud_2026_91000_v5.pdf",
+        "date_published": "2026-11-04",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Great Lakes region"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "EU Emergency Aid Reserve financing amendment",
+    "domain": "economic",
+    "flexible_description": "DG ECHO's Great Lakes 2026 Humanitarian Implementation Plan, version 5 dated 4 November, records a 22 September amendment mobilising EUR 16.7 million from the Emergency Aid Reserve for the regional humanitarian response, including support for the ongoing Ebola response in DRC. The 4 November amendment adds EUR 2,966, bringing the overall plan to EUR 101,402,966. These are allocations for the wider Great Lakes humanitarian plan, not Ebola-only funding or proof of disbursement; Uganda is covered by a separate Greater Horn of Africa plan.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "FEWS NET"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "FEWS NET",
+        "source_type": "institutional",
+        "url": "https://fews.net/east-africa/seasonal-monitor/november-2026",
+        "date_published": "2026-11-13",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "East Africa"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "observed dry start to September-October 2026 rains",
+    "domain": "environmental",
+    "flexible_description": "FEWS NET's 13 November 2026 Seasonal Monitor reports a relatively dry September-October start across much of Uganda, Kenya, Rwanda and Burundi despite earlier expectations of early, above-average seasonal rainfall. It anticipates rainfall intensifying from November, with substantial uncertainty in its spatial and temporal distribution and risks of flooding and waterlogging. This supplies an observation-based seasonal update; it does not quantify an Ebola-transmission effect.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "ACMAD"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ACMAD",
+        "source_type": "institutional",
+        "url": "https://acmad.org/documents/1694/ACMAD_ElNino_Note_Oct2026_VF.pdf",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Eastern DR Congo",
+      "East Africa"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "November 2026-January 2027 seasonal rainfall outlook",
+    "domain": "environmental",
+    "flexible_description": "ACMAD's October 2026 monthly climate bulletin forecasts above-normal rainfall for November 2026-January 2027, with probabilities of 70-90% over Uganda, Kenya, northern Tanzania and southern Ethiopia; the wet outlook also extends to eastern DR Congo, without a separate DRC probability stated in the text. The bulletin identifies flooding as a continuing regional threat. These are externally published climate projections, not observed rainfall or an Ebola forecast. Only the publication month is specified.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Chromantis"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Chromantis",
+        "source_type": "dataset",
+        "url": "https://accidda.github.io/chromantis/challenges/ebola/",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo"
+    ],
+    "starting_date": "2026-11-14",
+    "end_date": "2026-12-05",
+    "topic": "ACCIDDA-Chromantis forecast: 14 November 2026 reference round",
+    "domain": "literature",
+    "flexible_description": "The ACCIDDA-Chromantis public submission log reports a forecast dated 10 November with reference date 14 November 2026. Its national medians for confirmed cases by symptom-onset week are 372, 336, 318 and 308 for weeks ending 14 November, 21 November, 28 November and 5 December, respectively; the stated 5th-95th percentile range for 14 November is 200-713. The model targets eventual onset-week totals, including reporting revisions. Its self-evaluation says the preceding 7 November round overestimated national and provincial nowcasts and that fewer infections could not yet be distinguished from slower reporting. These are the model authors' published outputs; peer review is not established.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Science",
+      "Science / PubMed"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Science",
+        "source_type": "literature",
+        "url": "https://doi.org/10.1126/science.aej4586",
+        "date_published": "2026-11-12",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "Science / PubMed",
+        "source_type": "literature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43019389/",
+        "date_published": "2026-11-12",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "peer-reviewed early doubling-time estimate",
+    "domain": "literature",
+    "flexible_description": "Ebengo and colleagues' Science article, published 12 November 2026, reports an estimated early outbreak doubling time of approximately 10 days. The public abstract does not supply an uncertainty interval. This is a retrospective estimate of early 2026 outbreak growth, not a current transmission estimate; extraction is restricted to the abstract's population-level result.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO Collaboratory"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Collaboratory",
+        "source_type": "dataset",
+        "url": "https://who-collaboratory.github.io/ebola-resources/tools/",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "DR Congo",
+      "Uganda"
+    ],
+    "starting_date": "2026-01-01",
+    "end_date": null,
+    "topic": "PHAC and Health Canada twice-weekly evidence tracker",
+    "domain": "data-source",
+    "flexible_description": "The WHO Collaboratory Ebola Outbreak Analytics community resource catalogue lists a PHAC/Health Canada Library Bundibugyo Ebolavirus Evidence Surveillance tracker at https://docs.google.com/spreadsheets/d/1fm0TDAbSRjWQkL2X5OuSLz1kRr6a80nvpzQ8ubWMZZ4/edit?gid=0#gid=0. The catalogue states that it covers publications from 1 January 2026 onward and runs searches twice weekly across Embase, MEDLINE, Global Health, Scopus and Europe PMC, with additional institutional-publication monitoring. Only the catalogue description and link were reviewed; individual tracker entries were not processed. The catalogue identifies itself as a community resource rather than an official WHO publication.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "WHO Collaboratory"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO Collaboratory",
+        "source_type": "dataset",
+        "url": "https://who-collaboratory.github.io/ebola-resources/tools/",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Immunization for Resilience outbreak dashboard",
+    "domain": "data-source",
+    "flexible_description": "The WHO Collaboratory community resource catalogue lists the Immunization for Resilience Research Group dashboard at https://immunization-for-resilience.shinyapps.io/ebola-bvd-outbreak-2026/, led by Dr Tambe Elvis Akem. It describes views of outbreak trajectory, geographic spread, response pillars and situation updates; no update cadence is stated. This record captures the resource's existence and URL from the catalogue, not any dashboard counts or intervention findings. The dashboard itself was not independently reviewed.",
+    "direction": null,
+    "confidence": "med"
   }
 ]
