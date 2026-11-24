@@ -3624,5 +3624,208 @@
     "finding_description": "In an English-language public r/Uganda thread dated 9 November 2026, a tourism-facing commenter reports taking increasing bookings for 2027 safaris while describing travel advisories as an ongoing obstacle. This is one unverified business anecdote, with no booking totals, baseline or independently verified operator identity. It does not establish sector-wide recovery or actual travel-rule effects.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Reuters"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://www.graphic.com.gh/international/international-news/fields-of-graves-hidden-deaths-reveal-scale-of-ebola-disaster.html",
+        "date_published": "2026-11-23",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Mongbwalu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "cemetery excess-mortality discrepancy with official Ebola deaths",
+    "finding_description": "Reuters (23 November 2026, via Graphic Online) found cemetery-derived excess deaths exceeded official Ebola deaths: in Bunia, sevenfold by late June, double by September and over 50% higher in early November; in Mongbwalu's largest cemetery, 25% higher by August. These are different mortality measures: indirect outbreak deaths may contribute. Reuters could not establish whether the undercount extended elsewhere; officials said cause-of-death inquiries were needed. Recorded as an unresolved discrepancy, without raw tallies.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "7sur7.cd",
+      "Opinion Info"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "7sur7.cd",
+        "source_type": "news_outlet",
+        "url": "https://7sur7.cd/index.php/2026/11/20/haut-uele-ebola-isiro-des-prestataires-du-centre-de-traitement-annoncent-une-greve",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Opinion Info",
+        "source_type": "news_outlet",
+        "url": "https://www.opinion-info.cd/societe/2026/11/20/riposte-contre-ebola-isiro-la-greve-du-personnel-soignant-se-profile-sur-fond-de",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Haut-Uele",
+      "Isiro"
+    ],
+    "starting_date": "2026-11-19",
+    "end_date": null,
+    "topic": "Isiro November wage ultimatum and threatened strike",
+    "finding_description": "7sur7.cd and Opinion Info (both 20 November 2026), citing the same staff memorandum, reported that Isiro treatment-centre workers announced on 19 November a strike planned for 21 November over four months of unpaid allowances, covering August through November. Workers demanded full payment before resuming duties. Neither article confirmed that the planned stoppage occurred; this is a reported ultimatum, not an observed loss of services.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "7sur7.cd",
+      "Opinion Info"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "7sur7.cd",
+        "source_type": "news_outlet",
+        "url": "https://7sur7.cd/index.php/2026/11/20/haut-uele-ebola-isiro-des-prestataires-du-centre-de-traitement-annoncent-une-greve",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Opinion Info",
+        "source_type": "news_outlet",
+        "url": "https://www.opinion-info.cd/societe/2026/11/20/riposte-contre-ebola-isiro-la-greve-du-personnel-soignant-se-profile-sur-fond-de",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Haut-Uele",
+      "Isiro"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "repeated vandalism reported at Isiro treatment centre in November",
+    "finding_description": "7sur7.cd and Opinion Info (both 20 November 2026), citing the same staff memorandum, reported four vandalism incidents at Isiro's treatment centre, including destruction of the mortuary and removal of a body. Incident dates, perpetrators and motives were not established. Staff requested protection; neither outlet measured subsequent response disruption.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/18/riposte-contre-ebola-en-rdc-louis-watum-apporte-une-contribution-de-11-millions-usd-du",
+        "date_published": "2026-11-18",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-11-17",
+    "end_date": "2026-11-17",
+    "topic": "November mining-sector contribution to Ebola response",
+    "finding_description": "Actualite.cd (18 November 2026) reported that Mines Minister Louis Watum handed the response coordination a USD 1.1 million cheque on behalf of the mining sector on 17 November. The report described the handover but did not establish subsequent expenditure or frontline receipt.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reuters"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/world/who-chief-says-fighting-near-congo-ebola-outbreak-area-disrupts-response-efforts-3013614",
+        "date_published": "2026-11-23",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "responders trapped at Ituri hospital during November fighting",
+    "finding_description": "Reuters (23 November 2026, via Arab News), reporting the WHO director-general's 22 November account, said health workers and aid partners sheltered in a maternity ward for more than 24 hours during fighting near an Ituri hospital. Efforts to secure safe passage were ongoing; the article did not confirm their evacuation or identify the hospital.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/20/la-riposte-ebola-ne-peut-reussir-sans-un-effort-humanitaire-plus-large-le-nrc-appelle",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-11-19",
+    "end_date": "2026-11-19",
+    "topic": "NRC November appeal for sustained wider humanitarian support",
+    "finding_description": "Actualite.cd (20 November 2026), covering NRC's 19 November communication, reported an appeal for continued political support, predictable financing and community initiatives encompassing protection, essential services and survivor reintegration. This was an appeal, not a new funding commitment.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/20/la-riposte-ebola-ne-peut-reussir-sans-un-effort-humanitaire-plus-large-le-nrc-appelle",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reported outbreak-related stress and learning disruption in November",
+    "finding_description": "Actualite.cd (20 November 2026), citing NRC, reported that outbreak-related fear and disruption affected children's wellbeing and learning, including stress, anxiety and difficulty concentrating at school. The article described educational support but provided no measured prevalence or evidence of its impact.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

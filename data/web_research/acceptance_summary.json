@@ -131,6 +131,24 @@
         "date_published": null,
         "date_accessed": "2026-10-06",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/xinhua_news_agency_en/497133",
+        "date_published": "2026-05-22",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/xinhua_news_agency_en/497131",
+        "date_published": "2026-05-22",
+        "date_accessed": "2026-11-24",
+        "language": "en"
       }
     ],
     "geography": [
@@ -160,7 +178,8 @@
       "Actualite.cd",
       "WHO AFRO / AIRA social listening",
       "Reddit",
-      "TopAfrica"
+      "TopAfrica",
+      "Reuters"
     ],
     "source_history": [
       {
@@ -333,6 +352,15 @@
         "date_published": "2026-10-14",
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Reuters",
+        "source_type": "news_outlet",
+        "url": "https://www.graphic.com.gh/international/international-news/fields-of-graves-hidden-deaths-reveal-scale-of-ebola-disaster.html",
+        "date_published": "2026-11-23",
+        "date_accessed": "2026-11-24",
+        "language": "en"
       }
     ],
     "geography": [
@@ -346,7 +374,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre avoidance and late presentation",
-    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet. More recent reporting strengthens the late-presentation signal. AP (7 August 2026) reported rumours that health workers profit from the outbreak or hospitals withhold care, and said misinformation has made early care-seeking and contact tracing harder; AP (10 and 11 August) again reported people, including some pregnant women, avoiding health centres and said late or absent symptom reporting remains a problem. El País (10 August, reporting from Kigonze displacement camp in Bunia) reported mobile-clinic staff saying many people declined referral to specialised centres, and described a displaced resident who feared hospital care and instead obtained medicine at a pharmacy. These reports do not quantify refusal or late-presentation rates. Actualite.cd (7 September 2026), compiling response reports for 30 August–4 September, documented continued refusals of isolation in Ituri and reported that a confirmed patient left in Katwa while another in Lubero refused transfer to a transit centre. It did not establish rates or motives for the individual events. A public English-language ABC News account's Reddit post dated 28 September 2026 relays a Bunia psychosocial responder's account of persistent fear surrounding treatment centres, circulating rumours and efforts to restore dialogue with families. The responder describes reassuring families through conversation and listening. This adds a recent responder perspective on fear, but does not measure avoidance, earlier presentation or changed acceptance; the underlying observation dates are not specified. Three English-language Reddit cross-posts by a newspaper opinion account, dated 14 October 2026, relay the same humanitarian organisation country director's account from Bunia: community outreach colleagues reported care avoidance linked to the unsupported rumour that the Ebola response is a money-making scheme, and health workers described people choosing to remain at home. This adds a responder-reported care-seeking barrier; the underlying observation dates and frequency are unspecified. The three posts reproduce one underlying account, not three independent community observations, and do not establish an October change in uptake. The profit/fabrication narrative is recorded as misinformation, not fact.",
+    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet. More recent reporting strengthens the late-presentation signal. AP (7 August 2026) reported rumours that health workers profit from the outbreak or hospitals withhold care, and said misinformation has made early care-seeking and contact tracing harder; AP (10 and 11 August) again reported people, including some pregnant women, avoiding health centres and said late or absent symptom reporting remains a problem. El País (10 August, reporting from Kigonze displacement camp in Bunia) reported mobile-clinic staff saying many people declined referral to specialised centres, and described a displaced resident who feared hospital care and instead obtained medicine at a pharmacy. These reports do not quantify refusal or late-presentation rates. Actualite.cd (7 September 2026), compiling response reports for 30 August–4 September, documented continued refusals of isolation in Ituri and reported that a confirmed patient left in Katwa while another in Lubero refused transfer to a transit centre. It did not establish rates or motives for the individual events. A public English-language ABC News account's Reddit post dated 28 September 2026 relays a Bunia psychosocial responder's account of persistent fear surrounding treatment centres, circulating rumours and efforts to restore dialogue with families. The responder describes reassuring families through conversation and listening. This adds a recent responder perspective on fear, but does not measure avoidance, earlier presentation or changed acceptance; the underlying observation dates are not specified. Three English-language Reddit cross-posts by a newspaper opinion account, dated 14 October 2026, relay the same humanitarian organisation country director's account from Bunia: community outreach colleagues reported care avoidance linked to the unsupported rumour that the Ebola response is a money-making scheme, and health workers described people choosing to remain at home. This adds a responder-reported care-seeking barrier; the underlying observation dates and frequency are unspecified. The three posts reproduce one underlying account, not three independent community observations, and do not establish an October change in uptake. The profit/fabrication narrative is recorded as misinformation, not fact. Reuters (23 November 2026, via Graphic Online) reported Mongbwalu residents avoiding facilities because they associated attendance with death; some sought traditional healers. Observation dates and prevalence were unspecified.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -958,7 +986,8 @@
   {
     "source": [
       "Facebook",
-      "Radio Okapi"
+      "Radio Okapi",
+      "Telegram"
     ],
     "source_history": [
       {
@@ -978,6 +1007,24 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/xinhua_news_agency_en/503490",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/xinhua_news_agency_en?before=503513",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2018,6 +2065,15 @@
         "url": "https://www.reddit.com/r/Uganda/comments/1xrnajp/uganda_backpack_traveling/",
         "date_published": "2026-11-09",
         "date_accessed": "2026-11-17",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1va8scr/are_the_backpackers_hostels_in_kampala_currently/",
+        "date_published": "2026-07-29",
+        "date_accessed": "2026-11-24",
         "language": "en"
       }
     ],
@@ -4297,5 +4353,135 @@
     "acceptance_description": "In the French U-Report poll dated 23 August 2026, 7,071 respondents answered about accepting contact follow-up: 5,189 yes, 846 maybe, 691 no and 345 unsure. These are stated intentions, not measured cooperation; representativeness and temporal direction remain unknown.",
     "direction": "mixed",
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Daily Express"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Daily Express",
+        "source_type": "news_outlet",
+        "url": "https://dailyexpress.co.ug/2026/11/20/uganda-tightens-ebola-measures-suspends-mass-gatherings-border-districts/",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "continued unofficial border crossings reported in November",
+    "acceptance_description": "Daily Express (20 November 2026), reporting the health ministry's 19 November statement, said people continued crossing Uganda's borders through unofficial crossing points despite heightened surveillance. The article did not quantify crossings or establish travellers' motives, compliance rates or a change in community acceptance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/quinze-nouveaux-cas-confirmes-debola-portant-le-cumul-a-3188-au-nord-kivu/",
+        "date_published": "2026-11-23",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "North Kivu departures from care reported in November",
+    "acceptance_description": "ACP (23 November 2026), reporting provincial data collected on 20 November, said patients had left care facilities without medical approval. The article did not identify their reasons, individual departure dates or a denominator for estimating the departure rate.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/index.php/2026/11/20/la-riposte-ebola-ne-peut-reussir-sans-un-effort-humanitaire-plus-large-le-nrc-appelle",
+        "date_published": "2026-11-20",
+        "date_accessed": "2026-11-24",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Ituri survivor endorses early care in November reporting",
+    "acceptance_description": "Actualite.cd (20 November 2026), relaying an NRC interview, reported an Ituri survivor encouraging prompt care and community awareness. This was one supportive testimony presented by the organisation, without a stated interview date or evidence of changed community uptake.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/Kulturstudio?before=57735",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "de"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "distant planned-pandemic framing in German-language Telegram",
+    "acceptance_description": "An undated public German-language Telegram forward adds an unsupported planned-pandemic framing to a relayed report about fear and distrust in Ituri. The added framing is misinformation, not evidence of a planned outbreak. This is a distant account amplifying distrust, not a resident testimony or an independent community survey. The exact post date is unavailable; no recent momentum, independent echo, reach in DRC or Uganda, or effect on care-seeking was established. The hostile framing is visible in one forward only, and does not establish a change in local acceptance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/AllesAusserMainstream?before=52666",
+        "date_published": null,
+        "date_accessed": "2026-11-24",
+        "language": "de"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "distant anti-WHO experimentation rumour in German-language Telegram",
+    "acceptance_description": "An undated public German-language Telegram forward uses strongly hostile language toward WHO and alleges that people in Ituri fear being used for experimentation. It presents resistance to responders sympathetically. The experimentation allegation is unverified misinformation; the post does not substantiate the attributed local views. This is one distant relay, not independently verified resident testimony. Its exact date, circulation within DRC or Uganda, and effects on intervention acceptance are unknown. No trend or independent corroboration was established. Unrelated medical claims elsewhere on the channel page were excluded.",
+    "direction": "n/a",
+    "confidence": "low"
   }
 ]
