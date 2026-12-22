@@ -24,7 +24,10 @@
       "Reuters",
       "Bloomberg",
       "BETO",
-      "ACP"
+      "ACP",
+      "Kivu Morning Post",
+      "Roya News",
+      "ITV News (AP)"
     ],
     "source_history": [
       {
@@ -395,6 +398,33 @@
         "date_published": "2026-11-23",
         "date_accessed": "2026-11-24",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Kivu Morning Post",
+        "source_type": "news_outlet",
+        "url": "https://kivumorningpost.com/2026/12/18/nord-kivu-33-nouveaux-cas-debola-confirmes-en-24-heures-au-grand-nord/",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Roya News",
+        "source_type": "news_outlet",
+        "url": "https://en.royanews.com/Democratic-Republic-of-Congo-records-13037-cases/",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ITV News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.itv.com/news/2026-12-19/who-chief-arrives-in-ebola-stricken-eastern-congo-to-push-for-truce",
+        "date_published": "2026-12-19",
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -406,7 +436,7 @@
     "starting_date": null,
     "end_date": "2026-08-10",
     "topic": "contact tracing coverage",
-    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures. El País (10 August 2026) reports contact follow-up at 75 percent nationally and 59 percent in Ituri, both below the 95 percent target it cites, and says MSF reported that nine in ten patients admitted to its Bunia treatment centre were not previously on contact lists. The article does not state an as-of date for these three indicators, and its measures are not directly reconciled with the other coverage metrics above. AP (3 September 2026) reported that 81% of listed contacts were followed but only 19% of contacts expected from recently confirmed cases had been traced, explicitly illustrating the same denominator problem rather than resolving it. Radio Okapi (27 September 2026), citing the health ministry, reported contact follow-up of 78.3% as of 22 September. The article did not establish completeness of contact identification or demonstrate a transmission effect. ABC News (AP), 7 October 2026, reported Africa CDC's assessment that only 23% of expected contacts had been traced and more than 70% of new cases were outside known contacts. Al Jazeera (2026-10-11) reported below-target follow-up of listed contacts. AP (22 October 2026), citing Africa CDC, reported that only 20% of confirmed cases were among known contacts. The article did not specify the indicator’s data cutoff. Al Jazeera (27 October 2026) reported roughly 80% of new cases outside monitored chains; the data cutoff was unspecified. Actualite.cd (2 November 2026) reported the incident manager acknowledging the need to improve contact follow-up and promising additional resources; attainment was not demonstrated. Bunia Actualité (2 November 2026) reported contact-follow-up coverage of 86.6% for 31 October, below the response's stated 95% target; Opinion Info (3 November) reported the same coverage percentage. Provinces 26 RDC (5 November), carrying B-One reporting, separately quoted Beni youth-council spokesperson Joël Kambunga criticising shortcomings in local contact follow-up, without quantifying them. Reuters (12 November 2026, via ThePrint) and Bloomberg (12 November, via Moneyweb), both citing MSF, reported that only 9% of its Ituri patients were previously identified contacts. Bloomberg separately reported follow-up below 80% of listed contacts on 9 November against a 95% target. These are different denominators, not conflicting estimates. Reuters also cited inadequate surveillance staffing. Reuters (23 November 2026), citing Africa CDC's 5 November presentation, reported fewer than 15% of new confirmations on known contact lists. BETO (23 November 2026), reporting the government's 20 November briefing, put overall contact follow-up at 82.6%, without specifying a separate cutoff for this indicator. This measures follow-up coverage, not completeness of contact identification or transmission impact. ACP (23 November 2026) reported 78% follow-up of listed active contacts in North Kivu using provincial data collected on 20 November. Its provincial scope differs from BETO's overall figure and Reuters' share of new confirmations previously listed as contacts; these indicators are not directly comparable.",
+    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures. El País (10 August 2026) reports contact follow-up at 75 percent nationally and 59 percent in Ituri, both below the 95 percent target it cites, and says MSF reported that nine in ten patients admitted to its Bunia treatment centre were not previously on contact lists. The article does not state an as-of date for these three indicators, and its measures are not directly reconciled with the other coverage metrics above. AP (3 September 2026) reported that 81% of listed contacts were followed but only 19% of contacts expected from recently confirmed cases had been traced, explicitly illustrating the same denominator problem rather than resolving it. Radio Okapi (27 September 2026), citing the health ministry, reported contact follow-up of 78.3% as of 22 September. The article did not establish completeness of contact identification or demonstrate a transmission effect. ABC News (AP), 7 October 2026, reported Africa CDC's assessment that only 23% of expected contacts had been traced and more than 70% of new cases were outside known contacts. Al Jazeera (2026-10-11) reported below-target follow-up of listed contacts. AP (22 October 2026), citing Africa CDC, reported that only 20% of confirmed cases were among known contacts. The article did not specify the indicator’s data cutoff. Al Jazeera (27 October 2026) reported roughly 80% of new cases outside monitored chains; the data cutoff was unspecified. Actualite.cd (2 November 2026) reported the incident manager acknowledging the need to improve contact follow-up and promising additional resources; attainment was not demonstrated. Bunia Actualité (2 November 2026) reported contact-follow-up coverage of 86.6% for 31 October, below the response's stated 95% target; Opinion Info (3 November) reported the same coverage percentage. Provinces 26 RDC (5 November), carrying B-One reporting, separately quoted Beni youth-council spokesperson Joël Kambunga criticising shortcomings in local contact follow-up, without quantifying them. Reuters (12 November 2026, via ThePrint) and Bloomberg (12 November, via Moneyweb), both citing MSF, reported that only 9% of its Ituri patients were previously identified contacts. Bloomberg separately reported follow-up below 80% of listed contacts on 9 November against a 95% target. These are different denominators, not conflicting estimates. Reuters also cited inadequate surveillance staffing. Reuters (23 November 2026), citing Africa CDC's 5 November presentation, reported fewer than 15% of new confirmations on known contact lists. BETO (23 November 2026), reporting the government's 20 November briefing, put overall contact follow-up at 82.6%, without specifying a separate cutoff for this indicator. This measures follow-up coverage, not completeness of contact identification or transmission impact. ACP (23 November 2026) reported 78% follow-up of listed active contacts in North Kivu using provincial data collected on 20 November. Its provincial scope differs from BETO's overall figure and Reuters' share of new confirmations previously listed as contacts; these indicators are not directly comparable. Kivu Morning Post (18 December 2026), citing provincial data for 17 December, reported follow-up of 68% of listed active contacts in North Kivu. This measures listed-contact coverage, not completeness of identification or transmission impact. Roya News (11 December), relaying Reuters, reported daily contact monitoring without a denominator or explicit cutoff. ITV News (AP; 19 December) reported MSF seeking better follow-up and outreach to private clinics and traditional practitioners with high transmission.",
     "direction": "not_working",
     "confidence": "high"
   },
@@ -2533,7 +2563,11 @@
       "DW",
       "Congo Quotidien",
       "Posture d'Afrique",
-      "Opinion Info"
+      "Opinion Info",
+      "Al Jazeera",
+      "ITV News (AP)",
+      "ABC News (AP)",
+      "Roya News"
     ],
     "source_history": [
       {
@@ -2706,6 +2740,42 @@
         "date_published": "2026-11-17",
         "date_accessed": "2026-11-24",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ITV News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.itv.com/news/2026-12-19/who-chief-arrives-in-ebola-stricken-eastern-congo-to-push-for-truce",
+        "date_published": "2026-12-19",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/Health/wireStory/chief-visits-eastern-congo-fighting-disrupts-efforts-ebola-139074945",
+        "date_published": "2026-12-20",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Roya News",
+        "source_type": "news_outlet",
+        "url": "https://en.royanews.com/Democratic-Republic-of-Congo-records-13037-cases/",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2714,7 +2784,7 @@
     "starting_date": "2026-08-17",
     "end_date": "2026-10-16",
     "topic": "officially reported national downtrend requiring continued verification",
-    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention. Reuters (2 October 2026) and Radio Okapi (3 October), covering the 2 October briefing, reported the health minister's renewed claim of improved control and fewer active health zones. AP (2 October, via Arab News) reported Africa CDC's caution that falling reported infections could partly reflect insecurity and difficulty securing community cooperation. These contrasting assessments leave the meaning of the reported decline uncertain and do not establish a particular intervention's effectiveness. RTNC (9 October 2026) reported that some health zones had passed 42 days without new notifications, without attributing this to a particular intervention. Congo News (9 October 2026), relaying Republica reporting, described falling infections in Ituri and North Kivu alongside officials' warnings that insecurity, community resistance and surveillance gaps could obscure ongoing transmission. Neither report established a causal intervention effect. Radio Okapi (6 October 2026) reported a World Bank health official's 5 October assessment of promising but incomplete containment, with continued efforts needed. DW (19 October, with AP and Reuters) reported the WHO regional director's 16 October assessment that some local outbreaks were declining while the outbreak's geographic reach continued to expand. These are qualified assessments and do not establish the effect of a specific intervention. Actualite.cd (2 November 2026) reported renewed incident-manager claims of overall improvement alongside continuing local transmission. This remained an official assessment, without a causal evaluation of particular interventions. Opinion Info (3 November 2026) reported officials describing a week-on-week decline in notifications and deaths for 25–31 October. It did not establish the effectiveness of a particular intervention. Congo Quotidien (7 November), explicitly sourcing Actualite.cd, repeated the Kisangani review's qualified assessment; it is not an independent evaluation. Posture d'Afrique's article, displayed as 17 September 2026 despite a newer search date, likewise reported a qualified official assessment from the 16 September meeting. Actualite.cd (15 November 2026), covering the WHO director-general's 11 November briefing, reported that local improvements coexisted with ongoing transmission and that the response had not yet reached the scale needed for containment. This remained an attributed assessment. Actualite.cd (17 November 2026), citing WHO's 15 November assessment, reported interrupted rapid transmission in Mongbwalu, Nyankunde, Nizi, Rwampara and Butembo, and a halving of new cases in Bunia. The outlet attributed progress to intensified response and services brought closer to communities, while stressing that gains were fragile and national transmission continued. It did not specify the comparison period for Bunia's reduction or establish an independently evaluated causal effect.",
+    "effectiveness_description": "Radio Okapi (11 September 2026, French) reported the response team's assessment that the outbreak was under control while stressing that transmission continued and vigilance was needed. Actualite.cd (12 and 13 September, French) reported government and response-expert claims that the peak had passed from the second half of August, with a decline in reported cases and deaths and no new cases for at least 21 days in some previously affected health zones. The same coverage noted local outbreaks and the extension to an additional province, and a response expert said several more weeks of observation were needed to confirm the impact of the measures. AP (16 September 2026) reported the WHO director-general saying transmission was decreasing in the most affected parts of Ituri while cases were rising rapidly in North Kivu, characterising the situation as multiple outbreaks in multiple places. These are reported official assessments, not an independently verified causal evaluation, so the claimed improvement remains too early to treat as established intervention effectiveness and is geographically mixed. Radio Okapi (27 September 2026) reported a renewed ministry assessment of overall improvement and seven health zones reaching 42 days without a new case. AP (23 September 2026) reported WHO's assessment that provincial trends remained mixed and the outbreak uncontrolled, despite early declines in North Kivu. These assessments do not establish the effectiveness of a particular intervention. Reuters (2 October 2026) and Radio Okapi (3 October), covering the 2 October briefing, reported the health minister's renewed claim of improved control and fewer active health zones. AP (2 October, via Arab News) reported Africa CDC's caution that falling reported infections could partly reflect insecurity and difficulty securing community cooperation. These contrasting assessments leave the meaning of the reported decline uncertain and do not establish a particular intervention's effectiveness. RTNC (9 October 2026) reported that some health zones had passed 42 days without new notifications, without attributing this to a particular intervention. Congo News (9 October 2026), relaying Republica reporting, described falling infections in Ituri and North Kivu alongside officials' warnings that insecurity, community resistance and surveillance gaps could obscure ongoing transmission. Neither report established a causal intervention effect. Radio Okapi (6 October 2026) reported a World Bank health official's 5 October assessment of promising but incomplete containment, with continued efforts needed. DW (19 October, with AP and Reuters) reported the WHO regional director's 16 October assessment that some local outbreaks were declining while the outbreak's geographic reach continued to expand. These are qualified assessments and do not establish the effect of a specific intervention. Actualite.cd (2 November 2026) reported renewed incident-manager claims of overall improvement alongside continuing local transmission. This remained an official assessment, without a causal evaluation of particular interventions. Opinion Info (3 November 2026) reported officials describing a week-on-week decline in notifications and deaths for 25–31 October. It did not establish the effectiveness of a particular intervention. Congo Quotidien (7 November), explicitly sourcing Actualite.cd, repeated the Kisangani review's qualified assessment; it is not an independent evaluation. Posture d'Afrique's article, displayed as 17 September 2026 despite a newer search date, likewise reported a qualified official assessment from the 16 September meeting. Actualite.cd (15 November 2026), covering the WHO director-general's 11 November briefing, reported that local improvements coexisted with ongoing transmission and that the response had not yet reached the scale needed for containment. This remained an attributed assessment. Actualite.cd (17 November 2026), citing WHO's 15 November assessment, reported interrupted rapid transmission in Mongbwalu, Nyankunde, Nizi, Rwampara and Butembo, and a halving of new cases in Bunia. The outlet attributed progress to intensified response and services brought closer to communities, while stressing that gains were fragile and national transmission continued. It did not specify the comparison period for Bunia's reduction or establish an independently evaluated causal effect. Al Jazeera (11 December 2026) reported no cases for 42 days in four provinces, alongside continued transmission elsewhere. Roya News (11 December), relaying Reuters, described transmission as having subsided in five provinces; subsiding is not the same measure as interruption. ITV News (AP; 19 December) and ABC News (AP; 20 December) reported Tedros describing control in violence-free areas and persistence in conflict zones. These remain attributed assessments, not causal evaluations of individual interventions.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -3167,13 +3237,14 @@
     "starting_date": null,
     "end_date": null,
     "topic": "Bafwasende response severely disrupted after late-October violence",
-    "effectiveness_description": "Actualite.cd (31 October 2026) quoted Bafwasende's health-zone chief saying deployed doctors had left for Kisangani after the responder's killing and treatment-centre activities had stopped. Bunia Actualité (1 November) also reported severe disruption and families seeking care in Nia-Nia. Neither quantified transmission attributable to the interruption.",
+    "effectiveness_description": "Actualite.cd (31 October 2026) quoted Bafwasende's health-zone chief saying deployed doctors had left for Kisangani after the responder's killing and treatment-centre activities had stopped. Bunia Actualité (1 November) also reported severe disruption and families seeking care in Nia-Nia. Neither quantified transmission attributable to the interruption. AnewZ (11 December 2026), reporting Catherine Smallwood's 8 December briefing, said no new cases had been reported in Tshopo since the Bafwasende attacks, but she believed infections were going undetected. The apparent reporting silence was therefore not presented as verified containment.",
     "direction": "not_working",
     "confidence": "med",
     "source": [
       "Actualite.cd",
       "Bunia Actualité",
-      "FluTrackers"
+      "FluTrackers",
+      "AnewZ"
     ],
     "source_history": [
       {
@@ -3201,6 +3272,15 @@
         "url": "https://flutrackers.com/threads/discussion-ebola-outbreaks-2026-drc-uganda.1035020/page-9",
         "date_published": "2026-10-31",
         "date_accessed": "2026-11-10",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AnewZ",
+        "source_type": "news_outlet",
+        "url": "https://anewz.tv/world/world-news/28039/drc-ebola-cases-surpass-13000/news",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-22",
         "language": "en"
       }
     ]
@@ -3454,7 +3534,9 @@
       "Actualite.cd",
       "MediaCongo (via CongoJournal)",
       "Radio Okapi",
-      "Reuters"
+      "Reuters",
+      "ABC News (AP)",
+      "Daily Sabah"
     ],
     "source_history": [
       {
@@ -3492,6 +3574,24 @@
         "date_published": "2026-11-12",
         "date_accessed": "2026-11-17",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/Health/wireStory/chief-visits-eastern-congo-fighting-disrupts-efforts-ebola-139074945",
+        "date_published": "2026-12-20",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Daily Sabah",
+        "source_type": "news_outlet",
+        "url": "https://www.dailysabah.com/world/africa/violence-threatens-drcs-ebola-response-as-death-toll-hits-6700/amp",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3503,7 +3603,7 @@
     "starting_date": "2026-11-06",
     "end_date": null,
     "topic": "November violence interrupts response work and contact follow-up",
-    "effectiveness_description": "Actualite.cd (8 November 2026) and MediaCongo via CongoJournal (9 November), both reporting the WHO director-general's account, said violence displaced residents including monitored contacts and caused response teams to suspend planned activities on 6 November. These outlets relay the same underlying account; neither established when activities resumed. Radio Okapi (10 November 2026) corroborated the suspension and displacement of monitored contacts. Reuters (12 November), citing the WHO director-general, reported that the Cantine-Aloya attack left more than 1,000 contacts lost to follow-up. Resumption was not established.",
+    "effectiveness_description": "Actualite.cd (8 November 2026) and MediaCongo via CongoJournal (9 November), both reporting the WHO director-general's account, said violence displaced residents including monitored contacts and caused response teams to suspend planned activities on 6 November. These outlets relay the same underlying account; neither established when activities resumed. Radio Okapi (10 November 2026) corroborated the suspension and displacement of monitored contacts. Reuters (12 November), citing the WHO director-general, reported that the Cantine-Aloya attack left more than 1,000 contacts lost to follow-up. Resumption was not established. ABC News (AP; 20 December 2026), citing Tedros's Mabalako visit, reported that November attacks and displacement continued to severely hamper contact tracing. Daily Sabah (18 December) also reported displacement complicating follow-up. Neither established that the displaced contacts had been reconnected with follow-up.",
     "direction": "not_working",
     "confidence": "low"
   },
@@ -3854,6 +3954,156 @@
     "topic": "narrowing mortality-reporting gap in Bunia and Mongbwalu",
     "effectiveness_description": "Reuters (23 November 2026, via Graphic Online) reported that the narrowing excess-mortality/reporting gap in Bunia and Mongbwalu was consistent with improved detection and reporting; substantial gaps persisted. This did not establish a measured transmission effect.",
     "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Pacis"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Pacis",
+        "source_type": "news_outlet",
+        "url": "https://www.radiopacis.org/border-closure-open-routes-uganda-struggles-to-enforce-ebola-restrictions/",
+        "date_published": "2026-12-15",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "West Nile",
+      "Arua",
+      "Pakwach"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "December border-control gaps and surveillance pressure in West Nile",
+    "effectiveness_description": "Radio Pacis (15 December 2026) reported Arua officials saying border closure had not stopped unofficial crossings and was adding resource pressure and fatigue to surveillance work. A Pakwach official credited highway checkpoints with a preventive contribution but acknowledged evasion. These are local officials' assessments; the article did not measure infections prevented.",
+    "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Al Jazeera",
+      "AnewZ"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "AnewZ",
+        "source_type": "news_outlet",
+        "url": "https://anewz.tv/world/world-news/28039/drc-ebola-cases-surpass-13000/news",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Nizi"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "December Nizi facility closures and interrupted response access",
+    "effectiveness_description": "Al Jazeera (8 December 2026) reported WHO attributing halted supplies and displaced medical staff in Ituri to fighting. AnewZ (11 December), citing Catherine Smallwood's 8 December briefing, reported seven Ituri health zones largely cut off from response operations and only two of Nizi's twenty health facilities operating. The Ebola centre continued functioning with limited staff despite violence. Both accounts relay WHO assessments and do not measure transmission attributable to the disruption.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "RGN Média",
+      "Scoop Afrique",
+      "ITV News (AP)",
+      "Angle360 News"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "RGN Média",
+        "source_type": "news_outlet",
+        "url": "https://rgn-media.info/ebola-a-beni-le-centre-de-msf-vise-pour-la-troisieme-fois-en-40-jours-36-patients-toujours-soignes/",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Scoop Afrique",
+        "source_type": "news_outlet",
+        "url": "https://scoop-afrique.com/articles/beni-des-centres-de-traitement-ebola-vises-par-des-tentatives-d-incendie",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ITV News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.itv.com/news/2026-12-19/who-chief-arrives-in-ebola-stricken-eastern-congo-to-push-for-truce",
+        "date_published": "2026-12-19",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Angle360 News",
+        "source_type": "news_outlet",
+        "url": "https://angle360news.com/ebola-gunfire-and-a-plea-for-peace-the-who-chief-returns-to-dr-congo/",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Byautu"
+    ],
+    "starting_date": "2026-12-16",
+    "end_date": null,
+    "topic": "care continued after December attacks on Beni facilities",
+    "effectiveness_description": "RGN Média (17 December 2026), Scoop Afrique and Angle360 News (18 December), and ITV News (AP; 19 December) reported MSF saying care continued without reported injuries after the attacks. ITV/AP additionally reported staff psychological strain and distraction from care. This is service continuity, not measured transmission impact.",
+    "direction": "partially_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Daily Sabah"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Daily Sabah",
+        "source_type": "news_outlet",
+        "url": "https://www.dailysabah.com/world/africa/violence-threatens-drcs-ebola-response-as-death-toll-hits-6700/amp",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Oicha"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Oicha health-service capacity lost to violence",
+    "effectiveness_description": "Daily Sabah (18 December 2026) quoted Oicha's health-zone supervisor saying only 18 of 27 health areas remained operational because facilities had been destroyed or workers killed. This documents constrained service coverage during the response; the report did not quantify the resulting transmission effect.",
+    "direction": "not_working",
     "confidence": "low"
   }
 ]

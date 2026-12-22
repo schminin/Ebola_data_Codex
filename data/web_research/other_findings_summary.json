@@ -1907,6 +1907,15 @@
         "date_published": null,
         "date_accessed": "2026-11-10",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1uizl2k/i_help_travelers_experience_uganda_the_wild_the/",
+        "date_published": null,
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1915,7 +1924,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "visitor reports of safari cancellations",
-    "finding_description": "Two English-language public Reddit threads contain separate, unverified visitor reports of cancelled Uganda safari bookings: one participant says an acquaintance's June 13 tour was cancelled; another says their operator cancelled June tours while a July booking remained uncertain. Other visitors describe expensive non-refundable bookings and possible postponement. These are historical booking anecdotes, not verified operator data or evidence of the scale of tourism losses; exact comment dates and any subsequent recovery are unavailable. An additional older r/LuxurySafari discussion includes a visitor's stated decision to replace the Uganda portion with additional time in Kenya. This is an unverified planned itinerary change, not evidence of a completed cancellation or operator bankruptcy; exact comment dates are unavailable.",
+    "finding_description": "Two English-language public Reddit threads contain separate, unverified visitor reports of cancelled Uganda safari bookings: one participant says an acquaintance's June 13 tour was cancelled; another says their operator cancelled June tours while a July booking remained uncertain. Other visitors describe expensive non-refundable bookings and possible postponement. These are historical booking anecdotes, not verified operator data or evidence of the scale of tourism losses; exact comment dates and any subsequent recovery are unavailable. An additional older r/LuxurySafari discussion includes a visitor's stated decision to replace the Uganda portion with additional time in Kenya. This is an unverified planned itinerary change, not evidence of a completed cancellation or operator bankruptcy; exact comment dates are unavailable. An additional public r/Uganda thread contains a self-described local tour operator’s account that most customers continued travelling while a smaller number cancelled or postponed. The comment’s exact date and booking totals are unavailable. This commercially interested account provides a qualified counterpoint to cancellation anecdotes, without establishing sector-wide conditions or recovery.",
     "direction": null,
     "confidence": "low"
   },
@@ -2820,7 +2829,8 @@
     "direction": null,
     "confidence": "low",
     "source": [
-      "Al Jazeera"
+      "Al Jazeera",
+      "YouTube"
     ],
     "source_history": [
       {
@@ -2830,6 +2840,15 @@
         "url": "https://www.aljazeera.com/news/2026/10/25/uganda-orders-21-day-ebola-quarantine-for-citizens-returning-from-dr-congo",
         "date_published": "2026-10-25",
         "date_accessed": "2026-11-03",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=ANEwFzejA_A",
+        "date_published": "2026-10-25",
+        "date_accessed": "2026-12-22",
         "language": "en"
       }
     ]
@@ -3627,7 +3646,8 @@
   },
   {
     "source": [
-      "Reuters"
+      "Reuters",
+      "Al Jazeera"
     ],
     "source_history": [
       {
@@ -3637,6 +3657,15 @@
         "url": "https://www.graphic.com.gh/international/international-news/fields-of-graves-hidden-deaths-reveal-scale-of-ebola-disaster.html",
         "date_published": "2026-11-23",
         "date_accessed": "2026-11-24",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/amp/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+        "date_published": "2026-11-29",
+        "date_accessed": "2026-12-22",
         "language": "en"
       }
     ],
@@ -3825,6 +3854,322 @@
     "end_date": null,
     "topic": "reported outbreak-related stress and learning disruption in November",
     "finding_description": "Actualite.cd (20 November 2026), citing NRC, reported that outbreak-related fear and disruption affected children's wellbeing and learning, including stress, anxiety and difficulty concentrating at school. The article described educational support but provided no measured prevalence or evidence of its impact.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Al Jazeera",
+      "ITV News (AP)",
+      "Angle360 News",
+      "YouTube"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ITV News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.itv.com/news/2026-12-19/who-chief-arrives-in-ebola-stricken-eastern-congo-to-push-for-truce",
+        "date_published": "2026-12-19",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Angle360 News",
+        "source_type": "news_outlet",
+        "url": "https://angle360news.com/ebola-gunfire-and-a-plea-for-peace-the-who-chief-returns-to-dr-congo/",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=ozpZoRnl2ZM",
+        "date_published": "2026-12-21",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "December diplomacy seeking six-month humanitarian truces",
+    "finding_description": "Al Jazeera (10 December 2026) reported Tedros seeking Security Council support for humanitarian truces lasting at least six months. ITV News (AP; 19 December) reported renewed appeals in Bunia and meetings with senior Congolese officials. Angle360 News (18 December) also reported the access-focused diplomatic mission. These were appeals, not an announced truce agreement.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Al Jazeera"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola/",
+        "date_published": "2026-12-06",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "December killing of Ebola-supply transport workers",
+    "finding_description": "Al Jazeera (6 December 2026) reported Tedros saying two drivers carrying Ebola-response supplies were killed in an armed attack.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Actu30",
+      "Cable.CD",
+      "Africa Monde",
+      "RGN Média",
+      "Scoop Afrique",
+      "ITV News (AP)",
+      "Daily Sabah",
+      "Angle360 News"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actu30",
+        "source_type": "news_outlet",
+        "url": "https://actu30.cd/2026/12/beni-quatre-presumes-bandits-arretes-apres-une-tentative-dincendie-dun-centre-de-transit-debola/",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Cable.CD",
+        "source_type": "news_outlet",
+        "url": "https://cable.cd/index.php/2026/12/17/sante/nord-kivu-quatre-suspects-arretes-apres-une-tentative-dincendie-dun-centre-de-transit-ebola-beni",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Africa Monde",
+        "source_type": "news_outlet",
+        "url": "https://africamonde.net/actualite/Beni--la-PNC-dement-tout-incendie-au-Centre-de-traitement-Ebola-de-MSF-a-Byautu",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "RGN Média",
+        "source_type": "news_outlet",
+        "url": "https://rgn-media.info/ebola-a-beni-le-centre-de-msf-vise-pour-la-troisieme-fois-en-40-jours-36-patients-toujours-soignes/",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Scoop Afrique",
+        "source_type": "news_outlet",
+        "url": "https://scoop-afrique.com/articles/beni-des-centres-de-traitement-ebola-vises-par-des-tentatives-d-incendie",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ITV News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.itv.com/news/2026-12-19/who-chief-arrives-in-ebola-stricken-eastern-congo-to-push-for-truce",
+        "date_published": "2026-12-19",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Daily Sabah",
+        "source_type": "news_outlet",
+        "url": "https://www.dailysabah.com/world/africa/violence-threatens-drcs-ebola-response-as-death-toll-hits-6700/amp",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Angle360 News",
+        "source_type": "news_outlet",
+        "url": "https://angle360news.com/ebola-gunfire-and-a-plea-for-peace-the-who-chief-returns-to-dr-congo/",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Kanzulinzuli",
+      "Byautu"
+    ],
+    "starting_date": "2026-12-16",
+    "end_date": "2026-12-17",
+    "topic": "December Beni facility attacks and unresolved damage accounts",
+    "finding_description": "Actu30 and Cable.CD (17 December 2026) reported police arresting four suspects after an attempted arson at Kanzulinzuli on 16 December. Both also reported a fire damaging two rooms at a Beni treatment centre; Cable.CD said its cause and any connection were unestablished. Africa Monde (17 December), citing police clarification, instead said the MSF Byautu centre was not burned and a community-response office opposite it was damaged. RGN Média (17 December), Scoop Afrique (18 December) and ITV News (AP; 19 December) reported MSF describing two attacks targeting Byautu and another targeting a supported facility. Daily Sabah and Angle360 News (18 December) also reported attacks. The reports differ in site identification and damage; they do not establish that every account describes the same fire or identify the attackers' motives.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Scoop Afrique",
+      "RGN Média"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Scoop Afrique",
+        "source_type": "news_outlet",
+        "url": "https://scoop-afrique.com/articles/beni-des-centres-de-traitement-ebola-vises-par-des-tentatives-d-incendie",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "RGN Média",
+        "source_type": "news_outlet",
+        "url": "https://rgn-media.info/ebola-a-beni-le-centre-de-msf-vise-pour-la-troisieme-fois-en-40-jours-36-patients-toujours-soignes/",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "December civil-society protest over persistent Ebola and responder pay",
+    "finding_description": "Scoop Afrique (18 December 2026) reported a recent demonstration by civic movements and pressure groups demanding action over the continuing epidemic and payment of response-worker allowances. RGN Média (17 December) separately reported civil-society calls for a city shutdown on 16 December. Neither account establishes that protesters were responsible for the subsequent facility attacks.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ABC News (AP)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/Health/wireStory/chief-visits-eastern-congo-fighting-disrupts-efforts-ebola-139074945",
+        "date_published": "2026-12-20",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Mabalako"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Mabalako residents report disrupted farming and trade",
+    "finding_description": "ABC News (AP; 20 December 2026) reported Mabalako residents telling Tedros that violence had halted farming and local trade, worsened families' ability to obtain food and interrupted children's education during the Ebola response.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Pacis",
+      "Angle360 News"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Pacis",
+        "source_type": "news_outlet",
+        "url": "https://www.radiopacis.org/border-closure-open-routes-uganda-struggles-to-enforce-ebola-restrictions/",
+        "date_published": "2026-12-15",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Angle360 News",
+        "source_type": "news_outlet",
+        "url": "https://angle360news.com/ebola-gunfire-and-a-plea-for-peace-the-who-chief-returns-to-dr-congo/",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unreconciled mid-December national-tally reporting cutoffs",
+    "finding_description": "Radio Pacis (15 December 2026), citing an Africa CDC report dated 14 December, and Angle360 News (18 December), explicitly dating its national figures to 14 December, reported different cumulative case and death totals. Radio Pacis did not establish the underlying data cutoff. It is unresolved whether reporting windows or another difference explain the mismatch; neither tally is selected or reproduced.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "YouTube"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=sBz_pW6Av3E",
+        "date_published": "2026-12-04",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=Y_Ahbui7xhQ",
+        "date_published": "2026-12-04",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Mulekera",
+      "Ngongolio"
+    ],
+    "starting_date": "2026-11-29",
+    "end_date": "2026-11-29",
+    "topic": "29 November attack on Ngongolio health centre",
+    "finding_description": "Two AP Archive YouTube uploads published on 4 December 2026 relay the same reporting filmed on 29 November in Beni’s Mulekera commune. Local witnesses described youths targeting visiting response staff and damaging Ngongolio health centre. The descriptions report damaged windows and an attempted attack on vehicles. Accounts of the assailants’ identity are not independently verified. This is a distinct late-November incident, separate from the December Beni facility attacks already recorded. The English descriptions translate French/Swahili testimony.",
     "direction": null,
     "confidence": "low"
   }

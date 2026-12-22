@@ -179,7 +179,8 @@
       "WHO AFRO / AIRA social listening",
       "Reddit",
       "TopAfrica",
-      "Reuters"
+      "Reuters",
+      "Daily Sabah"
     ],
     "source_history": [
       {
@@ -360,6 +361,15 @@
         "url": "https://www.graphic.com.gh/international/international-news/fields-of-graves-hidden-deaths-reveal-scale-of-ebola-disaster.html",
         "date_published": "2026-11-23",
         "date_accessed": "2026-11-24",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Daily Sabah",
+        "source_type": "news_outlet",
+        "url": "https://www.dailysabah.com/world/africa/violence-threatens-drcs-ebola-response-as-death-toll-hits-6700/amp",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
         "language": "en"
       }
     ],
@@ -748,7 +758,8 @@
       "BETO",
       "WHO AFRO / AIRA social listening",
       "AP",
-      "LinkedIn"
+      "LinkedIn",
+      "ABC News (AP)"
     ],
     "source_history": [
       {
@@ -911,6 +922,15 @@
         "url": "https://www.reddit.com/r/Uganda/comments/1xrnajp/uganda_backpack_traveling/",
         "date_published": "2026-11-09",
         "date_accessed": "2026-11-17",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/Health/wireStory/chief-visits-eastern-congo-fighting-disrupts-efforts-ebola-139074945",
+        "date_published": "2026-12-20",
+        "date_accessed": "2026-12-22",
         "language": "en"
       }
     ],
@@ -1156,7 +1176,8 @@
   },
   {
     "source": [
-      "Africanews"
+      "Africanews",
+      "Al Jazeera"
     ],
     "source_history": [
       {
@@ -1167,6 +1188,15 @@
         "date_published": "2026-07-25",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak",
+        "date_published": "2026-11-28",
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1176,9 +1206,9 @@
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre uptake improving in Bunia",
-    "acceptance_description": "Africanews (25 July 2026) reports the opposite direction of travel in Bunia specifically: more people are voluntarily coming forward for treatment and medical staff say patient care has become easier as community engagement improves. Dr Job Kkabagambe Tibasima, described as deputy supervisor for the Ministry of Health at the Evangelical Medical Centre, is quoted saying patients receive their treatment properly, leave without incident and thank the medical team. The report attributes the shift to patients completing treatment and recovering, which it says has reduced the fear and misinformation that previously drove attacks on facilities. The same article notes that most deaths had still occurred in communities rather than treatment centres and that insecurity continues to limit the response, so the improvement is local and partial. Single outlet; this sits in tension with contemporaneous reporting of facility avoidance elsewhere in Ituri and North Kivu, and the two are recorded separately rather than reconciled.",
+    "acceptance_description": "Africanews (25 July 2026) reports the opposite direction of travel in Bunia specifically: more people are voluntarily coming forward for treatment and medical staff say patient care has become easier as community engagement improves. Dr Job Kkabagambe Tibasima, described as deputy supervisor for the Ministry of Health at the Evangelical Medical Centre, is quoted saying patients receive their treatment properly, leave without incident and thank the medical team. The report attributes the shift to patients completing treatment and recovering, which it says has reduced the fear and misinformation that previously drove attacks on facilities. The same article notes that most deaths had still occurred in communities rather than treatment centres and that insecurity continues to limit the response, so the improvement is local and partial. Single outlet; this sits in tension with contemporaneous reporting of facility avoidance elsewhere in Ituri and North Kivu, and the two are recorded separately rather than reconciled. Al Jazeera (28 November 2026) reported a doctor's assessment that familiar health workers' direct community engagement was strengthening trust in Bunia.",
     "direction": "rising_acceptance",
-    "confidence": "low"
+    "confidence": "med"
   },
   {
     "source": [
@@ -2669,15 +2699,43 @@
         "date_published": null,
         "date_accessed": "2026-11-10",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Rwanda/comments/1yq370n/heading_to_rwanda_soon_how_is_the_current/",
+        "date_published": "2026-12-21",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1xue3t4/how_safe_is_uganda_for_tourists_right_now/",
+        "date_published": null,
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/Uganda/comments/1u6tb13/uganda_tourism_questions/",
+        "date_published": null,
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
-      "Uganda"
+      "Uganda",
+      "Rwanda"
     ],
     "starting_date": null,
     "end_date": null,
     "topic": "visitor travel anxiety and mixed reassurance",
-    "acceptance_description": "Two English-language public Reddit travel threads contain repeated visitor anxiety about Ebola-related travel disruption and being unable to return home or continue to another country. Some participants consider postponement, while others intend to proceed and express confidence in Uganda's response. The discussion includes a self-described former resident, but is predominantly visitor commentary rather than affected-community testimony. These are mainly older discussions; the first thread also has a reassurance comment explicitly dated 26 September 2026. Exact opening dates are unavailable. Mixed opinion is visible across the threads, but no reliable trend in local intervention acceptance or actual compliance can be inferred. Two additional historical English-language threads, dated 9 and 13 June 2026, likewise show visitors weighing cancellation against reassurance. A traveller reports completing a Uganda safari and encourages others to proceed, while another remains uncertain. These add older anecdotes, not evidence of October conditions. A 14 June 2026 r/travel post repeats the same traveller's account also posted to r/safaris: the visitor reported proceeding with the trip despite disruption and finding the required travel checks manageable. This is a cross-post of an existing account, not independent corroboration or evidence of current conditions. A newer English-language r/safaris thread dated 21 October 2026 includes a participant planning imminent travel to Uganda and Tanzania who expresses more concern about possible return-travel restrictions than about the disease itself. Another participant describes having continued a regional itinerary including Uganda and reports reassurance. The wider thread contains anxiety and reassurance focused mainly on Kenya and Tanzania. These are unverified traveller experiences and intentions, not affected-community observations, verified travel rules or evidence of changed intervention acceptance; exact dates of the Uganda-related comments were unavailable. Additional English-language r/Rwanda threads dated 20 and 27 October 2026 show uncertainty and frustration over Uganda-linked return-travel requirements alongside reports of manageable checks. In the 27 October thread, a participant disputes the age and accuracy of a circulated disruption video; its current applicability is unverified. Two 14 September safari posts repeat the same author’s concern about changing a planned Uganda visit; they are cross-posts, not independent accounts. These additions do not verify travel rules, compliance rates or a trend in resident acceptance. Another older public English-language r/LuxurySafari thread shows a visitor considering postponement, a respondent intending to proceed, and another describing a decision to remove Uganda from an itinerary because of insurance and border concerns. Exact comment dates are unavailable. These unverified visitor accounts add historical mixed sentiment, not November conditions or verified travel requirements.",
+    "acceptance_description": "Two English-language public Reddit travel threads contain repeated visitor anxiety about Ebola-related travel disruption and being unable to return home or continue to another country. Some participants consider postponement, while others intend to proceed and express confidence in Uganda's response. The discussion includes a self-described former resident, but is predominantly visitor commentary rather than affected-community testimony. These are mainly older discussions; the first thread also has a reassurance comment explicitly dated 26 September 2026. Exact opening dates are unavailable. Mixed opinion is visible across the threads, but no reliable trend in local intervention acceptance or actual compliance can be inferred. Two additional historical English-language threads, dated 9 and 13 June 2026, likewise show visitors weighing cancellation against reassurance. A traveller reports completing a Uganda safari and encourages others to proceed, while another remains uncertain. These add older anecdotes, not evidence of October conditions. A 14 June 2026 r/travel post repeats the same traveller's account also posted to r/safaris: the visitor reported proceeding with the trip despite disruption and finding the required travel checks manageable. This is a cross-post of an existing account, not independent corroboration or evidence of current conditions. A newer English-language r/safaris thread dated 21 October 2026 includes a participant planning imminent travel to Uganda and Tanzania who expresses more concern about possible return-travel restrictions than about the disease itself. Another participant describes having continued a regional itinerary including Uganda and reports reassurance. The wider thread contains anxiety and reassurance focused mainly on Kenya and Tanzania. These are unverified traveller experiences and intentions, not affected-community observations, verified travel rules or evidence of changed intervention acceptance; exact dates of the Uganda-related comments were unavailable. Additional English-language r/Rwanda threads dated 20 and 27 October 2026 show uncertainty and frustration over Uganda-linked return-travel requirements alongside reports of manageable checks. In the 27 October thread, a participant disputes the age and accuracy of a circulated disruption video; its current applicability is unverified. Two 14 September safari posts repeat the same author’s concern about changing a planned Uganda visit; they are cross-posts, not independent accounts. These additions do not verify travel rules, compliance rates or a trend in resident acceptance. Another older public English-language r/LuxurySafari thread shows a visitor considering postponement, a respondent intending to proceed, and another describing a decision to remove Uganda from an itinerary because of insurance and border concerns. Exact comment dates are unavailable. These unverified visitor accounts add historical mixed sentiment, not November conditions or verified travel requirements. A public r/Rwanda discussion dated 21 December 2026 adds mixed regional travel sentiment: a prospective visitor asks about Ebola-related disruption and Uganda crossings; self-described travellers offer reassurance, while another participant expresses marked concern. These unverified opinions do not establish disease status or actual screening compliance. Two additional older r/Uganda threads show similar anxiety and reassurance, including a self-described diaspora traveller reporting having complied with return requirements. Their exact post/comment dates were unavailable; they are not evidence of December conditions.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -3421,6 +3479,24 @@
         "date_published": "2026-11-12",
         "date_accessed": "2026-11-17",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/PrepperIntel/comments/1ynataz/ebola_outbreak_in_congo_threatens_major_city_as/",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/worldnews/comments/1yg6v3l/nigeria_declared_ebola_free_after_42_days/",
+        "date_published": null,
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3431,7 +3507,7 @@
     "direction": "n/a",
     "confidence": "low",
     "topic": "distant debate over response-funding transparency",
-    "acceptance_description": "An English-language public r/humanitarian thread dated 16 October 2026 showed mixed reactions to reporting about Ebola-response finances. Several commenters challenged an inference of missing money, describing incomplete reporting or differences between pledges and disbursement; one self-described humanitarian-sector participant voiced distrust of the Congolese health ministry. These are unverified opinions about institutional accountability, not established corruption. The commenters' identities, roles and residence are unverified; this is distant discussion in one thread, with no measured local acceptance, care-seeking effect, reach or temporal trend. In an English-language r/ContagionCuriosity thread dated 27 October 2026, another distant commenter questions whether response money reaches frontline workers and voices concern about unpaid staff. This is further unverified distrust of financial accountability, not evidence of diversion; local effects and changes in prevalence remain unmeasured. In an English-language r/PrepperIntel thread dated 12 November 2026, a commenter emphatically blames Congolese leadership and alleges theft of response funds. This is an unverified allegation, not established diversion; the shared article itself distinguishes incomplete financial reporting from proven embezzlement. The account's residence, exact comment date and impact on affected communities are unknown. The thread adds recent distant distrust, without demonstrating a change in its prevalence."
+    "acceptance_description": "An English-language public r/humanitarian thread dated 16 October 2026 showed mixed reactions to reporting about Ebola-response finances. Several commenters challenged an inference of missing money, describing incomplete reporting or differences between pledges and disbursement; one self-described humanitarian-sector participant voiced distrust of the Congolese health ministry. These are unverified opinions about institutional accountability, not established corruption. The commenters' identities, roles and residence are unverified; this is distant discussion in one thread, with no measured local acceptance, care-seeking effect, reach or temporal trend. In an English-language r/ContagionCuriosity thread dated 27 October 2026, another distant commenter questions whether response money reaches frontline workers and voices concern about unpaid staff. This is further unverified distrust of financial accountability, not evidence of diversion; local effects and changes in prevalence remain unmeasured. In an English-language r/PrepperIntel thread dated 12 November 2026, a commenter emphatically blames Congolese leadership and alleges theft of response funds. This is an unverified allegation, not established diversion; the shared article itself distinguishes incomplete financial reporting from proven embezzlement. The account's residence, exact comment date and impact on affected communities are unknown. The thread adds recent distant distrust, without demonstrating a change in its prevalence. A public r/PrepperIntel thread opened on 17 December 2026 includes December comments repeating unverified allegations that Congolese officials diverted response money. A public r/worldnews discussion about Nigeria’s end-of-outbreak announcement contains similar blame; its exact date was unavailable. These are additional distant expressions of distrust, not established wrongdoing. Independence between accounts, local circulation and changes in prevalence are unverified."
   },
   {
     "source": [
@@ -4356,7 +4432,8 @@
   },
   {
     "source": [
-      "Daily Express"
+      "Daily Express",
+      "Radio Pacis"
     ],
     "source_history": [
       {
@@ -4367,22 +4444,35 @@
         "date_published": "2026-11-20",
         "date_accessed": "2026-11-24",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Pacis",
+        "source_type": "news_outlet",
+        "url": "https://www.radiopacis.org/border-closure-open-routes-uganda-struggles-to-enforce-ebola-restrictions/",
+        "date_published": "2026-12-15",
+        "date_accessed": "2026-12-22",
+        "language": "en"
       }
     ],
     "geography": [
       "Uganda",
-      "Democratic Republic of the Congo"
+      "Democratic Republic of the Congo",
+      "West Nile",
+      "Arua",
+      "Pakwach"
     ],
     "starting_date": null,
     "end_date": null,
     "topic": "continued unofficial border crossings reported in November",
-    "acceptance_description": "Daily Express (20 November 2026), reporting the health ministry's 19 November statement, said people continued crossing Uganda's borders through unofficial crossing points despite heightened surveillance. The article did not quantify crossings or establish travellers' motives, compliance rates or a change in community acceptance.",
+    "acceptance_description": "Daily Express (20 November 2026), reporting the health ministry's 19 November statement, said people continued crossing Uganda's borders through unofficial crossing points despite heightened surveillance. The article did not quantify crossings or establish travellers' motives, compliance rates or a change in community acceptance. Radio Pacis (15 December 2026) reported officials in Arua and Pakwach describing continued unofficial crossings and travellers evading screening checkpoints. The report did not quantify compliance or establish motives.",
     "direction": "n/a",
-    "confidence": "low"
+    "confidence": "med"
   },
   {
     "source": [
-      "ACP"
+      "ACP",
+      "Kivu Morning Post"
     ],
     "source_history": [
       {
@@ -4393,6 +4483,15 @@
         "date_published": "2026-11-23",
         "date_accessed": "2026-11-24",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Kivu Morning Post",
+        "source_type": "news_outlet",
+        "url": "https://kivumorningpost.com/2026/12/18/nord-kivu-33-nouveaux-cas-debola-confirmes-en-24-heures-au-grand-nord/",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -4402,9 +4501,9 @@
     "starting_date": null,
     "end_date": null,
     "topic": "North Kivu departures from care reported in November",
-    "acceptance_description": "ACP (23 November 2026), reporting provincial data collected on 20 November, said patients had left care facilities without medical approval. The article did not identify their reasons, individual departure dates or a denominator for estimating the departure rate.",
+    "acceptance_description": "ACP (23 November 2026), reporting provincial data collected on 20 November, said patients had left care facilities without medical approval. The article did not identify their reasons, individual departure dates or a denominator for estimating the departure rate. Kivu Morning Post (18 December 2026), citing provincial reporting for 17 December, also recorded departures without medical approval. Reasons, departure dates and a comparable departure-rate denominator were not supplied.",
     "direction": "n/a",
-    "confidence": "low"
+    "confidence": "med"
   },
   {
     "source": [
@@ -4481,6 +4580,223 @@
     "end_date": null,
     "topic": "distant anti-WHO experimentation rumour in German-language Telegram",
     "acceptance_description": "An undated public German-language Telegram forward uses strongly hostile language toward WHO and alleges that people in Ituri fear being used for experimentation. It presents resistance to responders sympathetically. The experimentation allegation is unverified misinformation; the post does not substantiate the attributed local views. This is one distant relay, not independently verified resident testimony. Its exact date, circulation within DRC or Uganda, and effects on intervention acceptance are unknown. No trend or independent corroboration was established. Unrelated medical claims elsewhere on the channel page were excluded.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Al Jazeera",
+      "ITV News (AP)",
+      "RGN Média"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/amp/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ITV News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.itv.com/news/2026-12-19/who-chief-arrives-in-ebola-stricken-eastern-congo-to-push-for-truce",
+        "date_published": "2026-12-19",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "RGN Média",
+        "source_type": "news_outlet",
+        "url": "https://rgn-media.info/ebola-a-beni-le-centre-de-msf-vise-pour-la-troisieme-fois-en-40-jours-36-patients-toujours-soignes/",
+        "date_published": "2026-12-17",
+        "date_accessed": "2026-12-22",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "December care avoidance and community engagement in Beni",
+    "acceptance_description": "Al Jazeera (18 December 2026): IRC reported Ebola-related care avoidance/delay among nearly 45% of 334 households surveyed in five Beni areas. ITV News (AP; 19 December) reported an MSF coordinator describing marked mistrust and reluctance to seek care, alongside invitations for skeptical community representatives to visit the centre. RGN Média (17 December) reported MSF acknowledging community efforts to calm tensions. Survey dates and effects of the engagement efforts were not established.",
+    "direction": "mixed",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Daily Sabah"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Daily Sabah",
+        "source_type": "news_outlet",
+        "url": "https://www.dailysabah.com/world/africa/violence-threatens-drcs-ebola-response-as-death-toll-hits-6700/amp",
+        "date_published": "2026-12-18",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Mabalako"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "displaced resident reports earlier prevention adherence near Mabalako",
+    "acceptance_description": "Daily Sabah (18 December 2026) quoted a resident displaced by November violence near Mabalako saying residents had followed Ebola prevention advice. This is a resident's retrospective account, not a population survey or evidence of changed acceptance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "East News Uganda"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "East News Uganda",
+        "source_type": "news_outlet",
+        "url": "https://eastnews.co.ug/2026/12/10/man-dies-with-blood-oozing-from-mouth-ears-sparking-ebola-fears-in-adjumani/",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Adjumani",
+      "Lulu"
+    ],
+    "starting_date": "2026-12-08",
+    "end_date": null,
+    "topic": "community cooperation with an Adjumani alert",
+    "acceptance_description": "East News Uganda (10 December 2026) reported police praising residents' vigilance and timely reporting after an unexplained death on 8 December raised Ebola fears in Lulu village. The cause remained unconfirmed. This documents cooperation with an alert, not a confirmed Ebola event or a measured change in acceptance.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reddit"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Reddit",
+        "source_type": "social_media",
+        "url": "https://www.reddit.com/r/collapse/comments/1yp5zq5/congo_races_to_contain_ebola_as_outbreak_nears/",
+        "date_published": "2026-12-20",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
+    "starting_date": "2026-12-20",
+    "end_date": "2026-12-21",
+    "topic": "December distant stigmatising blame and rebuttal",
+    "acceptance_description": "In an English-language public Reddit discussion on 20–21 December 2026, some commenters blamed Congolese communities in derogatory terms for reported attacks on facilities. Another challenged that framing as offensive and expressed confidence in Uganda’s response. These are strongly expressed, competing distant opinions, not verified resident testimony or evidence of local care-seeking. The discussion does not establish circulation in affected communities or a change in acceptance. Biological speculation elsewhere in the thread was excluded.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "YouTube"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=sBz_pW6Av3E",
+        "date_published": "2026-12-04",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=Y_Ahbui7xhQ",
+        "date_published": "2026-12-04",
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Mulekera",
+      "Ngongolio"
+    ],
+    "starting_date": "2026-11-29",
+    "end_date": "2026-11-29",
+    "topic": "Ngongolio attack-associated fear and departures from care",
+    "acceptance_description": "AP Archive’s public YouTube descriptions posted on 4 December 2026 contain local testimony filmed in Beni on 29 November. A health worker disputed a community belief that Ngongolio health centre was housing Ebola cases; record this as a locally reported, disputed rumour, not a medical fact. Witnesses described hostility toward visiting response staff. A Mulekera civil-society representative reported patients leaving after the attack and feared further avoidance. The English descriptions translate French/Swahili interviews; the two uploads reuse one AP report and are not independent corroboration. This is a severe incident-level signal, without measured prevalence or a broader acceptance trend.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/allafrica?before=53452",
+        "date_published": null,
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Bunia community representatives request a stronger role in the response",
+    "acceptance_description": "An undated English-language public AllAfrica Telegram excerpt reports meetings in Bunia with community representatives, including survivors, women, youth and local organisations. It attributes to them a request for meaningful involvement and resources to help lead the response, alongside concern about deteriorating trust. This is a publisher’s relay of attributed local views, not directly observed community feedback or a representative survey. Meeting and posting dates are unconfirmed; neither subsequent participation nor a change in uptake is established.",
+    "direction": "n/a",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/HkGreatAwakening/26555?q=%23Pandemic",
+        "date_published": null,
+        "date_accessed": "2026-12-22",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "distant emergency-for-control conspiracy narrative",
+    "acceptance_description": "A public Telegram channel carries Chinese and English material alleging that the Ebola emergency was promoted to gain political control and pressure people to accept interventions. This is an unsupported conspiracy narrative, recorded as misinformation rather than fact. The English passage was reviewed; surrounding material refers to May 2026, but the exact posting date is unconfirmed. Repetition within this one channel does not establish independent corroboration, current momentum, or circulation in DRC or Uganda. Technical and medical assertions were excluded.",
     "direction": "n/a",
     "confidence": "low"
   }
